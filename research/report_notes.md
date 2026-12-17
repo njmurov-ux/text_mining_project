@@ -16,7 +16,7 @@ Research questions are in the project brief and are restated in `research/litera
 
 ## Evaluation and analysis
 
-Pilot retrieval numbers are in `research/pilot_report.md` and `artifacts/metrics/`. The comparison that is already informative is per-hop gold-bridge BM25 recall against single-step recovery of both supporting paragraphs. Reader exact match, F1, the four hop categories, confidence alignment, and oracle contrasts are reported only after a generation run with a recorded model revision.
+The reader pilot is `research/pilot_report.md`. The validation pass is `research/pilot_report_v2.md`. The comparison that is already informative is per-hop gold-bridge recall against single-step recovery of both supporting paragraphs, and the gap between exact match (21/40) and provisional semantic correctness (33/40) on the first hop.
 
 Later confirmatory tests, not to be computed on the pilot: paired bootstrap at question level, McNemar on final exact match, Holm across the four primary comparisons. Discrimination and calibration are separate.
 

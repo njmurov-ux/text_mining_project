@@ -87,11 +87,11 @@ Evidence policy for the main comparison: `hop_local`. The second reader call see
 
 Oracle systems are diagnostics. They are not baselines and they are not deployable policies.
 
-Resumption: a prediction row is skipped when the same system, question id, retrieval method, prompt version, and render version were already completed. Generation calls are also cached in memory by a hash of the logical prompt, so the oracle-intermediate diagnostic reuses the ordinary first hop instead of sampling it again.
+Resumption: a prediction row is skipped only when the system, question id, retrieval method, prompt version, and model revision all match. The in-memory generation key also includes the tokenizer revision, quantization, evidence policy, retrieval depth, and the exact reader input. A new revision does not reuse an older prediction file. The original pilot JSONL is kept under its original name.
 
 ## Metrics in the pilot
 
-Answer exact match and token F1 use the official normalization. Final answers may match either the canonical string or an alias. Intermediate answers have no alias list in the release, so they are scored against the single annotated string.
+Answer exact match and token F1 use the official normalization. Every system's final answer is scored against the canonical final string and its aliases. Intermediate hops are scored against that hop's single annotated string. A first-hop abstention or malformed answer terminates the sequential trajectory. The skipped second hop is not counted as a retrieval success. Terminated questions stay in the final-answer denominator as abstentions.
 
 Retrieval: support recall@k and precision@k, plus whether every gold paragraph for that hop was retrieved. Single-step recall of the full two-paragraph chain is reported separately from per-hop recall.
 
@@ -110,7 +110,7 @@ Propagation is reported as the final-answer exact match given that hop 1 was cor
 
 - No uncertainty model is fit. `src/uncertainty.py` refuses to fit one during the pilot.
 - No retry policy is run. `src/recovery.py` refuses.
-- The NLI model is not downloaded or scored. A deterministic proposition template exists for later inspection and is not treated as validated.
+- The NLI loader checks the label map and the requested commit. It was not executed in Phase 2b. Softmax outputs are not treated as probabilities of answer correctness.
 - The held-out 400 questions are not read by the pilot script.
 - No LLM is used as a judge of correctness.
 

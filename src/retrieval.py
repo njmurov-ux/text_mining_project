@@ -113,6 +113,23 @@ def _rank_scores(scores: Mapping[int, float]) -> list[int]:
     return sorted(scores, key=lambda idx: (-scores[idx], idx))
 
 
+def embedding_cache_key(model_id: str, revision: str | None, text: str) -> str:
+    """Key an embedding by model revision and the encoding settings, not only the text."""
+    payload = "\n".join(
+        [
+            model_id,
+            revision or "unpinned",
+            "normalize_embeddings=true",
+            f"query_prefix={BGE_QUERY_PREFIX}",
+            text,
+        ]
+    )
+    digest = hashlib.sha1(payload.encode("utf-8")).hexdigest()
+    safe_model = re.sub(r"[^A-Za-z0-9_.-]+", "_", model_id)
+    safe_revision = re.sub(r"[^A-Za-z0-9_.-]+", "_", revision or "unpinned")[:12]
+    return f"{safe_model}__{safe_revision}__{digest}"
+
+
 class EmbeddingCache:
     """A small numpy cache. Paragraph collections here are far too small for an ANN index."""
 
@@ -179,9 +196,7 @@ class DenseEncoder:
         self._unsaved = 0
 
     def _key(self, text: str) -> str:
-        digest = hashlib.sha1(text.encode("utf-8")).hexdigest()
-        safe_model = re.sub(r"[^A-Za-z0-9_.-]+", "_", self.model_id)
-        return f"{safe_model}__{digest}"
+        return embedding_cache_key(self.model_id, self.resolved_revision, text)
 
 
 class QuestionRetriever:

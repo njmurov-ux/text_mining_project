@@ -1,0 +1,802 @@
+[
+  {
+    "id": "2hop__135584_34638",
+    "q": "The Julian calendar was named for whom?",
+    "pred": "insufficient evidence",
+    "gold": "Julius Caesar",
+    "em": 0,
+    "f1": 0.0,
+    "abstained": true,
+    "support_hit": 1.0,
+    "titles": [
+      "Julian calendar",
+      "History of calendars",
+      "Gregorian calendar"
+    ],
+    "texts": [
+      "The Julian calendar, proposed by Julius Caesar in 708 AUC (46\u00a0BC/BCE), was a reform of the Roman calendar. It took effect on 1 January 709 AUC (45\u00a0BC/BCE), by edict. It was the predominant calendar in the Roman world, most of Europe, and in European settlements in the Americas and elsewhere, until it was gradually replaced by the Gregorian calendar, promulgated in 1582 by Pope Gregory XIII.",
+      "The Gregorian calendar was introduced as a refinement of the Julian calendar in 1582, and is today in worldwide use as the de facto calendar for secular purposes.",
+      "The Gregorian calendar was a reform of the Julian calendar instituted in 1582 by Pope Gregory XIII, after whom the calendar was named, by papal bull Inter gravissimas dated 24 February 1582. The motivation for the adjustment was to bring the date for the celebration of Easter to the time of year in which it was celebrated when it was introduced by the early Church. Although a recommendation of the First Council of Nicaea in 325 specified that all Christians should celebrate Easter on the same da"
+    ]
+  },
+  {
+    "id": "2hop__437542_123897",
+    "q": "For \"Hugo R\u00fchle\", identify the following: place of birth.",
+    "pred": "Liegnitz (today Legnica, Poland)",
+    "gold": "Legnica",
+    "em": 0,
+    "f1": 0.4,
+    "abstained": false,
+    "support_hit": 1.0,
+    "titles": [
+      "Hugo R\u00fchle",
+      "L\u00e9opold Montagnier",
+      "Peter Fliesteden"
+    ],
+    "texts": [
+      "Hugo Ernst Heinrich R\u00fchle (12 September 1824 \u2013 11 July 1888) was a German physician born in Liegnitz (today Legnica, Poland).",
+      "L\u00e9opold Montagnier (date of birth unknown, died April 1943) was a Swiss fencer. He competed in the team \u00e9p\u00e9e event at the 1920 Summer Olympics.",
+      "Peter Fliesteden (date of birth unknown; died 28\u00a0September 1529) was condemned to be burnt at the stake at Melaten near Cologne, as one of the first Protestant martyrs of the Reformation on the Lower Rhine in Germany. He was born in a tiny place also called Fliesteden (now part of Bergheim, Rhein-Erft-Kreis) on an unknown date."
+    ]
+  },
+  {
+    "id": "2hop__445223_89167",
+    "q": "For \"MessagePad\", identify the following: developer.",
+    "pred": "Apple Computer",
+    "gold": "Apple",
+    "em": 0,
+    "f1": 0.667,
+    "abstained": false,
+    "support_hit": 1.0,
+    "titles": [
+      "MessagePad",
+      "IOS 10",
+      "Johnny Two Shoes"
+    ],
+    "texts": [
+      "The MessagePad is the first series of personal digital assistant devices developed by Apple Computer for the Newton platform in 1993. Some electronic engineering and the manufacture of Apple's MessagePad devices was undertaken in Japan by the Sharp Corporation. The devices were based on the ARM 610 RISC processor and all featured handwriting recognition software and were developed and marketed by Apple. The devices ran the Newton OS.",
+      "iOS 10 A version of the iOS operating system The default iOS 10 home screen on an iPhone 7 Developer Apple Inc. Source model Closed with open - source components Initial release September 13, 2016; 17 months ago (2016 - 09 - 13) Latest release 10.3. 3 (14G60) / July 19, 2017; 7 months ago (2017 - 07 - 19) Platforms iPhone iPhone 5 iPhone 5C iPhone 5S iPhone 6 iPhone 6 Plus iPhone 6S iPhone 6S Plus iPhone SE iPhone 7 iPhone 7 Plus iPod Touch iPod Touch (6th generation) iPad iPad (4th generation) ",
+      "Johnny Two Shoes is an indie game development studio based in London, UK. Johnny Two Shoes has developed online Flash games, as well as games for the iPhone/iPad platform. To date, the studio has released 17 Flash games and 2 iPhone games. The studio has won multiple awards for their work."
+    ]
+  },
+  {
+    "id": "2hop__791417_49333",
+    "q": "For \"Nhamatanda\", identify the following: country.",
+    "pred": "Mozambique",
+    "gold": "Mozambique",
+    "em": 1,
+    "f1": 1.0,
+    "abstained": false,
+    "support_hit": 1.0,
+    "titles": [
+      "Nhamatanda",
+      "Gondola District",
+      "Indian rupee"
+    ],
+    "texts": [
+      "Nhamatanda is a town in the Sofala Province of Mozambique. It is the administrative center of Nhamatanda District. It lies along the Beira Corridor between Harare in Zimbabwe and Beira, Mozambique's second-largest city. It was largely destroyed by Cyclone Idai in March 2019.",
+      "Gondola District is a district of Manica Province in western Mozambique. The principal town is Gondola. The district is located in the east of the province, and borders with Macossa District in the north, Gorongosa District of Sofala Province in the northeasteast, Nhamatanda District of Sofala Province in the east, Buzi District of Sofala Province in the southeast, Sussundenga District in the south, Manica District in the west, and with B\u00e1ru\u00e8 District in the northwest. The area of the district i",
+      "The Indian rupee (sign: \u20b9; code: INR), is the official currency of the Republic of India. The rupee is subdivided into 100 paise (singular paisa), though as of 2011, 25 paise is no longer considered legal tender. The issuance of the currency is controlled by the Reserve Bank of India. The Reserve Bank manages currency in India and derives its role in currency management on the basis of the Reserve Bank of India Act, 1934. The rupee is named after the silver coin, rupiya, first issued by Sultan S"
+    ]
+  },
+  {
+    "id": "2hop__621128_7606",
+    "q": "For \"Hal Patterson\", identify the following: educated at.",
+    "pred": "University of Kansas",
+    "gold": "University of Kansas",
+    "em": 1,
+    "f1": 1.0,
+    "abstained": false,
+    "support_hit": 1.0,
+    "titles": [
+      "Hal Patterson",
+      "Middle School: The Worst Years of My Life",
+      "Don Paquette"
+    ],
+    "texts": [
+      "Harold \"Prince Hal\" Edward Patterson (October 4, 1932November 21, 2011) was a star American college basketball player at the University of Kansas, and a professional Canadian football player with the Canadian Football League Montreal Alouettes and Hamilton Tiger-Cats. Patterson is a member of the Canadian Football Hall of Fame, and in 2006, was voted one of the CFL's Top 50 players (#13) of the league's modern era by Canadian sports network TSN.",
+      "Middle School: The Worst Years of My Life is a realistic fiction novel by James Patterson that serves as the beginning of Patterson's \"Middle School\" series. Published in the United States by Little, Brown and Company on June 27, 2011, the book follows sixth grader Rafe Khatchadorian as he begins middle school and \"copes with the awkwardness of adolescence: crushes, bullying, family issues\" as he attempts to break every school rule and collect the most points any student's ever been given. The b",
+      "After playing college football at Niagara-On-The-Lake HS, now Niagara College, Don Paquette joined the Hamilton Tiger Cats in 1958 mostly as an offensive lineman and remained with them until 1960. In 1961, he was involved in a blockbuster trade when he and Bernie Faloney were dealt to the Montreal Alouettes for Hal Patterson and Sam Etcheverry. But since Faloney and Etcheverry exercised their no-trade contract clause, the deal became even up Paquette for Patterson, considered by many people as o"
+    ]
+  },
+  {
+    "id": "2hop__123449_7606",
+    "q": "Which college or university is related with George E. Rody?",
+    "pred": "University of Kansas",
+    "gold": "University of Kansas",
+    "em": 1,
+    "f1": 1.0,
+    "abstained": false,
+    "support_hit": 1.0,
+    "titles": [
+      "George E. Rody",
+      "Rebecca Wee",
+      "Marion Edwards Park"
+    ],
+    "texts": [
+      "George Edward Rody (1899 - September 13, 1956) was the team captain and leading scorer of the 1921\u201322 Kansas Jayhawks men's basketball team, which is recognized as the first national championship basketball team at the University of Kansas. He later served as head basketball and baseball coach at Oklahoma A&M University and head basketball coach at Tulane University.",
+      "Rebecca Wee graduated from St. Olaf College in 1984. She later attended George Mason University where she studied poetry and served as editorial assistant to Carolyn Forche on her 1993 anthology \"Against Forgetting: Twentieth Century Poetry of Witness\".",
+      "During her tenure as a student at Bryn Mawr College, she received the Bryn Mawr European Fellowship and used it to attend the American School of Classical Studies in Athens, Greece. Park presided over the college during the Great Depression and the beginning of World War II, where she worked with other colleges to employ refugee scholars from European universities. Park was also instrumental in initiating cross-institution collaboration between Bryn Mawr College, Haverford College, Swarthmore Co"
+    ]
+  },
+  {
+    "id": "2hop__100331_85374",
+    "q": "The continent that Togo is on is what?",
+    "pred": "Africa",
+    "gold": "Africa",
+    "em": 1,
+    "f1": 1.0,
+    "abstained": false,
+    "support_hit": 1.0,
+    "titles": [
+      "Togo",
+      "Togo",
+      "Togolese franc"
+    ],
+    "texts": [
+      "Togo (), officially the Togolese Republic (), is a country in West Africa bordered by Ghana to the west, Benin to the east and Burkina Faso to the north. The sovereign state extends south to the Gulf of Guinea, where its capital Lom\u00e9 is located. Togo covers , making it one of the smallest countries in Africa, with a population of approximately /1e6 round 1 million.",
+      "Togo is a tropical, sub-Saharan nation, whose economy depends highly on agriculture, with a climate that provides good growing seasons. While the official language is French, many other languages are spoken in Togo, particularly those of the Gbe family. The largest religious group in Togo consists of those with indigenous beliefs, and there are significant Christian and Muslim minorities. Togo is a member of the United Nations, African Union, Organisation of Islamic Cooperation, South Atlantic P",
+      "The franc was the currency of Togo. Between 1924 and 1956, coins specifically for use in Togo were issued. Since 1945, Togo uses the West African CFA franc."
+    ]
+  },
+  {
+    "id": "2hop__152990_63766",
+    "q": "What city is Lucie Hradeck\u00e1 from?",
+    "pred": "Prague",
+    "gold": "Prague",
+    "em": 1,
+    "f1": 1.0,
+    "abstained": false,
+    "support_hit": 1.0,
+    "titles": [
+      "Lucie Hradeck\u00e1",
+      "Port St. Lucie, Florida",
+      "Port St. Lucie, Florida"
+    ],
+    "texts": [
+      "Lucie Hradeck\u00e1 (; born 21 May 1985 in Prague) is a tennis player from the Czech Republic. In her career, Hradeck\u00e1 has won 19 WTA doubles titles, and two Grand Slam titles, the 2011 French Open and the 2013 US Open, partnered both times by fellow Czech Andrea Hlav\u00e1\u010dkov\u00e1. The pair are also the 2012 Olympic silver medallists in doubles. Hradeck\u00e1 has also won a mixed doubles title at the 2013 French Open with Franti\u0161ek \u010cerm\u00e1k, and an Olympic bronze medal alongside Radek \u0160t\u011bp\u00e1nek at the 2016 Rio Olym",
+      "Port St. Lucie is a city in St. Lucie County, Florida, United States. It is the most populous municipality in the county with a population of 164,603 at the 2010 census due to its rapid growth during the 2000s. It is located 125 miles southeast of Orlando, and 114 miles northwest of Miami.In 2017, the United States Census Bureau estimated the city's population at 189,344. The Port St. Lucie Metropolitan Area includes the counties of St. Lucie County & Martin County and as of 2016 had an estimate",
+      "Port St. Lucie is a city in St. Lucie County, Florida, United States. It is the most populous municipality in the county with a population of 164,603 at the 2010 census due to its rapid growth during the 2000s. In 2013, the state of Florida estimated the city's population at 171,016. Port St. Lucie forms part of a metropolitan area called the Port St. Lucie, Florida Metropolitan Statistical Area that in 2013 was estimated to have 438,095 residents. As of 2015, the city had 179,413 residents, sur"
+    ]
+  },
+  {
+    "id": "2hop__167272_53519",
+    "q": "For \"Deputy Premier\", identify the following: applies to jurisdiction.",
+    "pred": "insufficient evidence",
+    "gold": "Manitoba",
+    "em": 0,
+    "f1": 0.0,
+    "abstained": true,
+    "support_hit": 1.0,
+    "titles": [
+      "Deputy Premier of Manitoba",
+      "Deputy Premier of Prince Edward Island",
+      "Freemasonry"
+    ],
+    "texts": [
+      "The Deputy Premier is a cabinet minister in the province of Manitoba, Canada. The position has existed for several years, but only appears to have become a full-fledged cabinet portfolio in 1988. Between 2009 and 2011, the position was held by both Eric Robinson and Rosann Wowchuk. The current Deputy Premier is Heather Stefanson under Premier Brian Pallister.",
+      "Deputy Premier of Prince Edward Island was an office created on January 13, 2010, with the appointment of its first occupier George Webster, by Premier Robert Ghiz. Webster continued in this post under Premier Wade MacLauchlan, from February 23, 2015 to May 20, 2015.",
+      "Exclusive Jurisdiction is a concept whereby only one Grand Lodge will be recognised in any geographical area. If two Grand Lodges claim jurisdiction over the same area, the other Grand Lodges will have to choose between them, and they may not all decide to recognise the same one. (In 1849, for example, the Grand Lodge of New York split into two rival factions, each claiming to be the legitimate Grand Lodge. Other Grand Lodges had to choose between them until the schism was healed.) Exclusive Jur"
+    ]
+  },
+  {
+    "id": "2hop__161049_34874",
+    "q": "Who decided to risk changing thei normal war tactics?",
+    "pred": "insufficient evidence",
+    "gold": "Japanese",
+    "em": 0,
+    "f1": 0.0,
+    "abstained": true,
+    "support_hit": 0.0,
+    "titles": [
+      "War in Darfur",
+      "Chae Myung-shin",
+      "Two-front war"
+    ],
+    "texts": [
+      "The scale of the crisis led to warnings of an imminent disaster, with United Nations Secretary-General Kofi Annan warning about the risk of genocide. The scale of the Janjaweed campaign led to comparisons with the Rwandan Genocide, a parallel denied by the Sudanese government. Independent observers noted that the tactics, which included dismemberment and killing of noncombatants, including young children and infants, were more akin to the ethnic cleansing used in the Yugoslav wars and warned tha",
+      "Chae commanded \"Skeleton Corps\", guerrilla corps during the Korean War, and became the authority on guerrilla tactics of the South Korean Army.",
+      "The most famous example of a two - front war was the European theatre during World War II, when Hitler's Nazi Germany had to confront the Western Allies on the west and the Soviet Union to the east. The Germans were unable to repel either of the advances on the two fronts and eventually lost the war. While there were other contributing factors, such as the insufficiency of the Wehrmacht for a long war and the abandonment of blitzkrieg tactics because of fuel shortages and a rising need to defend"
+    ]
+  },
+  {
+    "id": "2hop__697027_13728",
+    "q": "For \"Melvin Purvis\", identify the following: employer.",
+    "pred": "insufficient evidence",
+    "gold": "FBI",
+    "em": 0,
+    "f1": 0.0,
+    "abstained": true,
+    "support_hit": 1.0,
+    "titles": [
+      "Dillinger (1973 film)",
+      "Here She Comes Now / Venus in Furs",
+      "The Crybaby"
+    ],
+    "texts": [
+      "Retired FBI Agent Clarence Hurt, one of the agents involved in the final shootout with Dillinger, was the film's technical advisor. The film includes documentary imagery and film footage from the era. It includes a verbal renouncing of gangster films written by FBI chief J. Edgar Hoover: he was scheduled to read it for the film, but died before it started production. Hoover's text is read at the film's close by voice actor Paul Frees.",
+      "\"Here She Comes Now\"/\"Venus in Furs\" is a split single from the American rock bands Nirvana and The Melvins. It was released in 1991 and includes the songs \"Here She Comes Now\" performed by Nirvana, and \"Venus in Furs\" performed by The Melvins. Both songs are cover versions of Velvet Underground songs.",
+      "The Crybaby is the 12th studio album by the Melvins, released in 2000 through Ipecac Recordings. It is the last part of a trilogy preceded by \"The Maggot\" & \"The Bootlicker\". The trilogy was later released on vinyl by Ipecac Recordings (\"The Trilogy Vinyl.\" IPC-011, November 27, 2000), although \"Divorced\" was edited down and the last four tracks were excluded."
+    ]
+  },
+  {
+    "id": "2hop__697916_378383",
+    "q": "For \"Bahamas at the 1972 Summer Olympics\", identify the following: country.",
+    "pred": "country: Bahamas",
+    "gold": "The Bahamas",
+    "em": 0,
+    "f1": 0.667,
+    "abstained": false,
+    "support_hit": 1.0,
+    "titles": [
+      "Bahamas at the 1972 Summer Olympics",
+      "Bahamas at the 2008 Summer Olympics",
+      "Khmer Republic at the 1972 Summer Olympics"
+    ],
+    "texts": [
+      "The Bahamas competed at the 1972 Summer Olympics in Munich, West Germany. Twenty competitors, nineteen men and one woman, took part in thirteen events in four sports.",
+      "The Bahamas sent a delegation of athletes to compete in the 2008 Summer Olympics, which were held in Beijing, People's Republic of China from 8 to 24 August 2008. Its Beijing appearance marked its fourteenth time at the Olympics since its d\u00e9but at the 1952 Summer Olympics in Helsinki. The delegation included 25 athletes across four sports (track and field, boxing, swimming and tennis) and nineteen distinct events. Its athletes advanced to semifinals in eight events and finals in five events, med",
+      "Cambodia competed at the 1972 Summer Olympics in Munich, West Germany. The nation returned to the Olympic Games as the Khmer Republic (1970\u20131975) after missing the 1968 Summer Olympics. Owing to the troubled situation of the country Cambodia would not compete again until the 1996 Summer Olympics."
+    ]
+  },
+  {
+    "id": "2hop__821094_471321",
+    "q": "For \"Wade Moore\", identify the following: educated at.",
+    "pred": "University of Kansas",
+    "gold": "University of Kansas",
+    "em": 1,
+    "f1": 1.0,
+    "abstained": false,
+    "support_hit": 1.0,
+    "titles": [
+      "Wade Moore",
+      "Ernest Carroll Moore",
+      "Wade Davis (American football)"
+    ],
+    "texts": [
+      "Moore was a graduate of the University of Kansas, lettering for the baseball team in 1898 and 1899, and the football team in 1899. Following his college playing career, Moore became the sixth head football coach for the Kansas State Wildcats in Manhattan, Kansas. He held that position for one season, in 1901, and his overall coaching record at Kansas State was 3 wins, 4 losses, and 1 tie. Moore also played in some of his team's games in 1901, kicking two field goals in a win over Bethany College",
+      "Ernest Carroll Moore (1871\u20131955) was an American educator. He co-founded the University of California, Southern Branch, in Los Angeles, California.",
+      "Wade Alan Davis II (born July 28, 1977) is an American speaker, activist, writer, educator and former American football player."
+    ]
+  },
+  {
+    "id": "2hop__323052_511430",
+    "q": "For \"Zouk Mikael\", identify the following: country.",
+    "pred": "insufficient evidence",
+    "gold": "Lebanon",
+    "em": 0,
+    "f1": 0.0,
+    "abstained": true,
+    "support_hit": 0.0,
+    "titles": [
+      "Mikael Blomkvist",
+      "Mikael Lindholm",
+      "Elias Ymer"
+    ],
+    "texts": [
+      "Mikael Blomkvist is a fictional character created by Swedish author and journalist Stieg Larsson. He is a main character of Larsson's award-winning \"Millennium\" series, along with Lisbeth Salander.",
+      "Mikael Lindholm (born 19 December 1964 in G\u00e4vle, Sweden) is a former professional ice hockey player who played for the Los Angeles Kings in the National Hockey League. His son Elias Lindholm is a professional ice hockey player and was selected by the Carolina Hurricanes in the 1st round (5th overall) of the 2013 NHL Entry Draft.. Mikael is the father of the NHL hockey player, Elias Lindholm and the uncle of Calle J\u00e4rnkrok.",
+      "Elias Ymer (born 10 April 1996 in Skara) is a Swedish tennis player of Ethiopian descent. He is the older brother of fellow tennis player Mikael Ymer."
+    ]
+  },
+  {
+    "id": "2hop__666748_36741",
+    "q": "For \"Wei Qiang\", identify the following: place of birth.",
+    "pred": "Beijing",
+    "gold": "Beijing",
+    "em": 1,
+    "f1": 1.0,
+    "abstained": false,
+    "support_hit": 1.0,
+    "titles": [
+      "Wei Qiang",
+      "Later Qin",
+      "Deng Ai"
+    ],
+    "texts": [
+      "Wei Qiang (; born April 25, 1972 in Beijing) is a female Chinese softball player. She competed in the 1996 Summer Olympics, in the 2000 Summer Olympics, and in the 2004 Summer Olympics.",
+      "The Later Qin (; 384\u2013417), also known as Yao Qin (), was a state of Qiang ethnicity of the Sixteen Kingdoms during the Jin dynasty (265\u2013420) in China. The Later Qin is entirely distinct from the Qin dynasty, the Former Qin and the Western Qin.",
+      "Deng Ai (197 \u2013 March 264), courtesy name Shizai, was a military general of the state of Wei during the Three Kingdoms period of China. He is best known for his pivotal role in the Wei conquest of its rival state, Shu, in 263. He was described as a very loyal subject who made great contributions to Wei, but was also noted for his arrogance and audacity, which led to his downfall and death."
+    ]
+  },
+  {
+    "id": "2hop__815060_160300",
+    "q": "For \"Sherman\", identify the following: located in the administrative territorial entity.",
+    "pred": "Mississippi",
+    "gold": "Mississippi",
+    "em": 1,
+    "f1": 1.0,
+    "abstained": false,
+    "support_hit": 1.0,
+    "titles": [
+      "Sherman, Mississippi",
+      "Sherman Township, Gladwin County, Michigan",
+      "Sherman Township, Gage County, Nebraska"
+    ],
+    "texts": [
+      "Sherman is a town which straddles Lee, Pontotoc, and Union counties in Mississippi. The population was 650 at the 2010 census.",
+      "Sherman Township is a civil township of Gladwin County in the U.S. state of Michigan. The population was 2 and a half at the 2000 census.",
+      "Sherman Township is one of twenty-four townships in Gage County, Nebraska, United States. The population was 200 at the 2000 census. A 2006 estimate placed the township's population at 201."
+    ]
+  },
+  {
+    "id": "2hop__178918_421645",
+    "q": "For \"Sings for Only the Lonely\", identify the following: performer.",
+    "pred": "Frank Sinatra",
+    "gold": "Frank Sinatra",
+    "em": 1,
+    "f1": 1.0,
+    "abstained": false,
+    "support_hit": 1.0,
+    "titles": [
+      "Frank Sinatra Sings for Only the Lonely",
+      "Lonely Day",
+      "Don't Let Me Be Lonely Tonight"
+    ],
+    "texts": [
+      "Frank Sinatra Sings for Only the Lonely (1958, also known as Sings for Only the Lonely or simply Only the Lonely) is an album by Frank Sinatra.",
+      "``Lonely Day ''is the second single from the 2005 album Hypnotize by Armenian American metal band System of a Down. It was written by guitarist Daron Malakian, who also provides lead vocals on the track. The song received a nomination for Best Hard Rock Performance at the 49th Annual Grammy Awards.",
+      "``Do n't Let Me Be Lonely Tonight ''is a song written and performed by American singer - songwriter James Taylor, from his 1972 album One Man Dog. It was released as the lead single from the album, and peaked at # 14 on the U.S. Billboard Hot 100 on January 13, 1973. It also reached # 3 Easy Listening."
+    ]
+  },
+  {
+    "id": "2hop__599994_62671",
+    "q": "For \"Richard Lankford\", identify the following: place of birth.",
+    "pred": "Wilmington, Delaware",
+    "gold": "Wilmington",
+    "em": 0,
+    "f1": 0.667,
+    "abstained": false,
+    "support_hit": 1.0,
+    "titles": [
+      "Richard Lankford",
+      "Brogden, North Carolina",
+      "Efland, North Carolina"
+    ],
+    "texts": [
+      "Lankford was born in Wilmington, Delaware, and attended private schools in Baltimore, Maryland, and Alexandria, Virginia. He received his B.S. degree from the University of Virginia at Charlottesville in 1937, and his LL.B. degree from the University of Maryland, Baltimore in 1940. He was employed as a lawyer in private practice, and engaged in active management of tobacco and cattle farms.",
+      "Brogden is a census-designated place (CDP) in Wayne County, North Carolina, United States. The population was 2,914 at the 2007 census. It is included in the Goldsboro, North Carolina Metropolitan Statistical Area.",
+      "Efland is a census-designated place in Orange County, North Carolina, United States. As of the 2010 census it had a population of 734."
+    ]
+  },
+  {
+    "id": "2hop__140528_256194",
+    "q": "What network hosts Off Centre?",
+    "pred": "The WB network",
+    "gold": "The WB",
+    "em": 0,
+    "f1": 0.667,
+    "abstained": false,
+    "support_hit": 1.0,
+    "titles": [
+      "Off Centre",
+      "The WB 100+ Station Group",
+      "KRNI"
+    ],
+    "texts": [
+      "Off Centre is an American sitcom that aired on The WB network from October 14, 2001, to October 31, 2002. Created by Chris Weitz, Paul Weitz, and Danny Zuker, the series was heavily promoted as \"from the guys who brought you \"American Pie\"\".",
+      "The WB 100+ Station Group (originally called The WeB from its developmental stages until March 1999) is a defunct programming service operated by The WB Television Network \u2013 owned by the Warner Bros. Entertainment division of Time Warner, the Tribune Company and the group's founder, Jamie Kellner \u2013 comprising an affiliate group primarily made of non-broadcast local cable television outlets. Operating from September 21, 1998 to September 18, 2006, the service was intended for areas ranked below t",
+      "KRNI (AM) is a radio station licensed to Mason City, Iowa. The station is owned by the University of Northern Iowa. KRNI is an affiliate of Iowa Public Radio, and carries the network's \"News and Information\" service."
+    ]
+  },
+  {
+    "id": "2hop__226582_66282",
+    "q": "For \"Sir Thomas Metcalfe, 4th Baronet\", identify the following: employer.",
+    "pred": "East India Company",
+    "gold": "East India Company",
+    "em": 1,
+    "f1": 1.0,
+    "abstained": false,
+    "support_hit": 1.0,
+    "titles": [
+      "Sir Thomas Metcalfe, 4th Baronet",
+      "Thomas Jaffrey",
+      "Sir Thomas Adams, 6th Baronet"
+    ],
+    "texts": [
+      "Sir Thomas Theophilus Metcalfe, 4th Baronet, KCB (2 January 1795 \u2013 3 November 1853) was an East India Company civil servant and agent of the Governor General of India at the imperial court of the Mughal Emperor Bahadur Shah Zafar.",
+      "Sir Thomas Jaffrey, 1st Baronet (11 April 1861 \u2013 23 July 1953) was a Scottish actuary and a prominent citizen of Aberdeen.",
+      "Sir Thomas Adams, 6th Baronet (bpt. 17 February 1738\u00a0\u2013 April 1770) was an officer in the Royal Navy who served during the Seven Years' War."
+    ]
+  },
+  {
+    "id": "2hop__488256_83984",
+    "q": "For \"The Sentinel\", identify the following: producer.",
+    "pred": "insufficient evidence",
+    "gold": "Michael Douglas",
+    "em": 0,
+    "f1": 0.0,
+    "abstained": true,
+    "support_hit": 1.0,
+    "titles": [
+      "The Sentinel (2006 film)",
+      "Unleashed (2005 film)",
+      "Double Agent 73"
+    ],
+    "texts": [
+      "The film stars Michael Douglas as the veteran agent, Kiefer Sutherland as his prot\u00e9g\u00e9, Eva Longoria as a rookie Secret Service agent, and Kim Basinger in the role of the First Lady. It is based on the novel of the same name by former Secret Service Agent Gerald Petievich, the author of the book \"To Live and Die in L.A.\", also made into a film. It was filmed in Washington, D.C. and in the Canadian cities of Toronto and Kleinburg, Ontario.",
+      "Unleashed (also known as Danny the Dog) is a 2005 action thriller film directed by Louis Leterrier, written by Luc Besson, and co-produced by Jet Li and Besson. It stars Li, Morgan Freeman, Bob Hoskins and Kerry Condon, with action choreography by Yuen Woo-Ping. The film's setting and shooting location are Glasgow.",
+      "Double Agent 73 is a 1974 exploitation movie directed and produced by Doris Wishman and starring burlesque performer Chesty Morgan."
+    ]
+  },
+  {
+    "id": "2hop__515667_13640",
+    "q": "For \"National Center for the Analysis of Violent Crime\", identify the following: part of.",
+    "pred": "Federal Bureau of Investigation",
+    "gold": "FBI",
+    "em": 0,
+    "f1": 0.0,
+    "abstained": false,
+    "support_hit": 1.0,
+    "titles": [
+      "National Center for the Analysis of Violent Crime",
+      "Federal Bureau of Investigation",
+      "Raleigh, North Carolina"
+    ],
+    "texts": [
+      "The National Center for the Analysis of Violent Crime (NCAVC) is a specialist FBI department. The NCAVC's role is to coordinate investigative and operational support functions, criminological research, and training in order to provide assistance to federal, state, local, and foreign law enforcement agencies investigating unusual or repetitive violent crimes (serial crimes).",
+      "The National Incident Based Reporting System (NIBRS) crime statistics system aims to address limitations inherent in UCR data. The system is used by law enforcement agencies in the United States for collecting and reporting data on crimes. Local, state, and federal agencies generate NIBRS data from their records management systems. Data is collected on every incident and arrest in the Group A offense category. The Group A offenses are 46 specific crimes grouped in 22 offense categories. Specific",
+      "According to the Federal Bureau of Investigation's Uniform Crime Reports, in 2010 the Raleigh Police Department and other agencies in the city reported 1,740 incidents of violent crime and 12,995 incidents of property crime \u2013 far below both the national average and the North Carolina average. Of the violent crimes reported, 14 were murders, 99 were forcible rapes and 643 were robberies. Aggravated assault accounted for 984 of the total violent crimes. Property crimes included burglaries which ac"
+    ]
+  },
+  {
+    "id": "2hop__396846_400874",
+    "q": "For \"Sable Island Aerodrome\", identify the following: located in the administrative territorial entity.",
+    "pred": "Nova Scotia, Canada",
+    "gold": "Nova Scotia",
+    "em": 0,
+    "f1": 0.8,
+    "abstained": false,
+    "support_hit": 1.0,
+    "titles": [
+      "Sable Island Aerodrome",
+      "Ottawa Islands",
+      "Territory of Papua"
+    ],
+    "texts": [
+      "Sable Island Aerodrome, , is located on Sable Island, Nova Scotia, Canada. The term aerodrome is somewhat of a misnomer in this case since there is no actual airport infrastructure nor is there a runway on Sable Island. The designated landing area is the hard sand of the Island's south beach. It has been registered as an aerodrome (and therefore has an entry as such in the Canada Flight Supplement) in order to facilitate approval of a GPS approach. Sable Aviation operates a Britten-Norman Island",
+      "The Ottawa Islands (Inuit: \"Arviliit\") are a group of uninhabited islands situated in the eastern edge of Canada's Hudson Bay. The group comprises 24 small islands, located at approximately 60N 80W. The main islands include Booth Island, Bronson Island, Eddy Island, Gilmour Island, J. Gordon Island, Pattee Island, and Perley Island. The highest point is on Gilmour Island, which rises to over . Located a short distance off the northwest coast of Quebec's Ungava Peninsula, they, like the other coa",
+      "In 1949, the Territory and the Territory of New Guinea were established in an administrative union by the name of the Territory of Papua and New Guinea. That administrative union was renamed as Papua New Guinea in 1971. Notwithstanding that it was part of an administrative union, the Territory of Papua at all times retained a distinct legal status and identity; it was a Possession of the Crown whereas the Territory of New Guinea was initially a League of Nations mandate territory and subsequentl"
+    ]
+  },
+  {
+    "id": "2hop__145342_89481",
+    "q": "Which city was the birthplace of Ernesto Padilla?",
+    "pred": "Havana, Cuba",
+    "gold": "Havana",
+    "em": 0,
+    "f1": 0.667,
+    "abstained": false,
+    "support_hit": 1.0,
+    "titles": [
+      "Ernesto Padilla",
+      "Juan de Padilla",
+      "Ernesto de Quesada"
+    ],
+    "texts": [
+      "Ernesto Padilla (born 1972 in Havana, Cuba) is a Cuban-American artist, graphic designer and cigar maker. He is the son of Cuban poet, Heberto Padilla.",
+      "Father Juan de Padilla (1500\u20131542), born in Andalusia, was a Spanish Roman Catholic missionary who spent much of his life exploring North America with Francisco V\u00e1squez de Coronado.",
+      "Ernesto de Quesada L\u00f3pez Chaves (1 November 1886 \u2014 1972) was the Cuban-born impresario who founded Conciertos Daniel, the classical music management agency now known as Hispania Cl\u00e1sica."
+    ]
+  },
+  {
+    "id": "2hop__103791_54210",
+    "q": "Where was Jaakko T\u00e4htinen from?",
+    "pred": "Tampere, Finland",
+    "gold": "Finland",
+    "em": 0,
+    "f1": 0.667,
+    "abstained": false,
+    "support_hit": 1.0,
+    "titles": [
+      "Jaakko T\u00e4htinen",
+      "Jussi Saukkonen",
+      "Marko Wahlman"
+    ],
+    "texts": [
+      "Jaakko T\u00e4htinen (1904\u20131970) was a Finnish architect based in Tampere, a large city in southern Finland. He established the T\u00e4htinen architectural practice and designed both residential and commercial buildings in Tampere and also in other cities including Kuopio.",
+      "Jussi Jaakko Saukkonen (until 1948 Johan Jaakoppi; 17 February 1905, Oulu \u2013 6 April 1986, Helsinki) was a Finnish politician and a Member of the Parliament of Finland.",
+      "Marko Jaakko Tapani Wahlman (born 6 April 1969 in Pori) is a retired male hammer thrower from Finland. His personal best throw was 78.39 metres, which he achieved in July 1999 in Lappeenranta."
+    ]
+  },
+  {
+    "id": "2hop__107402_79404",
+    "q": "Which was the country for Yours Fatefully?",
+    "pred": "Singapore",
+    "gold": "Singapore",
+    "em": 1,
+    "f1": 1.0,
+    "abstained": false,
+    "support_hit": 1.0,
+    "titles": [
+      "Yours Fatefully",
+      "Motherland (anthem)",
+      "Motherland (anthem)"
+    ],
+    "texts": [
+      "Yours Fatefully (simplified Chinese: \u5b64\u7537\u5be1\u5973) is a Singaporean Chinese drama which was telecasted on Singapore's free-to-air channel, MediaCorp Channel 8. It was a mid-year blockbuster for 2012. It stars Kingone Wang , Jesseca Liu , Xiang Yun, Chen Shucheng, Eelyn Kok , Cavin Soh & Sora Ma as the casts if this series.",
+      "``Motherland ''(French: M\u00e8re Patrie) is the national anthem of Mauritius. The music was composed by Philippe Gentil and the lyrics were written by Jean - Georges Prosper. The anthem is short and briefly describes the luscious landscape of Mauritius. It also mentions the qualities of its people: peace, justice, and liberty.",
+      "\"Motherland\" is the national anthem of Mauritius. The music was composed by Philippe Gentil and the lyrics were written by Jean-Georges Prosper. The anthem is short and briefly describes the luscious landscape of Mauritius. It also mentions the qualities of its people: peace, justice, and liberty."
+    ]
+  },
+  {
+    "id": "2hop__715365_131909",
+    "q": "For \"Andreas Baum\", identify the following: place of birth.",
+    "pred": "Kassel",
+    "gold": "Kassel",
+    "em": 1,
+    "f1": 1.0,
+    "abstained": false,
+    "support_hit": 1.0,
+    "titles": [
+      "Andreas Baum",
+      "Kassel",
+      "Richard Lert"
+    ],
+    "texts": [
+      "Andreas Baum (born 5 July 1978 in Kassel) is a German politician and former member of the Pirate Party Berlin, which is a branch of the national Pirate Party. He entered the state parliament of Berlin when the Pirate party won 15 seats in the 2011 Berlin state election.",
+      "Kassel (; spelled Cassel until 1928) is a city located on the Fulda River in northern Hesse, Germany. It is the administrative seat of the Regierungsbezirk Kassel and the district of the same name and had 200,507 inhabitants in December 2015. The former capital of the state of Hesse-Kassel has many palaces and parks, including the Bergpark Wilhelmsh\u00f6he, which is a UNESCO World Heritage Site. Kassel is also known for the \"documenta\" exhibitions of contemporary art. Kassel has a public university ",
+      "Richard Lert (19 September 1885 - 25 April 1980) was an American conductor of Austrian birth. Born in Vienna, he was the younger brother of stage director Ernst Lert. After graduating with a music degree from the University of Vienna, he took a conducting post at the Opernhaus D\u00fcsseldorf in 1910. He left there in 1912 to take a similar position at the Opera in Darmstadt where he remained for four years. In 1916 he married novelist Vicki Baum and that same year joined the conducting staff of the "
+    ]
+  },
+  {
+    "id": "2hop__659883_10038",
+    "q": "For \"Jin Nong\", identify the following: place of birth.",
+    "pred": "Hangzhou",
+    "gold": "Hangzhou",
+    "em": 1,
+    "f1": 1.0,
+    "abstained": false,
+    "support_hit": 1.0,
+    "titles": [
+      "Jin Nong",
+      "Nong Zhigao",
+      "Ban Nong Pradu"
+    ],
+    "texts": [
+      "Born in 1687 in Hangzhou, Jin Nong (\u91d1\u8fb2) became popular as a painter and calligrapher while living as a childless widower in Yangzhou in his sixties. His paintings of \"mei\" blossoms were in particular demand there. Heralded as one of The Eight Eccentrics of Yangzhou, Jin favored the amateur scholar style. A nonconformist, he generally painted more traditional images laden with symbolism (such as orchids, bamboo, chrysanthemums, and mei blossoms) and preserved his independence by selling works in ",
+      "Nong Zhigao (modern Zhuang language: ; , ) (1025\u20131055?) is a hero admired by the N\u00f9ng people of Vietnam, and Zhuang people of China. His father was the head of local Zhuang people in Vietnam.",
+      "Ban Nong Pradu is a subdistrict (\"Tambon\") in the Kanchanaburi Province in central Thailand. It is mainly noteworthy due to it being the setting of the popular Thai martial arts film \"Ong-Bak\" starring Tony Jaa."
+    ]
+  },
+  {
+    "id": "2hop__175586_30581",
+    "q": "For \"Cross Bones Style\", identify the following: performer.",
+    "pred": "Cat Power",
+    "gold": "Cat Power",
+    "em": 1,
+    "f1": 1.0,
+    "abstained": false,
+    "support_hit": 1.0,
+    "titles": [
+      "Cross Bones Style",
+      "Sigbj\u00f8rn Bernhoft Osa",
+      "Rachel Goodrich"
+    ],
+    "texts": [
+      "\"Cross Bones Style\" is a song by the American singer/songwriter Cat Power, also known as Chan Marshall. It is the 10th song on her fourth album, \"Moon Pix\", released in September 1998.",
+      "Sigbj\u00f8rn Bernhoft Osa (3 May 1910 2 February 1990) was a Norwegian fiddler and traditional folk musician. He was one of the best known Norwegian performers of folk music in the 1900s.",
+      "Rachel Goodrich is an American musician from Miami, Florida. Her music has been described as an \"eclectic blend of vaudeville-inspired indie pop, swing-jazz and country-folk.\""
+    ]
+  },
+  {
+    "id": "2hop__160546_26316",
+    "q": "Where did Dirie move later in life?",
+    "pred": "London",
+    "gold": "London",
+    "em": 1,
+    "f1": 1.0,
+    "abstained": false,
+    "support_hit": 1.0,
+    "titles": [
+      "Waris Dirie",
+      "Jules Regnault",
+      "Eddie Lund"
+    ],
+    "texts": [
+      "Dirie along with a few relatives later moved to London, where she resided with and worked for an uncle, who had been appointed Somali ambassador. When his term in office ended, Waris remained in the city and held a job at a local McDonald's. She also began evening classes to learn English.",
+      "During the first years of his life, Jules Regnault lived in the d\u00e9partement du Nord (France) where his father worked. When his father died on January 16, 1846, in Paris, his family moved to Brussels, where Odilon, Jules\u2019 brother, became a writer and a student at the Universit\u00e9 Libre de Bruxelles in advanced mathematics. Jules\u2019 family was not rich, and consequently, Odilon was except from serving in the military service and from paying his University registration. At the beginning of the 1860s, t",
+      "He grew up in Vancouver, Washington, USA, and later moved to Oregon where he worked as a pianist. He later moved to Tahiti in either 1936 or 1938 where he stayed permanently and published and released many records. He was the leader of a popular band, Eddie Lund and His Tahitians which released records on the ABC-Paramount and Tahiti labels. He picked up the Tahitian language quickly and secured a residence at Quinns night club in Papeete."
+    ]
+  },
+  {
+    "id": "2hop__129770_45439",
+    "q": "What is the name of the state where Bankard-Gunther Mansion is located?",
+    "pred": "Maryland",
+    "gold": "Maryland",
+    "em": 1,
+    "f1": 1.0,
+    "abstained": false,
+    "support_hit": 1.0,
+    "titles": [
+      "Bankard-Gunther Mansion",
+      "Aycrigg Mansion",
+      "Louis and Ellen Olson House"
+    ],
+    "texts": [
+      "Bankard-Gunther Mansion is a historic home located at Baltimore, Maryland, United States. It is a three-story, three bay wide, nine bay deep, flat roofed brick building built in 1866. It is a richly embellished Italianate style building built originally for Jacob J. Bankard, one of many enterprising and prominent butchers who flocked to \"Butcher\u2019s Hill\", and later George Gunther, who established the Gunther Brewing Company in Baltimore. In 1919 the building became an important Baltimore charitab",
+      "Aycrigg Mansion, located in Passaic, Passaic County, New Jersey, United States, was the home of John Bancker Aycrigg. The mansion was built in 1848 and was added to the National Register of Historic Places on April 29, 1982.",
+      "The Louis and Ellen Olson House, a Craftsman style mansion built in 1903, is located near downtown Enumclaw, Washington, United States. It has been listed on the National Register of Historic Places since 1984. The mansion is currently a private residence."
+    ]
+  },
+  {
+    "id": "2hop__625178_89360",
+    "q": "For \"Watertown\", identify the following: performer.",
+    "pred": "Frank Sinatra",
+    "gold": "Frank Sinatra",
+    "em": 1,
+    "f1": 1.0,
+    "abstained": false,
+    "support_hit": 1.0,
+    "titles": [
+      "Watertown (album)",
+      "Watertown, South Dakota",
+      "Watertown Township, Carver County, Minnesota"
+    ],
+    "texts": [
+      "Watertown is a studio album by American singer Frank Sinatra. It was released in March 1970 through Reprise Records. \"Watertown\" is a concept album centered on a man from Watertown, New York. In a series of soliloquies, the nameless narrator tells his heartbreaking story of personal loss: his wife has left him and their two boys for the lure of the big city. \"Watertown\" was produced and co-written by Bob Gaudio, one of four members of the rock band the Four Seasons. The songs were co-written by ",
+      "Watertown is a city in and the county seat of Codington County, South Dakota, United States. Watertown is home to the Redlin Art Center which houses many of the original art works produced by Terry Redlin, one of America's most popular wildlife artists. Watertown is located between Pelican Lake and Lake Kampeska, which Redlin derived inspiration for his artwork.",
+      "Watertown Township is a township in Carver County, Minnesota, United States. The population was 1,432 as of the 2000 census."
+    ]
+  },
+  {
+    "id": "2hop__357909_3983",
+    "q": "For \"AS Kabasha\", identify the following: country.",
+    "pred": "Democratic Republic of Congo",
+    "gold": "Congo",
+    "em": 0,
+    "f1": 0.4,
+    "abstained": false,
+    "support_hit": 1.0,
+    "titles": [
+      "AS Kabasha",
+      "Bal Gangadhar Tilak",
+      "Bal Gangadhar Tilak"
+    ],
+    "texts": [
+      "AS Kabasha connu sous le nom Association Sportive Kabasha est une \u00e9quipe de football de Goma, Democratic Republic of Congo. . Champion du Democratic Republic of Congo en 2005. Le club est class\u00e9 parmi les premiers clubs de la province du Nord-Kivu. They play in the Linafoot, the top level of professional football in DR Congo.",
+      "Bal Gangadhar Tilak (or Lokmanya Tilak, pronunciation (help info); 23 July 1856 -- 1 August 1920), born as Keshav Gangadhar Tilak, was an Indian nationalist, teacher, social reformer, lawyer and an independence activist. He was the first leader of the Indian Independence Movement. The British colonial authorities called him ``The father of the Indian unrest. ''He was also conferred with the title of`` Lokmanya'', which means ``accepted by the people (as their leader) ''.",
+      "Bal Gangadhar Tilak (or Lokmanya Tilak, pronunciation (help info); 23 July 1856 -- 1 August 1920), born as Keshav Gangadhar Tilak, was an Indian nationalist, teacher, lawyer and an independence activist. He was the first leader of the Indian Independence Movement. The British colonial authorities called him ``The father of the Indian unrest. ''He was also conferred with the title of`` Lokmanya'', which means ``accepted by the people (as their leader) ''."
+    ]
+  },
+  {
+    "id": "2hop__714092_62766",
+    "q": "For \"A Lane near Arles\", identify the following: creator.",
+    "pred": "Vincent van Gogh",
+    "gold": "Vincent van Gogh",
+    "em": 1,
+    "f1": 1.0,
+    "abstained": false,
+    "support_hit": 1.0,
+    "titles": [
+      "A Lane near Arles",
+      "Landscape near Arles",
+      "Pierre-Antoine Antonelle"
+    ],
+    "texts": [
+      "A Lane Near Arles was painted by Vincent van Gogh in 1888, while he was living in Arles. It depicts a lane surrounded by trees running between the fields outside Arles, France.",
+      "Landscape near Arles is an 1888 oil painting by French artist Paul Gauguin, located in the Indianapolis Museum of Art, which is in Indianapolis, Indiana. It depicts a rural scene in Provence.",
+      "Pierre-Antoine Antonelle (17 July 1747 \u2013 26 November 1817) was a French journalist, politician, president of the Jacobin Club and revolutionary. He was the first democratically elected mayor of Arles. Although he came from an aristocratic family, he was a strong supporter of the French Revolution, initially in the south of France, particularly Arles and Provence, and ultimately in Paris. Called the single most influential figure of the French Revolution in Arles, Antonelle was heavily involved i"
+    ]
+  },
+  {
+    "id": "2hop__272039_826724",
+    "q": "For \"Mohammad Sattarpour\", identify the following: place of birth.",
+    "pred": "Tehran",
+    "gold": "Tehran",
+    "em": 1,
+    "f1": 1.0,
+    "abstained": false,
+    "support_hit": 1.0,
+    "titles": [
+      "Mohammad Sattarpour",
+      "Biblioteca Ayacucho",
+      "Khosrowabad, Tehran"
+    ],
+    "texts": [
+      "Mohammad Sattarpour (, born May 22, 1988 in Tehran) is an amateur boxer from Iran who competed in the Welterweight (-69 kg) division at the 2006 Asian Games winning the bronze medal in a lost bout in the semifinals against Thailand's eventual silver medalist Angkhan Chomphuphuang 18-36. During the 2010 Asian Games in Guangzhou, he reached the semifinals but eventually lost against India's Vijender Singh after putting up a fierce fight in a close bout of 10-7. He won a Bronze medal.",
+      "The Biblioteca Ayacucho (\"Ayacucho Library\") is an editorial entity of the government of Venezuela, founded on September 10, 1974. It is managed by the \"Fundaci\u00f3n Biblioteca Ayacucho\". Its name, \"Ayacucho\", comes from the intention to honor the definitive and crucial Battle of Ayacucho that took place December 9, 1824 between Spain and the territories of the Americas, prior to the full independence of the continent.",
+      "Khosrowabad (, also Romanized as Khosrow\u0101b\u0101d) is a village in Jajrud Rural District, in the Jajrud District of Pardis County, Tehran Province, Iran. At the 2006 census, its population was 1,180, in 386 families. The village was chosen as the capital of Jajrud Rural District when it was created on December 29, 2012."
+    ]
+  },
+  {
+    "id": "2hop__106929_18368",
+    "q": "Which was the country for Gukhwappang?",
+    "pred": "Korea",
+    "gold": "Korea",
+    "em": 1,
+    "f1": 1.0,
+    "abstained": false,
+    "support_hit": 1.0,
+    "titles": [
+      "Gukhwa-ppang",
+      "Myanmar",
+      "Asian nations at the FIFA World Cup"
+    ],
+    "texts": [
+      "Gukhwa-ppang (; \"chrysanthemum bread\") is a flower-shaped pastry stuffed with sweetened red bean paste. It is a warm street food sold throughout Korea. It is grilled in an appliance similar to a waffle iron, but with flower-shaped molds.",
+      "Myanmar's armed forces are known as the Tatmadaw, which numbers 488,000. The Tatmadaw comprises the Army, the Navy, and the Air Force. The country ranked twelfth in the world for its number of active troops in service. The military is very influential in Myanmar, with all top cabinet and ministry posts usually held by military officials. Official figures for military spending are not available. Estimates vary widely because of uncertain exchange rates, but Myanmar's military forces' expenses are",
+      "The Indonesian team, prior to independence in 1945. Indonesia was the first Asian team to participate in the FIFA World Cup when the team qualified for the 1938 tournament after its opponent, Japan, withdrew from the qualification heats. The 6 -- 0 loss to eventual finalists Hungary in the first round of the tournament in Reims, France, remains the nation's only appearance in the World Cup. The straight knock - out format used at the time made it the only game ever played by the Indonesians. Thu"
+    ]
+  },
+  {
+    "id": "2hop__366769_65151",
+    "q": "For \"Kristina Lennox-Silva\", identify the following: country of citizenship.",
+    "pred": "United States",
+    "gold": "Puerto Rico",
+    "em": 0,
+    "f1": 0.0,
+    "abstained": false,
+    "support_hit": 1.0,
+    "titles": [
+      "Kristina Lennox-Silva",
+      "Silva Batuta",
+      "Myanmar"
+    ],
+    "texts": [
+      "Kristina Lennox-Silva (born April 24, 1985 in Fort Lauderdale, Florida) is a female freestyle and butterfly swimmer from Puerto Rico, who was born in the United States. During her college career she swam for Villanova University and was a multiple time Big East finalist as well earning her All-Big East status. She represented Puerto Rico at the 2008 Summer Olympics in Beijing, China and 2009 World Aquatics Championships in Rome, Italy. She is the sister of Douglas Lennox-Silva, who also competed",
+      "W\u00e1lter Machado da Silva (born January 2, 1940 in Ribeir\u00e3o Preto), better known as \"Silva Batuta\" in Brazil, or Machado da Silva in Argentina, is a former Brazilian footballer.",
+      "The Rohingya people have consistently faced human rights abuses by the Burmese regime that has refused to acknowledge them as Burmese citizens (despite some of them having lived in Burma for over three generations)\u2014the Rohingya have been denied Burmese citizenship since the enactment of a 1982 citizenship law. The law created three categories of citizenship: citizenship, associate citizenship, and naturalised citizenship. Citizenship is given to those who belong to one of the national races such"
+    ]
+  },
+  {
+    "id": "2hop__543102_77478",
+    "q": "For \"Brandon Jacobs\", identify the following: member of sports team.",
+    "pred": "New York Giants, San Francisco 49ers",
+    "gold": "New York Giants",
+    "em": 0,
+    "f1": 0.667,
+    "abstained": false,
+    "support_hit": 1.0,
+    "titles": [
+      "Brandon Jacobs",
+      "Brandon McManus",
+      "Brandon Jung"
+    ],
+    "texts": [
+      "Brandon Christopher Jacobs (born July 6, 1982) is a former American football running back, who spent the majority of his career with the New York Giants of the National Football League (NFL). He was drafted by the Giants in the fourth round of the 2005 NFL Draft. He won two Super Bowl rings with the Giants, both against the New England Patriots. He also played one season for the San Francisco 49ers before returning to New York for his final season. He played college football at Coffeyville, Aubu",
+      "Brandon Tyler McManus (born July 25, 1991) is an American football placekicker for the Denver Broncos of the National Football League (NFL). He was a member of their Super Bowl 50 championship team, beating the Carolina Panthers. He played college football at Temple and was signed by the Indianapolis Colts as an undrafted free agent in 2013. McManus has also been a member of the New York Giants.",
+      "Brandon Jung (born April 28, 1986 in Surrey, British Columbia) is a male water polo player from Canada. He was a member of the Canada men's national water polo team, that claimed the bronze medal at the 2007 Pan American Games in Rio de Janeiro, Brazil."
+    ]
+  },
+  {
+    "id": "2hop__18025_18027",
+    "q": "What trophy did Arsenal win in the 2003-2004 season without losing a match?",
+    "pred": "Premier League",
+    "gold": "Premier League",
+    "em": 1,
+    "f1": 1.0,
+    "abstained": false,
+    "support_hit": 1.0,
+    "titles": [
+      "Arsenal F.C.",
+      "Arsenal F.C.",
+      "Arsenal F.C."
+    ],
+    "texts": [
+      "Arsenal's tally of 13 League Championships is the third highest in English football, after Manchester United (20) and Liverpool (18), and they were the first club to reach 8 League Championships. They hold the highest number of FA Cup trophies, 12. The club is one of only six clubs to have won the FA Cup twice in succession, in 2002 and 2003, and 2014 and 2015. Arsenal have achieved three League and FA Cup \"Doubles\" (in 1971, 1998 and 2002), a feat only previously achieved by Manchester United (",
+      "The club's success in the late 1990s and first decade of the 21st century owed a great deal to the 1996 appointment of Ars\u00e8ne Wenger as manager. Wenger brought new tactics, a new training regime and several foreign players who complemented the existing English talent. Arsenal won a second League and Cup double in 1997\u201398 and a third in 2001\u201302. In addition, the club reached the final of the 1999\u20132000 UEFA Cup (losing on penalties to Galatasaray), were victorious in the 2003 and 2005 FA Cups, and",
+      "Arsenal finished in either first or second place in the league in eight of Wenger's first eleven seasons at the club, although on no occasion were they able to retain the title. As of July 2013, they were one of only five teams, the others being Manchester United, Blackburn Rovers, Chelsea, and Manchester City, to have won the Premier League since its formation in 1992. Arsenal had never progressed beyond the quarter-finals of the Champions League until 2005\u201306; in that season they became the fi"
+    ]
+  },
+  {
+    "id": "2hop__15010_14937",
+    "q": "Which of the the poles is colder?",
+    "pred": "Antarctica is colder than the Arctic.",
+    "gold": "Antarctica",
+    "em": 0,
+    "f1": 0.333,
+    "abstained": false,
+    "support_hit": 1.0,
+    "titles": [
+      "Antarctica",
+      "Antarctica",
+      "Antarctica"
+    ],
+    "texts": [
+      "Antarctica is colder than the Arctic for three reasons. First, much of the continent is more than 3,000 m (9,800 ft) above sea level, and temperature decreases with elevation in the troposphere. Second, the Arctic Ocean covers the north polar zone: the ocean's relative warmth is transferred through the icepack and prevents temperatures in the Arctic regions from reaching the extremes typical of the land surface of Antarctica. Third, the Earth is at aphelion in July (i.e., the Earth is farthest f",
+      "Antarctica is the coldest of Earth's continents. The coldest natural temperature ever recorded on Earth was \u221289.2 \u00b0C (\u2212128.6 \u00b0F) at the Soviet (now Russian) Vostok Station in Antarctica on 21 July 1983. For comparison, this is 10.7 \u00b0C (20 \u00b0F) colder than subliming dry ice at one atmosphere of partial pressure, but since CO2 only makes up 0.039% of air, temperatures of less than \u2212150 \u00b0C (\u2212238 \u00b0F) would be needed to produce dry ice snow in Antarctica. Antarctica is a frozen desert with little prec",
+      "Antarctica is the coldest of Earth's continents. It used to be ice - free until about 34 million years ago, when it became covered with ice. The coldest natural air temperature ever recorded on Earth was \u2212 89.2 \u00b0 C (\u2212 128.6 \u00b0 F) at the Soviet (now Russian) Vostok Station in Antarctica on 21 July 1983. For comparison, this is 10.7 \u00b0 C (20 \u00b0 F) colder than subliming dry ice at one atmosphere of partial pressure, but since CO only makes up 0.039% of air, temperatures of less than \u2212 140 \u00b0 C (\u2212 220 \u00b0"
+    ]
+  }
+]

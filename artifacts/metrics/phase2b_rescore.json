@@ -1,0 +1,116 @@
+{
+  "changed_rows": [
+    {
+      "new_final_em": 0,
+      "new_final_prediction": "insufficient evidence",
+      "old_final_em": 0,
+      "old_prediction": "insufficient evidence",
+      "question_id": "2hop__135584_34638",
+      "system": "sequential",
+      "terminated": true,
+      "termination_reason": "hop1_abstention"
+    },
+    {
+      "new_final_em": 0,
+      "new_final_prediction": "insufficient evidence",
+      "old_final_em": 0,
+      "old_prediction": "insufficient evidence",
+      "question_id": "2hop__167272_53519",
+      "system": "sequential",
+      "terminated": true,
+      "termination_reason": "hop1_abstention"
+    },
+    {
+      "new_final_em": 0,
+      "new_final_prediction": "insufficient evidence",
+      "old_final_em": 0,
+      "old_prediction": "insufficient evidence",
+      "question_id": "2hop__161049_34874",
+      "system": "sequential",
+      "terminated": true,
+      "termination_reason": "hop1_abstention"
+    },
+    {
+      "new_final_em": 0,
+      "new_final_prediction": "insufficient evidence",
+      "old_final_em": 0,
+      "old_prediction": "The FBI refused to release information beyond the official press release, citing security and agent privacy issues.",
+      "question_id": "2hop__697027_13728",
+      "system": "sequential",
+      "terminated": true,
+      "termination_reason": "hop1_abstention"
+    },
+    {
+      "new_final_em": 0,
+      "new_final_prediction": "insufficient evidence",
+      "old_final_em": 0,
+      "old_prediction": "Ahmad Abdalla",
+      "question_id": "2hop__323052_511430",
+      "system": "sequential",
+      "terminated": true,
+      "termination_reason": "hop1_abstention"
+    },
+    {
+      "new_final_em": 0,
+      "new_final_prediction": "insufficient evidence",
+      "old_final_em": 0,
+      "old_prediction": "insufficient evidence",
+      "question_id": "2hop__488256_83984",
+      "system": "sequential",
+      "terminated": true,
+      "termination_reason": "hop1_abstention"
+    }
+  ],
+  "n_changed_final_em": 0,
+  "n_records": 200,
+  "source_predictions": "artifacts\\predictions\\pilot_reader_v1_for_subject_v1.jsonl",
+  "source_unchanged": true,
+  "systems": {
+    "oracle_evidence_full": {
+      "abstentions": 12,
+      "final_em": 0.3,
+      "final_f1": 0.3794009317965761,
+      "n": 40,
+      "second_hop_attempted": 0,
+      "terminated": 0
+    },
+    "oracle_evidence_hops": {
+      "abstentions": 4,
+      "final_em": 0.375,
+      "final_f1": 0.5444049414637651,
+      "n": 40,
+      "second_hop_attempted": 40,
+      "terminated": 0
+    },
+    "oracle_intermediate": {
+      "abstentions": 8,
+      "final_em": 0.4,
+      "final_f1": 0.5307524246257642,
+      "n": 40,
+      "second_hop_attempted": 40,
+      "terminated": 0
+    },
+    "sequential": {
+      "abstentions": 13,
+      "final_em": 0.325,
+      "final_f1": 0.43623200629779574,
+      "hop1_abstained": 6,
+      "hop1_em": 0.525,
+      "hop2_support_recall_given_attempt": 1.0,
+      "n": 40,
+      "second_hop_attempted": 34,
+      "terminated": 6
+    },
+    "single_step": {
+      "abstentions": 25,
+      "final_em": 0.1,
+      "final_f1": 0.14200569545397132,
+      "n": 40,
+      "second_hop_attempted": 0,
+      "terminated": 0
+    }
+  },
+  "termination_reasons": {
+    "hop1_abstention": 6
+  }
+}

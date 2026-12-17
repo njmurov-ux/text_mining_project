@@ -34,7 +34,10 @@ reader:
   # Intended scientific reader. A local compatibility substitute, if required,
   # must be a different config and must be named in the pilot report.
   model_id: Qwen/Qwen3-4B-Instruct-2507
-  revision: null
+  # Hub HEAD on the 2026-12-17 pilot date. The process stored a null revision.
+  # No commit exists between this snapshot (2025-09-17) and that run.
+  revision: cdbee75f17c01a7cc42f958dc650907174af0554
+  tokenizer_revision: cdbee75f17c01a7cc42f958dc650907174af0554
   quantization: 4bit
   compute_dtype: float16
   max_new_tokens: 32
@@ -52,6 +55,10 @@ pipeline:
     - oracle_evidence_hops
     - oracle_evidence_full
     - oracle_intermediate
+
+nli:
+  model_id: MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli
+  revision: 6f5cf0a2b59cabb106aca4c287eed12e357e90eb
 
 uncertainty:
   fit_during_pilot: false

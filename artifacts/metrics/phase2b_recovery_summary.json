@@ -1,0 +1,18 @@
+{
+  "additional_bm25": {
+    "exact_match_corrections": 2,
+    "exact_match_regressions": 2,
+    "final_em": 0.3,
+    "hop1_em": 0.525,
+    "n": 40,
+    "net_exact_match": 0
+  },
+  "reduced_dense": {
+    "exact_match_corrections": 3,
+    "exact_match_regressions": 4,
+    "final_em": 0.325,
+    "hop1_em": 0.5,
+    "n": 40,
+    "net_exact_match": -1
+  }
+}

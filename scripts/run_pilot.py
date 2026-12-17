@@ -253,7 +253,10 @@ def _feature_note(trajectories: dict[str, dict], scored: list[dict]) -> str:
 
 
 def _run_reader(examples, retriever, reader: Reader, method: str, depth: int, systems: list[str], predictions_path: Path) -> dict:
-    completed = load_completed_keys(predictions_path, ("system", "question_id", "retrieval_method"))
+    completed = load_completed_keys(
+        predictions_path,
+        ("system", "question_id", "retrieval_method", "prompt_version", "model_revision"),
+    )
     cache: dict[str, GenerationResult] = {}
     decoding = {"do_sample": False, "max_new_tokens": reader.max_new_tokens}
     scored_by_system = defaultdict(list)
@@ -282,7 +285,8 @@ def _run_reader(examples, retriever, reader: Reader, method: str, depth: int, sy
             )
         for system, runner in calls:
             method_key = "oracle_evidence" if system.startswith("oracle_evidence") else method
-            if (system, example.id, method_key) in completed:
+            identity = (system, example.id, method_key, reader.prompt_version, str(reader.model_revision))
+            if identity in completed:
                 continue
             trajectory = runner()
             for hop in trajectory["hops"]:
@@ -296,6 +300,10 @@ def _run_reader(examples, retriever, reader: Reader, method: str, depth: int, sy
                 "system": system,
                 "question_id": example.id,
                 "retrieval_method": method_key,
+                "prompt_version": reader.prompt_version,
+                "model_revision": reader.model_revision,
+                "tokenizer_revision": reader.tokenizer_revision,
+                "quantization": reader.quantization,
                 "trajectory": trajectory,
                 "scores": scored,
                 "leak_flags": flags,
@@ -375,7 +383,8 @@ def main() -> None:
         try:
             from src.retrieval import DenseEncoder
 
-            cache_path = REPO_ROOT / "artifacts" / "cache" / "bge_small_embeddings.npz"
+            revision_tag = str(config["retrieval"].get("dense_revision") or "unpinned")[:12]
+            cache_path = REPO_ROOT / "artifacts" / "cache" / f"bge_small_{revision_tag}.npz"
             dense = DenseEncoder(
                 config["retrieval"]["dense_model"],
                 config["retrieval"].get("dense_revision"),
@@ -412,16 +421,20 @@ def main() -> None:
             retrieval["selection_note"] += f" Loader error: {dense_error}"
     reader_payload = None
     reader_status = "skipped by flag" if args.skip_reader else ""
+    revision_tag = str(config["reader"].get("revision") or "unpinned")[:12]
     predictions_path = REPO_ROOT / "artifacts" / "predictions" / (
-        f"{config['experiment']['name']}_{config['reader']['prompt_version']}_{config['reader']['render_version']}.jsonl"
+        f"{config['experiment']['name']}_{config['reader']['prompt_version']}_{config['reader']['render_version']}_{revision_tag}.jsonl"
     )
     if not args.skip_reader:
+        if not config["reader"].get("revision"):
+            raise SystemExit("Reader revision is not pinned. Refusing to generate.")
         reader = Reader(
             model_id=config["reader"]["model_id"],
             revision=config["reader"].get("revision"),
             quantization=config["reader"]["quantization"],
             max_new_tokens=int(config["reader"]["max_new_tokens"]),
             max_context_tokens=int(config["reader"]["max_context_tokens"]),
+            prompt_version=config["reader"]["prompt_version"],
         )
         try:
             reader.load()

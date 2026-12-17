@@ -26,6 +26,19 @@ SYSTEM_PROMPT = (
     "If the passages do not contain the answer, reply exactly: insufficient evidence"
 )
 
+SYSTEM_PROMPT_V2 = (
+    "Answer the question using only the supplied passages.\n"
+    "Extract the shortest entity name, date, number, or other value that directly answers the question.\n"
+    "Return only that value.\n"
+    "Do not repeat the question, add explanatory text, include alternative names, or provide additional information unless required to answer the question.\n"
+    f"If the answer cannot be established from the passages, return exactly: {ABSTAIN_STRING}"
+)
+
+SYSTEM_PROMPTS = {
+    "reader_v1": SYSTEM_PROMPT,
+    "reader_v2": SYSTEM_PROMPT_V2,
+}
+
 _RELATION = re.compile(r"^(?P<subject>.+?)\s*>>\s*(?P<relation>.+?)\s*$")
 _PLACEHOLDER = re.compile(r"#(\d+)\b")
 
@@ -73,7 +86,12 @@ def resolve_subquestion(raw_question: str, answers_by_step: Mapping[int, str] | 
     return substitute_placeholders(rendered, answers_by_step)
 
 
-def build_messages(question: str, passages: Iterable[Mapping[str, str]]) -> list[dict[str, str]]:
+def build_messages(
+    question: str,
+    passages: Iterable[Mapping[str, str]],
+    prompt_version: str = PROMPT_VERSION,
+) -> list[dict[str, str]]:
+    system = SYSTEM_PROMPTS[prompt_version]
     blocks = []
     for rank, passage in enumerate(passages, start=1):
         body = format_passage(passage["title"], passage["text"])
@@ -81,14 +99,19 @@ def build_messages(question: str, passages: Iterable[Mapping[str, str]]) -> list
     joined = "\n\n".join(blocks) if blocks else "[no passages]"
     user = f"Passages:\n{joined}\n\nQuestion: {question.strip()}\n\nAnswer:"
     return [
-        {"role": "system", "content": SYSTEM_PROMPT},
+        {"role": "system", "content": system},
         {"role": "user", "content": user},
     ]
 
 
-def logical_prompt(question: str, passages: Iterable[Mapping[str, str]]) -> str:
+def logical_prompt(
+    question: str,
+    passages: Iterable[Mapping[str, str]],
+    prompt_version: str = PROMPT_VERSION,
+) -> str:
     """Stable text used to hash a reader request before chat templating."""
-    parts = [f"prompt={PROMPT_VERSION}", f"render={RENDER_VERSION}", f"system={SYSTEM_PROMPT}"]
-    for message in build_messages(question, passages):
+    system = SYSTEM_PROMPTS[prompt_version]
+    parts = [f"prompt={prompt_version}", f"render={RENDER_VERSION}", f"system={system}"]
+    for message in build_messages(question, passages, prompt_version):
         parts.append(f"{message['role']}:\n{message['content']}")
     return "\n\n".join(parts)

@@ -13,13 +13,14 @@ from src.data import (
     parse_example,
     resolve_question_collisions,
 )
-from src.evaluation import compute_exact, compute_f1, normalize_answer, support_counts
+from src.common import append_jsonl, load_completed_keys
+from src.evaluation import compute_exact, compute_f1, contains_token_span, normalize_answer, support_counts
 from src.features import extract_hop_features
-from src.generation import GenerationResult, align_answer_logprobs, parse_reader_output
-from src.pipeline import failure_category, gold_leak_flags, run_sequential
+from src.generation import GenerationResult, align_answer_logprobs, parse_reader_output, stopped_by_token_budget
+from src.pipeline import failure_category, gold_leak_flags, passage_answer_occurrence, run_sequential, score_trajectory, _prompt_key
 from src.prompts import placeholder_ids, resolve_subquestion, substitute_placeholders
 from src.recovery import run_recovery
-from src.retrieval import QuestionRetriever, reciprocal_rank_fusion
+from src.retrieval import QuestionRetriever, embedding_cache_key, reciprocal_rank_fusion
 from src.uncertainty import fit_estimator
 import pytest
 
@@ -221,6 +222,139 @@ def test_split_manifest_is_disjoint_and_sized():
         assert set(counts) == {"other", "year", "number", "date", "yes_no"}
         assert min(counts.values()) >= 1
     assert asdict(train[0])["shape"] == "2hop"
+
+
+def test_abstention_does_not_build_a_second_hop_query():
+    example = _toy_example()
+
+    class AbstainReader:
+        model_id = "stub"
+        model_revision = "rev-a"
+        tokenizer_revision = "rev-a"
+        quantization = "4bit"
+        prompt_version = "reader_v1"
+
+        def answer(self, question, passages):
+            result = _result("insufficient evidence", question)
+            result.abstained = True
+            result.answer_state = "abstention"
+            return result
+
+    trajectory = run_sequential(example.inference_view(), QuestionRetriever(), AbstainReader(), "bm25", 2)
+    assert trajectory["terminated"] is True
+    assert trajectory["skipped_hops"] == [2]
+    assert len(trajectory["hops"]) == 1
+    assert "insufficient evidence" not in trajectory["hops"][0]["question"]
+    scores = score_trajectory(example, trajectory, 2)
+    assert scores["second_hop_attempted"] is False
+    assert scores["final_abstained"] is True
+    assert scores["final_exact_match"] == 0
+    assert len(scores["hops"]) == 1
+    assert scores["hops"][0]["support_recall"] is not None
+
+
+def test_final_aliases_are_applied_to_every_system():
+    example = _toy_example()
+    example.answer = "Canonical Final"
+    example.answer_aliases = ["Alias Final"]
+    example.decomposition[1].answer = "Canonical Final"
+
+    class AliasReader:
+        model_id = "stub"
+        model_revision = "rev-a"
+        tokenizer_revision = "rev-a"
+        quantization = "4bit"
+        prompt_version = "reader_v1"
+
+        def answer(self, question, passages):
+            answer = "Generated Bridge Entity" if "performer" in question else "Alias Final"
+            return _result(answer, question)
+
+    sequential = run_sequential(example.inference_view(), QuestionRetriever(), AliasReader(), "bm25", 2)
+    sequential_scores = score_trajectory(example, sequential, 2)
+    assert sequential_scores["hops"][1]["exact_match"] == 0
+    assert sequential_scores["final_exact_match"] == 1
+    single = {
+        "system": "single_step",
+        "uses_gold": False,
+        "evidence_policy": "hop_local",
+        "final_prediction": "Alias Final",
+        "hops": [
+            {
+                "hop": None,
+                "question": example.question,
+                "retrieved": [],
+                "retrieval_scores": None,
+                "generation": _result("Alias Final", example.question).as_dict(),
+            }
+        ],
+    }
+    single_scores = score_trajectory(example, single, 2)
+    assert single_scores["final_exact_match"] == sequential_scores["final_exact_match"] == 1
+    assert single_scores["final_token_f1"] == sequential_scores["final_token_f1"]
+
+
+def test_answer_occurrence_does_not_cross_passage_boundaries():
+    assert contains_token_span("beta gamma", "alpha beta\ngamma delta") is True
+    retrieved = [
+        {"title": "A", "text": "alpha beta"},
+        {"title": "B", "text": "gamma delta"},
+    ]
+    found, status = passage_answer_occurrence("beta gamma", retrieved)
+    assert found == 0 and status == "available"
+    found, status = passage_answer_occurrence("insufficient evidence", retrieved)
+    assert found is None and status == "not_applicable"
+    hop = {
+        "question": "Which token?",
+        "retrieved": retrieved,
+        "retrieval_scores": {},
+        "generation": _result("beta gamma", "q").as_dict(),
+    }
+    features = extract_hop_features(hop)
+    assert features["answer_in_retrieved"] == 0
+    assert features["answer_occurrence_status"] == "available"
+
+
+def test_cache_key_changes_with_revision_and_resume_skips_only_matching_rows(tmp_path):
+    class ReaderA:
+        model_id = "stub"
+        model_revision = "rev-a"
+        tokenizer_revision = "rev-a"
+        quantization = "4bit"
+        prompt_version = "reader_v1"
+
+    class ReaderB(ReaderA):
+        model_revision = "rev-b"
+        tokenizer_revision = "rev-b"
+
+    passages = [{"title": "T", "text": "body"}]
+    decoding = {"do_sample": False, "max_new_tokens": 32}
+    key_a = _prompt_key(ReaderA(), "Q", passages, decoding, "hop_local", "dense", 3)
+    key_b = _prompt_key(ReaderB(), "Q", passages, decoding, "hop_local", "dense", 3)
+    assert key_a != key_b
+    assert embedding_cache_key("BAAI/bge-small-en-v1.5", "abc", "text") != embedding_cache_key(
+        "BAAI/bge-small-en-v1.5", "def", "text"
+    )
+    path = tmp_path / "predictions.jsonl"
+    append_jsonl(
+        path,
+        {
+            "status": "completed",
+            "system": "sequential",
+            "question_id": "q1",
+            "retrieval_method": "dense",
+            "prompt_version": "reader_v1",
+            "model_revision": "rev-a",
+        },
+    )
+    fields = ("system", "question_id", "retrieval_method", "prompt_version", "model_revision")
+    done = load_completed_keys(path, fields)
+    assert ("sequential", "q1", "dense", "reader_v1", "rev-a") in done
+    assert ("sequential", "q1", "dense", "reader_v2", "rev-a") not in done
+    assert ("sequential", "q1", "dense", "reader_v1", "rev-b") not in done
+    assert stopped_by_token_budget([1, 2], [2], 2) is False
+    assert stopped_by_token_budget([1, 3], [2], 2) is True
+    assert stopped_by_token_budget([1], [2], 2) is False
 
 
 def test_exact_question_collision_prefers_evaluation():

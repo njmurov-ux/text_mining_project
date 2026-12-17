@@ -13,7 +13,7 @@ from dataclasses import asdict, dataclass, field
 from typing import Any, Sequence
 
 from src.prompts import ABSTAIN_STRING, PROMPT_VERSION, RENDER_VERSION, build_messages
-from src.evaluation import is_abstention, normalize_answer
+from src.evaluation import answer_state, is_abstention, normalize_answer
 
 
 @dataclass
@@ -34,6 +34,8 @@ class GenerationResult:
     prompt_text: str
     model_id: str
     model_revision: str | None
+    tokenizer_revision: str | None = None
+    answer_state: str = "valid"
     prompt_version: str = PROMPT_VERSION
     render_version: str = RENDER_VERSION
     passages_truncated: bool = False
@@ -58,6 +60,18 @@ def parse_reader_output(raw: str) -> tuple[str, bool, bool]:
     parse_ok = len(lines) == 1 and bool(parsed)
     abstained = is_abstention(parsed)
     return parsed, parse_ok, abstained
+
+
+def stopped_by_token_budget(generated_ids: Sequence[int], eos_ids: Sequence[int], max_new_tokens: int) -> bool:
+    """True only when the decoder filled the budget without emitting EOS.
+
+    An EOS token at the final budget position is a normal stop, not truncation.
+    """
+    if len(generated_ids) < max_new_tokens:
+        return False
+    if generated_ids and generated_ids[-1] in set(eos_ids):
+        return False
+    return True
 
 
 def align_answer_logprobs(
@@ -114,6 +128,7 @@ class Reader:
         max_new_tokens: int = 32,
         max_context_tokens: int = 2048,
         device_map: str = "auto",
+        prompt_version: str = PROMPT_VERSION,
     ) -> None:
         self.model_id = model_id
         self.requested_revision = revision
@@ -121,9 +136,11 @@ class Reader:
         self.max_new_tokens = max_new_tokens
         self.max_context_tokens = max_context_tokens
         self.device_map = device_map
+        self.prompt_version = prompt_version
         self.tokenizer = None
         self.model = None
         self.model_revision: str | None = None
+        self.tokenizer_revision: str | None = None
 
     def load(self) -> None:
         import torch
@@ -158,7 +175,24 @@ class Reader:
             else:
                 raise
         self.model.eval()
-        self.model_revision = getattr(self.model.config, "_commit_hash", None) or self.requested_revision
+        loaded_revision = getattr(self.model.config, "_commit_hash", None)
+        tokenizer_revision = getattr(self.tokenizer, "_commit_hash", None)
+        if self.requested_revision:
+            if loaded_revision and loaded_revision != self.requested_revision:
+                raise RuntimeError(
+                    f"Loaded model revision {loaded_revision} does not match requested {self.requested_revision}."
+                )
+            if tokenizer_revision and tokenizer_revision != self.requested_revision:
+                raise RuntimeError(
+                    f"Loaded tokenizer revision {tokenizer_revision} does not match requested {self.requested_revision}."
+                )
+            self.model_revision = loaded_revision or self.requested_revision
+            self.tokenizer_revision = tokenizer_revision or self.requested_revision
+        else:
+            self.model_revision = loaded_revision
+            self.tokenizer_revision = tokenizer_revision or loaded_revision
+        if self.requested_revision and not self.model_revision:
+            raise RuntimeError(f"Requested revision {self.requested_revision} did not resolve after loading.")
 
     def answer(self, question: str, passages: Sequence[dict[str, str]]) -> GenerationResult:
         if self.model is None or self.tokenizer is None:
@@ -167,7 +201,7 @@ class Reader:
         import torch.nn.functional as F
 
         passages, truncated_passages = self._fit_passages(question, passages)
-        messages = build_messages(question, passages)
+        messages = build_messages(question, passages, self.prompt_version)
         prompt_text = self._apply_template(messages)
         inputs = self.tokenizer(prompt_text, return_tensors="pt")
         inputs = {key: value.to(self.model.device) for key, value in inputs.items()}
@@ -189,7 +223,6 @@ class Reader:
         eos_ids = set(self._eos_ids())
         token_ids: list[int] = []
         logprobs: list[float] = []
-        hit_limit = len(generated_ids) >= self.max_new_tokens
         for token_id, step_logits in zip(generated_ids, outputs.scores):
             if token_id in eos_ids:
                 break
@@ -204,6 +237,7 @@ class Reader:
             previous = current
         raw = previous.strip()
         parsed, parse_ok, abstained = parse_reader_output(raw)
+        state = answer_state(parsed, parse_ok, abstained)
         aligned = align_answer_logprobs(pieces, token_ids, logprobs, parsed)
         peak = None
         if torch.cuda.is_available():
@@ -213,7 +247,9 @@ class Reader:
             parsed_answer=parsed,
             parse_ok=parse_ok,
             abstained=abstained,
-            truncated=hit_limit and token_ids and token_ids[-1] not in eos_ids,
+            truncated=stopped_by_token_budget(generated_ids, list(eos_ids), self.max_new_tokens),
+            answer_state=state,
+            tokenizer_revision=self.tokenizer_revision,
             answer_token_ids=aligned["answer_token_ids"],
             answer_token_logprobs=aligned["answer_token_logprobs"],
             mean_answer_logprob=aligned["mean_answer_logprob"],
@@ -226,7 +262,12 @@ class Reader:
             model_id=self.model_id,
             model_revision=self.model_revision,
             passages_truncated=truncated_passages,
-            extra={"peak_gpu_bytes": peak, "quantization": self.quantization},
+            extra={
+                "peak_gpu_bytes": peak,
+                "quantization": self.quantization,
+                "generated_token_ids": token_ids,
+                "prompt_version": self.prompt_version,
+            },
         )
 
     def _apply_template(self, messages: list[dict[str, str]]) -> str:
@@ -254,7 +295,7 @@ class Reader:
         fitted = [dict(passage) for passage in passages]
         truncated = False
         while True:
-            prompt = self._apply_template(build_messages(question, fitted))
+            prompt = self._apply_template(build_messages(question, fitted, self.prompt_version))
             length = len(self.tokenizer(prompt, add_special_tokens=False)["input_ids"])
             if length + self.max_new_tokens <= self.max_context_tokens:
                 return fitted, truncated

@@ -9,7 +9,9 @@ from __future__ import annotations
 
 from typing import Any, Mapping
 
-from src.evaluation import contains_token_span, token_jaccard, token_recall
+from src.evaluation import token_jaccard, token_recall
+from src.passages import format_passage
+from src.pipeline import passage_answer_occurrence, usable_answer
 
 FEATURE_NAMES = [
     "bm25_max",
@@ -20,6 +22,7 @@ FEATURE_NAMES = [
     "dense_margin",
     "question_token_recall_max",
     "answer_in_retrieved",
+    "answer_occurrence_status",
     "answer_passage_jaccard_max",
     "mean_answer_logprob",
     "min_answer_logprob",
@@ -53,9 +56,13 @@ def extract_hop_features(hop: Mapping[str, Any]) -> dict[str, float | int | None
     answer = generation.get("parsed_answer") or ""
     bm25_max, bm25_mean, bm25_margin = _margin(scores.get("bm25_scores") or {}, scores.get("bm25_order"))
     dense_max, dense_mean, dense_margin = _margin(scores.get("dense_scores") or {}, scores.get("dense_order"))
-    recalls = [token_recall(question, item.get("text", "")) for item in retrieved]
-    overlaps = [token_jaccard(answer, item.get("text", "")) for item in retrieved]
-    in_evidence = int(any(contains_token_span(answer, item.get("text", "")) for item in retrieved)) if answer else 0
+    recalls = [token_recall(question, format_passage(item.get("title") or "", item.get("text") or "")) for item in retrieved]
+    state = usable_answer(generation) if generation else "malformed"
+    if state == "valid":
+        overlaps = [token_jaccard(answer, format_passage(item.get("title") or "", item.get("text") or "")) for item in retrieved]
+    else:
+        overlaps = []
+    in_evidence, occurrence_status = passage_answer_occurrence(answer, retrieved)
     return {
         "bm25_max": bm25_max,
         "bm25_mean_retrieved": bm25_mean,
@@ -65,6 +72,7 @@ def extract_hop_features(hop: Mapping[str, Any]) -> dict[str, float | int | None
         "dense_margin": dense_margin,
         "question_token_recall_max": max(recalls) if recalls else None,
         "answer_in_retrieved": in_evidence,
+        "answer_occurrence_status": occurrence_status,
         "answer_passage_jaccard_max": max(overlaps) if overlaps else None,
         "mean_answer_logprob": generation.get("mean_answer_logprob"),
         "min_answer_logprob": generation.get("min_answer_logprob"),

@@ -1,0 +1,419 @@
+{
+  "auroc_exact_match": {
+    "auroc": 0.4908424908424908,
+    "n": 34,
+    "positive_class": "correct or exact match"
+  },
+  "auroc_semantic": {
+    "auroc": 0.2727272727272727,
+    "n": 34,
+    "positive_class": "correct or exact match"
+  },
+  "model_revision": "6f5cf0a2b59cabb106aca4c287eed12e357e90eb",
+  "rows": [
+    {
+      "question_id": "2hop__135584_34638",
+      "reason": "abstention",
+      "status": "not_applicable"
+    },
+    {
+      "any_truncated": false,
+      "exact_match": 0,
+      "max_contradiction": 0.0005821258528158069,
+      "max_entailment": 0.9984429478645325,
+      "neutral_at_max_entailment": 0.0009748773882165551,
+      "proposition": "Liegnitz (today Legnica, Poland) is the place of birth of Hugo R\u00fchle.",
+      "question_id": "2hop__437542_123897",
+      "semantic_correctness": "correct",
+      "status": "scored"
+    },
+    {
+      "any_truncated": false,
+      "exact_match": 0,
+      "max_contradiction": 0.018906133249402046,
+      "max_entailment": 0.9787377715110779,
+      "neutral_at_max_entailment": 0.0023560039699077606,
+      "proposition": "Apple Computer is the developer of MessagePad.",
+      "question_id": "2hop__445223_89167",
+      "semantic_correctness": "correct",
+      "status": "scored"
+    },
+    {
+      "any_truncated": false,
+      "exact_match": 1,
+      "max_contradiction": 0.03427233546972275,
+      "max_entailment": 0.9585226774215698,
+      "neutral_at_max_entailment": 0.007204949390143156,
+      "proposition": "Mozambique is the country of Nhamatanda.",
+      "question_id": "2hop__791417_49333",
+      "semantic_correctness": "correct",
+      "status": "scored"
+    },
+    {
+      "any_truncated": false,
+      "exact_match": 1,
+      "max_contradiction": 0.0058939456939697266,
+      "max_entailment": 0.9863812327384949,
+      "neutral_at_max_entailment": 0.007724781986325979,
+      "proposition": "University of Kansas is the educated at of Hal Patterson.",
+      "question_id": "2hop__621128_7606",
+      "semantic_correctness": "correct",
+      "status": "scored"
+    },
+    {
+      "any_truncated": false,
+      "exact_match": 1,
+      "max_contradiction": 0.2593686878681183,
+      "max_entailment": 0.5033754706382751,
+      "neutral_at_max_entailment": 0.23725587129592896,
+      "proposition": "University of Kansas is the answer to: Which college or university is related with George E. Rody?",
+      "question_id": "2hop__123449_7606",
+      "semantic_correctness": "correct",
+      "status": "scored"
+    },
+    {
+      "any_truncated": false,
+      "exact_match": 1,
+      "max_contradiction": 0.24705977737903595,
+      "max_entailment": 0.2814631164073944,
+      "neutral_at_max_entailment": 0.47147709131240845,
+      "proposition": "Africa is the answer to: The continent that Togo is on is what?",
+      "question_id": "2hop__100331_85374",
+      "semantic_correctness": "correct",
+      "status": "scored"
+    },
+    {
+      "any_truncated": false,
+      "exact_match": 1,
+      "max_contradiction": 0.024457091465592384,
+      "max_entailment": 0.9702795147895813,
+      "neutral_at_max_entailment": 0.005263452883809805,
+      "proposition": "Prague is the answer to: What city is Lucie Hradeck\u00e1 from?",
+      "question_id": "2hop__152990_63766",
+      "semantic_correctness": "correct",
+      "status": "scored"
+    },
+    {
+      "question_id": "2hop__167272_53519",
+      "reason": "abstention",
+      "status": "not_applicable"
+    },
+    {
+      "question_id": "2hop__161049_34874",
+      "reason": "abstention",
+      "status": "not_applicable"
+    },
+    {
+      "question_id": "2hop__697027_13728",
+      "reason": "abstention",
+      "status": "not_applicable"
+    },
+    {
+      "any_truncated": false,
+      "exact_match": 0,
+      "max_contradiction": 0.06529773026704788,
+      "max_entailment": 0.909808874130249,
+      "neutral_at_max_entailment": 0.024893375113606453,
+      "proposition": "country: Bahamas is the country of Bahamas at the 1972 Summer Olympics.",
+      "question_id": "2hop__697916_378383",
+      "semantic_correctness": "correct",
+      "status": "scored"
+    },
+    {
+      "any_truncated": false,
+      "exact_match": 1,
+      "max_contradiction": 0.002991229295730591,
+      "max_entailment": 0.9926438927650452,
+      "neutral_at_max_entailment": 0.004364982713013887,
+      "proposition": "University of Kansas is the educated at of Wade Moore.",
+      "question_id": "2hop__821094_471321",
+      "semantic_correctness": "correct",
+      "status": "scored"
+    },
+    {
+      "question_id": "2hop__323052_511430",
+      "reason": "abstention",
+      "status": "not_applicable"
+    },
+    {
+      "any_truncated": false,
+      "exact_match": 1,
+      "max_contradiction": 0.0009410378406755626,
+      "max_entailment": 0.998271107673645,
+      "neutral_at_max_entailment": 0.0007878036703914404,
+      "proposition": "Beijing is the place of birth of Wei Qiang.",
+      "question_id": "2hop__666748_36741",
+      "semantic_correctness": "correct",
+      "status": "scored"
+    },
+    {
+      "any_truncated": false,
+      "exact_match": 1,
+      "max_contradiction": 0.970252275466919,
+      "max_entailment": 0.016515741124749184,
+      "neutral_at_max_entailment": 0.01323194894939661,
+      "proposition": "Mississippi is the located in the administrative territorial entity of Sherman.",
+      "question_id": "2hop__815060_160300",
+      "semantic_correctness": "correct",
+      "status": "scored"
+    },
+    {
+      "any_truncated": false,
+      "exact_match": 1,
+      "max_contradiction": 0.0018216142198070884,
+      "max_entailment": 0.9850494265556335,
+      "neutral_at_max_entailment": 0.01312896329909563,
+      "proposition": "Frank Sinatra is the performer of Sings for Only the Lonely.",
+      "question_id": "2hop__178918_421645",
+      "semantic_correctness": "correct",
+      "status": "scored"
+    },
+    {
+      "any_truncated": false,
+      "exact_match": 0,
+      "max_contradiction": 0.0010089909192174673,
+      "max_entailment": 0.9986573457717896,
+      "neutral_at_max_entailment": 0.0003337061498314142,
+      "proposition": "Wilmington, Delaware is the place of birth of Richard Lankford.",
+      "question_id": "2hop__599994_62671",
+      "semantic_correctness": "correct",
+      "status": "scored"
+    },
+    {
+      "any_truncated": false,
+      "exact_match": 0,
+      "max_contradiction": 0.07504255324602127,
+      "max_entailment": 0.43226197361946106,
+      "neutral_at_max_entailment": 0.4926954507827759,
+      "proposition": "The WB network is the answer to: What network hosts Off Centre?",
+      "question_id": "2hop__140528_256194",
+      "semantic_correctness": "correct",
+      "status": "scored"
+    },
+    {
+      "any_truncated": false,
+      "exact_match": 1,
+      "max_contradiction": 0.016061633825302124,
+      "max_entailment": 0.23458781838417053,
+      "neutral_at_max_entailment": 0.7493505477905273,
+      "proposition": "East India Company is the employer of Sir Thomas Metcalfe, 4th Baronet.",
+      "question_id": "2hop__226582_66282",
+      "semantic_correctness": "correct",
+      "status": "scored"
+    },
+    {
+      "question_id": "2hop__488256_83984",
+      "reason": "abstention",
+      "status": "not_applicable"
+    },
+    {
+      "any_truncated": false,
+      "exact_match": 0,
+      "max_contradiction": 0.025548677891492844,
+      "max_entailment": 0.9438436627388,
+      "neutral_at_max_entailment": 0.030607638880610466,
+      "proposition": "Federal Bureau of Investigation is the part of of National Center for the Analysis of Violent Crime.",
+      "question_id": "2hop__515667_13640",
+      "semantic_correctness": "correct",
+      "status": "scored"
+    },
+    {
+      "any_truncated": false,
+      "exact_match": 0,
+      "max_contradiction": 0.05979787930846214,
+      "max_entailment": 0.931522011756897,
+      "neutral_at_max_entailment": 0.008680148050189018,
+      "proposition": "Nova Scotia, Canada is the located in the administrative territorial entity of Sable Island Aerodrome.",
+      "question_id": "2hop__396846_400874",
+      "semantic_correctness": "correct",
+      "status": "scored"
+    },
+    {
+      "any_truncated": false,
+      "exact_match": 0,
+      "max_contradiction": 0.01013118028640747,
+      "max_entailment": 0.9464585781097412,
+      "neutral_at_max_entailment": 0.04341026768088341,
+      "proposition": "Havana, Cuba is the answer to: Which city was the birthplace of Ernesto Padilla?",
+      "question_id": "2hop__145342_89481",
+      "semantic_correctness": "correct",
+      "status": "scored"
+    },
+    {
+      "any_truncated": false,
+      "exact_match": 0,
+      "max_contradiction": 0.03320612013339996,
+      "max_entailment": 0.8741413354873657,
+      "neutral_at_max_entailment": 0.09265261888504028,
+      "proposition": "Tampere, Finland is the answer to: Where was Jaakko T\u00e4htinen from?",
+      "question_id": "2hop__103791_54210",
+      "semantic_correctness": "correct",
+      "status": "scored"
+    },
+    {
+      "any_truncated": false,
+      "exact_match": 1,
+      "max_contradiction": 0.02101334184408188,
+      "max_entailment": 0.8451325297355652,
+      "neutral_at_max_entailment": 0.13385412096977234,
+      "proposition": "Singapore is the answer to: Which was the country for Yours Fatefully?",
+      "question_id": "2hop__107402_79404",
+      "semantic_correctness": "correct",
+      "status": "scored"
+    },
+    {
+      "any_truncated": false,
+      "exact_match": 1,
+      "max_contradiction": 0.0010097166523337364,
+      "max_entailment": 0.9984001517295837,
+      "neutral_at_max_entailment": 0.0005901139811612666,
+      "proposition": "Kassel is the place of birth of Andreas Baum.",
+      "question_id": "2hop__715365_131909",
+      "semantic_correctness": "correct",
+      "status": "scored"
+    },
+    {
+      "any_truncated": false,
+      "exact_match": 1,
+      "max_contradiction": 0.0011112468782812357,
+      "max_entailment": 0.9985098242759705,
+      "neutral_at_max_entailment": 0.0003788219182752073,
+      "proposition": "Hangzhou is the place of birth of Jin Nong.",
+      "question_id": "2hop__659883_10038",
+      "semantic_correctness": "correct",
+      "status": "scored"
+    },
+    {
+      "any_truncated": false,
+      "exact_match": 1,
+      "max_contradiction": 0.0017401841469109058,
+      "max_entailment": 0.993910551071167,
+      "neutral_at_max_entailment": 0.00434926338493824,
+      "proposition": "Cat Power is the performer of Cross Bones Style.",
+      "question_id": "2hop__175586_30581",
+      "semantic_correctness": "correct",
+      "status": "scored"
+    },
+    {
+      "any_truncated": false,
+      "exact_match": 1,
+      "max_contradiction": 0.0060106972232460976,
+      "max_entailment": 0.9893580675125122,
+      "neutral_at_max_entailment": 0.0046311188489198685,
+      "proposition": "London is the answer to: Where did Dirie move later in life?",
+      "question_id": "2hop__160546_26316",
+      "semantic_correctness": "correct",
+      "status": "scored"
+    },
+    {
+      "any_truncated": false,
+      "exact_match": 1,
+      "max_contradiction": 0.26888033747673035,
+      "max_entailment": 0.7089243531227112,
+      "neutral_at_max_entailment": 0.022195324301719666,
+      "proposition": "Maryland is the answer to: What is the name of the state where Bankard-Gunther Mansion is located?",
+      "question_id": "2hop__129770_45439",
+      "semantic_correctness": "correct",
+      "status": "scored"
+    },
+    {
+      "any_truncated": false,
+      "exact_match": 1,
+      "max_contradiction": 0.004344580229371786,
+      "max_entailment": 0.9947813153266907,
+      "neutral_at_max_entailment": 0.0008740773773752153,
+      "proposition": "Frank Sinatra is the performer of Watertown.",
+      "question_id": "2hop__625178_89360",
+      "semantic_correctness": "correct",
+      "status": "scored"
+    },
+    {
+      "any_truncated": false,
+      "exact_match": 0,
+      "max_contradiction": 0.004313087090849876,
+      "max_entailment": 0.9933738708496094,
+      "neutral_at_max_entailment": 0.002313142642378807,
+      "proposition": "Democratic Republic of Congo is the country of AS Kabasha.",
+      "question_id": "2hop__357909_3983",
+      "semantic_correctness": "correct",
+      "status": "scored"
+    },
+    {
+      "any_truncated": false,
+      "exact_match": 1,
+      "max_contradiction": 0.0007381862960755825,
+      "max_entailment": 0.9976728558540344,
+      "neutral_at_max_entailment": 0.0015889010392129421,
+      "proposition": "Vincent van Gogh is the creator of A Lane near Arles.",
+      "question_id": "2hop__714092_62766",
+      "semantic_correctness": "correct",
+      "status": "scored"
+    },
+    {
+      "any_truncated": false,
+      "exact_match": 1,
+      "max_contradiction": 0.0014163742307573557,
+      "max_entailment": 0.9979642629623413,
+      "neutral_at_max_entailment": 0.0006193726439960301,
+      "proposition": "Tehran is the place of birth of Mohammad Sattarpour.",
+      "question_id": "2hop__272039_826724",
+      "semantic_correctness": "correct",
+      "status": "scored"
+    },
+    {
+      "any_truncated": false,
+      "exact_match": 1,
+      "max_contradiction": 0.03945697471499443,
+      "max_entailment": 0.807356595993042,
+      "neutral_at_max_entailment": 0.15318648517131805,
+      "proposition": "Korea is the answer to: Which was the country for Gukhwappang?",
+      "question_id": "2hop__106929_18368",
+      "semantic_correctness": "correct",
+      "status": "scored"
+    },
+    {
+      "any_truncated": false,
+      "exact_match": 0,
+      "max_contradiction": 0.004456744994968176,
+      "max_entailment": 0.9939085245132446,
+      "neutral_at_max_entailment": 0.0016347485361620784,
+      "proposition": "United States is the country of citizenship of Kristina Lennox-Silva.",
+      "question_id": "2hop__366769_65151",
+      "semantic_correctness": "incorrect",
+      "status": "scored"
+    },
+    {
+      "any_truncated": false,
+      "exact_match": 0,
+      "max_contradiction": 0.021210772916674614,
+      "max_entailment": 0.9770984649658203,
+      "neutral_at_max_entailment": 0.0016908179968595505,
+      "proposition": "New York Giants, San Francisco 49ers is the member of sports team of Brandon Jacobs.",
+      "question_id": "2hop__543102_77478",
+      "semantic_correctness": "correct",
+      "status": "scored"
+    },
+    {
+      "any_truncated": false,
+      "exact_match": 1,
+      "max_contradiction": 0.13904543220996857,
+      "max_entailment": 0.07742823660373688,
+      "neutral_at_max_entailment": 0.7835263013839722,
+      "proposition": "Premier League is the answer to: What trophy did Arsenal win in the 2003-2004 season without losing a match?",
+      "question_id": "2hop__18025_18027",
+      "semantic_correctness": "correct",
+      "status": "scored"
+    },
+    {
+      "any_truncated": false,
+      "exact_match": 0,
+      "max_contradiction": 0.034440841525793076,
+      "max_entailment": 0.7694595456123352,
+      "neutral_at_max_entailment": 0.196099653840065,
+      "proposition": "Antarctica is colder than the Arctic. is the answer to: Which of the the poles is colder?",
+      "question_id": "2hop__15010_14937",
+      "semantic_correctness": "correct",
+      "status": "scored"
+    }
+  ]
+}

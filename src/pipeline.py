@@ -14,23 +14,38 @@ import hashlib
 import json
 from typing import Any, Mapping, Sequence
 
-from src.evaluation import contains_token_span, exact_match, is_abstention, support_counts, token_f1
+from src.evaluation import answer_state, contains_token_span, exact_match, is_abstention, support_counts, token_f1
 from src.generation import GenerationResult
-from src.prompts import PROMPT_VERSION, RENDER_VERSION, logical_prompt, resolve_subquestion
+from src.passages import format_passage
+from src.prompts import ABSTAIN_STRING, PROMPT_VERSION, RENDER_VERSION, logical_prompt, resolve_subquestion
 from src.retrieval import QuestionRetriever, public_score_summary
 
 MAIN_EVIDENCE_POLICY = "hop_local"
 
 
-def _prompt_key(model_id: str, model_revision: str | None, question: str, passages: Sequence[Mapping[str, str]], decoding: Mapping[str, Any]) -> str:
+def _prompt_key(
+    reader,
+    question: str,
+    passages: Sequence[Mapping[str, str]],
+    decoding: Mapping[str, Any],
+    evidence_policy: str,
+    retrieval_method: str,
+    depth: int,
+) -> str:
+    prompt_version = getattr(reader, "prompt_version", PROMPT_VERSION)
     payload = json.dumps(
         {
-            "model_id": model_id,
-            "model_revision": model_revision,
-            "prompt_version": PROMPT_VERSION,
+            "model_id": reader.model_id,
+            "model_revision": reader.model_revision,
+            "tokenizer_revision": getattr(reader, "tokenizer_revision", None),
+            "quantization": getattr(reader, "quantization", None),
+            "prompt_version": prompt_version,
             "render_version": RENDER_VERSION,
-            "decoding": decoding,
-            "logical_prompt": logical_prompt(question, passages),
+            "decoding": dict(decoding),
+            "evidence_policy": evidence_policy,
+            "retrieval_method": retrieval_method,
+            "depth": depth,
+            "logical_prompt": logical_prompt(question, passages, prompt_version),
         },
         sort_keys=True,
     )
@@ -56,11 +71,21 @@ def _hop_record(
     }
 
 
-def _read(reader, cache: dict[str, GenerationResult] | None, question: str, passages: Sequence[Mapping[str, str]], decoding: Mapping[str, Any]) -> GenerationResult:
+def _read(
+    reader,
+    cache: dict[str, GenerationResult] | None,
+    question: str,
+    passages: Sequence[Mapping[str, str]],
+    decoding: Mapping[str, Any],
+    *,
+    evidence_policy: str,
+    retrieval_method: str,
+    depth: int,
+) -> GenerationResult:
     prompt_passages = [{"title": passage["title"], "text": passage["text"]} for passage in passages]
     if cache is None:
         return reader.answer(question, prompt_passages)
-    key = _prompt_key(reader.model_id, reader.model_revision, question, prompt_passages, decoding)
+    key = _prompt_key(reader, question, prompt_passages, decoding, evidence_policy, retrieval_method, depth)
     cached = cache.get(key)
     if cached is not None:
         return cached
@@ -69,10 +94,28 @@ def _read(reader, cache: dict[str, GenerationResult] | None, question: str, pass
     return result
 
 
+def usable_answer(generation: GenerationResult | Mapping[str, Any]) -> str:
+    if isinstance(generation, GenerationResult):
+        return answer_state(generation.parsed_answer, generation.parse_ok, generation.abstained)
+    stored = generation.get("answer_state")
+    if stored in {"valid", "abstention", "malformed"}:
+        return stored
+    return answer_state(generation.get("parsed_answer"), bool(generation.get("parse_ok")), generation.get("abstained"))
+
+
 def run_single_step(view: Mapping[str, Any], retriever: QuestionRetriever, reader, method: str, depth: int, cache=None, decoding=None) -> dict[str, Any]:
     scored = retriever.score(view["question"], view["paragraphs"])
     selected = scored.top(method, depth)
-    generation = _read(reader, cache, view["question"], [item.as_prompt_passage() for item in selected], decoding or {})
+    generation = _read(
+        reader,
+        cache,
+        view["question"],
+        [item.as_prompt_passage() for item in selected],
+        decoding or {},
+        evidence_policy=MAIN_EVIDENCE_POLICY,
+        retrieval_method=method,
+        depth=depth,
+    )
     return {
         "system": "single_step",
         "uses_gold": False,
@@ -104,7 +147,25 @@ def run_sequential(
         first_question,
         [item.as_prompt_passage() for item in selected_first],
         decoding or {},
+        evidence_policy=policy,
+        retrieval_method=method,
+        depth=depth,
     )
+    first_record = _hop_record(1, first_question, scored_first, selected_first, generation_first, policy)
+    state = usable_answer(generation_first)
+    if state != "valid":
+        return {
+            "system": "sequential",
+            "uses_gold": False,
+            "evidence_policy": policy,
+            "retrieval_method": method,
+            "terminated": True,
+            "termination_reason": f"hop1_{state}",
+            "skipped_hops": [2],
+            "second_hop_attempted": False,
+            "final_prediction": ABSTAIN_STRING,
+            "hops": [first_record],
+        }
     second_question = resolve_subquestion(view["subquestions"][1], {1: generation_first.parsed_answer})
     scored_second = retriever.score(second_question, view["paragraphs"])
     selected_second = scored_second.top(method, depth)
@@ -115,14 +176,28 @@ def run_sequential(
             if passage.idx not in seen:
                 second_passages.append(passage.as_prompt_passage())
                 seen.add(passage.idx)
-    generation_second = _read(reader, cache, second_question, second_passages, decoding or {})
+    generation_second = _read(
+        reader,
+        cache,
+        second_question,
+        second_passages,
+        decoding or {},
+        evidence_policy=policy,
+        retrieval_method=method,
+        depth=depth,
+    )
     return {
         "system": "sequential",
         "uses_gold": False,
         "evidence_policy": policy,
         "retrieval_method": method,
+        "terminated": False,
+        "termination_reason": None,
+        "skipped_hops": [],
+        "second_hop_attempted": True,
+        "final_prediction": generation_second.parsed_answer,
         "hops": [
-            _hop_record(1, first_question, scored_first, selected_first, generation_first, policy),
+            first_record,
             _hop_record(2, second_question, scored_second, selected_second, generation_second, policy),
         ],
     }
@@ -139,7 +214,16 @@ def run_oracle_evidence_hops(example, reader, cache=None, decoding=None) -> dict
         question = resolve_subquestion(step.question, prior)
         paragraph = next(item for item in example.paragraphs if item.idx == step.paragraph_support_idx)
         passages = [{"title": paragraph.title, "text": paragraph.text}]
-        generation = _read(reader, cache, question, passages, decoding or {})
+        generation = _read(
+            reader,
+            cache,
+            question,
+            passages,
+            decoding or {},
+            evidence_policy="gold_paragraph",
+            retrieval_method="oracle_evidence",
+            depth=1,
+        )
         hops.append(
             {
                 "hop": step.position,
@@ -182,7 +266,16 @@ def run_oracle_evidence_full(example, reader, cache=None, decoding=None) -> dict
                 "method": "oracle_evidence",
             }
         )
-    generation = _read(reader, cache, example.question, passages, decoding or {})
+    generation = _read(
+        reader,
+        cache,
+        example.question,
+        passages,
+        decoding or {},
+        evidence_policy="gold_chain",
+        retrieval_method="oracle_evidence",
+        depth=len(passages),
+    )
     return {
         "system": "oracle_evidence_full",
         "uses_gold": True,
@@ -238,7 +331,16 @@ def run_oracle_intermediate(
             if item["idx"] not in seen:
                 passages.append({"title": item["title"], "text": item["text"]})
                 seen.add(item["idx"])
-    generation = _read(reader, cache, second_question, passages, decoding or {})
+    generation = _read(
+        reader,
+        cache,
+        second_question,
+        passages,
+        decoding or {},
+        evidence_policy=policy,
+        retrieval_method=method,
+        depth=depth,
+    )
     policy = sequential["evidence_policy"]
     return {
         "system": "oracle_intermediate",
@@ -266,24 +368,32 @@ def score_trajectory(example, trajectory: Mapping[str, Any], depth: int) -> dict
             gold_support = example.gold_support_idxs()
         prediction = hop["generation"]["parsed_answer"]
         support = support_counts(retrieved_ids, gold_support)
-        passage_blob = "\n".join(item["text"] for item in hop["retrieved"])
+        occurrence, occurrence_status = passage_answer_occurrence(prediction, hop["retrieved"])
         hops.append(
             {
                 "hop": hop["hop"],
                 "exact_match": exact_match(prediction, gold_answers),
                 "token_f1": token_f1(prediction, gold_answers),
                 "abstained": is_abstention(prediction),
+                "answer_state": usable_answer(hop["generation"]),
                 "parse_ok": hop["generation"]["parse_ok"],
                 "support_recall": support["recall"],
                 "support_precision": support["precision"],
-                "support_hit": support["hit_all"] if hop["hop"] in (1, 2) else support["hit_all"],
+                "support_hit": support["hit_all"],
                 "gold_rank": _gold_rank(hop, gold_support),
-                "answer_span_in_retrieved": contains_token_span(prediction, passage_blob),
+                "answer_span_in_retrieved": occurrence,
+                "answer_occurrence_status": occurrence_status,
                 "prediction": prediction,
                 "gold": gold_answers,
             }
         )
-    final = hops[-1]
+    final_prediction = trajectory.get("final_prediction")
+    if final_prediction is None:
+        final_prediction = hops[-1]["prediction"] if hops else ""
+    final_references = [example.answer, *example.answer_aliases]
+    attempted = trajectory.get("second_hop_attempted")
+    if attempted is None:
+        attempted = any(hop["hop"] == 2 for hop in hops)
     return {
         "question_id": example.id,
         "system": trajectory["system"],
@@ -291,11 +401,30 @@ def score_trajectory(example, trajectory: Mapping[str, Any], depth: int) -> dict
         "retrieval_method": trajectory.get("retrieval_method"),
         "evidence_policy": trajectory["evidence_policy"],
         "depth": depth,
-        "final_exact_match": final["exact_match"],
-        "final_token_f1": final["token_f1"],
-        "final_abstained": final["abstained"],
+        "final_exact_match": exact_match(final_prediction, final_references),
+        "final_token_f1": token_f1(final_prediction, final_references),
+        "final_prediction": final_prediction,
+        "final_abstained": is_abstention(final_prediction),
+        "terminated": bool(trajectory.get("terminated")),
+        "termination_reason": trajectory.get("termination_reason"),
+        "skipped_hops": list(trajectory.get("skipped_hops") or []),
+        "second_hop_attempted": bool(attempted),
         "hops": hops,
     }
+
+
+def passage_answer_occurrence(answer: str, retrieved: Sequence[Mapping[str, Any]]) -> tuple[int | None, str]:
+    """Match the answer inside each passage the reader saw, including its title.
+
+    Abstentions are not factual strings, so the feature is not applicable.
+    A span that would exist only by joining two passages does not count.
+    """
+    state = answer_state(answer, bool((answer or "").strip()), is_abstention(answer))
+    if state != "valid":
+        return None, "not_applicable"
+    visible = [format_passage(item.get("title") or "", item.get("text") or "") for item in retrieved]
+    found = any(contains_token_span(answer, passage) for passage in visible)
+    return int(found), "available"
 
 
 def _gold_rank(hop: Mapping[str, Any], gold_support: Sequence[int]) -> dict[str, int | None]:

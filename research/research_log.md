@@ -39,3 +39,15 @@ Run `20261217T154826Z_pilot_s20261217` completed on Kaggle. Two Tesla T4 GPUs we
 Sequential hop-1 exact match is 0.525 (21/40) and final exact match is 0.325. Single-step final exact match is 0.100, with 25 abstentions. The oracle that sees only the annotated paragraph reaches hop-1 exact match 0.550, so most hop-1 errors remain when retrieval of that paragraph is given. Hop-1 support was missing for 2 of 40 sequential questions. Substituting the annotated bridge raises final exact match to 0.400. Final exact match is 0.381 given a correct hop-1 answer and 0.263 given an incorrect one. Answer-token log-probabilities aligned on all 40 hop-1 answers. No gold-leak flags. Uncertainty models were not fit.
 
 Question `2hop__135584_34638` shows a mechanism the category table flattens. Dense rank 1 was the Julian calendar paragraph, and the reader abstained while two other calendar paragraphs were in the prompt. The same question with that paragraph alone returned Julius Caesar. The second query became "When did insufficient evidence die?". The report is `research/pilot_report.md`. Metrics and traces are `artifacts/metrics/20261217T154826Z_pilot_s20261217.json` and `artifacts/predictions/pilot_reader_v1_for_subject_v1.jsonl`.
+
+## 2026-12-17 — Phase 2b validation, GPU follow-ups not run
+
+The original prediction file was left in place. Corrected scoring of those generations is `artifacts/metrics/phase2b_rescore.json`. Final exact match does not change for any system. Six sequential abstentions now terminate instead of building a second query. Second-hop support recall on the 34 attempted second hops is 1.000. The old 0.900 included four queries built from the abstention string.
+
+Qwen is pinned to `cdbee75f17c01a7cc42f958dc650907174af0554` because that commit was the Hub head on the pilot date and no later commit exists. The running process had stored null. BGE-small's recorded snapshot matches the current Hub head. Cache keys now include revision and prompt identity. Tests cover termination, alias scoring, passage-boundary occurrence, and resume identity.
+
+Provisional labels for all 40 first hops are in `artifacts/tables/pilot_annotations.csv`. Exact match and semantic correctness agree on 21 correct answers. Twelve exact-match failures are semantically acceptable. One is factually wrong. Six are abstentions. Three annotated supports do not actually state the gold relation (Purvis employer, Sentinel producer, and the bare label Congo).
+
+Constituent-id overlap with the evaluation split is zero. Calibration and development share 33 constituent ids. The manifest was not changed. Audit: `artifacts/metrics/split_dependence_audit.json`.
+
+The Kaggle session was no longer up, and local free RAM was 2.11 GiB. Teacher-forced confidence checks, the revised prompt, NLI, and both recovery interventions were not run. The decision in `research/pilot_report_v2.md` is conditional: do not start Phase 3 until those four measurements exist.

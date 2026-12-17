@@ -34,11 +34,47 @@ def proposition_from_question_answer(question: str, answer: str) -> str:
     return f"{answer_text} is the answer to: {(question or '').strip()}"
 
 
-def load_nli(*_args, **_kwargs):
-    raise PhaseNotRun(
-        "The NLI model is not loaded in Phases 0–2. Load it only after the pilot has been reviewed."
+def load_nli(model_id: str = NLI_MODEL_ID, revision: str | None = None):
+    """Load the pinned NLI model and reject an unexpected label map.
+
+    Softmax outputs are scores for the three NLI labels. They are not
+    probabilities that an intermediate answer is correct.
+    """
+    from transformers import AutoModelForSequenceClassification, AutoTokenizer
+
+    tokenizer = AutoTokenizer.from_pretrained(model_id, revision=revision)
+    model = AutoModelForSequenceClassification.from_pretrained(model_id, revision=revision)
+    model.eval()
+    names = {int(index): str(label).lower() for index, label in model.config.id2label.items()}
+    if set(names.values()) != {"entailment", "neutral", "contradiction"}:
+        raise RuntimeError(f"NLI label map is not entailment/neutral/contradiction: {names}")
+    loaded = getattr(model.config, "_commit_hash", None)
+    if revision and loaded and loaded != revision:
+        raise RuntimeError(f"Loaded NLI revision {loaded} does not match requested {revision}.")
+    label_to_id = {label: index for index, label in names.items()}
+    return tokenizer, model, label_to_id, loaded or revision
+
+
+def score_entailment(tokenizer, model, label_to_id: dict[str, int], premise: str, hypothesis: str, max_length: int = 512) -> dict[str, Any]:
+    """Score premise=passage, hypothesis=proposition. Truncation is recorded."""
+    import torch
+    import torch.nn.functional as F
+
+    encoded = tokenizer(
+        premise,
+        hypothesis,
+        return_tensors="pt",
+        truncation=True,
+        max_length=max_length,
     )
-
-
-def score_entailment(*_args, **_kwargs) -> dict[str, Any]:
-    raise PhaseNotRun("Entailment scoring belongs to Phase 3 and was not run.")
+    truncated = int(encoded["input_ids"].shape[1]) >= max_length
+    encoded = {key: value.to(model.device) for key, value in encoded.items()}
+    with torch.inference_mode():
+        logits = model(**encoded).logits[0]
+    probabilities = F.softmax(logits.float(), dim=-1)
+    return {
+        "entailment": float(probabilities[label_to_id["entailment"]]),
+        "neutral": float(probabilities[label_to_id["neutral"]]),
+        "contradiction": float(probabilities[label_to_id["contradiction"]]),
+        "truncated": truncated,
+    }

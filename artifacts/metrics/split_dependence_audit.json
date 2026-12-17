@@ -1,0 +1,29 @@
+{
+  "answers_written": false,
+  "constituent_id_field": "question_decomposition.id stored as SubQuestion.source_id",
+  "evaluation_connected_group_sizes": {
+    "1": 184,
+    "2": 57,
+    "3": 24,
+    "4": 5,
+    "5": 2
+  },
+  "evaluation_constituents_repeated_inside_evaluation": 92,
+  "evaluation_questions": 400,
+  "evaluation_questions_sharing_a_constituent_with_pilot_calibration_or_development": 0,
+  "id_format_note": "MuSiQue constituent ids are the single-hop source ids embedded in 2hop__id1_id2. They are stable within this release.",
+  "shared_constituent_ids": {
+    "calibration_development": 33,
+    "evaluation_calibration": 0,
+    "evaluation_development": 0,
+    "evaluation_pilot": 0,
+    "pilot_calibration": 11,
+    "pilot_development": 3
+  },
+  "unique_constituent_ids": {
+    "calibration": 551,
+    "development": 193,
+    "evaluation": 672,
+    "pilot": 79
+  }
+}

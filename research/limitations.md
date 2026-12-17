@@ -19,7 +19,7 @@ Items here are restrictions that are already visible from the data, the design, 
 
 - The sequential baseline uses the dataset's decomposition. It does not discover sub-questions. Gains over single-step retrieval are not evidence that a model can decompose a question by itself.
 - Hop-local context is a choice. It makes a wrong bridge easier to interpret, and it removes a route by which the second hop could recover the bridge from the first paragraph. It is not the IRCoT context policy.
-- Gold-bridge recall is the retrieval the system would see if the bridge string were the annotation. On the pilot, dense gold-bridge hop-2 recall was 1.000 and generated-bridge hop-2 support recall was 0.900. The four misses are part of the result, and the pilot is too small to treat 0.10 as a stable drop.
+- Gold-bridge recall is the retrieval the system would see if the bridge string were the annotation. On the pilot, dense gold-bridge hop-2 recall was 1.000. After terminating on unusable first answers, generated-bridge hop-2 support recall on the 34 attempted second hops is 1.000; the earlier 0.900 figure mixed in abstention-corrupted queries.
 - Oracle evidence and oracle intermediate use gold labels. They are not baselines.
 - The answer-type labels used for stratification are a regex heuristic. Organizations, people, and places are all in `other`.
 - The pilot has 40 questions: about 30 `other`, 4 dates, 4 years, and 2 numbers under the proportional draw. It cannot support a claim about a particular answer type.
@@ -28,11 +28,13 @@ Items here are restrictions that are already visible from the data, the design, 
 ## Compute and models
 
 - The local machine used for preparation has a 6 GB GeForce GTX 1660 and 16 GB of system RAM. The PyTorch build used for the dense comparison is `2.16.0+cpu`, so that process could not see the GPU. Available RAM during the environment check was about 2.2 GB. Reader numbers in the pilot report come from the Kaggle run `20261217T154826Z_pilot_s20261217`, not from this machine.
-- That Kaggle run saw two Tesla T4 GPUs and used one. Peak reader memory was 4347 MiB. The reader Hub commit was not recorded. Completions from a later download of `Qwen/Qwen3-4B-Instruct-2507` should not be pooled with this pilot until the commit is identified and pinned.
+- That Kaggle run saw two Tesla T4 GPUs and used one. Peak reader memory was 4347 MiB. The reader Hub commit was later pinned to `cdbee75f17c01a7cc42f958dc650907174af0554` from Hub history; the original process had stored a null revision. Phase 2b GPU checks reused that pin.
 - 4-bit kernels and GPU matmuls can differ across machines even with greedy decoding. Cached completions are the reproducibility mechanism within a machine.
-- The abstention string `insufficient evidence` is substituted into a dependent sub-question in the same way as any other parsed answer. That can manufacture a query such as "When did insufficient evidence die?". It is a property of the current substitution policy, and it is visible in the pilot trace for `2hop__135584_34638`.
+- The original pilot substituted the abstention string into the next sub-question. The corrected sequential baseline terminates instead. Rescoring the saved generations changes the interpretation of second-hop retrieval and does not change final exact match. The saved JSONL still contains the old corrupted queries; the corrected view is `artifacts/metrics/phase2b_rescore.json`.
+- Provisional semantic labels disagree with exact match on 12 of 40 first hops. Those labels are not a second benchmark until they are reviewed. Exact match remains the official score.
 - Dense embeddings on CPU and GPU can differ slightly. The cache stores the vectors that were actually used.
 - No uncertainty model has been fit, so there is no calibration claim.
+- On this pilot, max NLI entailment does not rank first-hop correctness (exact-match AUROC 0.491; semantic AUROC 0.273). Additional BM25 and reduced-context recovery are not net-positive on exact match. Those negatives are sample-limited; they still block adopting those mechanisms by default.
 
 ## Evaluation habits to avoid later
 

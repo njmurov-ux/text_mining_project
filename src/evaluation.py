@@ -77,6 +77,19 @@ def is_abstention(prediction: str | None) -> bool:
     return normalize_answer(prediction) == normalize_answer("insufficient evidence")
 
 
+def answer_state(parsed_answer: str | None, parse_ok: bool, abstained: bool | None = None) -> str:
+    """Classify a reader output before it can be substituted into a later question.
+
+    ``valid`` may be substituted. ``abstention`` and ``malformed`` may not.
+    Reaching the token limit does not by itself make an answer malformed.
+    """
+    if abstained or is_abstention(parsed_answer):
+        return "abstention"
+    if not parse_ok or not (parsed_answer or "").strip():
+        return "malformed"
+    return "valid"
+
+
 def contains_token_span(answer: str, text: str) -> bool:
     """True when the normalized answer is a contiguous token span of the text."""
     answer_tokens = get_tokens(answer)
