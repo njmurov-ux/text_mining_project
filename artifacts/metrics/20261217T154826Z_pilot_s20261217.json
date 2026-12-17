@@ -1,0 +1,217 @@
+{
+  "acceptance": [
+    {
+      "evidence": "id list sha256 ee783e825285 and audit duplicate count 0",
+      "name": "Dataset manifest frozen and disjoint",
+      "status": "pass"
+    },
+    {
+      "evidence": "0 flags",
+      "name": "Gold labels stay out of normal prompts",
+      "status": "pass"
+    },
+    {
+      "evidence": "Maximize mean gold-bridge supporting-paragraph recall at depth 3 on the development split. Query condition: gold_bridge. Candidates actually run: ['bm25', 'dense', 'hybrid'].",
+      "name": "Retrieval metrics computed before reader selection is reused",
+      "status": "pass"
+    },
+    {
+      "evidence": "sequential hop-1 EM 0.525",
+      "name": "Both correct and incorrect hop-1 answers",
+      "status": "pass"
+    },
+    {
+      "evidence": "{'n': 40, 'n_aligned': 40, 'mean_logprob_correct': -0.004034301818585952, 'mean_logprob_incorrect': -0.013144122914653708}",
+      "name": "Answer-token confidence aligned",
+      "status": "pass"
+    }
+  ],
+  "compute_note": "Measured mean generation time on this run is 1.02 seconds, over 320 generations. A later sequential pass over calibration (300), development (100), and evaluation (400) is about 0.5 hours of reader time for two calls per question, before NLI or recovery. This extrapolation assumes the same hardware, batch size 1, and cache misses. It is not a theoretical peak-FLOP estimate.",
+  "dataset_revision": "22873a405dd809893b22ada0b499299fb612d2df",
+  "depth": 3,
+  "evidence_policy": "hop_local",
+  "reader": {
+    "confidence": {
+      "mean_logprob_correct": -0.004034301818585952,
+      "mean_logprob_incorrect": -0.013144122914653708,
+      "n": 40,
+      "n_aligned": 40
+    },
+    "feature_discrimination": "| Feature | AUROC for hop-1 exact match | Non-missing |\n| --- | ---: | ---: |\n| bm25_max | 0.506 | 40 |\n| bm25_mean_retrieved | 0.494 | 40 |\n| bm25_margin | 0.534 | 40 |\n| dense_max | 0.363 | 40 |\n| dense_mean_retrieved | 0.456 | 40 |\n| dense_margin | 0.474 | 40 |\n| question_token_recall_max | 0.590 | 40 |\n| answer_in_retrieved | 0.739 | 40 |\n| answer_passage_jaccard_max | 0.510 | 40 |\n| mean_answer_logprob | 0.707 | 40 |\n| min_answer_logprob | 0.744 | 40 |\n| answer_characters | 0.099 | 40 |\n| generated_tokens | 0.169 | 40 |",
+    "leak_flags": [],
+    "model_id": "Qwen/Qwen3-4B-Instruct-2507",
+    "model_revision": null,
+    "n_generations_this_process": 320,
+    "n_leak_flags": 0,
+    "n_questions": 40,
+    "peak_gpu_mib": 4347.34228515625,
+    "prompt_version": "reader_v1",
+    "propagation": {
+      "final_given_hop1_correct": 0.38095238095238093,
+      "final_given_hop1_incorrect": 0.2631578947368421,
+      "n_hop1_correct": 21,
+      "n_hop1_incorrect": 19,
+      "oracle_full_em": 0.3,
+      "oracle_hop1_em": 0.55,
+      "oracle_hop2_em": 0.375,
+      "oracle_intermediate_final_em": 0.4
+    },
+    "quantization": "4bit",
+    "render_version": "for_subject_v1",
+    "seconds_per_generation": 1.0232806046469107,
+    "systems": {
+      "oracle_evidence_full": {
+        "abstentions": 12,
+        "categories": {},
+        "final_em": 0.3,
+        "final_f1": 0.3794009317965761,
+        "hop1_em": null,
+        "hop1_f1": null,
+        "hop2_support_recall": null,
+        "n": 40,
+        "parse_failures": 0
+      },
+      "oracle_evidence_hops": {
+        "abstentions": 4,
+        "categories": {
+          "1": {
+            "grounded_success_candidate": 22,
+            "potential_extraction_or_inference_failure": 18
+          },
+          "2": {
+            "grounded_success_candidate": 15,
+            "potential_extraction_or_inference_failure": 25
+          }
+        },
+        "final_em": 0.375,
+        "final_f1": 0.5444049414637651,
+        "hop1_em": 0.55,
+        "hop1_f1": 0.733080808080808,
+        "hop2_support_recall": 1.0,
+        "n": 40,
+        "parse_failures": 0
+      },
+      "oracle_intermediate": {
+        "abstentions": 8,
+        "categories": {
+          "1": {
+            "grounded_success_candidate": 21,
+            "potential_extraction_or_inference_failure": 17,
+            "potential_retrieval_failure": 2
+          },
+          "2": {
+            "grounded_success_candidate": 16,
+            "potential_extraction_or_inference_failure": 24
+          }
+        },
+        "final_em": 0.4,
+        "final_f1": 0.5307524246257642,
+        "hop1_em": 0.525,
+        "hop1_f1": 0.6900000000000001,
+        "hop2_support_recall": 1.0,
+        "n": 40,
+        "parse_failures": 0
+      },
+      "sequential": {
+        "abstentions": 11,
+        "categories": {
+          "1": {
+            "grounded_success_candidate": 21,
+            "potential_extraction_or_inference_failure": 17,
+            "potential_retrieval_failure": 2
+          },
+          "2": {
+            "grounded_success_candidate": 13,
+            "potential_extraction_or_inference_failure": 23,
+            "potential_retrieval_failure": 4
+          }
+        },
+        "final_em": 0.325,
+        "final_f1": 0.44189930547553136,
+        "hop1_em": 0.525,
+        "hop1_f1": 0.6900000000000001,
+        "hop2_support_recall": 0.9,
+        "n": 40,
+        "parse_failures": 0
+      },
+      "single_step": {
+        "abstentions": 25,
+        "categories": {},
+        "final_em": 0.1,
+        "final_f1": 0.14200569545397132,
+        "hop1_em": null,
+        "hop1_f1": null,
+        "hop2_support_recall": null,
+        "n": 40,
+        "parse_failures": 0
+      }
+    },
+    "wall_seconds": 277.76084617000015
+  },
+  "reader_status": "completed",
+  "recommendation": "Provisional retriever: dense. The method with the highest mean gold-bridge hop recall@k on the development split is used for the reader pilot. Ties prefer hop-1 recall and then BM25. Held-out evaluation questions were not consulted. Hop-1 correctness is not saturated. The next step, after review, is to cache reader outputs for the calibration and development splits with the same prompt, model revision, and evidence policy, then fit U0\u2013U5 only on calibration. No gold-leak flags were raised on the normal systems.",
+  "retrieval": {
+    "by_split": {
+      "development": {
+        "bm25": {
+          "hop1_recall": 0.86,
+          "hop2_recall": 0.84,
+          "mean_hop_recall": 0.85,
+          "n": 100,
+          "single_step_recall_all": 0.21,
+          "single_step_recall_partial": 0.525
+        },
+        "dense": {
+          "hop1_recall": 0.96,
+          "hop2_recall": 0.94,
+          "mean_hop_recall": 0.95,
+          "n": 100,
+          "single_step_recall_all": 0.42,
+          "single_step_recall_partial": 0.655
+        },
+        "hybrid": {
+          "hop1_recall": 0.92,
+          "hop2_recall": 0.9,
+          "mean_hop_recall": 0.91,
+          "n": 100,
+          "single_step_recall_all": 0.3,
+          "single_step_recall_partial": 0.61
+        }
+      },
+      "pilot": {
+        "bm25": {
+          "hop1_recall": 0.8,
+          "hop2_recall": 0.875,
+          "mean_hop_recall": 0.8375,
+          "n": 40,
+          "single_step_recall_all": 0.2,
+          "single_step_recall_partial": 0.5
+        },
+        "dense": {
+          "hop1_recall": 0.95,
+          "hop2_recall": 1.0,
+          "mean_hop_recall": 0.975,
+          "n": 40,
+          "single_step_recall_all": 0.425,
+          "single_step_recall_partial": 0.6875
+        },
+        "hybrid": {
+          "hop1_recall": 0.925,
+          "hop2_recall": 0.975,
+          "mean_hop_recall": 0.95,
+          "n": 40,
+          "single_step_recall_all": 0.45,
+          "single_step_recall_partial": 0.675
+        }
+      }
+    },
+    "dense_error": null,
+    "dense_model": "BAAI/bge-small-en-v1.5",
+    "dense_revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+    "selected_method": "dense",
+    "selection_note": "The method with the highest mean gold-bridge hop recall@k on the development split is used for the reader pilot. Ties prefer hop-1 recall and then BM25. Held-out evaluation questions were not consulted.",
+    "selection_rule": "Maximize mean gold-bridge supporting-paragraph recall at depth 3 on the development split. Query condition: gold_bridge. Candidates actually run: ['bm25', 'dense', 'hybrid']."
+  },
+  "run_id": "20261217T154826Z_pilot_s20261217",
+  "seed": 20261217
+}

@@ -1,0 +1,13 @@
+{
+  "confidence_aligned": true,
+  "cuda": true,
+  "dtype_policy": "float16 compute for 4-bit; bf16 is not requested",
+  "mean_answer_logprob": -2.175561744977017e-06,
+  "model_id": "Qwen/Qwen3-4B-Instruct-2507",
+  "model_revision": null,
+  "parsed_answer": "Ada Lovelace",
+  "peak_gpu_bytes": 2118863872,
+  "quantization": "4bit",
+  "seconds": 51.496226948000185,
+  "status": "ok"
+}

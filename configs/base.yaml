@@ -1,0 +1,60 @@
+# Shared methodology for the controlled two-hop experiments.
+# Machine-specific directories are resolved in code, not pinned here.
+# Do not put credentials, tokens, or remote notebook URLs in this file.
+
+seed: 20261217
+
+dataset:
+  repo: bdsaglam/musique
+  revision: 22873a405dd809893b22ada0b499299fb612d2df
+  train_file: musique_ans_v1.0_train.jsonl
+  validation_file: musique_ans_v1.0_dev.jsonl
+  license: CC-BY-4.0
+
+splits:
+  pilot: 40
+  calibration: 300
+  development: 100
+  evaluation: 400
+
+retrieval:
+  depth: 3
+  include_title: true
+  rrf_k: 60
+  dense_model: BAAI/bge-small-en-v1.5
+  # Snapshot used for the development comparison on 2026-12-17.
+  dense_revision: 5c38ec7c405ec4b44b94cc5a9bb96e735b38267a
+  query_prefix: "Represent this sentence for searching relevant passages: "
+  candidates: [bm25, dense, hybrid]
+  selection_split: development
+  selection_metric: mean_hop_support_recall_at_k
+  selection_query: gold_bridge
+
+reader:
+  # Intended scientific reader. A local compatibility substitute, if required,
+  # must be a different config and must be named in the pilot report.
+  model_id: Qwen/Qwen3-4B-Instruct-2507
+  revision: null
+  quantization: 4bit
+  compute_dtype: float16
+  max_new_tokens: 32
+  max_context_tokens: 2048
+  do_sample: false
+  prompt_version: reader_v1
+  render_version: for_subject_v1
+
+pipeline:
+  retain_prior_evidence: false
+  evidence_policy: hop_local
+  systems:
+    - single_step
+    - sequential
+    - oracle_evidence_hops
+    - oracle_evidence_full
+    - oracle_intermediate
+
+uncertainty:
+  fit_during_pilot: false
+
+recovery:
+  run_during_pilot: false

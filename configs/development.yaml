@@ -1,0 +1,10 @@
+extends: base.yaml
+
+experiment:
+  name: development
+  phase: 2
+  purpose: >
+    Retrieval-method comparison and, later, threshold selection.
+    The pilot uses this split only for the predefined retrieval selection rule.
+  split: development
+  run_reader: false

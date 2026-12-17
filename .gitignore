@@ -1,0 +1,23 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+.env
+.kaggle/
+kaggle.json
+*.ipynb_checkpoints/
+
+# Local data and model caches. Manifests and small result tables are kept.
+data/
+artifacts/cache/
+artifacts/predictions/*.jsonl
+artifacts/features/*.parquet
+artifacts/features/*.jsonl
+
+# Never commit credentials or remote notebook URLs.
+*credentials*
+*secret*
+*.token

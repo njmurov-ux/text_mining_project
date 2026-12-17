@@ -1,0 +1,14 @@
+[project]
+name = "evidence-uncertainty-qa"
+version = "0.1.0"
+description = "Evidence verification and statistically calibrated uncertainty for multi-hop question answering."
+requires-python = ">=3.10"
+readme = "README.md"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.setuptools.packages.find]
+include = ["src*"]

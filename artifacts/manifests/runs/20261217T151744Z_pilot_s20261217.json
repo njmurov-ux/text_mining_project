@@ -1,0 +1,25 @@
+{
+  "config_path": "configs/pilot.yaml",
+  "dataset_repo": "bdsaglam/musique",
+  "dataset_revision": "22873a405dd809893b22ada0b499299fb612d2df",
+  "finished_at": "2026-12-17T15:22:52+00:00",
+  "git_commit": null,
+  "hardware": {
+    "dense_device": "cpu",
+    "gpus": []
+  },
+  "metrics": "C:\\Users\\svolc\\OneDrive\\Documents\\repos\\text_mining_project\\artifacts\\metrics\\20261217T151744Z_pilot_s20261217.json",
+  "model_id": "",
+  "model_revision": "",
+  "name": "pilot",
+  "phase": 2,
+  "predictions": "",
+  "principal_findings": "Provisional retriever: dense. The method with the highest mean gold-bridge hop recall@k on the development split is used for the reader pilot. Ties prefer hop-1 recall and then BM25. Held-out evaluation questions were not consulted. Do not fit the uncertainty model yet. The pilot still needs a completed reader run on the frozen 40-question manifest, because hop-level correctness and confidence alignment were not measured (skipped by flag). Keep Qwen/Qwen3-4B-Instruct-2507 as the intended reader ",
+  "purpose": "Forty-question pilot of single-step RAG, sequential two-hop RAG, and the oracle evidence and oracle-intermediate diagnostics.",
+  "run_id": "20261217T151744Z_pilot_s20261217",
+  "runtime_sec": 307.454,
+  "seed": 20261217,
+  "split": "pilot+development-retrieval",
+  "started_at": "2026-12-17T15:17:44+00:00",
+  "status": "completed"
+}

@@ -1,0 +1,196 @@
+[
+  {
+    "answer": "March 44 BC",
+    "answer_aliases": [],
+    "answer_type_heuristic": "date",
+    "decomposition": [
+      {
+        "annotated_answer": "Julius Caesar",
+        "answer_is_token_span_of_support": true,
+        "paragraph_support_idx": 10,
+        "position": 1,
+        "raw_question": "The Julian calendar was named for whom?",
+        "rendered_question": "The Julian calendar was named for whom?"
+      },
+      {
+        "annotated_answer": "March 44 BC",
+        "answer_is_token_span_of_support": true,
+        "paragraph_support_idx": 5,
+        "position": 2,
+        "raw_question": "When did #1 die?",
+        "rendered_question": "When did #1 die?"
+      }
+    ],
+    "id": "2hop__135584_34638",
+    "one_distractor": {
+      "idx": 0,
+      "is_supporting": false,
+      "n_chars": 125,
+      "text": "The Battle of Lemo was fought during the Finnish War between Sweden and Russia on 19\u201320 June 1808 (Julian calendar 7\u20138 June).",
+      "title": "Battle of Lemo"
+    },
+    "question": "When did the person who the Julian calendar is named for die?",
+    "supporting_paragraphs": [
+      {
+        "idx": 5,
+        "is_supporting": true,
+        "n_chars": 691,
+        "text": "Caesar was now the primary figure of the Roman state, enforcing and entrenching his powers. His enemies feared that he had ambitions to become an autocratic ruler. Arguing that the Roman Republic was in danger, a group of senators hatched a conspiracy and assassinated Caesar at a meeting of the Senate in March 44 BC.  Mark Antony, Caesar's lieutenant, condemned Caesar's assassination, and war broke out between the two factions. Antony was denounced as a public enemy, and Caesar's adopted son and chosen heir, Gaius Octavianus, was entrusted with the command of the war against him. At the Battle of Mutina Mark Antony was defeated by the consuls Hirtius and Pansa, who were both killed.",
+        "title": "Roman Republic"
+      },
+      {
+        "idx": 10,
+        "is_supporting": true,
+        "n_chars": 393,
+        "text": "The Julian calendar, proposed by Julius Caesar in 708 AUC (46\u00a0BC/BCE), was a reform of the Roman calendar. It took effect on 1 January 709 AUC (45\u00a0BC/BCE), by edict. It was the predominant calendar in the Roman world, most of Europe, and in European settlements in the Americas and elsewhere, until it was gradually replaced by the Gregorian calendar, promulgated in 1582 by Pope Gregory XIII.",
+        "title": "Julian calendar"
+      }
+    ]
+  },
+  {
+    "answer": "26,968",
+    "answer_aliases": [],
+    "answer_type_heuristic": "number",
+    "decomposition": [
+      {
+        "annotated_answer": "University of Kansas",
+        "answer_is_token_span_of_support": true,
+        "paragraph_support_idx": 19,
+        "position": 1,
+        "raw_question": "Hal Patterson >> educated at",
+        "rendered_question": "For \"Hal Patterson\", identify the following: educated at."
+      },
+      {
+        "annotated_answer": "26,968",
+        "answer_is_token_span_of_support": true,
+        "paragraph_support_idx": 7,
+        "position": 2,
+        "raw_question": "How many students attended #1 combined in fall of 2014?",
+        "rendered_question": "How many students attended #1 combined in fall of 2014?"
+      }
+    ],
+    "id": "2hop__621128_7606",
+    "one_distractor": {
+      "idx": 0,
+      "is_supporting": false,
+      "n_chars": 488,
+      "text": "Falls High School is a public high school located in International Falls, Minnesota. The school's class ring design is the oldest class ring tradition in the United States, dating back to 1929. As of 2014 approximately 600 students attend classes in the school. Every grade level ranges from 70-100 students. In the Fall of 2014 the school changed policies and changed over from a 6 period day to a 7 period day. The students have 5 minutes between each class to maneuver to the next one.",
+      "title": "Falls High School"
+    },
+    "question": "How many students attended the alma mater of Hal Patterson across all campuses in the fall of 2014?",
+    "supporting_paragraphs": [
+      {
+        "idx": 7,
+        "is_supporting": true,
+        "n_chars": 286,
+        "text": "Enrollment at the Lawrence and Edwards campuses was 23,597 students in fall 2014; an additional 3,371 students were enrolled at the KU Medical Center for a total enrollment of 26,968 students across the three campuses. The university overall employed 2,663 faculty members in fall 2012.",
+        "title": "University of Kansas"
+      },
+      {
+        "idx": 19,
+        "is_supporting": true,
+        "n_chars": 449,
+        "text": "Harold \"Prince Hal\" Edward Patterson (October 4, 1932November 21, 2011) was a star American college basketball player at the University of Kansas, and a professional Canadian football player with the Canadian Football League Montreal Alouettes and Hamilton Tiger-Cats. Patterson is a member of the Canadian Football Hall of Fame, and in 2006, was voted one of the CFL's Top 50 players (#13) of the league's modern era by Canadian sports network TSN.",
+        "title": "Hal Patterson"
+      }
+    ]
+  },
+  {
+    "answer": "Cape Agulhas",
+    "answer_aliases": [
+      "Agulhas"
+    ],
+    "answer_type_heuristic": "other",
+    "decomposition": [
+      {
+        "annotated_answer": "Africa",
+        "answer_is_token_span_of_support": true,
+        "paragraph_support_idx": 10,
+        "position": 1,
+        "raw_question": "The continent that Togo is on is what?",
+        "rendered_question": "The continent that Togo is on is what?"
+      },
+      {
+        "annotated_answer": "Cape Agulhas",
+        "answer_is_token_span_of_support": true,
+        "paragraph_support_idx": 11,
+        "position": 2,
+        "raw_question": "what is the name of the southern tip of #1",
+        "rendered_question": "what is the name of the southern tip of #1"
+      }
+    ],
+    "id": "2hop__100331_85374",
+    "one_distractor": {
+      "idx": 0,
+      "is_supporting": false,
+      "n_chars": 573,
+      "text": "New Amsterdam (Dutch: Nieuw Amsterdam) was a 17th - century Dutch settlement established at the southern tip of Manhattan Island that served as the seat of the colonial government in New Netherland. The factorij became a settlement outside Fort Amsterdam. The fort was situated on the strategic southern tip of the island of Manhattan and was meant to defend the fur trade operations of the Dutch West India Company in the North River (Hudson River). In 1624, it became a provincial extension of the Dutch Republic and was designated as the capital of the province in 1625.",
+      "title": "New Amsterdam"
+    },
+    "question": "What is the southern tip of the continent where Togo is located named?",
+    "supporting_paragraphs": [
+      {
+        "idx": 10,
+        "is_supporting": true,
+        "n_chars": 367,
+        "text": "Togo (), officially the Togolese Republic (), is a country in West Africa bordered by Ghana to the west, Benin to the east and Burkina Faso to the north. The sovereign state extends south to the Gulf of Guinea, where its capital Lom\u00e9 is located. Togo covers , making it one of the smallest countries in Africa, with a population of approximately /1e6 round 1 million.",
+        "title": "Togo"
+      },
+      {
+        "idx": 11,
+        "is_supporting": true,
+        "n_chars": 648,
+        "text": "A common misconception is that the Cape of Good Hope is the southern tip of Africa. This misconception was based on the misbelief that the Cape was the dividing point between the Atlantic and Indian Oceans. Contemporary geographic knowledge instead states the southernmost point of Africa is Cape Agulhas about 150 kilometres (90 mi) to the east - southeast. The currents of the two oceans meet at the point where the warm - water Agulhas current meets the cold water Benguela current and turns back on itself. That oceanic meeting point fluctuates between Cape Agulhas and Cape Point (about 1.2 kilometres (0.75 mi) east of the Cape of Good Hope).",
+        "title": "Cape of Good Hope"
+      }
+    ]
+  },
+  {
+    "answer": "1898",
+    "answer_aliases": [],
+    "answer_type_heuristic": "year",
+    "decomposition": [
+      {
+        "annotated_answer": "Puerto Rico",
+        "answer_is_token_span_of_support": true,
+        "paragraph_support_idx": 15,
+        "position": 1,
+        "raw_question": "Kristina Lennox-Silva >> country of citizenship",
+        "rendered_question": "For \"Kristina Lennox-Silva\", identify the following: country of citizenship."
+      },
+      {
+        "annotated_answer": "1898",
+        "answer_is_token_span_of_support": true,
+        "paragraph_support_idx": 5,
+        "position": 2,
+        "raw_question": "when was #1 declared a us territory",
+        "rendered_question": "when was #1 declared a us territory"
+      }
+    ],
+    "id": "2hop__366769_65151",
+    "one_distractor": {
+      "idx": 0,
+      "is_supporting": false,
+      "n_chars": 229,
+      "text": "Albano Carrisi (Italian: [al\u02c8ba\u02d0no kar\u02c8ri\u02d0zi]; born 20 May 1943), better known as Al Bano, is an Italian recording artist, actor, and winemaker. In 2016, he was awarded Albanian citizenship due to his close ties with the country.",
+      "title": "Albano Carrisi"
+    },
+    "question": "When was the country of which Kristina Lennox-Silva is a national declared a US territory?",
+    "supporting_paragraphs": [
+      {
+        "idx": 5,
+        "is_supporting": true,
+        "n_chars": 618,
+        "text": "In 1898, during the Spanish -- American War, Puerto Rico was invaded and subsequently became a possession of the United States. The first years of the 20th century were marked by the struggle to obtain greater democratic rights from the United States. The Foraker Act of 1900, which established a civil government, and the Jones Act of 1917, which made Puerto Ricans U.S. citizens, paved the way for the drafting of Puerto Rico's Constitution and its approval by Congress and Puerto Rican voters in 1952. However, the political status of Puerto Rico, a Commonwealth controlled by the United States, remains an anomaly.",
+        "title": "History of Puerto Rico"
+      },
+      {
+        "idx": 15,
+        "is_supporting": true,
+        "n_chars": 571,
+        "text": "Kristina Lennox-Silva (born April 24, 1985 in Fort Lauderdale, Florida) is a female freestyle and butterfly swimmer from Puerto Rico, who was born in the United States. During her college career she swam for Villanova University and was a multiple time Big East finalist as well earning her All-Big East status. She represented Puerto Rico at the 2008 Summer Olympics in Beijing, China and 2009 World Aquatics Championships in Rome, Italy. She is the sister of Douglas Lennox-Silva, who also competed as a swimmer at the 2008 Summer Olympics and 2009 World Championships.",
+        "title": "Kristina Lennox-Silva"
+      }
+    ]
+  }
+]

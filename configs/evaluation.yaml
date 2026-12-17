@@ -1,0 +1,10 @@
+extends: base.yaml
+
+experiment:
+  name: heldout_evaluation
+  phase: 6
+  purpose: >
+    Confirmatory held-out evaluation. Do not use this split to choose
+    prompts, models, retrieval settings, or thresholds.
+  split: evaluation
+  run_reader: false

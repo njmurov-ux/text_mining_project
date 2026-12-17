@@ -1,0 +1,10 @@
+extends: base.yaml
+
+experiment:
+  name: pilot
+  phase: 2
+  purpose: >
+    Forty-question pilot of single-step RAG, sequential two-hop RAG,
+    and the oracle evidence and oracle-intermediate diagnostics.
+  split: pilot
+  run_reader: true

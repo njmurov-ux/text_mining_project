@@ -1,0 +1,440 @@
+{
+  "dataset": {
+    "license": "CC-BY-4.0",
+    "repo": "bdsaglam/musique",
+    "revision": "22873a405dd809893b22ada0b499299fb612d2df",
+    "train_file": "musique_ans_v1.0_train.jsonl",
+    "train_sha256": "83a75b1e11e4e9bb8f8308e72ac40ca617ae4431b3a0d955b61cab259248490a",
+    "validation_file": "musique_ans_v1.0_dev.jsonl",
+    "validation_sha256": "15fa63794d18a94ce12411aca6e2327e65b6e83b0b1490efab3f1962e48abf3b"
+  },
+  "seed": 20261217,
+  "train": {
+    "annotation_issues": {
+      "placeholder_out_of_range": 2
+    },
+    "answer_type_eligible": {
+      "date": 1546,
+      "number": 687,
+      "other": 10592,
+      "year": 1549
+    },
+    "answer_types_all": {
+      "date": 2054,
+      "number": 976,
+      "other": 14666,
+      "year": 2242
+    },
+    "dependencies": {
+      "1:-|2:-|3:1+2": 328,
+      "1:-|2:-|3:1+2|4:3": 112,
+      "1:-|2:-|3:2+1": 322,
+      "1:-|2:-|3:2+1|4:3": 15,
+      "1:-|2:1": 14374,
+      "1:-|2:1|3:-|4:2+3": 136,
+      "1:-|2:1|3:-|4:3+2": 264,
+      "1:-|2:1|3:2": 3737,
+      "1:-|2:1|3:2|4:3": 648,
+      "1:9|2:1": 2
+    },
+    "eligibility_funnel": {
+      "dependency:1:9|2:1": 2,
+      "eligible": 14374,
+      "not_2hop:3hop1": 3737,
+      "not_2hop:3hop2": 650,
+      "not_2hop:4hop1": 648,
+      "not_2hop:4hop2": 127,
+      "not_2hop:4hop3": 400
+    },
+    "eligible_render_modes": {
+      "passthrough": 17889,
+      "relation": 10859
+    },
+    "final_answer_tokens": {
+      "max": 14.0,
+      "mean": 2.302086468050958,
+      "min": 1.0,
+      "n": 19938,
+      "p50": 2.0,
+      "p90": 4.0
+    },
+    "fraction_final_answer_span_in_support": 0.9709599759253686,
+    "fraction_intermediate_answer_span_in_own_support": 0.9699011005513484,
+    "intermediate_answer_tokens": {
+      "max": 14.0,
+      "mean": 1.8945144058524446,
+      "min": 1.0,
+      "n": 46613,
+      "p50": 2.0,
+      "p90": 3.0
+    },
+    "mean_question_token_recall_in_support": 0.3598439897737725,
+    "n_answerable": 19938,
+    "n_duplicate_ids": 0,
+    "n_eligible": 14374,
+    "n_intermediate_span_checks": 46613,
+    "n_read": 19938,
+    "n_unique": 19938,
+    "n_with_final_aliases": 5067,
+    "paragraph_chars": {
+      "max": 1998.0,
+      "mean": 480.4560523068589,
+      "min": 100.0,
+      "n": 398724,
+      "p50": 413.0,
+      "p90": 865.0
+    },
+    "paragraphs_per_question": {
+      "max": 20.0,
+      "mean": 19.99819440264821,
+      "min": 16.0,
+      "n": 19938,
+      "p50": 20.0,
+      "p90": 20.0
+    },
+    "path": "D:\\text_mining_cache\\musique\\musique_ans_v1.0_train.jsonl",
+    "question_chars": {
+      "max": 283.0,
+      "mean": 89.9707593539974,
+      "min": 29.0,
+      "n": 19938,
+      "p50": 83.0,
+      "p90": 134.0
+    },
+    "render_modes": {
+      "passthrough": 28667,
+      "relation": 17946
+    },
+    "shapes": {
+      "2hop": 14376,
+      "3hop1": 3737,
+      "3hop2": 650,
+      "4hop1": 648,
+      "4hop2": 127,
+      "4hop3": 400
+    },
+    "source": "train",
+    "supporting_per_question": {
+      "max": 4.0,
+      "mean": 2.337897482194804,
+      "min": 2.0,
+      "n": 19938,
+      "p50": 2.0,
+      "p90": 3.0
+    },
+    "top_relations": [
+      [
+        "country",
+        2575
+      ],
+      [
+        "located in the administrative territorial entity",
+        2448
+      ],
+      [
+        "place of birth",
+        1897
+      ],
+      [
+        "performer",
+        1716
+      ],
+      [
+        "place of death",
+        532
+      ],
+      [
+        "shares border with",
+        516
+      ],
+      [
+        "country of citizenship",
+        502
+      ],
+      [
+        "part of",
+        362
+      ],
+      [
+        "author",
+        352
+      ],
+      [
+        "educated at",
+        328
+      ],
+      [
+        "employer",
+        311
+      ],
+      [
+        "headquarters location",
+        295
+      ],
+      [
+        "spouse",
+        278
+      ],
+      [
+        "member of sports team",
+        269
+      ],
+      [
+        "record label",
+        234
+      ],
+      [
+        "director",
+        223
+      ],
+      [
+        "instance of",
+        212
+      ],
+      [
+        "continent",
+        191
+      ],
+      [
+        "composer",
+        186
+      ],
+      [
+        "cast member",
+        184
+      ],
+      [
+        "location",
+        176
+      ],
+      [
+        "location of formation",
+        170
+      ],
+      [
+        "founded by",
+        163
+      ],
+      [
+        "capital",
+        160
+      ],
+      [
+        "child",
+        158
+      ]
+    ]
+  },
+  "validation": {
+    "annotation_issues": {},
+    "answer_type_eligible": {
+      "date": 85,
+      "number": 49,
+      "other": 1069,
+      "year": 49
+    },
+    "answer_types_all": {
+      "date": 224,
+      "number": 86,
+      "other": 1911,
+      "year": 196
+    },
+    "dependencies": {
+      "1:-|2:-|3:1+2": 94,
+      "1:-|2:-|3:1+2|4:3": 47,
+      "1:-|2:-|3:2+1": 98,
+      "1:-|2:-|3:2+1|4:3": 17,
+      "1:-|2:1": 1252,
+      "1:-|2:1|3:-|4:2+3": 43,
+      "1:-|2:1|3:-|4:3+2": 52,
+      "1:-|2:1|3:2": 568,
+      "1:-|2:1|3:2|4:3": 246
+    },
+    "eligibility_funnel": {
+      "eligible": 1252,
+      "not_2hop:3hop1": 568,
+      "not_2hop:3hop2": 192,
+      "not_2hop:4hop1": 246,
+      "not_2hop:4hop2": 64,
+      "not_2hop:4hop3": 95
+    },
+    "eligible_render_modes": {
+      "passthrough": 1558,
+      "relation": 946
+    },
+    "final_answer_tokens": {
+      "max": 14.0,
+      "mean": 2.6421183285064127,
+      "min": 1.0,
+      "n": 2417,
+      "p50": 2.0,
+      "p90": 5.0
+    },
+    "fraction_final_answer_span_in_support": 0.9875879189077369,
+    "fraction_intermediate_answer_span_in_own_support": 0.9828232354778264,
+    "intermediate_answer_tokens": {
+      "max": 14.0,
+      "mean": 2.0423173016864458,
+      "min": 1.0,
+      "n": 6404,
+      "p50": 2.0,
+      "p90": 3.0
+    },
+    "mean_question_token_recall_in_support": 0.34819694708091004,
+    "n_answerable": 2417,
+    "n_duplicate_ids": 0,
+    "n_eligible": 1252,
+    "n_intermediate_span_checks": 6404,
+    "n_read": 2417,
+    "n_unique": 2417,
+    "n_with_final_aliases": 680,
+    "paragraph_chars": {
+      "max": 2010.0,
+      "mean": 503.44528614301976,
+      "min": 100.0,
+      "n": 48315,
+      "p50": 431.0,
+      "p90": 923.0
+    },
+    "paragraphs_per_question": {
+      "max": 20.0,
+      "mean": 19.98965659908978,
+      "min": 17.0,
+      "n": 2417,
+      "p50": 20.0,
+      "p90": 20.0
+    },
+    "path": "D:\\text_mining_cache\\musique\\musique_ans_v1.0_dev.jsonl",
+    "question_chars": {
+      "max": 275.0,
+      "mean": 101.51344642118329,
+      "min": 26.0,
+      "n": 2417,
+      "p50": 94.0,
+      "p90": 157.0
+    },
+    "render_modes": {
+      "passthrough": 4100,
+      "relation": 2304
+    },
+    "shapes": {
+      "2hop": 1252,
+      "3hop1": 568,
+      "3hop2": 192,
+      "4hop1": 246,
+      "4hop2": 64,
+      "4hop3": 95
+    },
+    "source": "validation",
+    "supporting_per_question": {
+      "max": 4.0,
+      "mean": 2.6495655771617708,
+      "min": 2.0,
+      "n": 2417,
+      "p50": 2.0,
+      "p90": 4.0
+    },
+    "top_relations": [
+      [
+        "located in the administrative territorial entity",
+        279
+      ],
+      [
+        "performer",
+        192
+      ],
+      [
+        "place of birth",
+        175
+      ],
+      [
+        "country",
+        164
+      ],
+      [
+        "headquarters location",
+        103
+      ],
+      [
+        "place of death",
+        92
+      ],
+      [
+        "shares border with",
+        87
+      ],
+      [
+        "spouse",
+        86
+      ],
+      [
+        "member of sports team",
+        63
+      ],
+      [
+        "author",
+        61
+      ],
+      [
+        "operator",
+        58
+      ],
+      [
+        "record label",
+        52
+      ],
+      [
+        "child",
+        50
+      ],
+      [
+        "creator",
+        45
+      ],
+      [
+        "cast member",
+        37
+      ],
+      [
+        "country of citizenship",
+        34
+      ],
+      [
+        "educated at",
+        33
+      ],
+      [
+        "owned by",
+        31
+      ],
+      [
+        "father",
+        31
+      ],
+      [
+        "platform",
+        29
+      ],
+      [
+        "member of",
+        27
+      ],
+      [
+        "contains administrative territorial entity",
+        27
+      ],
+      [
+        "employer",
+        26
+      ],
+      [
+        "manufacturer",
+        26
+      ],
+      [
+        "capital",
+        26
+      ]
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+extends: base.yaml
+
+experiment:
+  name: calibration
+  phase: 4
+  purpose: >
+    Fit uncertainty estimators on the calibration split after the pilot review.
+    This config does not authorize running that fit during Phase 2.
+  split: calibration
+  run_reader: false

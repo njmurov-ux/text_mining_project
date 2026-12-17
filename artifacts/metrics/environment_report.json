@@ -1,0 +1,62 @@
+{
+  "dataset_files_present": {
+    "data_dir": "D:\\text_mining_cache\\musique",
+    "train": true,
+    "validation": true
+  },
+  "dependencies": {
+    "bitsandbytes": "unavailable (ModuleNotFoundError)",
+    "cuda_available": "False",
+    "cuda_compiled": "None",
+    "huggingface_hub": "2.8.0",
+    "matplotlib": "unavailable (ModuleNotFoundError)",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "pyarrow": "unavailable (ModuleNotFoundError)",
+    "python": "3.12.10",
+    "rank_bm25": "installed",
+    "scipy": "1.18.1",
+    "sentence_transformers": "6.3.0",
+    "sklearn": "1.10.0",
+    "statsmodels": "unavailable (ModuleNotFoundError)",
+    "torch": "2.16.0+cpu",
+    "transformers": "5.27.1",
+    "yaml": "6.0.5"
+  },
+  "disk_bytes": {
+    "data": {
+      "free": 1371300413440,
+      "total": 4000769372160
+    },
+    "repo": {
+      "free": 29437075456,
+      "total": 492716421120
+    }
+  },
+  "download_check": {
+    "huggingface_reachable": true,
+    "status": 200
+  },
+  "git": {
+    "branch": null,
+    "commit": null,
+    "dirty": null
+  },
+  "gpus": [],
+  "platform": "Windows-10-10.0.19045-SP0",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "quantized_inference": {
+    "detail": "Run scripts/verify_environment.py --quant-smoke after selecting the reader revision.",
+    "status": "not_run"
+  },
+  "ram_bytes": {
+    "available": 2319970304,
+    "total": 16980701184
+  },
+  "residual_nondeterminism": [
+    "Greedy decoding is used, but GPU reductions and some attention kernels can remain nondeterministic.",
+    "bitsandbytes quantization kernels are not guaranteed to be bitwise deterministic across machines.",
+    "Dense embedding matmuls can differ slightly across CPU and GPU."
+  ],
+  "timestamp": "2026-12-17T15:24:04+00:00"
+}

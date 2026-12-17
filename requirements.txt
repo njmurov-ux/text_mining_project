@@ -1,0 +1,27 @@
+# Direct dependencies for Phases 0–2.
+# Torch, Transformers, and bitsandbytes are installed in the Kaggle notebook
+# or a local GPU environment. They are listed here so that environment is explicit.
+# Versions below are the ones resolved for the local CPU environment where noted.
+# GPU packages are unpinned until the compatibility run records a working revision
+# in the experiment registry. Do not add credentials to this file.
+
+huggingface_hub>=0.26
+pyyaml>=6.0
+numpy>=1.26
+pandas>=2.2
+rank-bm25==0.2.2
+pytest>=8.0
+scikit-learn>=1.4
+scipy>=1.11
+statsmodels>=0.14
+pyarrow>=15.0
+matplotlib>=3.8
+tqdm>=4.66
+
+# Kaggle / local GPU reader and dense retriever.
+torch>=2.4
+transformers>=4.55
+accelerate>=1.0
+sentence-transformers>=3.0
+bitsandbytes>=0.45
+safetensors>=0.4
