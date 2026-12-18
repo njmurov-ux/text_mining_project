@@ -1,0 +1,402 @@
+{
+  "2hop__445594_77937": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "requires_normalization",
+    "reference_answer_quality": "valid",
+    "question_quality": "ambiguous",
+    "justification": "The passage says Tyrer played for the Dallas Texans/Kansas City Chiefs, the same franchise as the reference, but the slash form is not a single team name."
+  },
+  "2hop__478983_3814": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "requires_normalization",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states Potonggang-guyok is a district of Pyongyang, and the prediction adds North Korea to that city."
+  },
+  "2hop__136868_3836": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage calls The Last Conflict a Hong Kong film, matching the reference."
+  },
+  "2hop__864161_51682": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states Baldone Municipality is a municipality in Latvia."
+  },
+  "2hop__746150_52667": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "requires_normalization",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage says Geo Films is based in Karachi, Pakistan, a more precise form of the reference city."
+  },
+  "2hop__685392_91983": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "requires_normalization",
+    "reference_answer_quality": "valid",
+    "question_quality": "ambiguous",
+    "justification": "The passage places WIAL in the Eau Claire area of Wisconsin, which includes the reference state but is not one administrative name."
+  },
+  "2hop__150366_15815": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states Warlocked was published by Nintendo."
+  },
+  "2hop__136565_123863": {
+    "semantic_correctness": "abstention",
+    "grounding": "not_applicable",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "valid",
+    "question_quality": "ambiguous",
+    "justification": "The reply refuses to treat Irreversi as a place and does not answer Hong Kong, which the passage gives as the filming location."
+  },
+  "2hop__131209_43057": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage places Big Hatchet Peak in New Mexico."
+  },
+  "2hop__157716_87637": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that the United States does not use filtering software."
+  },
+  "2hop__129641_68900": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage locates the Three Rivers Petroglyph Site in New Mexico."
+  },
+  "2hop__145364_70585": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "requires_normalization",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage says Kevin Sessums was born in Forest, Mississippi, a more precise birthplace than the reference state."
+  },
+  "2hop__314413_92853": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states Mudzi West is a constituency of Zimbabwe."
+  },
+  "2hop__11167_3752": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states New Delhi is the headquarters of the Northern Railway."
+  },
+  "2hop__565717_77937": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states Tracy Rogers played for the Kansas City Chiefs."
+  },
+  "2hop__740038_15815": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passages state that the Kirby series is published by Nintendo."
+  },
+  "2hop__127596_34844": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage describes PopSister as a Japanese monthly fashion magazine, identifying Japanese as its language."
+  },
+  "2hop__772781_3814": {
+    "semantic_correctness": "incorrect",
+    "grounding": "supported",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "valid",
+    "question_quality": "ambiguous",
+    "justification": "The passage places Sadong-guyok in East Pyongyang, so North Korea is a different entity from the reference Pyongyang."
+  },
+  "2hop__129330_43057": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage says KCLV-FM is licensed to serve Clovis, New Mexico."
+  },
+  "2hop__146459_430": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states Jan Białostocki died in Warsaw."
+  },
+  "2hop__983_92923": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "requires_normalization",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states the sixth-generation iPod volume limit applies in EU markets, the same region as the reference."
+  },
+  "2hop__199140_47779": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage says Kenneth Hodgson was born in Newcastle upon Tyne, the same city as the reference Newcastle."
+  },
+  "2hop__14658_34844": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states the attack was carried out by the Imperial Japanese Navy Air Service, a more precise form of the reference Japanese."
+  },
+  "2hop__421479_84254": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states the song was sung by Louis Armstrong."
+  },
+  "2hop__161977_65075": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states Ekuan spent his youth in Hawaii."
+  },
+  "2hop__27241_79562": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passages state the British East India Company defeated the Nawab of Bengal, the same company as the reference."
+  },
+  "2hop__348338_51682": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage identifies an administrative unit of Daugavpils Municipality, Latvia."
+  },
+  "2hop__73458_71236": {
+    "semantic_correctness": "abstention",
+    "grounding": "not_applicable",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "ambiguous",
+    "question_quality": "ambiguous",
+    "justification": "The reply says the passages do not name a definitive most recent champion, and the tables disagree about the latest game."
+  },
+  "2hop__35411_62561": {
+    "semantic_correctness": "abstention",
+    "grounding": "not_applicable",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "questionable",
+    "question_quality": "well_specified",
+    "justification": "The reply says the passages do not mention a game called chuck-guk and gives no country."
+  },
+  "2hop__832541_52185": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states Up-Park Camp was the British Army headquarters in Jamaica."
+  },
+  "2hop__131358_51122": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states Friendship Hall is located in Dorchester County, Maryland."
+  },
+  "2hop__326175_85512": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states Compromising Positions was released by Paramount."
+  },
+  "2hop__333540_52135": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "requires_normalization",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states Amkette is headquartered in New Delhi, India, a more precise form of the reference city."
+  },
+  "2hop__136431_40239": {
+    "semantic_correctness": "abstention",
+    "grounding": "not_applicable",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "valid",
+    "question_quality": "ambiguous",
+    "justification": "The reply refuses on the ground that Columbo is a television series and does not answer Los Angeles."
+  },
+  "2hop__821094_7606": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states Moore was a graduate of the University of Kansas."
+  },
+  "2hop__645266_1857": {
+    "semantic_correctness": "incorrect",
+    "grounding": "unsupported",
+    "reference_answer_quality": "questionable",
+    "question_quality": "ambiguous",
+    "bridge_suitability": "unusable",
+    "justification": "Hong Kong is stated for the 1997 film Kitchen, not for an entity named The Kitchen, and it does not match the reference."
+  },
+  "2hop__279845_37939": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "requires_normalization",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The biographical header gives Salonica (Thessaloniki) as Sıtkı Üke's birthplace, the same city as the reference."
+  },
+  "2hop__82687_49700": {
+    "semantic_correctness": "incorrect",
+    "grounding": "supported",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "Kansas has the higher total, so listing North Dakota with it does not answer where the most wheat is grown."
+  },
+  "2hop__89126_52135": {
+    "semantic_correctness": "correct",
+    "grounding": "unsupported",
+    "bridge_suitability": "requires_normalization",
+    "reference_answer_quality": "questionable",
+    "question_quality": "ambiguous",
+    "justification": "The prediction names New Delhi metro station, matching the reference, but the passage only says it is within walking distance of New Delhi railway station."
+  },
+  "2hop__147094_52135": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The biographical header records André Bloc's death in New Delhi, matching where the reference places him at death."
+  },
+  "2hop__595405_5365": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "requires_normalization",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states Angelical Tears formed in Oklahoma City, Oklahoma, a more precise form of the reference city."
+  },
+  "2hop__863824_91422": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "ambiguous",
+    "justification": "The passage states Johnathan Joseph is a cornerback for the Houston Texans, the same team as the reference Texans."
+  },
+  "2hop__92155_11179": {
+    "semantic_correctness": "abstention",
+    "grounding": "not_applicable",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "questionable",
+    "question_quality": "underspecified",
+    "justification": "The reply says the passages do not give a 26 January hoisting place and only describe flag hoisting on 15 August at the Red Fort."
+  },
+  "2hop__694936_91422": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "ambiguous",
+    "justification": "The passage identifies Anthony Weaver as the Houston Texans defensive line coach, the same team as the reference Texans."
+  },
+  "2hop__300257_5370": {
+    "semantic_correctness": "correct",
+    "grounding": "unsupported",
+    "bridge_suitability": "requires_normalization",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The prediction names Oklahoma City, matching the reference, but the passage only says KRMP is a station in that city and does not state its license city."
+  },
+  "2hop__354184_40916": {
+    "semantic_correctness": "abstention",
+    "grounding": "not_applicable",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The reply says the passages do not specify the Juruá River's mouth and does not give the Amazon."
+  },
+  "2hop__814145_7606": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "valid",
+    "question_quality": "ambiguous",
+    "justification": "The passage supports both the University of Kansas and Harvard Business School, so the list includes the reference but is not a single bridge."
+  },
+  "2hop__182957_86794": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states Curití is a town and municipality in Colombia."
+  },
+  "2hop__594560_131886": {
+    "semantic_correctness": "abstention",
+    "grounding": "not_applicable",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "questionable",
+    "question_quality": "ambiguous",
+    "justification": "Unknown is a refusal, and the passage only says his family came from County Antrim rather than that he was born there."
+  },
+  "2hop__455955_84859": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that LeAnn Lemberger, who writes as Leigh Michaels, was born in Iowa."
+  }
+}

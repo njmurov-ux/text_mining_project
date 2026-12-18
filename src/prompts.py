@@ -34,9 +34,20 @@ SYSTEM_PROMPT_V2 = (
     f"If the answer cannot be established from the passages, return exactly: {ABSTAIN_STRING}"
 )
 
+# Same instructions as reader_v2, except the abstention line is replaced by a
+# best-effort instruction. Frozen before the Phase 3 prompt comparison.
+SYSTEM_PROMPT_V2_BEST_EFFORT = (
+    "Answer the question using only the supplied passages.\n"
+    "Extract the shortest entity name, date, number, or other value that directly answers the question.\n"
+    "Return only that value.\n"
+    "Do not repeat the question, add explanatory text, include alternative names, or provide additional information unless required to answer the question.\n"
+    "If the passages do not establish the answer with certainty, return the most plausible short answer supported by the available evidence."
+)
+
 SYSTEM_PROMPTS = {
     "reader_v1": SYSTEM_PROMPT,
     "reader_v2": SYSTEM_PROMPT_V2,
+    "reader_v2_best_effort": SYSTEM_PROMPT_V2_BEST_EFFORT,
 }
 
 _RELATION = re.compile(r"^(?P<subject>.+?)\s*>>\s*(?P<relation>.+?)\s*$")

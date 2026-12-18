@@ -1,0 +1,1123 @@
+{
+  "status": "complete",
+  "annotation_status": "provisional_coding_agent",
+  "conditions": {
+    "A": {
+      "final_exact_match": 0.45,
+      "final_exact_match_given_hop1_exact": 0.6,
+      "final_token_f1": 0.5494075091575092,
+      "gold_bridge_hop2_recall_at_3": 1.0,
+      "hop1_abstention_rate": 0.175,
+      "hop1_exact_match": 0.625,
+      "hop1_support_recall_at_3": 0.95,
+      "hop1_token_f1": 0.6849999999999999,
+      "hop2_attempted": 33,
+      "hop2_support_recall_at_3_if_attempted": 0.9696969696969697,
+      "n": 40,
+      "n_hop1_exact": 25,
+      "n_terminated": 7,
+      "reader_seconds": 0.0
+    },
+    "B": {
+      "final_exact_match": 0.4,
+      "final_exact_match_given_hop1_exact": 0.5,
+      "final_token_f1": 0.45720238095238097,
+      "gold_bridge_hop2_recall_at_3": 0.925,
+      "hop1_abstention_rate": 0.175,
+      "hop1_exact_match": 0.6,
+      "hop1_support_recall_at_3": 0.9,
+      "hop1_token_f1": 0.6516666666666666,
+      "hop2_attempted": 33,
+      "hop2_support_recall_at_3_if_attempted": 0.8484848484848485,
+      "n": 40,
+      "n_hop1_exact": 24,
+      "n_terminated": 7,
+      "reader_seconds": 1.5422040391000222
+    },
+    "C": {
+      "final_exact_match": 0.4,
+      "final_exact_match_given_hop1_exact": 0.48,
+      "final_token_f1": 0.47120238095238093,
+      "gold_bridge_hop2_recall_at_3": 0.925,
+      "hop1_abstention_rate": 0.175,
+      "hop1_exact_match": 0.625,
+      "hop1_support_recall_at_3": 0.9,
+      "hop1_token_f1": 0.6683333333333333,
+      "hop2_attempted": 33,
+      "hop2_support_recall_at_3_if_attempted": 0.8484848484848485,
+      "n": 40,
+      "n_hop1_exact": 25,
+      "n_terminated": 7,
+      "reader_seconds": 2.2225779933999887
+    }
+  },
+  "semantic_correctness_rate": {
+    "A": 0.775,
+    "B": 0.725,
+    "C": 0.75
+  },
+  "semantic_counts": {
+    "A": {
+      "abstention": 7,
+      "correct": 31,
+      "incorrect": 2
+    },
+    "B": {
+      "abstention": 7,
+      "correct": 29,
+      "incorrect": 4
+    },
+    "C": {
+      "abstention": 7,
+      "correct": 30,
+      "incorrect": 3
+    }
+  },
+  "evidence_counts": {
+    "A": {
+      "sufficient": 35,
+      "ambiguous": 1,
+      "insufficient": 4
+    },
+    "B": {
+      "sufficient": 34,
+      "ambiguous": 1,
+      "insufficient": 5
+    },
+    "C": {
+      "sufficient": 35,
+      "ambiguous": 1,
+      "insufficient": 4
+    }
+  },
+  "failure_counts": {
+    "A": {
+      "abstention": 3,
+      "exact_match_rejection": 6,
+      "none": 25,
+      "missing_supporting_paragraph": 2,
+      "supporting_paragraph_present_fact_absent": 2,
+      "sufficient_evidence_misread": 2
+    },
+    "B": {
+      "abstention": 3,
+      "exact_match_rejection": 5,
+      "none": 24,
+      "sufficient_evidence_misread": 3,
+      "missing_supporting_paragraph": 3,
+      "supporting_paragraph_present_fact_absent": 2
+    },
+    "C": {
+      "abstention": 4,
+      "exact_match_rejection": 5,
+      "none": 25,
+      "missing_supporting_paragraph": 2,
+      "supporting_paragraph_present_fact_absent": 2,
+      "sufficient_evidence_misread": 2
+    }
+  },
+  "paired_final_exact_match_B_to_C": {
+    "n": 40,
+    "mean_difference": 0.0,
+    "corrections": 0,
+    "regressions": 0,
+    "unchanged": 40,
+    "bootstrap_ci95": [
+      0.0,
+      0.0
+    ],
+    "bootstrap_draws": 10000,
+    "seed": 20261217,
+    "interpretation": "Exploratory interval on 40 paired questions. It is not a confirmatory significance test."
+  },
+  "paired_hop1_exact_match_B_to_C": {
+    "incorrect_to_correct": 1,
+    "correct_to_incorrect": 0,
+    "correct_to_correct": 24,
+    "incorrect_to_incorrect": 15,
+    "net": 1
+  },
+  "paired_hop1_semantic_B_to_C": {
+    "incorrect_to_correct": 1,
+    "correct_to_incorrect": 0,
+    "correct_to_correct": 29,
+    "incorrect_to_incorrect": 10,
+    "net": 1
+  },
+  "paired_final_exact_match_A_to_B": {
+    "incorrect_to_correct": 1,
+    "correct_to_incorrect": 3,
+    "correct_to_correct": 15,
+    "incorrect_to_incorrect": 21,
+    "net": -2
+  },
+  "paired_hop1_exact_match_A_to_B": {
+    "incorrect_to_correct": 2,
+    "correct_to_incorrect": 3,
+    "correct_to_correct": 22,
+    "incorrect_to_incorrect": 13,
+    "net": -1
+  },
+  "recovery": {
+    "n": 40,
+    "noop": 13,
+    "regenerated": 27,
+    "additional_reader_calls": 122,
+    "reformulation_calls": 40,
+    "retrieval_calls": 135,
+    "sufficiency_calls": 80,
+    "mean_condition_C_seconds": 2.2225779933999887,
+    "mean_condition_B_seconds": 1.5422040391000222
+  },
+  "features": {
+    "A": {
+      "n": 40,
+      "missing": {
+        "generation_mean_logprob": 0,
+        "generation_min_logprob": 0,
+        "dense_max_score": 0,
+        "dense_score_margin": 0,
+        "retriever_agreement": 0,
+        "answer_occurrence": 7,
+        "question_token_recall": 0,
+        "evidence_sufficiency_score": 0
+      },
+      "features": {
+        "generation_mean_logprob": {
+          "missing": 0,
+          "distribution": {
+            "n": 40,
+            "mean": -0.009538702665376087,
+            "std": 0.036077658174084475,
+            "min": -0.170222625136347,
+            "p25": -9.617886457391478e-05,
+            "median": -1.591421463823887e-05,
+            "p75": -1.1548388609838867e-06,
+            "max": 0.0
+          },
+          "auroc_exact_match": {
+            "n": 40,
+            "n_positive": 25,
+            "n_negative": 15,
+            "prevalence": 0.625,
+            "positive_class": "hop1 exact match",
+            "auroc": 0.7893333333333333,
+            "average_precision": 0.8750019249513165
+          },
+          "auroc_semantic": {
+            "n": 40,
+            "n_positive": 31,
+            "n_negative": 9,
+            "prevalence": 0.775,
+            "positive_class": "provisional semantic correctness",
+            "auroc": 0.7311827956989247,
+            "average_precision": 0.9180393751830842
+          },
+          "auroc_semantic_non_abstaining": {
+            "n": 33,
+            "n_positive": 31,
+            "n_negative": 2,
+            "prevalence": 0.9393939393939394,
+            "positive_class": "semantic correctness among non-abstentions",
+            "auroc": 0.7580645161290323,
+            "average_precision": 0.9833931887063503,
+            "reliability": "small negative or positive count; treat the rank metric as descriptive"
+          }
+        },
+        "generation_min_logprob": {
+          "missing": 0,
+          "distribution": {
+            "n": 40,
+            "mean": -0.024399806876449583,
+            "std": 0.09119857654279184,
+            "min": -0.47496384382247925,
+            "p25": -0.00027336251878296025,
+            "median": -3.552370617398992e-05,
+            "p75": -2.861018799649173e-06,
+            "max": 0.0
+          },
+          "auroc_exact_match": {
+            "n": 40,
+            "n_positive": 25,
+            "n_negative": 15,
+            "prevalence": 0.625,
+            "positive_class": "hop1 exact match",
+            "auroc": 0.8160000000000001,
+            "average_precision": 0.8921200389995155
+          },
+          "auroc_semantic": {
+            "n": 40,
+            "n_positive": 31,
+            "n_negative": 9,
+            "prevalence": 0.775,
+            "positive_class": "provisional semantic correctness",
+            "auroc": 0.7455197132616487,
+            "average_precision": 0.9239986334383574
+          },
+          "auroc_semantic_non_abstaining": {
+            "n": 33,
+            "n_positive": 31,
+            "n_negative": 2,
+            "prevalence": 0.9393939393939394,
+            "positive_class": "semantic correctness among non-abstentions",
+            "auroc": 0.7580645161290323,
+            "average_precision": 0.9833931887063503,
+            "reliability": "small negative or positive count; treat the rank metric as descriptive"
+          }
+        },
+        "dense_max_score": {
+          "missing": 0,
+          "distribution": {
+            "n": 40,
+            "mean": 0.7252891547977924,
+            "std": 0.06465717401453557,
+            "min": 0.49692484736442566,
+            "p25": 0.6874168962240219,
+            "median": 0.736611396074295,
+            "p75": 0.7618605047464371,
+            "max": 0.8264015316963196
+          },
+          "auroc_exact_match": {
+            "n": 40,
+            "n_positive": 25,
+            "n_negative": 15,
+            "prevalence": 0.625,
+            "positive_class": "hop1 exact match",
+            "auroc": 0.5466666666666666,
+            "average_precision": 0.6964699812116629
+          },
+          "auroc_semantic": {
+            "n": 40,
+            "n_positive": 31,
+            "n_negative": 9,
+            "prevalence": 0.775,
+            "positive_class": "provisional semantic correctness",
+            "auroc": 0.7025089605734767,
+            "average_precision": 0.8735042621107972
+          },
+          "auroc_semantic_non_abstaining": {
+            "n": 33,
+            "n_positive": 31,
+            "n_negative": 2,
+            "prevalence": 0.9393939393939394,
+            "positive_class": "semantic correctness among non-abstentions",
+            "auroc": 0.4032258064516129,
+            "average_precision": 0.9317260210906657,
+            "reliability": "small negative or positive count; treat the rank metric as descriptive"
+          }
+        },
+        "dense_score_margin": {
+          "missing": 0,
+          "distribution": {
+            "n": 40,
+            "mean": 0.11597116515040398,
+            "std": 0.07600637664943913,
+            "min": 0.009109973907470703,
+            "p25": 0.050088122487068176,
+            "median": 0.12056541442871094,
+            "p75": 0.15769995748996735,
+            "max": 0.3139777183532715
+          },
+          "auroc_exact_match": {
+            "n": 40,
+            "n_positive": 25,
+            "n_negative": 15,
+            "prevalence": 0.625,
+            "positive_class": "hop1 exact match",
+            "auroc": 0.45333333333333337,
+            "average_precision": 0.5803232938111555
+          },
+          "auroc_semantic": {
+            "n": 40,
+            "n_positive": 31,
+            "n_negative": 9,
+            "prevalence": 0.775,
+            "positive_class": "provisional semantic correctness",
+            "auroc": 0.6487455197132617,
+            "average_precision": 0.8548328681514659
+          },
+          "auroc_semantic_non_abstaining": {
+            "n": 33,
+            "n_positive": 31,
+            "n_negative": 2,
+            "prevalence": 0.9393939393939394,
+            "positive_class": "semantic correctness among non-abstentions",
+            "auroc": 0.1935483870967742,
+            "average_precision": 0.9037588166980861,
+            "reliability": "small negative or positive count; treat the rank metric as descriptive"
+          }
+        },
+        "retriever_agreement": {
+          "missing": 0,
+          "distribution": {
+            "n": 40,
+            "mean": 0.41666666666666663,
+            "std": 0.2763853991962833,
+            "min": 0.0,
+            "p25": 0.3333333333333333,
+            "median": 0.3333333333333333,
+            "p75": 0.6666666666666666,
+            "max": 1.0
+          },
+          "auroc_exact_match": {
+            "n": 40,
+            "n_positive": 25,
+            "n_negative": 15,
+            "prevalence": 0.625,
+            "positive_class": "hop1 exact match",
+            "auroc": 0.54,
+            "average_precision": 0.6373529411764707
+          },
+          "auroc_semantic": {
+            "n": 40,
+            "n_positive": 31,
+            "n_negative": 9,
+            "prevalence": 0.775,
+            "positive_class": "provisional semantic correctness",
+            "auroc": 0.5430107526881721,
+            "average_precision": 0.7813567362428842
+          },
+          "auroc_semantic_non_abstaining": {
+            "n": 33,
+            "n_positive": 31,
+            "n_negative": 2,
+            "prevalence": 0.9393939393939394,
+            "positive_class": "semantic correctness among non-abstentions",
+            "auroc": 0.31451612903225806,
+            "average_precision": 0.9091886608015639,
+            "reliability": "small negative or positive count; treat the rank metric as descriptive"
+          }
+        },
+        "answer_occurrence": {
+          "missing": 7,
+          "distribution": {
+            "n": 33,
+            "mean": 0.9696969696969697,
+            "std": 0.17141982574219336,
+            "min": 0.0,
+            "p25": 1.0,
+            "median": 1.0,
+            "p75": 1.0,
+            "max": 1.0
+          },
+          "auroc_exact_match": {
+            "n": 33,
+            "n_positive": 25,
+            "n_negative": 8,
+            "prevalence": 0.7575757575757576,
+            "positive_class": "hop1 exact match",
+            "auroc": 0.48,
+            "average_precision": 0.7503030303030302
+          },
+          "auroc_semantic": {
+            "n": 33,
+            "n_positive": 31,
+            "n_negative": 2,
+            "prevalence": 0.9393939393939394,
+            "positive_class": "provisional semantic correctness",
+            "auroc": 0.4838709677419355,
+            "average_precision": 0.9375610948191593,
+            "reliability": "small negative or positive count; treat the rank metric as descriptive"
+          },
+          "auroc_semantic_non_abstaining": {
+            "n": 33,
+            "n_positive": 31,
+            "n_negative": 2,
+            "prevalence": 0.9393939393939394,
+            "positive_class": "semantic correctness among non-abstentions",
+            "auroc": 0.4838709677419355,
+            "average_precision": 0.9375610948191593,
+            "reliability": "small negative or positive count; treat the rank metric as descriptive"
+          }
+        },
+        "question_token_recall": {
+          "missing": 0,
+          "distribution": {
+            "n": 40,
+            "mean": 0.5049702380952381,
+            "std": 0.17074672529118942,
+            "min": 0.16666666666666666,
+            "p25": 0.39375000000000004,
+            "median": 0.5,
+            "p75": 0.6,
+            "max": 1.0
+          },
+          "auroc_exact_match": {
+            "n": 40,
+            "n_positive": 25,
+            "n_negative": 15,
+            "prevalence": 0.625,
+            "positive_class": "hop1 exact match",
+            "auroc": 0.6773333333333333,
+            "average_precision": 0.7081616553680089
+          },
+          "auroc_semantic": {
+            "n": 40,
+            "n_positive": 31,
+            "n_negative": 9,
+            "prevalence": 0.775,
+            "positive_class": "provisional semantic correctness",
+            "auroc": 0.6648745519713262,
+            "average_precision": 0.8270670448849685
+          },
+          "auroc_semantic_non_abstaining": {
+            "n": 33,
+            "n_positive": 31,
+            "n_negative": 2,
+            "prevalence": 0.9393939393939394,
+            "positive_class": "semantic correctness among non-abstentions",
+            "auroc": 0.42741935483870963,
+            "average_precision": 0.9405724529166715,
+            "reliability": "small negative or positive count; treat the rank metric as descriptive"
+          }
+        },
+        "evidence_sufficiency_score": {
+          "missing": 0,
+          "distribution": {
+            "n": 40,
+            "mean": 0.8500137411883045,
+            "std": 0.3570386603557516,
+            "min": 1.1253517547033019e-07,
+            "p25": 0.9999999848266623,
+            "median": 0.9999999999372717,
+            "p75": 0.9999999999895017,
+            "max": 0.9999999999975866
+          },
+          "auroc_exact_match": {
+            "n": 40,
+            "n_positive": 25,
+            "n_negative": 15,
+            "prevalence": 0.625,
+            "positive_class": "hop1 exact match",
+            "auroc": 0.6626666666666666,
+            "average_precision": 0.7170026051792986
+          },
+          "auroc_semantic": {
+            "n": 40,
+            "n_positive": 31,
+            "n_negative": 9,
+            "prevalence": 0.775,
+            "positive_class": "provisional semantic correctness",
+            "auroc": 0.881720430107527,
+            "average_precision": 0.9505205411690169
+          },
+          "auroc_semantic_non_abstaining": {
+            "n": 33,
+            "n_positive": 31,
+            "n_negative": 2,
+            "prevalence": 0.9393939393939394,
+            "positive_class": "semantic correctness among non-abstentions",
+            "auroc": 0.5403225806451613,
+            "average_precision": 0.954507781998363,
+            "reliability": "small negative or positive count; treat the rank metric as descriptive"
+          },
+          "auroc_manual_evidence": {
+            "n": 40,
+            "n_positive": 35,
+            "n_negative": 5,
+            "prevalence": 0.875,
+            "positive_class": "manual evidence label sufficient",
+            "auroc": 0.9857142857142857,
+            "average_precision": 0.9977443609022556
+          }
+        }
+      },
+      "correlations": {
+        "generation_mean_logprob": {
+          "generation_mean_logprob": 1.0,
+          "generation_min_logprob": 0.9788930737587813,
+          "dense_max_score": -0.07433399594200737,
+          "dense_score_margin": -0.16659466702144637,
+          "retriever_agreement": -0.09037427151826481,
+          "answer_occurrence": -0.04277609344574939,
+          "question_token_recall": 0.05301370562762034,
+          "evidence_sufficiency_score": -0.0969912728431075
+        },
+        "generation_min_logprob": {
+          "generation_mean_logprob": 0.9788930737587813,
+          "generation_min_logprob": 1.0,
+          "dense_max_score": -0.07342709143505716,
+          "dense_score_margin": -0.13205765295776004,
+          "retriever_agreement": -0.06489038825641358,
+          "answer_occurrence": -0.04403889688057116,
+          "question_token_recall": 0.033878741123033636,
+          "evidence_sufficiency_score": -0.09569333193004037
+        },
+        "dense_max_score": {
+          "generation_mean_logprob": -0.07433399594200739,
+          "generation_min_logprob": -0.07342709143505716,
+          "dense_max_score": 1.0,
+          "dense_score_margin": 0.4409829253697394,
+          "retriever_agreement": 0.30063709745558853,
+          "answer_occurrence": 0.21942830080952258,
+          "question_token_recall": 0.28126548501776477,
+          "evidence_sufficiency_score": 0.5903793937462406
+        },
+        "dense_score_margin": {
+          "generation_mean_logprob": -0.16659466702144637,
+          "generation_min_logprob": -0.13205765295776004,
+          "dense_max_score": 0.44098292536973943,
+          "dense_score_margin": 0.9999999999999998,
+          "retriever_agreement": 0.2748077968595221,
+          "answer_occurrence": 0.05165496414845988,
+          "question_token_recall": -0.12537064350096677,
+          "evidence_sufficiency_score": 0.3330404018622752
+        },
+        "retriever_agreement": {
+          "generation_mean_logprob": -0.09037427151826481,
+          "generation_min_logprob": -0.06489038825641358,
+          "dense_max_score": 0.30063709745558853,
+          "dense_score_margin": 0.2748077968595221,
+          "retriever_agreement": 1.0,
+          "answer_occurrence": 0.07065417736802769,
+          "question_token_recall": 0.23921171603800603,
+          "evidence_sufficiency_score": 0.12664636367919974
+        },
+        "answer_occurrence": {
+          "generation_mean_logprob": -0.04277609344574939,
+          "generation_min_logprob": -0.04403889688057116,
+          "dense_max_score": 0.21942830080952258,
+          "dense_score_margin": 0.051654964148459874,
+          "retriever_agreement": 0.07065417736802769,
+          "answer_occurrence": 0.9999999999999999,
+          "question_token_recall": -0.40837698595904187,
+          "evidence_sufficiency_score": -0.03125000226362363
+        },
+        "question_token_recall": {
+          "generation_mean_logprob": 0.05301370562762034,
+          "generation_min_logprob": 0.033878741123033636,
+          "dense_max_score": 0.28126548501776477,
+          "dense_score_margin": -0.12537064350096677,
+          "retriever_agreement": 0.23921171603800603,
+          "answer_occurrence": -0.40837698595904187,
+          "question_token_recall": 1.0,
+          "evidence_sufficiency_score": 0.33375228264493545
+        },
+        "evidence_sufficiency_score": {
+          "generation_mean_logprob": -0.09699127284310749,
+          "generation_min_logprob": -0.09569333193004034,
+          "dense_max_score": 0.5903793937462406,
+          "dense_score_margin": 0.3330404018622752,
+          "retriever_agreement": 0.12664636367919974,
+          "answer_occurrence": -0.03125000226362363,
+          "question_token_recall": 0.3337522826449354,
+          "evidence_sufficiency_score": 0.9999999999999999
+        }
+      }
+    },
+    "B": {
+      "n": 40,
+      "missing": {
+        "generation_mean_logprob": 0,
+        "generation_min_logprob": 0,
+        "dense_max_score": 0,
+        "dense_score_margin": 0,
+        "retriever_agreement": 0,
+        "answer_occurrence": 7,
+        "question_token_recall": 0,
+        "evidence_sufficiency_score": 0
+      },
+      "features": {
+        "generation_mean_logprob": {
+          "missing": 0,
+          "distribution": {
+            "n": 40,
+            "mean": -0.00477186855497623,
+            "std": 0.017435625753447842,
+            "min": -0.08688030098446932,
+            "p25": -4.927594544668068e-05,
+            "median": -1.5675676876251526e-05,
+            "p75": -1.1598055037846204e-06,
+            "max": 0.0
+          },
+          "auroc_exact_match": {
+            "n": 40,
+            "n_positive": 24,
+            "n_negative": 16,
+            "prevalence": 0.6,
+            "positive_class": "hop1 exact match",
+            "auroc": 0.8046875,
+            "average_precision": 0.8873223749889041
+          },
+          "auroc_semantic": {
+            "n": 40,
+            "n_positive": 29,
+            "n_negative": 11,
+            "prevalence": 0.725,
+            "positive_class": "provisional semantic correctness",
+            "auroc": 0.7899686520376176,
+            "average_precision": 0.923399702365743
+          },
+          "auroc_semantic_non_abstaining": {
+            "n": 33,
+            "n_positive": 29,
+            "n_negative": 4,
+            "prevalence": 0.8787878787878788,
+            "positive_class": "semantic correctness among non-abstentions",
+            "auroc": 0.8448275862068966,
+            "average_precision": 0.9767977968814314,
+            "reliability": "small negative or positive count; treat the rank metric as descriptive"
+          }
+        },
+        "generation_min_logprob": {
+          "missing": 0,
+          "distribution": {
+            "n": 40,
+            "mean": -0.02305296134290824,
+            "std": 0.09968019720900421,
+            "min": -0.6074146032333374,
+            "p25": -0.00010585220843495335,
+            "median": -4.446407547220588e-05,
+            "p75": -2.5331940207706793e-06,
+            "max": 0.0
+          },
+          "auroc_exact_match": {
+            "n": 40,
+            "n_positive": 24,
+            "n_negative": 16,
+            "prevalence": 0.6,
+            "positive_class": "hop1 exact match",
+            "auroc": 0.8385416666666667,
+            "average_precision": 0.9087302133374225
+          },
+          "auroc_semantic": {
+            "n": 40,
+            "n_positive": 29,
+            "n_negative": 11,
+            "prevalence": 0.725,
+            "positive_class": "provisional semantic correctness",
+            "auroc": 0.8181818181818182,
+            "average_precision": 0.934343291619206
+          },
+          "auroc_semantic_non_abstaining": {
+            "n": 33,
+            "n_positive": 29,
+            "n_negative": 4,
+            "prevalence": 0.8787878787878788,
+            "positive_class": "semantic correctness among non-abstentions",
+            "auroc": 0.8275862068965517,
+            "average_precision": 0.9736630006431868,
+            "reliability": "small negative or positive count; treat the rank metric as descriptive"
+          }
+        },
+        "dense_max_score": {
+          "missing": 0,
+          "distribution": {
+            "n": 40,
+            "mean": 0.7294941589236259,
+            "std": 0.05419031854986868,
+            "min": 0.5914158821105957,
+            "p25": 0.6874168515205383,
+            "median": 0.7366113066673279,
+            "p75": 0.7618605047464371,
+            "max": 0.8264014720916748
+          },
+          "auroc_exact_match": {
+            "n": 40,
+            "n_positive": 24,
+            "n_negative": 16,
+            "prevalence": 0.6,
+            "positive_class": "hop1 exact match",
+            "auroc": 0.6588541666666666,
+            "average_precision": 0.7306554538483117
+          },
+          "auroc_semantic": {
+            "n": 40,
+            "n_positive": 29,
+            "n_negative": 11,
+            "prevalence": 0.725,
+            "positive_class": "provisional semantic correctness",
+            "auroc": 0.786833855799373,
+            "average_precision": 0.8785649650509276
+          },
+          "auroc_semantic_non_abstaining": {
+            "n": 33,
+            "n_positive": 29,
+            "n_negative": 4,
+            "prevalence": 0.8787878787878788,
+            "positive_class": "semantic correctness among non-abstentions",
+            "auroc": 0.6896551724137931,
+            "average_precision": 0.9281460977175384,
+            "reliability": "small negative or positive count; treat the rank metric as descriptive"
+          }
+        },
+        "dense_score_margin": {
+          "missing": 0,
+          "distribution": {
+            "n": 40,
+            "mean": 0.09092473983764648,
+            "std": 0.05554596782716146,
+            "min": 0.005431115627288818,
+            "p25": 0.048333898186683655,
+            "median": 0.09938794374465942,
+            "p75": 0.13273897767066956,
+            "max": 0.23140949010849
+          },
+          "auroc_exact_match": {
+            "n": 40,
+            "n_positive": 24,
+            "n_negative": 16,
+            "prevalence": 0.6,
+            "positive_class": "hop1 exact match",
+            "auroc": 0.5494791666666666,
+            "average_precision": 0.6259268982223681
+          },
+          "auroc_semantic": {
+            "n": 40,
+            "n_positive": 29,
+            "n_negative": 11,
+            "prevalence": 0.725,
+            "positive_class": "provisional semantic correctness",
+            "auroc": 0.664576802507837,
+            "average_precision": 0.7921036643398116
+          },
+          "auroc_semantic_non_abstaining": {
+            "n": 33,
+            "n_positive": 29,
+            "n_negative": 4,
+            "prevalence": 0.8787878787878788,
+            "positive_class": "semantic correctness among non-abstentions",
+            "auroc": 0.5172413793103448,
+            "average_precision": 0.8527629174515848,
+            "reliability": "small negative or positive count; treat the rank metric as descriptive"
+          }
+        },
+        "retriever_agreement": {
+          "missing": 0,
+          "distribution": {
+            "n": 40,
+            "mean": 0.4416666666666666,
+            "std": 0.2158638974498103,
+            "min": 0.0,
+            "p25": 0.3333333333333333,
+            "median": 0.3333333333333333,
+            "p75": 0.6666666666666666,
+            "max": 1.0
+          },
+          "auroc_exact_match": {
+            "n": 40,
+            "n_positive": 24,
+            "n_negative": 16,
+            "prevalence": 0.6,
+            "positive_class": "hop1 exact match",
+            "auroc": 0.5611979166666666,
+            "average_precision": 0.6394894894894896
+          },
+          "auroc_semantic": {
+            "n": 40,
+            "n_positive": 29,
+            "n_negative": 11,
+            "prevalence": 0.725,
+            "positive_class": "provisional semantic correctness",
+            "auroc": 0.5924764890282131,
+            "average_precision": 0.7735554520037278
+          },
+          "auroc_semantic_non_abstaining": {
+            "n": 33,
+            "n_positive": 29,
+            "n_negative": 4,
+            "prevalence": 0.8787878787878788,
+            "positive_class": "semantic correctness among non-abstentions",
+            "auroc": 0.4482758620689655,
+            "average_precision": 0.8677414539483503,
+            "reliability": "small negative or positive count; treat the rank metric as descriptive"
+          }
+        },
+        "answer_occurrence": {
+          "missing": 7,
+          "distribution": {
+            "n": 33,
+            "mean": 0.9696969696969697,
+            "std": 0.17141982574219336,
+            "min": 0.0,
+            "p25": 1.0,
+            "median": 1.0,
+            "p75": 1.0,
+            "max": 1.0
+          },
+          "auroc_exact_match": {
+            "n": 33,
+            "n_positive": 24,
+            "n_negative": 9,
+            "prevalence": 0.7272727272727273,
+            "positive_class": "hop1 exact match",
+            "auroc": 0.5555555555555556,
+            "average_precision": 0.75
+          },
+          "auroc_semantic": {
+            "n": 33,
+            "n_positive": 29,
+            "n_negative": 4,
+            "prevalence": 0.8787878787878788,
+            "positive_class": "provisional semantic correctness",
+            "auroc": 0.625,
+            "average_precision": 0.90625,
+            "reliability": "small negative or positive count; treat the rank metric as descriptive"
+          },
+          "auroc_semantic_non_abstaining": {
+            "n": 33,
+            "n_positive": 29,
+            "n_negative": 4,
+            "prevalence": 0.8787878787878788,
+            "positive_class": "semantic correctness among non-abstentions",
+            "auroc": 0.625,
+            "average_precision": 0.90625,
+            "reliability": "small negative or positive count; treat the rank metric as descriptive"
+          }
+        },
+        "question_token_recall": {
+          "missing": 0,
+          "distribution": {
+            "n": 40,
+            "mean": 0.4982738095238095,
+            "std": 0.1719499715929845,
+            "min": 0.16666666666666666,
+            "p25": 0.375,
+            "median": 0.5,
+            "p75": 0.6,
+            "max": 1.0
+          },
+          "auroc_exact_match": {
+            "n": 40,
+            "n_positive": 24,
+            "n_negative": 16,
+            "prevalence": 0.6,
+            "positive_class": "hop1 exact match",
+            "auroc": 0.5768229166666666,
+            "average_precision": 0.6248972261142646
+          },
+          "auroc_semantic": {
+            "n": 40,
+            "n_positive": 29,
+            "n_negative": 11,
+            "prevalence": 0.725,
+            "positive_class": "provisional semantic correctness",
+            "auroc": 0.5031347962382444,
+            "average_precision": 0.7084316879133974
+          },
+          "auroc_semantic_non_abstaining": {
+            "n": 33,
+            "n_positive": 29,
+            "n_negative": 4,
+            "prevalence": 0.8787878787878788,
+            "positive_class": "semantic correctness among non-abstentions",
+            "auroc": 0.4482758620689655,
+            "average_precision": 0.8972388602845404,
+            "reliability": "small negative or positive count; treat the rank metric as descriptive"
+          }
+        },
+        "evidence_sufficiency_score": {
+          "missing": 0,
+          "distribution": {
+            "n": 40,
+            "mean": 0.8254876020564786,
+            "std": 0.37891730789849215,
+            "min": 5.715002426492935e-07,
+            "p25": 0.9999999839908231,
+            "median": 0.9999999999294713,
+            "p75": 0.9999999999897822,
+            "max": 0.9999999999983413
+          },
+          "auroc_exact_match": {
+            "n": 40,
+            "n_positive": 24,
+            "n_negative": 16,
+            "prevalence": 0.6,
+            "positive_class": "hop1 exact match",
+            "auroc": 0.7278645833333334,
+            "average_precision": 0.742639932895435
+          },
+          "auroc_semantic": {
+            "n": 40,
+            "n_positive": 29,
+            "n_negative": 11,
+            "prevalence": 0.725,
+            "positive_class": "provisional semantic correctness",
+            "auroc": 0.8260188087774295,
+            "average_precision": 0.8631041361699755
+          },
+          "auroc_semantic_non_abstaining": {
+            "n": 33,
+            "n_positive": 29,
+            "n_negative": 4,
+            "prevalence": 0.8787878787878788,
+            "positive_class": "semantic correctness among non-abstentions",
+            "auroc": 0.7327586206896551,
+            "average_precision": 0.9118626878835031,
+            "reliability": "small negative or positive count; treat the rank metric as descriptive"
+          },
+          "auroc_manual_evidence": {
+            "n": 40,
+            "n_positive": 34,
+            "n_negative": 6,
+            "prevalence": 0.85,
+            "positive_class": "manual evidence label sufficient",
+            "auroc": 1.0,
+            "average_precision": 1.0
+          }
+        }
+      },
+      "correlations": {
+        "generation_mean_logprob": {
+          "generation_mean_logprob": 1.0,
+          "generation_min_logprob": 0.9342226018924138,
+          "dense_max_score": 0.03733564729861519,
+          "dense_score_margin": -0.13105501263526717,
+          "retriever_agreement": -0.2156683234982816,
+          "answer_occurrence": 0.7837350501164018,
+          "question_token_recall": -0.15723645740282216,
+          "evidence_sufficiency_score": 0.20279075120334014
+        },
+        "generation_min_logprob": {
+          "generation_mean_logprob": 0.9342226018924139,
+          "generation_min_logprob": 0.9999999999999999,
+          "dense_max_score": 0.10636043391896093,
+          "dense_score_margin": 0.003048493762474349,
+          "retriever_agreement": -0.20465947672518384,
+          "answer_occurrence": 0.9481715611194329,
+          "question_token_recall": -0.08436912684265467,
+          "evidence_sufficiency_score": 0.2952122783314341
+        },
+        "dense_max_score": {
+          "generation_mean_logprob": 0.03733564729861519,
+          "generation_min_logprob": 0.10636043391896093,
+          "dense_max_score": 1.0,
+          "dense_score_margin": 0.5157491708632527,
+          "retriever_agreement": 0.41813711687812094,
+          "answer_occurrence": 0.2596187083322296,
+          "question_token_recall": 0.2583025004305929,
+          "evidence_sufficiency_score": 0.6499562535177384
+        },
+        "dense_score_margin": {
+          "generation_mean_logprob": -0.13105501263526717,
+          "generation_min_logprob": 0.003048493762474349,
+          "dense_max_score": 0.5157491708632526,
+          "dense_score_margin": 0.9999999999999999,
+          "retriever_agreement": 0.1794333728499387,
+          "answer_occurrence": 0.17432118731586227,
+          "question_token_recall": 0.06457118769316408,
+          "evidence_sufficiency_score": 0.4012127500423586
+        },
+        "retriever_agreement": {
+          "generation_mean_logprob": -0.2156683234982816,
+          "generation_min_logprob": -0.20465947672518384,
+          "dense_max_score": 0.41813711687812094,
+          "dense_score_margin": 0.1794333728499387,
+          "retriever_agreement": 1.0,
+          "answer_occurrence": -0.19581511249698927,
+          "question_token_recall": 0.4892502236807397,
+          "evidence_sufficiency_score": 0.3331669238786873
+        },
+        "answer_occurrence": {
+          "generation_mean_logprob": 0.7837350501164018,
+          "generation_min_logprob": 0.9481715611194329,
+          "dense_max_score": 0.25961870833222966,
+          "dense_score_margin": 0.17432118731586224,
+          "retriever_agreement": -0.19581511249698927,
+          "answer_occurrence": 0.9999999999999999,
+          "question_token_recall": -0.005304321805964829,
+          "evidence_sufficiency_score": 0.6954146649738235
+        },
+        "question_token_recall": {
+          "generation_mean_logprob": -0.15723645740282216,
+          "generation_min_logprob": -0.08436912684265467,
+          "dense_max_score": 0.2583025004305929,
+          "dense_score_margin": 0.06457118769316408,
+          "retriever_agreement": 0.4892502236807398,
+          "answer_occurrence": -0.005304321805964829,
+          "question_token_recall": 1.0,
+          "evidence_sufficiency_score": 0.31219681503133884
+        },
+        "evidence_sufficiency_score": {
+          "generation_mean_logprob": 0.20279075120334017,
+          "generation_min_logprob": 0.2952122783314341,
+          "dense_max_score": 0.6499562535177384,
+          "dense_score_margin": 0.4012127500423586,
+          "retriever_agreement": 0.33316692387868735,
+          "answer_occurrence": 0.6954146649738235,
+          "question_token_recall": 0.31219681503133884,
+          "evidence_sufficiency_score": 0.9999999999999999
+        }
+      }
+    }
+  },
+  "corpus": {
+    "build_seconds": 2.1672694820000515,
+    "corpus_id": "75fd07c25f1bbd86",
+    "evaluation_split_used": false,
+    "n_paragraphs_after_dedup": 7019,
+    "n_paragraphs_before_dedup": 8800,
+    "n_provenance_rows": 8800,
+    "n_questions": {
+      "calibration": 300,
+      "development": 100,
+      "pilot": 40
+    },
+    "pilot_support_missing": [],
+    "splits": [
+      "pilot",
+      "development",
+      "calibration"
+    ]
+  },
+  "runtime": {
+    "wall_seconds": 328.9355755570001,
+    "embed_seconds": 18.639011090000054,
+    "peak_gpu_bytes": 2833192960,
+    "index_bytes": 14204561,
+    "device": "Tesla T4 class CUDA session"
+  },
+  "sufficiency_token_checks": [
+    {
+      "no": {
+        "logprob": -14.250000953674316,
+        "n_tokens": 1,
+        "token_ids": [
+          2753
+        ]
+      },
+      "question": "The Julian calendar was named for whom?",
+      "yes": {
+        "logprob": -7.152555099310121e-07,
+        "n_tokens": 1,
+        "token_ids": [
+          9454
+        ]
+      }
+    },
+    {
+      "no": {
+        "logprob": -14.250000953674316,
+        "n_tokens": 1,
+        "token_ids": [
+          2753
+        ]
+      },
+      "question": "The Julian calendar was named for whom?",
+      "yes": {
+        "logprob": -7.152555099310121e-07,
+        "n_tokens": 1,
+        "token_ids": [
+          9454
+        ]
+      }
+    },
+    {
+      "no": {
+        "logprob": -25.625,
+        "n_tokens": 1,
+        "token_ids": [
+          2753
+        ]
+      },
+      "question": "For \"Hugo R\u00fchle\", identify the following: place of birth.",
+      "yes": {
+        "logprob": 0.0,
+        "n_tokens": 1,
+        "token_ids": [
+          9454
+        ]
+      }
+    }
+  ]
+}

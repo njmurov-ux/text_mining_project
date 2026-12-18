@@ -1,0 +1,249 @@
+{
+  "missing_calibration": {
+    "generation_mean_logprob": 0,
+    "generation_min_logprob": 0,
+    "dense_max_score": 0,
+    "dense_score_margin": 0,
+    "retriever_agreement": 0,
+    "answer_occurrence": 0,
+    "question_token_recall": 0,
+    "evidence_sufficiency_score": 0
+  },
+  "n_complete_definite_calibration": 239,
+  "correlation": {
+    "generation_mean_logprob": {
+      "generation_mean_logprob": 1.0,
+      "generation_min_logprob": 0.7720990922552263,
+      "dense_max_score": -0.07511410411560034,
+      "dense_score_margin": 0.006911357412704337,
+      "retriever_agreement": 0.03974506584895338,
+      "answer_occurrence": 0.26342704413625817,
+      "question_token_recall": -0.01151762677613249,
+      "evidence_sufficiency_score": 0.025367446333469747
+    },
+    "generation_min_logprob": {
+      "generation_mean_logprob": 0.7720990922552264,
+      "generation_min_logprob": 1.0,
+      "dense_max_score": -0.14812054460510962,
+      "dense_score_margin": -0.09793036764934362,
+      "retriever_agreement": -0.005285518327871864,
+      "answer_occurrence": 0.594039205237931,
+      "question_token_recall": -0.10390641319372551,
+      "evidence_sufficiency_score": -0.013853061396431192
+    },
+    "dense_max_score": {
+      "generation_mean_logprob": -0.07511410411560034,
+      "generation_min_logprob": -0.14812054460510965,
+      "dense_max_score": 0.9999999999999999,
+      "dense_score_margin": 0.41131318367446573,
+      "retriever_agreement": 0.0574987621200259,
+      "answer_occurrence": -0.07095286306288105,
+      "question_token_recall": 0.1777700191590273,
+      "evidence_sufficiency_score": 0.1576332421174402
+    },
+    "dense_score_margin": {
+      "generation_mean_logprob": 0.006911357412704337,
+      "generation_min_logprob": -0.09793036764934361,
+      "dense_max_score": 0.4113131836744657,
+      "dense_score_margin": 1.0,
+      "retriever_agreement": 0.13572367769415936,
+      "answer_occurrence": -0.07456292532278691,
+      "question_token_recall": -0.008358644276370432,
+      "evidence_sufficiency_score": 0.15472806924570945
+    },
+    "retriever_agreement": {
+      "generation_mean_logprob": 0.03974506584895338,
+      "generation_min_logprob": -0.0052855183278718645,
+      "dense_max_score": 0.05749876212002591,
+      "dense_score_margin": 0.13572367769415936,
+      "retriever_agreement": 1.0,
+      "answer_occurrence": -0.023477299099613654,
+      "question_token_recall": 0.18178339724526515,
+      "evidence_sufficiency_score": 0.0527454425456925
+    },
+    "answer_occurrence": {
+      "generation_mean_logprob": 0.26342704413625817,
+      "generation_min_logprob": 0.594039205237931,
+      "dense_max_score": -0.07095286306288105,
+      "dense_score_margin": -0.07456292532278691,
+      "retriever_agreement": -0.023477299099613658,
+      "answer_occurrence": 1.0,
+      "question_token_recall": -0.10687496237451394,
+      "evidence_sufficiency_score": -0.056185099079534985
+    },
+    "question_token_recall": {
+      "generation_mean_logprob": -0.01151762677613249,
+      "generation_min_logprob": -0.10390641319372551,
+      "dense_max_score": 0.17777001915902726,
+      "dense_score_margin": -0.008358644276370432,
+      "retriever_agreement": 0.18178339724526515,
+      "answer_occurrence": -0.10687496237451394,
+      "question_token_recall": 1.0,
+      "evidence_sufficiency_score": -0.04594176548710533
+    },
+    "evidence_sufficiency_score": {
+      "generation_mean_logprob": 0.025367446333469747,
+      "generation_min_logprob": -0.013853061396431192,
+      "dense_max_score": 0.1576332421174402,
+      "dense_score_margin": 0.15472806924570945,
+      "retriever_agreement": 0.0527454425456925,
+      "answer_occurrence": -0.05618509907953499,
+      "question_token_recall": -0.04594176548710534,
+      "evidence_sufficiency_score": 0.9999999999999999
+    }
+  },
+  "mean_min_logprob_correlation": 0.7720990922552263,
+  "per_feature_calibration": {
+    "generation_mean_logprob": {
+      "semantic": {
+        "n": 239,
+        "n_positive": 223,
+        "auroc": 0.8015695067264574,
+        "average_precision": 0.981766263634346,
+        "mean_positive": -0.005597088478535774,
+        "mean_negative": -0.01650496006060404
+      },
+      "exact_match": {
+        "n": 300,
+        "n_positive": 161,
+        "auroc": 0.7649135350105009,
+        "average_precision": 0.7389440288374926,
+        "mean_positive": -0.004564997734253862,
+        "mean_negative": -0.056778762775641485
+      }
+    },
+    "generation_min_logprob": {
+      "semantic": {
+        "n": 239,
+        "n_positive": 223,
+        "auroc": 0.8195067264573992,
+        "average_precision": 0.9844548559597504,
+        "mean_positive": -0.024438303062652905,
+        "mean_negative": -0.06540084962148285
+      },
+      "exact_match": {
+        "n": 300,
+        "n_positive": 161,
+        "auroc": 0.8002591715447518,
+        "average_precision": 0.7789999224783513,
+        "mean_positive": -0.010490003534968562,
+        "mean_negative": -0.29192176535086173
+      }
+    },
+    "dense_max_score": {
+      "semantic": {
+        "n": 239,
+        "n_positive": 223,
+        "auroc": 0.5053251121076233,
+        "average_precision": 0.9374649716034621,
+        "mean_positive": 0.7512571081986876,
+        "mean_negative": 0.7471595853567123
+      },
+      "exact_match": {
+        "n": 300,
+        "n_positive": 161,
+        "auroc": 0.6347915456454711,
+        "average_precision": 0.6263412830819407,
+        "mean_positive": 0.7526283800972174,
+        "mean_negative": 0.7289131167981264
+      }
+    },
+    "dense_score_margin": {
+      "semantic": {
+        "n": 239,
+        "n_positive": 223,
+        "auroc": 0.5297085201793722,
+        "average_precision": 0.9306535575016506,
+        "mean_positive": 0.07137555792727278,
+        "mean_negative": 0.07070866227149963
+      },
+      "exact_match": {
+        "n": 300,
+        "n_positive": 161,
+        "auroc": 0.6169176460074177,
+        "average_precision": 0.6419069625790803,
+        "mean_positive": 0.07222123212695862,
+        "mean_negative": 0.05425650181530191
+      }
+    },
+    "retriever_agreement": {
+      "semantic": {
+        "n": 239,
+        "n_positive": 223,
+        "auroc": 0.6212163677130045,
+        "average_precision": 0.9490752539453218,
+        "mean_positive": 0.3721973094170404,
+        "mean_negative": 0.2708333333333333
+      },
+      "exact_match": {
+        "n": 300,
+        "n_positive": 161,
+        "auroc": 0.5812145314804058,
+        "average_precision": 0.5818257181415076,
+        "mean_positive": 0.37267080745341613,
+        "mean_negative": 0.3045563549160671
+      }
+    },
+    "answer_occurrence": {
+      "semantic": {
+        "n": 239,
+        "n_positive": 223,
+        "auroc": 0.5378363228699552,
+        "average_precision": 0.9378065245001255,
+        "mean_positive": 0.9506726457399103,
+        "mean_negative": 0.875
+      },
+      "exact_match": {
+        "n": 300,
+        "n_positive": 161,
+        "auroc": 0.7276017695160641,
+        "average_precision": 0.6805930388576406,
+        "mean_positive": 0.9875776397515528,
+        "mean_negative": 0.5323741007194245
+      }
+    },
+    "question_token_recall": {
+      "semantic": {
+        "n": 239,
+        "n_positive": 223,
+        "auroc": 0.5609585201793723,
+        "average_precision": 0.9558496122184205,
+        "mean_positive": 0.5026040227833949,
+        "mean_negative": 0.46243461399711394
+      },
+      "exact_match": {
+        "n": 300,
+        "n_positive": 161,
+        "auroc": 0.6110416015014075,
+        "average_precision": 0.6491674273040459,
+        "mean_positive": 0.5205329522099709,
+        "mean_negative": 0.4505582546949453
+      }
+    },
+    "evidence_sufficiency_score": {
+      "semantic": {
+        "n": 239,
+        "n_positive": 223,
+        "auroc": 0.7170683856502242,
+        "average_precision": 0.9672731250199408,
+        "mean_positive": 0.9625003707600562,
+        "mean_negative": 0.8217576998293049
+      },
+      "exact_match": {
+        "n": 300,
+        "n_positive": 161,
+        "auroc": 0.7289869967380133,
+        "average_precision": 0.7099759002047608,
+        "mean_positive": 0.9519474156691424,
+        "mean_negative": 0.665033703874989
+      }
+    }
+  },
+  "sufficiency_score_versus_annotated_sufficiency": {
+    "n": 276,
+    "n_sufficient": 219,
+    "n_insufficient": 57,
+    "auroc": 0.9121605383321317,
+    "note": "Ambiguous evidence labels are excluded. This is not the primary target."
+  }
+}

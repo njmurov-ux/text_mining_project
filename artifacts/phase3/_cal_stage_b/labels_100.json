@@ -1,0 +1,402 @@
+{
+  "2hop__31240_59695": {
+    "semantic_correctness": "correct",
+    "grounding": "unsupported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "Spanish matches the reference, but the passages only say Juan Pardo claimed territory for the Spanish colony and never state his nationality."
+  },
+  "2hop__76656_85807": {
+    "semantic_correctness": "abstention",
+    "grounding": "not_applicable",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "questionable",
+    "question_quality": "ambiguous",
+    "justification": "The reply says the passages do not name the club with the most trophies, and those passages only give separate records rather than an overall winner."
+  },
+  "2hop__128351_351187": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "KBQI is stated to be a radio station in Albuquerque, matching the reference city."
+  },
+  "2hop__100474_35202": {
+    "semantic_correctness": "correct",
+    "grounding": "unsupported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "Asia matches the reference, but the passages place Pisidia in Asia Minor and Antalya, Turkey, without naming a continent."
+  },
+  "2hop__853662_646483": {
+    "semantic_correctness": "abstention",
+    "grounding": "not_applicable",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "questionable",
+    "question_quality": "well_specified",
+    "justification": "Unknown is a refusal, and the only Kassel mention is Karl-Heinz Metzner's club, not a place of death."
+  },
+  "2hop__176114_45220": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "Frank C. Ball donated the Frog Baby statue to Ball State University, where it stands, matching the reference owner."
+  },
+  "2hop__718356_131909": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "Martin Strege is stated to have been born in Kassel, matching the reference."
+  },
+  "2hop__106732_79404": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "Project SuperStar is described as a MediaCorp competition broadcast in Singapore, matching the reference country."
+  },
+  "2hop__465488_159937": {
+    "semantic_correctness": "abstention",
+    "grounding": "not_applicable",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The reply says the passages do not mention Muharraq Island, so it abstains rather than naming a country."
+  },
+  "2hop__146611_63766": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "Rudolf Pernický's dates give his death on 21 December 2005 in Prague, matching the reference."
+  },
+  "2hop__140330_140916": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "Before the Bell is stated to have aired on CNBC, matching the reference network."
+  },
+  "2hop__264617_351187": {
+    "semantic_correctness": "correct",
+    "grounding": "unsupported",
+    "bridge_suitability": "requires_normalization",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "Albuquerque, New Mexico names the reference city more precisely, but the passage only locates KZRR there and says it broadcasts to the Albuquerque–Santa Fe area, not where it is licensed."
+  },
+  "2hop__3756_11140": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passages state that Indian authorities shortened the Olympic torch route in New Delhi, matching the reference."
+  },
+  "2hop__820059_26382": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "ambiguous",
+    "question_quality": "ambiguous",
+    "justification": "University College London matches the reference and is stated as his chair, while the passage also names the Institute for Fiscal Studies as a current employer."
+  },
+  "2hop__616528_64689": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "requires_normalization",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "Sara Hall is stated to have been born in Santa Rosa, California, a more precise form of the reference city."
+  },
+  "2hop__145957_89481": {
+    "semantic_correctness": "correct",
+    "grounding": "unsupported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "Havana matches the reference, but the passage attaches Havana only to Eliseo Grenet's 1893 birth and states no place of death."
+  },
+  "2hop__728077_178527": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "requires_normalization",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "Haddam is stated to be a city in Washington County, Kansas, a more precise form of the reference county."
+  },
+  "2hop__160277_140895": {
+    "semantic_correctness": "incorrect",
+    "grounding": "uncertain",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "ambiguous",
+    "question_quality": "ambiguous",
+    "justification": "Norway is where storms drove Anne of Denmark before the Oslo wedding, while after that marriage the couple returned to Scotland, and the question does not say which Anne."
+  },
+  "2hop__70561_709757": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passages state that Charles Darwin formulated evolution by natural selection, matching the reference."
+  },
+  "2hop__711185_705760": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "requires_normalization",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "Erin is stated to be a town in Washington County, Wisconsin, a more precise form of the reference county."
+  },
+  "2hop__807692_176951": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "Majdal Anjar is stated to be a village in Lebanon, matching the reference country."
+  },
+  "2hop__101936_23142": {
+    "semantic_correctness": "correct",
+    "grounding": "unsupported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "Nigeria matches the reference, but the passages only call Hassan Muhammed Gusau a senator for Zamfara State and never state his citizenship."
+  },
+  "2hop__107450_80674": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "Boy Cutting Grass with a Sickle is stated to have been created by Vincent van Gogh, matching the reference."
+  },
+  "2hop__734425_46283": {
+    "semantic_correctness": "uncertain",
+    "grounding": "supported",
+    "bridge_suitability": "uncertain",
+    "reference_answer_quality": "ambiguous",
+    "question_quality": "ambiguous",
+    "justification": "The passages say Saul gave Michal to Palti and that she was David's wife, so the sentence names a supported spouse without matching a single reference."
+  },
+  "2hop__92817_20957": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "requires_normalization",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passages give the Americans a decisive victory at Saratoga, matching the reference, but the reply is a full sentence."
+  },
+  "2hop__5983_43463": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that Charles Dickens visited both the Cheshire Cheese and the Prospect of Whitby, matching the reference."
+  },
+  "2hop__783828_686699": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "Saeed Poursamimi, the passage's spelling of Saeed Poorsamimi, is stated to have been born in Tehran, matching the reference."
+  },
+  "2hop__596558_853000": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "requires_normalization",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "Buckeye Flat is stated to be in El Dorado County, California, a more precise form of the reference county."
+  },
+  "2hop__152961_63766": {
+    "semantic_correctness": "abstention",
+    "grounding": "not_applicable",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "questionable",
+    "question_quality": "well_specified",
+    "justification": "The reply says no city is given for Jaroslav Drobný, and Prague appears only as the site of the 1947 championships."
+  },
+  "2hop__722744_263710": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "Hello Broadway is stated to be a studio album by Marvin Gaye, matching the reference performer."
+  },
+  "2hop__95298_421693": {
+    "semantic_correctness": "incorrect",
+    "grounding": "supported",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "questionable",
+    "question_quality": "ambiguous",
+    "justification": "Each listed actor is named in the cast, but the list omits Dev Anand, the reference and the central character, so it is not a single usable bridge."
+  },
+  "2hop__108138_62766": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "Poppy Flowers is stated to be a painting by Vincent van Gogh, matching the reference."
+  },
+  "2hop__131267_62851": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "Chautauqua Tower is stated to be in Montgomery County, Maryland, matching the reference state."
+  },
+  "2hop__605174_43463": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passages call Catherine Dickens the wife of Charles Dickens, matching the reference spouse."
+  },
+  "2hop__131318_51957": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "Dodge City Regional Airport is stated to be in Ford County, Kansas, matching the reference state."
+  },
+  "2hop__107991_80674": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "Décoration for the Yellow House is described as the project Vincent van Gogh worked on in Arles, matching the reference artist."
+  },
+  "2hop__641196_62766": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "Daubigny's Garden is stated to have been painted three times by Vincent van Gogh, matching the reference creator."
+  },
+  "2hop__54630_52870": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The 2005 Narnia film passage states that Aslan is voiced by Liam Neeson, matching the reference."
+  },
+  "2hop__593753_160137": {
+    "semantic_correctness": "abstention",
+    "grounding": "not_applicable",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "questionable",
+    "question_quality": "well_specified",
+    "justification": "The reply says Nguyễn Lộc's birthplace is not given, and Hanoi is mentioned only as the site of a 1939 demonstration."
+  },
+  "2hop__93271_93284": {
+    "semantic_correctness": "abstention",
+    "grounding": "not_applicable",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The reply says the passages do not give an origin for Stevia in the Raw, which is an abstention even though the plant passage places stevia in South America."
+  },
+  "2hop__10001_33297": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that the United Nations formulates multiple regional divisions for its operations, matching the reference."
+  },
+  "2hop__92817_16154": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "requires_normalization",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passages give the Americans a decisive victory at Saratoga, matching the reference, but the reply is a full sentence."
+  },
+  "2hop__83144_52251": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The Constitution passages state that the House of Representatives has the sole power of impeachment, matching the reference."
+  },
+  "2hop__258205_52410": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "requires_normalization",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "Poike is stated to be one of the volcanoes forming Rapa Nui (Easter Island), a more explicit form of the reference island."
+  },
+  "2hop__91724_64652": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "ambiguous",
+    "question_quality": "ambiguous",
+    "justification": "Dorothy is stated to be raised on a Kansas farm, matching the reference, although the passages also say she later lives in the Emerald City."
+  },
+  "2hop__128274_333219": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "CFRK-FM is stated to broadcast in Fredericton, matching the reference city."
+  },
+  "2hop__325458_24352": {
+    "semantic_correctness": "correct",
+    "grounding": "unsupported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "Aruba matches the reference, but the passage only calls Sarah-Quita Offringa a Dutch sailor from Aruba and does not state a place of birth."
+  },
+  "2hop__273470_92217": {
+    "semantic_correctness": "incorrect",
+    "grounding": "unsupported",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "valid",
+    "question_quality": "ambiguous",
+    "justification": "The cemetery is placed in Ho Chi Minh City, while Bình Tân District is only a district whose name incorporates Bình Hưng Hòa, not a stated location of the cemetery."
+  },
+  "2hop__858074_496495": {
+    "semantic_correctness": "abstention",
+    "grounding": "not_applicable",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The reply says the passages do not mention Mason Mathews Patrick, which is an abstention, although the Mason Patrick passage says he was born in Lewisburg."
+  },
+  "2hop__87594_278446": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "Melbourne is stated to have won the 1964 grand final against Collingwood Football Club, and Collingwood names that same club."
+  }
+}

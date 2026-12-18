@@ -1,0 +1,14 @@
+{
+  "best_effort_prompt": "reader_v2_best_effort",
+  "comparison_size": 100,
+  "conservative_prompt": "reader_v2",
+  "coverage": "Share of hop-1 outputs that are neither abstentions nor malformed.",
+  "do_not_select_for_more_factual_errors": true,
+  "factual_error_rate_is_not_a_selection_criterion": true,
+  "final_exact_match": "Exact match of the final answer, with abstained trajectories counted as incorrect.",
+  "frozen_before_results": true,
+  "pause_when": "Semantic success or final exact match falls by more than 0.05, or coverage does not improve while the two accuracy measures move in opposite directions.",
+  "prefer_best_effort_when": "Best-effort coverage is strictly higher, and neither semantic success nor final exact match is more than 0.05 lower than reader_v2.",
+  "seed": 20261217,
+  "semantic_success": "Share of hop-1 outputs labeled semantically correct. Abstentions are not successes. Denominator is every comparison question."
+}

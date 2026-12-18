@@ -1,0 +1,19 @@
+{
+  "build_seconds": 2.1672694820000515,
+  "corpus_id": "75fd07c25f1bbd86",
+  "evaluation_split_used": false,
+  "n_paragraphs_after_dedup": 7019,
+  "n_paragraphs_before_dedup": 8800,
+  "n_provenance_rows": 8800,
+  "n_questions": {
+    "calibration": 300,
+    "development": 100,
+    "pilot": 40
+  },
+  "pilot_support_missing": [],
+  "splits": [
+    "pilot",
+    "development",
+    "calibration"
+  ]
+}

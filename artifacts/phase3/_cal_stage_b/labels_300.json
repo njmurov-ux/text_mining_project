@@ -1,0 +1,402 @@
+{
+  "2hop__713863_65075": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "requires_normalization",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The station is in Holualoa, Hawaii, a more precise location that includes the reference state Hawaii."
+  },
+  "2hop__251426_55948": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "ambiguous",
+    "question_quality": "ambiguous",
+    "justification": "A Super Bowl ring with the Giants supports that membership, but the passage also names several other teams and does not single one out."
+  },
+  "2hop__735172_86395": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that the Guyanese dollar has been the unit of account in Guyana."
+  },
+  "2hop__103706_52230": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage calls Abel Kirui a long-distance runner from Kenya."
+  },
+  "2hop__105143_62561": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "requires_normalization",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "Gyeongju bread is a specialty of Gyeongju City, South Korea, a more precise form of the reference Korea."
+  },
+  "2hop__593564_86395": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that Rappu Falls is a waterfall on the Essequibo River in Guyana."
+  },
+  "2hop__14202_53794": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage says Apple took advantage of new Motorola technology when it introduced the Macintosh II."
+  },
+  "2hop__302269_78714": {
+    "semantic_correctness": "abstention",
+    "grounding": "not_applicable",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "questionable",
+    "question_quality": "ambiguous",
+    "justification": "The prediction refuses to name a residence, and the passages associate Haraszthy with several places without identifying one residence."
+  },
+  "2hop__129451_61167": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage places the Neon Museum in Las Vegas, Nevada."
+  },
+  "2hop__20858_20779": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that Madonna has written and produced most of her own music."
+  },
+  "2hop__72949_62561": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage says the expression The Land of the Morning Calm arose for Korea."
+  },
+  "2hop__323991_47102": {
+    "semantic_correctness": "incorrect",
+    "grounding": "unsupported",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage places the Stratobowl in South Dakota and only describes Black Hills National Forest as the surrounding area, not as the administrative territorial entity."
+  },
+  "2hop__415111_47465": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "ambiguous",
+    "question_quality": "ambiguous",
+    "justification": "One passage places an Elk River in southeastern Kansas, but another Elk River is placed in Missouri and Oklahoma."
+  },
+  "2hop__677070_87112": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "requires_normalization",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage says Helaman Ferguson was born in Salt Lake City, Utah, a more precise form of the reference."
+  },
+  "2hop__597832_160837": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that Bailadores is a town in Mérida State, Venezuela."
+  },
+  "2hop__663218_87112": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "requires_normalization",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage says Chris Cannon was born in Salt Lake City, Utah, a more precise form of the reference."
+  },
+  "2hop__64210_377721": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passages state that Eric Clapton overdubbed and is credited with the lead guitar part."
+  },
+  "2hop__95552_417288": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "questionable",
+    "question_quality": "well_specified",
+    "justification": "The film is described as starring both Haylie Duff and Chris Soldevilla, so the reference names only one of the two stars and the list is an unusable bridge."
+  },
+  "2hop__189261_178527": {
+    "semantic_correctness": "uncertain",
+    "grounding": "supported",
+    "bridge_suitability": "uncertain",
+    "reference_answer_quality": "ambiguous",
+    "question_quality": "ambiguous",
+    "justification": "Wisconsin is supported for Greenleaf, Wisconsin, while the reference Washington County is supported only for the different Greenleaf in Kansas."
+  },
+  "2hop__654334_829081": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "requires_normalization",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage says Watson's was a department store chain based in Knoxville, Tennessee, a more precise form of the reference."
+  },
+  "2hop__752834_90536": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "ambiguous",
+    "question_quality": "ambiguous",
+    "justification": "The passage says Albert Ferrer appeared for Chelsea, but it also says he represented Barcelona, so either team fits."
+  },
+  "2hop__793983_75878": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that Dance of Death is a studio album by Iron Maiden."
+  },
+  "2hop__336142_565667": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "requires_normalization",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that Wingas is a gas distribution company located in Kassel, Germany, a more precise form of the reference."
+  },
+  "2hop__80508_313216": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "Both Jesse Stone films say they were filmed on location in Nova Scotia."
+  },
+  "2hop__80584_158749": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "requires_normalization",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passages place Walnut Grove in Minnesota, and the prediction adds the city name to that supported state."
+  },
+  "2hop__104387_58554": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage says Robert Fausset is a politician from County Cavan in Ireland."
+  },
+  "2hop__512525_835542": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage dates William Doherty to Nairobi and says he died of dysentery while in Nairobi."
+  },
+  "2hop__5983_849321": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that Charles Dickens is known to have visited both the Cheshire Cheese and the Prospect of Whitby."
+  },
+  "2hop__131631_599261": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that Pawnee National Grassland is located in northeastern Colorado."
+  },
+  "2hop__178405_748934": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "requires_normalization",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that Hampton Township is in Sussex County, New Jersey, a more precise form of the reference."
+  },
+  "2hop__454055_63644": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that Hymn for My Soul is a studio album by Joe Cocker."
+  },
+  "2hop__823272_297038": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that Rangel is a district of Luanda, the capital of Angola."
+  },
+  "2hop__129597_66008": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage places St. Mark's Episcopal Chapel in Corinna Township, Minnesota."
+  },
+  "2hop__469671_421384": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The lead identifies Nguyễn Huy Thiệp with the birth notation Hanoi, 29 April 1950."
+  },
+  "2hop__603256_8682": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "requires_normalization",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage says Adrian Aymes was born in Southampton, England, a more precise form of the reference."
+  },
+  "2hop__797175_31296": {
+    "semantic_correctness": "correct",
+    "grounding": "unsupported",
+    "bridge_suitability": "requires_normalization",
+    "reference_answer_quality": "questionable",
+    "question_quality": "well_specified",
+    "justification": "Knoxville matches the reference, but the passage only places a 1935 organizational meeting there and does not locate the society itself."
+  },
+  "2hop__274688_23198": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that Nkwerre is a local government area in Imo State, Nigeria."
+  },
+  "2hop__609454_56101": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage identifies Paul D'Amour as the first bass guitarist for Tool."
+  },
+  "2hop__33326_81382": {
+    "semantic_correctness": "incorrect",
+    "grounding": "supported",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "ambiguous",
+    "question_quality": "ambiguous",
+    "justification": "Guam and the Northern Mariana Islands are mentioned as statehood contenders, but the list omits the reference Puerto Rico and the passages name many other proposals."
+  },
+  "2hop__414653_90697": {
+    "semantic_correctness": "abstention",
+    "grounding": "not_applicable",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "questionable",
+    "question_quality": "well_specified",
+    "justification": "The prediction says the passages do not mention Mbarara, and none of them establishes the reference Uganda."
+  },
+  "2hop__382303_14960": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "ambiguous",
+    "question_quality": "ambiguous",
+    "justification": "One Leckie Range is in Antarctica, but another passage places a Leckie Range in British Columbia, so the continent is not unique."
+  },
+  "2hop__96782_94210": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "requires_normalization",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage says the portrait is housed in the Uffizi Gallery, a more precise form of the reference Uffizi."
+  },
+  "2hop__50509_228553": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "All three passages identify Just the Way You Are as a song and single by Billy Joel."
+  },
+  "2hop__571268_3983": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "requires_normalization",
+    "reference_answer_quality": "ambiguous",
+    "question_quality": "well_specified",
+    "justification": "The passage places the club in the Democratic Republic of Congo, a more precise form of the ambiguous reference Congo."
+  },
+  "2hop__159005_88700": {
+    "semantic_correctness": "uncertain",
+    "grounding": "uncertain",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "questionable",
+    "question_quality": "underspecified",
+    "justification": "The passages say Neptune is slightly more massive than Uranus but never mention a minimum mass or Jupiter, and the question does not say whose mass is meant."
+  },
+  "2hop__129098_83815": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage places Bluffton Airport in Hancock County, Ohio."
+  },
+  "2hop__756789_61463": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage says Meat City was written by John Lennon and released on his album Mind Games."
+  },
+  "2hop__106197_35376": {
+    "semantic_correctness": "abstention",
+    "grounding": "not_applicable",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "questionable",
+    "question_quality": "well_specified",
+    "justification": "The prediction says the passages do not give a country for game pie, and consumption in the Roman Empire does not establish that reference as the country."
+  },
+  "2hop__136275_240540": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage presents Russell's teapot as an analogy formulated by the philosopher Bertrand Russell."
+  },
+  "2hop__130689_768304": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage places Hazel Green Town Hall in the village of Hazel Green, Wisconsin."
+  }
+}

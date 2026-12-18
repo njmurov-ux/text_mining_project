@@ -1,0 +1,35 @@
+{
+  "n_rows": 200,
+  "n_questions": 100,
+  "passage_mismatches": [],
+  "reader_v2": {
+    "hop1_exact_match": 0.53,
+    "hop1_token_f1": 0.633452380952381,
+    "final_exact_match": 0.26,
+    "final_token_f1": 0.3633593073593074,
+    "abstention_rate": 0.2,
+    "malformed_rate": 0.0,
+    "coverage": 0.8,
+    "hop2_attempted": 80,
+    "hop2_support_recall_at_3": 0.675,
+    "termination": {
+      "completed": 80,
+      "hop1_abstention": 20
+    }
+  },
+  "reader_v2_best_effort": {
+    "hop1_exact_match": 0.53,
+    "hop1_token_f1": 0.6286609953265125,
+    "final_exact_match": 0.27,
+    "final_token_f1": 0.3799180375180375,
+    "abstention_rate": 0.0,
+    "malformed_rate": 0.02,
+    "coverage": 0.98,
+    "hop2_attempted": 98,
+    "hop2_support_recall_at_3": 0.5612244897959183,
+    "termination": {
+      "completed": 98,
+      "hop1_malformed": 2
+    }
+  }
+}

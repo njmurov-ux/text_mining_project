@@ -1,0 +1,19 @@
+{
+  "build_seconds": 40.01948519994039,
+  "corpus_id": "ad4166942627707b",
+  "n_diagnostic": 160,
+  "n_eligible_twohop_pool": 14374,
+  "n_paragraphs_before_dedup": 398724,
+  "n_phase2c_rows": 7019,
+  "n_training_questions_scanned": 19938,
+  "n_unique_paragraphs": 84424,
+  "shape_counts": {
+    "2hop": 14376,
+    "3hop1": 3737,
+    "3hop2": 650,
+    "4hop1": 648,
+    "4hop2": 127,
+    "4hop3": 400
+  },
+  "validation_file_used": false
+}

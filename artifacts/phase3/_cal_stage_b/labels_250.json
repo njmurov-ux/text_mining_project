@@ -1,0 +1,402 @@
+{
+  "2hop__766079_687470": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that Le nuove musiche is a collection by the composer Giulio Caccini."
+  },
+  "2hop__87722_3430": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passages state that Carrie Underwood performs the NBC Sunday Night Football opening theme."
+  },
+  "2hop__50951_47314": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that May We All was recorded by Florida Georgia Line and Tim McGraw."
+  },
+  "2hop__852082_31296": {
+    "semantic_correctness": "abstention",
+    "grounding": "not_applicable",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "questionable",
+    "question_quality": "well_specified",
+    "justification": "The response says no residence is given, and the passages record Shea's Knoxville birthplace, Tennessee service, and Evansville diocese without naming a residence."
+  },
+  "2hop__323052_176951": {
+    "semantic_correctness": "abstention",
+    "grounding": "not_applicable",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "questionable",
+    "question_quality": "well_specified",
+    "justification": "The response says the passages do not mention Zouk Mikael, and none of them identifies Lebanon as its country."
+  },
+  "2hop__70910_65477": {
+    "semantic_correctness": "incorrect",
+    "grounding": "unsupported",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "ambiguous",
+    "question_quality": "ambiguous",
+    "justification": "The prediction gives the year 2018, and the passages list Villanova championships in 1985, 2016, and 2018 without defining which season last year means."
+  },
+  "2hop__231817_781580": {
+    "semantic_correctness": "abstention",
+    "grounding": "not_applicable",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "questionable",
+    "question_quality": "well_specified",
+    "justification": "The response says no language is stated, and calling Sahakdukht an Armenian hymn composer does not state a language she spoke, wrote, or signed."
+  },
+  "2hop__88865_86706": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passages state that Roger Federer holds the Open Era record for the most Gentlemen's Singles titles at Wimbledon, with eight."
+  },
+  "2hop__177131_646483": {
+    "semantic_correctness": "abstention",
+    "grounding": "not_applicable",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "questionable",
+    "question_quality": "well_specified",
+    "justification": "The answer Unknown withholds an owner, and the passages place Auestadion in Kassel as the home of KSV Hessen Kassel without naming an owner."
+  },
+  "2hop__744038_25910": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "requires_normalization",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that Concord International Centre is under construction in Chongqing, China, a more precise form of Chongqing."
+  },
+  "2hop__934_1094": {
+    "semantic_correctness": "correct",
+    "grounding": "unsupported",
+    "bridge_suitability": "requires_normalization",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "Apple Inc. is the same company as Apple, and the passages say only that Apple Inc. designed and marketed the iPod."
+  },
+  "2hop__490646_23198": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that Sandamu is a Local Government Area in Katsina State, Nigeria."
+  },
+  "2hop__136505_4632": {
+    "semantic_correctness": "correct",
+    "grounding": "unsupported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "ambiguous",
+    "justification": "Turkey matches the reference for this Turkish film, and the passages describe a Turkish production and the planet G.O.R.A. without stating a place the work is in."
+  },
+  "2hop__103893_55731": {
+    "semantic_correctness": "incorrect",
+    "grounding": "unsupported",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage calls Ștefan Plavăț a Romanian activist whose group was active in South-Western Romania, which does not state that region as where he was from."
+  },
+  "2hop__788541_72036": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that Amuria is a town in the Eastern Region of Uganda."
+  },
+  "2hop__129644_83815": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that Timken High School was a high school in Canton, Ohio."
+  },
+  "2hop__836904_501351": {
+    "semantic_correctness": "abstention",
+    "grounding": "not_applicable",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "questionable",
+    "question_quality": "well_specified",
+    "justification": "The response says the passages do not mention Steven King, and they never state an education at Brown University."
+  },
+  "2hop__563683_100480": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that the head of Ball Glacier lies on the east side of the Royal Society Range."
+  },
+  "2hop__684093_79175": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that CBVX-FM broadcasts Radio-Canada's Ici Musique network at 95.3 FM in Quebec City."
+  },
+  "2hop__255953_7672": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that George Greenamyer earned a BFA at the Philadelphia College of Art and an MFA at the University of Kansas, so the reference sits inside a two-school list."
+  },
+  "2hop__414328_160851": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that Marigot is the largest settlement of Saint Andrew Parish in northeastern Dominica."
+  },
+  "2hop__84294_47878": {
+    "semantic_correctness": "incorrect",
+    "grounding": "supported",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passages call Boney M. a German group originally based in West Germany, and Germany is a broader place than the reference West Germany."
+  },
+  "2hop__487591_7643": {
+    "semantic_correctness": "abstention",
+    "grounding": "not_applicable",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "Not specified in the passages refuses an answer even though the passage says Tyrel Reed played for the University of Kansas across four seasons there."
+  },
+  "2hop__746775_84477": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that SS Nomadic was a steamship of the White Star Line."
+  },
+  "2hop__424388_58115": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that Not a Moment Too Soon is the second album by Tim McGraw."
+  },
+  "2hop__456823_80884": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that Louis Deniset was a Liberal Party of Canada member."
+  },
+  "2hop__540120_1136": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that the Pokémon Mini was designed and manufactured by Nintendo."
+  },
+  "2hop__853807_39199": {
+    "semantic_correctness": "abstention",
+    "grounding": "not_applicable",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The response says no military branch is specified even though the passage calls Otho Prior-Palmer a British Army officer."
+  },
+  "2hop__324178_83854": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that Kamananga is a village in South Kivu, Democratic Republic of the Congo."
+  },
+  "2hop__764465_126539": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that Em Toda Parte is the second studio album by Violeta de Outono."
+  },
+  "2hop__636226_39199": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that Mathew Hughes was a private in the 7th Regiment of Foot of the British Army."
+  },
+  "2hop__423929_79175": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that Owen Murphy died in Quebec City."
+  },
+  "2hop__45570_76249": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passages state that the 2004 World Series featured the Boston Red Sox against the St. Louis Cardinals."
+  },
+  "2hop__254791_82827": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that Whatchulookinat is a single released by Whitney Houston."
+  },
+  "2hop__665086_20093": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that Barcelona was released by Freddie Mercury and Montserrat Caballé, so the reference sits inside a two-performer list."
+  },
+  "2hop__145939_90736": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage's life dates place Daniel William Coquillett's death on 7 July 1911 in Atlantic City, New Jersey."
+  },
+  "2hop__791841_83854": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that Kifuka is a village in South Kivu, Democratic Republic of the Congo."
+  },
+  "2hop__511953_83854": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that Bafwabaka is a place in the eastern Democratic Republic of the Congo."
+  },
+  "2hop__33326_79217": {
+    "semantic_correctness": "uncertain",
+    "grounding": "supported",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "ambiguous",
+    "question_quality": "ambiguous",
+    "justification": "The passages describe several proposed additions, including Guam with the Northern Mariana Islands, and also mention Puerto Rico among other proposals, so no single territory is established."
+  },
+  "2hop__161414_54206": {
+    "semantic_correctness": "abstention",
+    "grounding": "not_applicable",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "questionable",
+    "question_quality": "underspecified",
+    "justification": "The response says the passages mention no creature, and they never place a creature in Puerto Rico."
+  },
+  "2hop__187802_36388": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that Pulmankijärvi is a lake in Lapland in Finland."
+  },
+  "2hop__446714_84477": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that Edward Smith entered the service of the White Star Line."
+  },
+  "2hop__142469_127375": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that Violent and Lazy is a single by Grinspoon."
+  },
+  "2hop__365753_77478": {
+    "semantic_correctness": "incorrect",
+    "grounding": "supported",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "valid",
+    "question_quality": "ambiguous",
+    "justification": "The passage lists Milt Rehnquist as a lineman for the Kansas City Blues and also for the New York Giants, so the prediction names a different team from the reference."
+  },
+  "2hop__106409_161232": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage calls The Death of a Lumberjack a 1973 Canadian drama film."
+  },
+  "2hop__411472_21587": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "requires_normalization",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that Dean Benjamin McLaughlin died on December 8, 1965, in Ann Arbor, Michigan, a more precise form of Ann Arbor."
+  },
+  "2hop__27670_27669": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "ambiguous",
+    "justification": "The passage states that St. John's is one of the oldest settlements in North America, which matches the reference, and it also names other older settlements."
+  },
+  "2hop__136889_52356": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that The Mighty Celt is a film set in Northern Ireland."
+  },
+  "2hop__130545_45142": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that the Chesapeake City Bridge is in Chesapeake City, Maryland."
+  },
+  "2hop__105336_91469": {
+    "semantic_correctness": "uncertain",
+    "grounding": "uncertain",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The prediction breaks off after calling Rob-B-Hood a 2006 work and never names a country, while the passage calls it a Hong Kong film."
+  }
+}

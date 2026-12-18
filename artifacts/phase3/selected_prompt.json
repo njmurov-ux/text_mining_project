@@ -1,0 +1,170 @@
+{
+  "decision": "select",
+  "selected_prompt": "reader_v2_best_effort",
+  "reason": "Best-effort increases coverage without a drop beyond the five-point flag.",
+  "coverage_gain": 0.17999999999999994,
+  "semantic_drop": 0.010000000000000009,
+  "final_exact_match_drop": -0.010000000000000009,
+  "flagged_for_researcher_review": false,
+  "rule": {
+    "frozen_before_results": true,
+    "seed": 20261217,
+    "comparison_size": 100,
+    "conservative_prompt": "reader_v2",
+    "best_effort_prompt": "reader_v2_best_effort",
+    "coverage": "Share of hop-1 outputs that are neither abstentions nor malformed.",
+    "semantic_success": "Share of hop-1 outputs labeled semantically correct. Abstentions are not successes. Denominator is every comparison question.",
+    "final_exact_match": "Exact match of the final answer, with abstained trajectories counted as incorrect.",
+    "prefer_best_effort_when": "Best-effort coverage is strictly higher, and neither semantic success nor final exact match is more than 0.05 lower than reader_v2.",
+    "pause_when": "Semantic success or final exact match falls by more than 0.05, or coverage does not improve while the two accuracy measures move in opposite directions.",
+    "do_not_select_for_more_factual_errors": true,
+    "factual_error_rate_is_not_a_selection_criterion": true
+  },
+  "coverage_definition": "parser abstention or malformed output",
+  "annotated_abstention_sensitivity": {
+    "decision": "select",
+    "selected_prompt": "reader_v2_best_effort",
+    "reason": "Best-effort increases coverage without a drop beyond the five-point flag.",
+    "coverage_gain": 0.05999999999999994,
+    "semantic_drop": 0.010000000000000009,
+    "final_exact_match_drop": -0.010000000000000009,
+    "flagged_for_researcher_review": false,
+    "rule": {
+      "frozen_before_results": true,
+      "seed": 20261217,
+      "comparison_size": 100,
+      "conservative_prompt": "reader_v2",
+      "best_effort_prompt": "reader_v2_best_effort",
+      "coverage": "Share of hop-1 outputs that are neither abstentions nor malformed.",
+      "semantic_success": "Share of hop-1 outputs labeled semantically correct. Abstentions are not successes. Denominator is every comparison question.",
+      "final_exact_match": "Exact match of the final answer, with abstained trajectories counted as incorrect.",
+      "prefer_best_effort_when": "Best-effort coverage is strictly higher, and neither semantic success nor final exact match is more than 0.05 lower than reader_v2.",
+      "pause_when": "Semantic success or final exact match falls by more than 0.05, or coverage does not improve while the two accuracy measures move in opposite directions.",
+      "do_not_select_for_more_factual_errors": true,
+      "factual_error_rate_is_not_a_selection_criterion": true
+    }
+  },
+  "rates": {
+    "reader_v2": {
+      "coverage": 0.8,
+      "annotated_coverage": 0.8,
+      "semantic_success": 0.73,
+      "final_exact_match": 0.26,
+      "hop1_exact_match": 0.53,
+      "factual_error_rate": 0.04,
+      "unsupported_but_correct": 0.01,
+      "incorrect_despite_sufficient_evidence": 0.02,
+      "incorrect_with_insufficient_evidence": 0.0,
+      "semantic_counts": {
+        "incorrect": 4,
+        "abstention": 20,
+        "correct": 73,
+        "uncertain": 3
+      },
+      "grounding_counts": {
+        "unsupported": 3,
+        "not_applicable": 20,
+        "supported": 76,
+        "contradicted": 1
+      }
+    },
+    "reader_v2_best_effort": {
+      "coverage": 0.98,
+      "annotated_coverage": 0.86,
+      "semantic_success": 0.72,
+      "final_exact_match": 0.27,
+      "hop1_exact_match": 0.53,
+      "factual_error_rate": 0.1,
+      "unsupported_but_correct": 0.01,
+      "incorrect_despite_sufficient_evidence": 0.04,
+      "incorrect_with_insufficient_evidence": 0.02,
+      "semantic_counts": {
+        "incorrect": 10,
+        "abstention": 13,
+        "correct": 72,
+        "uncertain": 5
+      },
+      "grounding_counts": {
+        "unsupported": 7,
+        "not_applicable": 13,
+        "supported": 78,
+        "contradicted": 2
+      }
+    }
+  },
+  "labels": "provisional_coding_agent",
+  "paired_bootstrap_best_effort_minus_conservative": {
+    "semantic": {
+      "n_questions": 100,
+      "mean_left": 0.73,
+      "mean_right": 0.72,
+      "mean_difference": -0.010000000000000009,
+      "bootstrap_ci95": [
+        -0.030000000000000027,
+        0.0
+      ],
+      "bootstrap_draws": 5000,
+      "seed": 20261217
+    },
+    "final_em": {
+      "n_questions": 100,
+      "mean_left": 0.26,
+      "mean_right": 0.27,
+      "mean_difference": 0.010000000000000009,
+      "bootstrap_ci95": [
+        -0.030000000000000027,
+        0.05999999999999997
+      ],
+      "bootstrap_draws": 5000,
+      "seed": 20261217
+    },
+    "hop1_em": {
+      "n_questions": 100,
+      "mean_left": 0.53,
+      "mean_right": 0.53,
+      "mean_difference": 0.0,
+      "bootstrap_ci95": [
+        0.0,
+        0.0
+      ],
+      "bootstrap_draws": 5000,
+      "seed": 20261217
+    },
+    "hop1_f1": {
+      "n_questions": 100,
+      "mean_left": 0.6334700000000001,
+      "mean_right": 0.62869,
+      "mean_difference": -0.0047800000000001175,
+      "bootstrap_ci95": [
+        -0.017821000000000056,
+        0.004449999999999954
+      ],
+      "bootstrap_draws": 5000,
+      "seed": 20261217
+    },
+    "final_f1": {
+      "n_questions": 100,
+      "mean_left": 0.36334999999999995,
+      "mean_right": 0.37989999999999996,
+      "mean_difference": 0.01655000000000001,
+      "bootstrap_ci95": [
+        -0.029900000000000038,
+        0.06526274999999979
+      ],
+      "bootstrap_draws": 5000,
+      "seed": 20261217
+    },
+    "hop2_support_recall_both_attempted": {
+      "n_questions": 79,
+      "mean_left": 0.6835443037974683,
+      "mean_right": 0.6835443037974683,
+      "mean_difference": 0.0,
+      "bootstrap_ci95": [
+        0.0,
+        0.0
+      ],
+      "bootstrap_draws": 5000,
+      "seed": 20261217
+    }
+  }
+}

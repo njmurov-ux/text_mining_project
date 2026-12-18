@@ -1,0 +1,402 @@
+{
+  "2hop__64129_25092": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "ambiguous",
+    "justification": "Brazil matches the reference, and the FIFA World Cup passages give Brazil five titles against four or fewer for every other listed winner, although the question does not say which world cup."
+  },
+  "2hop__104870_93486": {
+    "semantic_correctness": "abstention",
+    "grounding": "not_applicable",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "questionable",
+    "question_quality": "well_specified",
+    "justification": "Unknown is a refusal, and schooling in Ghana does not establish Kaakie's citizenship."
+  },
+  "2hop__180158_92444": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "ambiguous",
+    "justification": "Justin Bieber is the artist of My World Tour and matches the reference, although the passage also names several supporting participants."
+  },
+  "2hop__3880_85088": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The BBC's Paul Danahar says they were and still are banned from reporting in Tibet."
+  },
+  "2hop__152290_5303": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "Two Eleven is stated to be the debut release with RCA Records, which is the reference label."
+  },
+  "2hop__656795_55584": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The Tarkwa mine is called one of the largest gold mines in Ghana and is placed in that country's Western Region."
+  },
+  "2hop__14167_1094": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage says Macintosh clones hurt Apple financially by cannibalizing sales of Apple's own systems."
+  },
+  "2hop__85475_8322": {
+    "semantic_correctness": "abstention",
+    "grounding": "not_applicable",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "questionable",
+    "question_quality": "well_specified",
+    "justification": "The response says the passages do not identify a ruler who governed instead of a king or queen, and Oliver Cromwell is never mentioned."
+  },
+  "2hop__131380_555599": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The Glick–Sower House is located in Marshalltown, Iowa, so the state is Iowa."
+  },
+  "2hop__230279_47336": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "requires_normalization",
+    "reference_answer_quality": "valid",
+    "question_quality": "ambiguous",
+    "justification": "Winnipeg Beach, Manitoba is a more precise location than Manitoba, and the station is said to broadcast in Winnipeg Beach, Manitoba, while the question does not fix the administrative level."
+  },
+  "2hop__47356_66008": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "Saint Paul is stated to be the capital of the U.S. state of Minnesota."
+  },
+  "2hop__250315_64214": {
+    "semantic_correctness": "abstention",
+    "grounding": "not_applicable",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "Unknown is a refusal, even though the passage says Any Road is a song by George Harrison that he began writing."
+  },
+  "2hop__666244_6660": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "Punta Senyalada is stated to be a mountain of Catalonia, Spain."
+  },
+  "2hop__798439_64689": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "requires_normalization",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "Santa Rosa, California is a more precise form of Santa Rosa, and the brewery is in downtown Santa Rosa, California."
+  },
+  "2hop__466197_55630": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "requires_normalization",
+    "reference_answer_quality": "valid",
+    "question_quality": "ambiguous",
+    "justification": "Gulfport–Biloxi, Mississippi is a more precise form of Mississippi and the station is based there, while the question does not fix the administrative level."
+  },
+  "2hop__199053_161358": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "Rude Awakening is the first live album by the band Megadeth."
+  },
+  "2hop__665127_66282": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "requires_normalization",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "Abbott was an army officer in the British East India Company, the same employer as the East India Company under its fuller name."
+  },
+  "2hop__642226_492916": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "In Love with an Angel is stated to be a single released by Maria Arredondo."
+  },
+  "2hop__589629_54210": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "Postipuu School is a primary school in Espoo, Finland."
+  },
+  "2hop__146459_42277": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "Jan Białostocki died in Warsaw."
+  },
+  "2hop__3444_71986": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "requires_normalization",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "Hudson is the Idol the passage says won an Academy Award, the same person as Jennifer Hudson, though only the surname is given."
+  },
+  "2hop__26947_59695": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "Spanish is stated to be the second most commonly spoken language in Oklahoma."
+  },
+  "2hop__628665_44959": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "Innocent is a song written and recorded by Taylor Swift."
+  },
+  "2hop__144908_351187": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "requires_normalization",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "Helen Hardin was born in Albuquerque, New Mexico, a more precise form of Albuquerque."
+  },
+  "2hop__737534_93486": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The Awutu/Senya District is one of the districts in the Central Region of Ghana."
+  },
+  "2hop__74152_68700": {
+    "semantic_correctness": "abstention",
+    "grounding": "not_applicable",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "questionable",
+    "question_quality": "well_specified",
+    "justification": "The response says the passages do not name the author of that phrase, and they never establish Jesus as the writer."
+  },
+  "2hop__841732_701819": {
+    "semantic_correctness": "uncertain",
+    "grounding": "supported",
+    "bridge_suitability": "uncertain",
+    "reference_answer_quality": "questionable",
+    "question_quality": "ambiguous",
+    "justification": "North East England is stated for Newcastle upon Tyne, but the question does not say which Newcastle and the reference New Brunswick is not in the passages."
+  },
+  "2hop__128804_351187": {
+    "semantic_correctness": "abstention",
+    "grounding": "not_applicable",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "questionable",
+    "question_quality": "well_specified",
+    "justification": "The response says the passages do not mention KPEK, and Albuquerque is not established as its city of license."
+  },
+  "2hop__106299_159597": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "Nightwish is a symphonic metal band from Kitee, Finland, and is called a Finnish band."
+  },
+  "2hop__134180_278446": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "Rupert Betheras is described as playing for the Collingwood Football Club and later being delisted from that squad."
+  },
+  "2hop__136166_23249": {
+    "semantic_correctness": "abstention",
+    "grounding": "not_applicable",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "questionable",
+    "question_quality": "well_specified",
+    "justification": "The response says the passages do not state the namesake, and discovery in Nigeria does not by itself establish that the mineral was named after Nigeria."
+  },
+  "2hop__20875_261307": {
+    "semantic_correctness": "abstention",
+    "grounding": "not_applicable",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "questionable",
+    "question_quality": "underspecified",
+    "justification": "The response says nobody is described as growing up listening to David Bowie, the question does not identify a unique person, and Madonna is not mentioned."
+  },
+  "2hop__197516_181429": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "Christmas Tree is stated to be a song by Lady Gaga."
+  },
+  "2hop__572363_32631": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "German submarine U-546 was operated by Nazi Germany's Kriegsmarine."
+  },
+  "2hop__99245_15014": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "Jacobsen Head is an ice-covered headland on the Walgreen Coast of Marie Byrd Land, Antarctica."
+  },
+  "2hop__796602_52453": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "Vongvanij was born in Hawaii."
+  },
+  "2hop__92702_731379": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The Killing of a Sacred Deer had begun principal photography in Cincinnati."
+  },
+  "2hop__157763_297392": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage identifies the town of Coomassie as modern-day Kumasi."
+  },
+  "2hop__635510_565667": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "K+S is a German chemical company headquartered in Kassel."
+  },
+  "2hop__680238_39199": {
+    "semantic_correctness": "abstention",
+    "grounding": "not_applicable",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "questionable",
+    "question_quality": "well_specified",
+    "justification": "The response says the passages do not mention Arthur Bliss, and the British Army is not established for him."
+  },
+  "2hop__25478_69291": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The Sing-Off featured groups from the United States and Puerto Rico, and Nota is an all-male group from Puerto Rico."
+  },
+  "2hop__106652_36388": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "Konstsamfundet is a Finnish association, so the country is Finland."
+  },
+  "2hop__107159_91469": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "All About Ah-Long is a 1989 Hong Kong family drama film."
+  },
+  "2hop__653743_20315": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "requires_normalization",
+    "reference_answer_quality": "valid",
+    "question_quality": "ambiguous",
+    "justification": "Aizawl district, Mizoram, India is a more precise location path containing Mizoram, and the village is placed in all three, while the question does not fix the administrative level."
+  },
+  "2hop__377365_61952": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "Star Wars: The Clone Wars is an animated series created by George Lucas."
+  },
+  "2hop__129041_58935": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "WYNK-FM is licensed to Baton Rouge, Louisiana, and its studios are in Baton Rouge."
+  },
+  "2hop__647527_68172": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "requires_normalization",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "Rebecca Sorensen is an American skeleton racer, so the sport is skeleton, given in the form skeleton racing."
+  },
+  "2hop__607743_160851": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "Dublanc is a village on the west coast of Dominica."
+  },
+  "2hop__441183_4192": {
+    "semantic_correctness": "abstention",
+    "grounding": "not_applicable",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "questionable",
+    "question_quality": "well_specified",
+    "justification": "The response says the passages do not mention Charles Lawrence's education, and Rensselaer Polytechnic Institute is not established."
+  },
+  "2hop__115618_120682": {
+    "semantic_correctness": "abstention",
+    "grounding": "not_applicable",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The response says the passages do not specify who developed the locomotive, even though they place the design under the United States Railroad Administration."
+  }
+}

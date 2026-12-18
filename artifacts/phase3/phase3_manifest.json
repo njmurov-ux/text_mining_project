@@ -1,0 +1,50 @@
+{
+  "phase": 3,
+  "recommendation": "NO-GO",
+  "annotation_status": "provisional_coding_agent",
+  "estimator_status": "exploratory_compact",
+  "corpus_id": "20e30986060724f3",
+  "phase2d_prefix_id": "ad4166942627707b",
+  "prefix_matches_phase2d": true,
+  "n_unique_paragraphs": 101788,
+  "n_added_beyond_phase2d": 17364,
+  "validation_fields_retained": ["title", "text"],
+  "held_out_questions_executed": false,
+  "held_out_question_text_loaded": false,
+  "held_out_answers_loaded": false,
+  "held_out_support_flags_loaded": false,
+  "recovery_policy_executed": false,
+  "recovery_threshold_selected": false,
+  "selected_prompt": "reader_v2_best_effort",
+  "reader_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+  "dense_revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+  "dataset_revision": "22873a405dd809893b22ada0b499299fb612d2df",
+  "seed": 20261217,
+  "bootstrap_draws": 5000,
+  "splits": {
+    "prompt_comparison": 100,
+    "calibration": 300,
+    "development": 100,
+    "evaluation_executed": 0
+  },
+  "environment": {
+    "local_python": "3.12.10",
+    "local_sklearn": "1.10.0",
+    "local_numpy": "2.5.5",
+    "gpu": "Tesla T4",
+    "logistic_fit": "local CPU"
+  },
+  "acceptance": {
+    "AC1_frozen_corpus_without_held_out_annotations": true,
+    "AC2_prompt_comparison": true,
+    "AC3_calibration_and_development_predictions": true,
+    "AC4_separate_semantic_grounding_and_sufficiency_labels": true,
+    "AC5_eight_features_assessed": true,
+    "AC6_class_balance_before_fitting": true,
+    "AC7_estimators_subject_to_feasibility": true,
+    "AC8_discrimination_and_calibration_with_uncertainty": true,
+    "AC9_error_propagation_and_dependence_sensitivity": true,
+    "AC10_required_files": true,
+    "AC11_held_out_and_recovery_not_run": true
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "held_out_questions_used": false,
+  "n_hops": 320,
+  "n_questions": 160,
+  "query_type": "gold_bridge",
+  "recall_at_3": 0.771875,
+  "recall_at_3_hop1": 0.85,
+  "recall_at_3_hop2": 0.69375
+}

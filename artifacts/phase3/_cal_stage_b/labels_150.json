@@ -1,0 +1,402 @@
+{
+  "2hop__95494_85856": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "valid",
+    "question_quality": "ambiguous",
+    "justification": "The passage credits Andy Griffith as starring and names the other listed actors as featuring, so every name is supported and the reference is included, but the multi-person list is not a usable bridge."
+  },
+  "2hop__137703_68782": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "Rafael Alberti is called a Spanish poet and is grouped with Spanish-language writers, which supports Spanish."
+  },
+  "2hop__688913_86840": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that Charles Macpherson later studied music at the Royal Academy of Music."
+  },
+  "2hop__547769_126070": {
+    "semantic_correctness": "abstention",
+    "grounding": "not_applicable",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "questionable",
+    "question_quality": "well_specified",
+    "justification": "The prediction refuses because the passages never mention EGREM, so Havana is not established as its headquarters."
+  },
+  "2hop__15833_653391": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "underspecified",
+    "justification": "The NES passage states that Mattel handled distribution for the other region, although the question’s phrase “the other region” has no antecedent."
+  },
+  "2hop__101168_14971": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "Palmer Land is described as part of Antarctica, and Antarctica is listed as a continent."
+  },
+  "2hop__10814_158398": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The computer passage explicitly gives SQL as an example of a 4GL."
+  },
+  "2hop__500117_4037": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The mountains are placed in Eastern Congo (DRC), and Democratic Republic of the Congo is the same country in a more precise form."
+  },
+  "2hop__614608_565667": {
+    "semantic_correctness": "abstention",
+    "grounding": "not_applicable",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "questionable",
+    "question_quality": "well_specified",
+    "justification": "Unknown is a refusal, and the passages only say Arnold Bode was born in Kassel and later returned there, not that he died there."
+  },
+  "2hop__799517_599261": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "Rattlesnake Canyon is placed in west central Colorado."
+  },
+  "2hop__653338_68183": {
+    "semantic_correctness": "abstention",
+    "grounding": "not_applicable",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "questionable",
+    "question_quality": "well_specified",
+    "justification": "The prediction refuses because the passages never mention the Teso sub-region, so Uganda is not established."
+  },
+  "2hop__104438_58128": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "Anthony Ukpo is identified as Governor of Rivers State, Nigeria."
+  },
+  "2hop__772122_851079": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The Essence Part One is described as an album by pianist Ahmad Jamal featuring his performances."
+  },
+  "2hop__147087_19309": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The biographical dates place Alfredo Ripstein’s death on January 20, 2007, in Mexico City."
+  },
+  "2hop__12474_446818": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The dollar passage cites Alexander Hamilton’s suggestion to Congress of a fixed 15:1 silver-to-gold ratio."
+  },
+  "2hop__143039_20122": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "ambiguous",
+    "question_quality": "ambiguous",
+    "justification": "The liner credits Jimmy Page, John Paul Jones, and John Bonham, while Led Zeppelin is only the band on whose album the song appears, so the reference creator is not established and the list cannot bridge."
+  },
+  "2hop__89253_330515": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "In The Wonderful Wizard of Oz, Dorothy is an orphan from a farm on the prairies of Kansas."
+  },
+  "2hop__635510_646483": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "K+S AG is described as a German chemical company headquartered in Kassel."
+  },
+  "2hop__74052_52448": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "ambiguous",
+    "question_quality": "ambiguous",
+    "justification": "The passages say Miley Stewart’s secret identity is Hannah Montana and that Miley Cyrus portrays her, so Stewart is the supported in-show name while the actress reading of the reference is a separate question."
+  },
+  "2hop__747380_421384": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "requires_normalization",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "Cua Bac Church is in Hanoi, Vietnam, so the prediction includes the reference city plus a country qualifier that needs to be dropped for a single bridge."
+  },
+  "2hop__821561_63489": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passages say Ed Sheeran wrote “I See Fire” after being asked to write a song for the film."
+  },
+  "2hop__469799_699691": {
+    "semantic_correctness": "abstention",
+    "grounding": "not_applicable",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "questionable",
+    "question_quality": "well_specified",
+    "justification": "The prediction says the lyricist cannot be determined, and the passages identify Ram as an album by Paul and Linda McCartney without stating who wrote the lyrics."
+  },
+  "2hop__199858_77346": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "valid",
+    "question_quality": "ambiguous",
+    "justification": "Willie Ellison is said to have played for both the Los Angeles Rams and the Kansas City Chiefs, so the reference is included but the two-team list is not a usable bridge."
+  },
+  "2hop__82744_71774": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passages say Nigeria overtook South Africa as Africa’s largest economy in 2014 and rank Nigeria first by 2017 nominal GDP."
+  },
+  "2hop__589356_135304": {
+    "semantic_correctness": "abstention",
+    "grounding": "not_applicable",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "questionable",
+    "question_quality": "well_specified",
+    "justification": "The prediction says no producer is named, and the passages identify John Cale as the soundtrack album’s composer rather than its producer."
+  },
+  "2hop__132318_91253": {
+    "semantic_correctness": "incorrect",
+    "grounding": "supported",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "valid",
+    "question_quality": "ambiguous",
+    "justification": "The passage states those coordinates for an escarpment on Mercury, so the coordinates are grounded but are not the reference place Mercury."
+  },
+  "2hop__13965_14002": {
+    "semantic_correctness": "abstention",
+    "grounding": "not_applicable",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "questionable",
+    "question_quality": "ambiguous",
+    "justification": "The prediction says no favorite child is given, and none of the passages about the various Henrys establishes John as anyone’s favorite child."
+  },
+  "2hop__348885_2702": {
+    "semantic_correctness": "abstention",
+    "grounding": "not_applicable",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "questionable",
+    "question_quality": "well_specified",
+    "justification": "The prediction refuses because the passages never mention Casseurs Flowters, so rap is not established as its genre."
+  },
+  "2hop__571018_56101": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "Hartmut Enke is described as best known as the bass guitarist in Ash Ra Tempel."
+  },
+  "2hop__452247_135703": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "Gurara is identified as a Local Government Area in Niger State, Nigeria."
+  },
+  "2hop__752850_556534": {
+    "semantic_correctness": "abstention",
+    "grounding": "not_applicable",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "questionable",
+    "question_quality": "well_specified",
+    "justification": "The prediction refuses because the passages do not mention Kashif Ibrahim, so Karachi is not established as his birthplace."
+  },
+  "2hop__101267_14960": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage opens by locating Leverett Glacier in Antarctica, which is listed as a continent."
+  },
+  "2hop__864135_14971": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "Champness Glacier is placed in Victoria Land, Antarctica, and on the Pennell Coast, a portion of Antarctica."
+  },
+  "2hop__225420_61232": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "ambiguous",
+    "justification": "Donald Igwebuike is said to have played for the Tampa Bay Buccaneers, which matches the reference, although the passage also names other teams."
+  },
+  "2hop__302535_58057": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "requires_normalization",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "Belvedere Island is an unincorporated community in Marin County, California, so the prediction adds a state qualifier to the reference county."
+  },
+  "2hop__129906_62851": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "Elk Landing is a historic home at Elkton, Cecil County, Maryland."
+  },
+  "2hop__20862_261307": {
+    "semantic_correctness": "abstention",
+    "grounding": "not_applicable",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "questionable",
+    "question_quality": "underspecified",
+    "justification": "The prediction says the passages do not name who popularized dance music, and Madonna is never mentioned."
+  },
+  "2hop__849185_10690": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "Praia is described as a municipality of Cape Verde and as the capital of Cape Verde."
+  },
+  "2hop__62355_13787": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The Sermon on the Mount is called the longest continuous section of Jesus speaking in the New Testament."
+  },
+  "2hop__544987_61463": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "Acoustic is a compilation of John Lennon demos, studio recordings, and live performances."
+  },
+  "2hop__658536_44760": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "requires_normalization",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "Inkling is an American company based in San Francisco, California, so the prediction adds the state to the reference city."
+  },
+  "2hop__410410_228553": {
+    "semantic_correctness": "abstention",
+    "grounding": "not_applicable",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The prediction refuses to name a performer even though the passage says “Goodnight Saigon” was written by Billy Joel and appeared on his album."
+  },
+  "2hop__799095_759679": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "Jana Aranya is described as a 1976 Bengali film directed by Satyajit Ray."
+  },
+  "2hop__136490_49870": {
+    "semantic_correctness": "abstention",
+    "grounding": "not_applicable",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The prediction says no location is specified even though Kate Reed works at the San Francisco law firm her father started."
+  },
+  "2hop__109004_170204": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage says the painting is by Giorgio de Chirico, and the prediction attributes it to him, but the name is cut off inside a sentence and cannot bridge."
+  },
+  "2hop__131489_52794": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "Kodangallu is described as a locality in Moodabidri in the state of Karnataka."
+  },
+  "2hop__144760_75679": {
+    "semantic_correctness": "abstention",
+    "grounding": "not_applicable",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "questionable",
+    "question_quality": "well_specified",
+    "justification": "The prediction says the birth city is not given, and the passage only describes a move from Shandong to Beijing without stating where Wang Xiaolong was born."
+  },
+  "2hop__128759_185321": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "CJWL-FM is described as broadcasting at 98.5 FM in Ottawa, with its studios and transmitter in Ottawa."
+  },
+  "2hop__106185_374419": {
+    "semantic_correctness": "uncertain",
+    "grounding": "unsupported",
+    "bridge_suitability": "uncertain",
+    "reference_answer_quality": "questionable",
+    "question_quality": "well_specified",
+    "justification": "The passage only calls Ezra Brooks a Kentucky straight bourbon, which neither names the United States nor makes the state Kentucky a country."
+  },
+  "2hop__614102_126084": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "valid",
+    "question_quality": "ambiguous",
+    "justification": "Kasoda is a village in Erandol, Jalgaon district, Maharashtra, India, so every listed unit is supported and Maharashtra is included, but the stacked list is not a single bridge."
+  }
+}

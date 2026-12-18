@@ -1,0 +1,402 @@
+{
+  "2hop__208743_71652": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The Sebeliau passage states that the village is in Sarawak, Malaysia, matching the reference."
+  },
+  "2hop__141552_47348": {
+    "semantic_correctness": "incorrect",
+    "grounding": "contradicted",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage says Intel acquired Virtutech, while Wind River Systems is named only as the subsidiary that maintains Simics."
+  },
+  "2hop__109105_751489": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that Thirteen Most Wanted Men was a mural created by Andy Warhol, matching the reference."
+  },
+  "2hop__560264_55584": {
+    "semantic_correctness": "correct",
+    "grounding": "unsupported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "Ghana matches the reference, but the passages describe the Jirapa District in Ghana and do not state the country of Jirapa Municipal."
+  },
+  "2hop__85884_37771": {
+    "semantic_correctness": "uncertain",
+    "grounding": "uncertain",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "questionable",
+    "question_quality": "ambiguous",
+    "justification": "The passages say the amendments build on several documents including Magna Carta and never identify John Locke or a single proposer."
+  },
+  "2hop__68999_11125": {
+    "semantic_correctness": "correct",
+    "grounding": "unsupported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "New Delhi matches the reference, but the passages only rank it globally and call Paris the global fashion capital."
+  },
+  "2hop__2542_44959": {
+    "semantic_correctness": "incorrect",
+    "grounding": "unsupported",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "questionable",
+    "question_quality": "ambiguous",
+    "justification": "The passages say Rick Kaplan cut off the microphone after West spoke and never say West grabbed it from Kaplan or Taylor Swift."
+  },
+  "2hop__533801_81842": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "uncertain",
+    "reference_answer_quality": "ambiguous",
+    "question_quality": "ambiguous",
+    "justification": "One passage places a city named Wilton in North Dakota, matching the reference, while another places a different Wilton in Maryland."
+  },
+  "2hop__24408_776856": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "ambiguous",
+    "justification": "The passage states that Baptist missionary work in Canada began in the colony of Nova Scotia, matching the reference, while other passages describe separate missionary activity."
+  },
+  "2hop__143820_851079": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that Jamal at the Penthouse is an album by jazz pianist Ahmad Jamal, matching the reference."
+  },
+  "2hop__171922_90536": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "ambiguous",
+    "justification": "The passage says Logan was a member of the Chelsea side, matching the reference, and also associates him with Falkirk and Scotland."
+  },
+  "2hop__304567_556534": {
+    "semantic_correctness": "incorrect",
+    "grounding": "unsupported",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "questionable",
+    "question_quality": "ambiguous",
+    "justification": "The passages say Ahmed III was born at Hacioglu Pazarcik in Dobruja, but they do not identify a person named Sultan Ahmed or mention Karachi."
+  },
+  "2hop__10001_72062": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that the United Nations formulates multiple regional divisions as is convenient for its operations, matching the reference."
+  },
+  "2hop__92935_76921": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "requires_normalization",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that the 2012 Summer Olympics were held in London, United Kingdom, a more precise form of the reference London."
+  },
+  "2hop__313697_5348": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "requires_normalization",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that Paycom is based in Oklahoma City, Oklahoma, a more precise form of the reference headquarters."
+  },
+  "2hop__602420_126084": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "requires_normalization",
+    "reference_answer_quality": "ambiguous",
+    "question_quality": "ambiguous",
+    "justification": "The passage locates Virdel in Dhule district of Maharashtra, India, so the prediction is a supported more precise location that includes the reference."
+  },
+  "2hop__78979_77980": {
+    "semantic_correctness": "abstention",
+    "grounding": "not_applicable",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "questionable",
+    "question_quality": "well_specified",
+    "justification": "The prediction says the passages do not mention a college-football white out, which is a refusal, and Penn State is not established."
+  },
+  "2hop__20139_699691": {
+    "semantic_correctness": "abstention",
+    "grounding": "not_applicable",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "questionable",
+    "question_quality": "well_specified",
+    "justification": "The prediction says the passages do not name an organizer of the concert, which is a refusal, and Paul McCartney is not established."
+  },
+  "2hop__157254_439812": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that the Vyatka River is a right tributary of the Kama River, matching the reference."
+  },
+  "2hop__185014_543261": {
+    "semantic_correctness": "abstention",
+    "grounding": "not_applicable",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "questionable",
+    "question_quality": "well_specified",
+    "justification": "The prediction answers Unknown, and the passage only says Cornelius Harnett was from Wilmington, not where he died."
+  },
+  "2hop__76169_93848": {
+    "semantic_correctness": "correct",
+    "grounding": "uncertain",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "ambiguous",
+    "question_quality": "ambiguous",
+    "justification": "The passages require revenue bills to start in the House and say appropriation bills traditionally do, but they also say each chamber drafts appropriation bills."
+  },
+  "2hop__26529_42793": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passages call India's constitution the longest written constitution of any country and the longest for a sovereign nation, matching the reference."
+  },
+  "2hop__666726_378383": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that area code 242 is the local telephone area code of The Bahamas, matching the reference."
+  },
+  "2hop__130422_639038": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that Wartburg College is located in Waverly, Iowa, matching the reference."
+  },
+  "2hop__647199_55257": {
+    "semantic_correctness": "abstention",
+    "grounding": "not_applicable",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "questionable",
+    "question_quality": "well_specified",
+    "justification": "The prediction says the passages do not mention Willy Taveras, which is a refusal, and the Houston Astros are not established."
+  },
+  "2hop__732025_333219": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "requires_normalization",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that Mike Allen was born in Fredericton, New Brunswick, a more precise form of the reference Fredericton."
+  },
+  "2hop__333874_135138": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage says Cyril Holland, brother of Vyvyan Holland, was a son of Oscar Wilde, so Vyvyan's father is Oscar Wilde."
+  },
+  "2hop__355966_131909": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "ambiguous",
+    "question_quality": "well_specified",
+    "justification": "The passage says Carolus Maneken was born in either Ghent or Kassel, so both listed places are supported and Kassel is included, but the answer is not a single bridge."
+  },
+  "2hop__69518_48335": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that Indian Standard Time is observed throughout India and Sri Lanka, matching the reference."
+  },
+  "2hop__150918_14904": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that Canadian Psychology is published by the American Psychological Association, matching the reference."
+  },
+  "2hop__642638_66204": {
+    "semantic_correctness": "abstention",
+    "grounding": "not_applicable",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "questionable",
+    "question_quality": "well_specified",
+    "justification": "The prediction says the passages do not mention the Anti-Administration Party, which is a refusal, and they do not establish what followed it."
+  },
+  "2hop__87418_71972": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "ambiguous",
+    "justification": "A passage states that Nolan Ryan has the most career strikeouts, matching the reference, while another gives Reggie Jackson the batter record."
+  },
+  "2hop__740073_52448": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that Can't Be Tamed is a song by Miley Cyrus, matching the reference."
+  },
+  "2hop__82421_620955": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that Family Guy is set in Quahog, Rhode Island, matching the reference."
+  },
+  "2hop__429117_321254": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that Mother and Child Reunion is a song by Paul Simon, matching the reference."
+  },
+  "2hop__215486_269657": {
+    "semantic_correctness": "uncertain",
+    "grounding": "supported",
+    "bridge_suitability": "uncertain",
+    "reference_answer_quality": "ambiguous",
+    "question_quality": "ambiguous",
+    "justification": "The passage places Germendorf in Oranienburg, Oberhavel, and Brandenburg, so Oberhavel is supported but is not the same entity as the reference."
+  },
+  "2hop__722386_263710": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that Marvin Gaye recorded If I Should Die Tonight, matching the reference performer."
+  },
+  "2hop__298197_46031": {
+    "semantic_correctness": "abstention",
+    "grounding": "not_applicable",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "questionable",
+    "question_quality": "underspecified",
+    "justification": "The prediction says no screenwriter is identified, and the passages describe A Tale of Two Cities only as a novel by Charles Dickens."
+  },
+  "2hop__681507_565529": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that Valery Todorovsky was born in Odessa, matching the reference."
+  },
+  "2hop__26571_26548": {
+    "semantic_correctness": "incorrect",
+    "grounding": "unsupported",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "questionable",
+    "question_quality": "underspecified",
+    "justification": "No passage says Hassan Khaled managed religious and regional political affairs, and Tibet is not established as the answer."
+  },
+  "2hop__356225_47169": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that Ungheni is a commune in Arges County, Romania, matching the reference."
+  },
+  "2hop__644614_258760": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "requires_normalization",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that Laugh at the Bank is a comedy festival in Belfast, Northern Ireland, a more precise form of the reference Belfast."
+  },
+  "2hop__30378_89953": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that in 1929 Lionel Robbins assumed the helm of the London School of Economics, matching the reference."
+  },
+  "2hop__13647_13640": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that Dr. T.R.M. Howard had criticized FBI inaction, matching the reference."
+  },
+  "2hop__62586_109005": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passages state that Michael Jordan is a record six-time NBA Finals MVP, matching the reference."
+  },
+  "2hop__858276_140822": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that The Nine premiered on ABC, matching the reference broadcaster."
+  },
+  "2hop__156830_89953": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that Nick Anstead is a lecturer at the London School of Economics, matching the reference."
+  },
+  "2hop__450095_42277": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage gives Maurice Fingercwajg as born in 1923 in Warsaw and dead in 1944 at Mont Valerien, so Warsaw matches the reference birthplace."
+  },
+  "2hop__675122_31296": {
+    "semantic_correctness": "abstention",
+    "grounding": "not_applicable",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "questionable",
+    "question_quality": "ambiguous",
+    "justification": "The prediction answers Unknown, and neither Cal Johnson passage states a place of birth, so Knoxville is not established."
+  },
+  "2hop__470832_93486": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that Appietus is a Ghanaian musician based in Accra, Ghana, matching the reference citizenship."
+  }
+}

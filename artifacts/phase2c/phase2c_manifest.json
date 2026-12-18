@@ -1,0 +1,80 @@
+{
+  "corpus": {
+    "build_seconds": 2.1672694820000515,
+    "corpus_id": "75fd07c25f1bbd86",
+    "evaluation_split_used": false,
+    "n_paragraphs_after_dedup": 7019,
+    "n_paragraphs_before_dedup": 8800,
+    "n_provenance_rows": 8800,
+    "n_questions": {
+      "calibration": 300,
+      "development": 100,
+      "pilot": 40
+    },
+    "pilot_support_missing": [],
+    "splits": [
+      "pilot",
+      "development",
+      "calibration"
+    ]
+  },
+  "dense_model": "BAAI/bge-small-en-v1.5",
+  "dense_revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+  "device": "cuda",
+  "embed_seconds": 18.639011090000054,
+  "held_out_evaluation_used": false,
+  "index_bytes": 14204561,
+  "model_id": "Qwen/Qwen3-4B-Instruct-2507",
+  "model_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+  "peak_gpu_bytes": 2833192960,
+  "phase": "2c",
+  "phase2b_files_overwritten": false,
+  "prompts": {
+    "reader_prompt": "reader_v2",
+    "reformulation_prompt": "reformulation_v1",
+    "reformulation_system": "Rewrite the question as one search query for finding a document. Preserve the meaning and the relation the question asks for. Do not answer the question. Do not add entities, dates, or facts that are not already in the question. Return only the rewritten query.",
+    "render_version": "for_subject_v1",
+    "sufficiency_prompt": "sufficiency_v1",
+    "sufficiency_system": "Given the subquestion and the retrieved evidence, determine whether the evidence provides sufficient information to answer the subquestion. The necessary fact must be explicitly stated or reasonably inferable from the evidence. A mere mention of the relevant entity is not sufficient. Respond only with Yes or No."
+  },
+  "schema": 1,
+  "seed": 20261217,
+  "status": "complete",
+  "tokenizer_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+  "python": "3.12.10",
+  "annotation_status": "provisional_coding_agent",
+  "acceptance": {
+    "AC1_shared_corpus_without_evaluation": true,
+    "AC2_forty_questions_each_condition": true,
+    "AC3_conditions_differ_only_in_retrieval_and_recovery": true,
+    "AC4_failure_types_distinguished": true,
+    "AC5_eight_features_extracted": true,
+    "AC6_semantic_and_exact_match": true,
+    "AC7_paired_recovery": true,
+    "AC8_traces_saved": true,
+    "AC9_recommendation_in_report": true,
+    "AC10_six_files_and_no_overwrite": true,
+    "AC5_missing_counts": {
+      "A": {
+        "generation_mean_logprob": 0,
+        "generation_min_logprob": 0,
+        "dense_max_score": 0,
+        "dense_score_margin": 0,
+        "retriever_agreement": 0,
+        "answer_occurrence": 7,
+        "question_token_recall": 0,
+        "evidence_sufficiency_score": 0
+      },
+      "B": {
+        "generation_mean_logprob": 0,
+        "generation_min_logprob": 0,
+        "dense_max_score": 0,
+        "dense_score_margin": 0,
+        "retriever_agreement": 0,
+        "answer_occurrence": 7,
+        "question_token_recall": 0,
+        "evidence_sufficiency_score": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "bm25_index_seconds": 6.079289276999589,
+  "build_seconds": 31.48721137300072,
+  "corpus_id": "20e30986060724f3",
+  "dataset_revision": "22873a405dd809893b22ada0b499299fb612d2df",
+  "dense_revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+  "embedding_bytes": 156346368,
+  "embedding_cache": "/kaggle/working/cache/phase3_20e30986060724f3.npy",
+  "embedding_seconds": 0.0,
+  "embedding_shape": [
+    101788,
+    384
+  ],
+  "gpu_name": "Tesla T4",
+  "held_out_answers_loaded": false,
+  "held_out_question_text_loaded": false,
+  "held_out_support_flags_loaded": false,
+  "n_added_beyond_phase2d": 17364,
+  "n_train_paragraphs_raw": 398724,
+  "n_unique": 101788,
+  "n_validation_paragraphs_raw": 48315,
+  "peak_gpu_bytes": 5019358720,
+  "prefix_id": "ad4166942627707b",
+  "prefix_matches_phase2d": true,
+  "prompt_comparison_runtime": {
+    "calls": {
+      "reader": 376,
+      "retrieval": 277,
+      "sufficiency": 100
+    },
+    "mean_reader_seconds": 1.2563892597845843,
+    "n_reader_calls_timed": 376,
+    "seconds": 795.1184233620006
+  },
+  "reader_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+  "validation_fields_retained": [
+    "title",
+    "text"
+  ]
+}

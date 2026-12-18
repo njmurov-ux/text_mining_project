@@ -1,0 +1,20 @@
+{
+  "build_seconds": 42.390885799890384,
+  "corpus_id": "20e30986060724f3",
+  "dataset_revision": "22873a405dd809893b22ada0b499299fb612d2df",
+  "dense_revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+  "held_out_answers_loaded": false,
+  "held_out_question_text_loaded": false,
+  "held_out_support_flags_loaded": false,
+  "n_added_beyond_phase2d": 17364,
+  "n_train_paragraphs_raw": 398724,
+  "n_unique": 101788,
+  "n_validation_paragraphs_raw": 48315,
+  "prefix_id": "ad4166942627707b",
+  "prefix_matches_phase2d": true,
+  "reader_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+  "validation_fields_retained": [
+    "title",
+    "text"
+  ]
+}

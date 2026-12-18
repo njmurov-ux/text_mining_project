@@ -1,0 +1,150 @@
+{
+  "reader_v2": {
+    "semantic_correctness": {
+      "abstention": {
+        "n": 20,
+        "final_exact_match": 0.0,
+        "final_token_f1": 0.0
+      },
+      "correct": {
+        "n": 73,
+        "final_exact_match": 0.3561643835616438,
+        "final_token_f1": 0.49773972602739724
+      },
+      "incorrect": {
+        "n": 4,
+        "final_exact_match": 0.0,
+        "final_token_f1": 0.0
+      },
+      "uncertain": {
+        "n": 3,
+        "final_exact_match": 0.0,
+        "final_token_f1": 0.0
+      }
+    },
+    "grounding": {
+      "contradicted": {
+        "n": 1,
+        "final_exact_match": 0.0,
+        "final_token_f1": 0.0
+      },
+      "not_applicable": {
+        "n": 20,
+        "final_exact_match": 0.0,
+        "final_token_f1": 0.0
+      },
+      "supported": {
+        "n": 76,
+        "final_exact_match": 0.32894736842105265,
+        "final_token_f1": 0.4649342105263158
+      },
+      "unsupported": {
+        "n": 3,
+        "final_exact_match": 0.3333333333333333,
+        "final_token_f1": 0.3333333333333333
+      }
+    },
+    "bridge_suitability": {
+      "requires_normalization": {
+        "n": 6,
+        "final_exact_match": 0.0,
+        "final_token_f1": 0.22616666666666665
+      },
+      "uncertain": {
+        "n": 1,
+        "final_exact_match": 0.0,
+        "final_token_f1": 0.0
+      },
+      "unusable": {
+        "n": 27,
+        "final_exact_match": 0.0,
+        "final_token_f1": 0.020185185185185188
+      },
+      "usable": {
+        "n": 66,
+        "final_exact_match": 0.3939393939393939,
+        "final_token_f1": 0.5217121212121212
+      }
+    }
+  },
+  "reader_v2_best_effort": {
+    "semantic_correctness": {
+      "abstention": {
+        "n": 13,
+        "final_exact_match": 0.0,
+        "final_token_f1": 0.0
+      },
+      "correct": {
+        "n": 72,
+        "final_exact_match": 0.3472222222222222,
+        "final_token_f1": 0.4978472222222222
+      },
+      "incorrect": {
+        "n": 10,
+        "final_exact_match": 0.1,
+        "final_token_f1": 0.1145
+      },
+      "uncertain": {
+        "n": 5,
+        "final_exact_match": 0.2,
+        "final_token_f1": 0.2
+      }
+    },
+    "grounding": {
+      "contradicted": {
+        "n": 2,
+        "final_exact_match": 0.0,
+        "final_token_f1": 0.0355
+      },
+      "not_applicable": {
+        "n": 13,
+        "final_exact_match": 0.0,
+        "final_token_f1": 0.0
+      },
+      "supported": {
+        "n": 78,
+        "final_exact_match": 0.32051282051282054,
+        "final_token_f1": 0.46049999999999996
+      },
+      "unsupported": {
+        "n": 7,
+        "final_exact_match": 0.2857142857142857,
+        "final_token_f1": 0.2857142857142857
+      }
+    },
+    "bridge_suitability": {
+      "requires_normalization": {
+        "n": 6,
+        "final_exact_match": 0.0,
+        "final_token_f1": 0.22616666666666665
+      },
+      "uncertain": {
+        "n": 1,
+        "final_exact_match": 0.0,
+        "final_token_f1": 0.0
+      },
+      "unusable": {
+        "n": 26,
+        "final_exact_match": 0.038461538461538464,
+        "final_token_f1": 0.065
+      },
+      "usable": {
+        "n": 67,
+        "final_exact_match": 0.3880597014925373,
+        "final_token_f1": 0.5215373134328358
+      }
+    }
+  },
+  "conservative_abstains_best_effort_answers": {
+    "n": 20,
+    "best_effort_semantic_counts": {
+      "correct": 0,
+      "incorrect": 5,
+      "uncertain": 2,
+      "abstention": 13
+    },
+    "final_exact_match": 0.1,
+    "hop2_attempted": 19,
+    "hop2_support_recall_when_attempted": 0.05263157894736842
+  }
+}

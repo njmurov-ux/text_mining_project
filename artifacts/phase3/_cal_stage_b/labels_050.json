@@ -1,0 +1,402 @@
+{
+  "2hop__73808_749335": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passages state that Motorola was the first company to produce a handheld mobile phone, the same maker as the reference."
+  },
+  "2hop__281824_126102": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "Af Ruugleey is described as a populated place in Somalia, the same country as the reference."
+  },
+  "2hop__108202_37364": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that The Beguiling of Merlin is a painting by Edward Burne-Jones."
+  },
+  "2hop__185637_92217": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that Bình Thạnh is a district of Ho Chi Minh City."
+  },
+  "2hop__2366_39300": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "requires_normalization",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The To Kill a Mockingbird passage states that in 2006 Lee received an honorary doctorate from the University of Notre Dame, a more precise form of the reference."
+  },
+  "2hop__117237_536177": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage calls Who Killed Santa Claus? a 1941 film by Christian-Jaque, the same director as the reference."
+  },
+  "2hop__105522_374419": {
+    "semantic_correctness": "uncertain",
+    "grounding": "unsupported",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "questionable",
+    "question_quality": "well_specified",
+    "justification": "The passages place Willett Pot Still Reserve in Bardstown, Kentucky and never name a country, so United States is an unstated inference and Kentucky is not established as the country."
+  },
+  "2hop__353907_3315": {
+    "semantic_correctness": "abstention",
+    "grounding": "not_applicable",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "questionable",
+    "question_quality": "well_specified",
+    "justification": "The reply says the composer cannot be identified from the passages, and those passages name Mariah Carey only as the singer."
+  },
+  "2hop__153022_63766": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage introduces Ondřej Neff as born in Prague, the same city as the reference."
+  },
+  "2hop__68293_20556": {
+    "semantic_correctness": "incorrect",
+    "grounding": "unsupported",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passages say the British operated indirect rule in lands conquered by the British Empire, while Frederick Lugard is the official who instituted that system."
+  },
+  "2hop__137051_714072": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "requires_normalization",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage sets My Talk Show in Derby, Wisconsin, a more precise place than the reference state Wisconsin."
+  },
+  "2hop__186145_121880": {
+    "semantic_correctness": "abstention",
+    "grounding": "not_applicable",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "questionable",
+    "question_quality": "well_specified",
+    "justification": "The reply says the passages do not identify the performer, and Lou Reed is not mentioned."
+  },
+  "2hop__616822_81633": {
+    "semantic_correctness": "abstention",
+    "grounding": "not_applicable",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "valid",
+    "question_quality": "ambiguous",
+    "justification": "The reply says the passages do not identify a lyricist, although they say Mariah Carey and Ben Margulies wrote the demo that included Someday, and a second Someday song is also present."
+  },
+  "2hop__95414_420644": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage says As Good as Married stars John Boles and Doris Nolan, and the reference John Boles is one of those supported names."
+  },
+  "2hop__821002_500443": {
+    "semantic_correctness": "abstention",
+    "grounding": "not_applicable",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "questionable",
+    "question_quality": "well_specified",
+    "justification": "The reply says no producer of the Eldorado EP can be identified, and Neil Young is named as the artist who released it rather than as its producer."
+  },
+  "2hop__416490_32467": {
+    "semantic_correctness": "abstention",
+    "grounding": "not_applicable",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "questionable",
+    "question_quality": "ambiguous",
+    "justification": "The reply says the birthplace is absent, Charleston appears only as a burial place, and the passages cover two different men named Charles P. Snyder."
+  },
+  "2hop__71102_23138": {
+    "semantic_correctness": "uncertain",
+    "grounding": "uncertain",
+    "bridge_suitability": "uncertain",
+    "reference_answer_quality": "ambiguous",
+    "question_quality": "ambiguous",
+    "justification": "Nigeria ranks first by total GDP while Seychelles has the highest listed GDP per capita, and the passages never call either country the richest."
+  },
+  "2hop__589649_64689": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "requires_normalization",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage says Malfador Machinations is based in Santa Rosa, California, a more precise form of the reference Santa Rosa."
+  },
+  "2hop__15169_90382": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passages state that Little Boy was detonated over Hiroshima."
+  },
+  "2hop__64591_24815": {
+    "semantic_correctness": "correct",
+    "grounding": "unsupported",
+    "bridge_suitability": "requires_normalization",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "Charles Darwin is the same person as the reference Darwin, while the passages credit him with a claim about emotion and physiology rather than pre-verbal facial expressions."
+  },
+  "2hop__129333_55578": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage locates radio station KPHI in Honolulu, Hawaii, so the state is Hawaii."
+  },
+  "2hop__124719_533073": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that Acraepheus was a son of Apollo."
+  },
+  "2hop__139922_750102": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that Early Start is a television show on CNN."
+  },
+  "2hop__127786_781580": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that Marmnamarz was published in the Armenian language."
+  },
+  "2hop__3609_514685": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "requires_normalization",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that in Persian mythology two dogs guard the Chinvat Bridge, matching the reference Persian."
+  },
+  "2hop__149881_136477": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "requires_normalization",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that Lucy Westenra is a character in the novel Dracula (1897), a more precise form of the reference."
+  },
+  "2hop__215214_2702": {
+    "semantic_correctness": "abstention",
+    "grounding": "not_applicable",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The reply says the passages do not state a genre, although they describe Setä Tamu as a Finnish rapper."
+  },
+  "2hop__467137_333219": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "requires_normalization",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage says Philip Iverson was born in Fredericton, New Brunswick, a more precise form of the reference."
+  },
+  "2hop__406216_58450": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that Hope Set High is a single by Amy Grant."
+  },
+  "2hop__41221_22303": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "requires_normalization",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The prediction repeats the passage statement that the earliest recorded collective civil-disobedience incidents took place during the Roman Empire."
+  },
+  "2hop__693650_61232": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that Cedric Brown played for the Tampa Bay Buccaneers."
+  },
+  "2hop__887_41721": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that the Mongols installed the vice royalty of the Sakya regime."
+  },
+  "2hop__129394_330515": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage places the Long Branch Variety Show at Boot Hill Museum in Dodge City, Kansas."
+  },
+  "2hop__298969_373394": {
+    "semantic_correctness": "uncertain",
+    "grounding": "uncertain",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "ambiguous",
+    "question_quality": "underspecified",
+    "justification": "The passages describe three different Union Townships, so naming the Jefferson County one does not uniquely identify the administrative entity."
+  },
+  "2hop__129910_578368": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage places the Episcopal Church of All Angels in Spearfish, South Dakota."
+  },
+  "2hop__503331_37261": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "requires_normalization",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage locates Bey Hamam along Egnatia Street in Thessaloniki, a more precise form of the reference city."
+  },
+  "2hop__702348_162428": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage says John Chapman was educated at Carleton University, the University of Western Ontario, and the University of the South, and the reference is among those schools."
+  },
+  "2hop__678787_5111": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "requires_normalization",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that the Clyde-class lifeboat was operated by the Royal National Lifeboat Institution (RNLI), the same operator as the reference."
+  },
+  "2hop__719796_44959": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that Welcome to New York is a song by Taylor Swift."
+  },
+  "2hop__481859_776061": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "requires_normalization",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage says Ashish Chettri was born in Sikkim, India, a more precise form of the reference."
+  },
+  "2hop__390824_263710": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that Ego Tripping Out was released by Marvin Gaye."
+  },
+  "2hop__150654_15822": {
+    "semantic_correctness": "abstention",
+    "grounding": "not_applicable",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "questionable",
+    "question_quality": "well_specified",
+    "justification": "The reply says no publisher is named, and the passages say Hudson Soft developed Vertical Force without naming a publisher."
+  },
+  "2hop__390106_500442": {
+    "semantic_correctness": "abstention",
+    "grounding": "not_applicable",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "questionable",
+    "question_quality": "well_specified",
+    "justification": "The answer Unknown is a refusal, and the passages do not state where Robert Lyon died."
+  },
+  "2hop__132482_153528": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage states that the Panoramique autorail was built by Renault."
+  },
+  "2hop__14959_51888": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "usable",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passages state that Antarctica is surrounded by the Southern Ocean."
+  },
+  "2hop__616216_8600": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "requires_normalization",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage says Luke Sears was born in Portsmouth, Hampshire, a more precise form of the reference."
+  },
+  "2hop__49056_134827": {
+    "semantic_correctness": "abstention",
+    "grounding": "not_applicable",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "questionable",
+    "question_quality": "well_specified",
+    "justification": "The reply says the lyrics are not in the passages, and the reference Marvin Gaye is the singer rather than the lyric text."
+  },
+  "2hop__414653_161223": {
+    "semantic_correctness": "abstention",
+    "grounding": "not_applicable",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "questionable",
+    "question_quality": "well_specified",
+    "justification": "The reply says the passages do not mention Mbarara, and Uganda is not stated."
+  },
+  "2hop__575587_90536": {
+    "semantic_correctness": "abstention",
+    "grounding": "not_applicable",
+    "bridge_suitability": "unusable",
+    "reference_answer_quality": "questionable",
+    "question_quality": "well_specified",
+    "justification": "The reply says the passages do not mention John Hollins, and Chelsea is not stated."
+  },
+  "2hop__482728_224276": {
+    "semantic_correctness": "correct",
+    "grounding": "supported",
+    "bridge_suitability": "requires_normalization",
+    "reference_answer_quality": "valid",
+    "question_quality": "well_specified",
+    "justification": "The passage says Awashonks lived near what is now Little Compton, Rhode Island, a more precise form of the reference state."
+  }
+}
