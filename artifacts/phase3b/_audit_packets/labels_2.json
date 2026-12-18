@@ -1,0 +1,157 @@
+[
+  {
+    "question_id": "2hop__20875_261307",
+    "label": "insufficient",
+    "justification": "The passages cover Bowie's 1967 debut, his rename, and \"The Laughing Gnome,\" which \"was a pastiche of songs by one of Bowie's early influences, Anthony Newley.\" None identifies a person who grew up listening to David Bowie."
+  },
+  {
+    "question_id": "2hop__414653_90697",
+    "label": "insufficient",
+    "justification": "The passages describe Gurara in Niger State, Nigeria, the country of Djibouti, and Beyra in Somalia. Mbarara is never mentioned, so its country is not established."
+  },
+  {
+    "question_id": "2hop__441183_4192",
+    "label": "insufficient",
+    "justification": "Harold Marks \"was born in London and educated at Caterham School, University College, Oxford ... and Wesleyan University,\" while the other passages discuss Lawrence Humphrey and Charles W. Eliot. Charles Lawrence's education is not stated."
+  },
+  {
+    "question_id": "2hop__680238_39199",
+    "label": "insufficient",
+    "justification": "Alexander Bliss \"was assistant quartermaster general of the Union forces and a colonel in the United States Army,\" and George R. Bliss \"served in the United States Army.\" Arthur Bliss does not appear."
+  },
+  {
+    "question_id": "2hop__74152_68700",
+    "label": "insufficient",
+    "justification": "The film passage says both Lilies of the Field films \"were based on a 1921 play of the same name by William J. Hurlbut.\" That credits the play \"Lilies of the Field\"; a work titled \"consider the lilies of the field\" is never mentioned."
+  },
+  {
+    "question_id": "2hop__797175_31296",
+    "label": "insufficient",
+    "justification": "The society \"was established in 1935 by a group of colleagues in Knoxville, Tennessee in an organizational meeting April 20–21.\" That places the founding meeting, not the administrative entity where the society itself is located."
+  },
+  {
+    "question_id": "2hop__85475_8322",
+    "label": "insufficient",
+    "justification": "George VI \"was King of the United Kingdom,\" and the monarch list runs from Alfred the Great through \"Queen Anne.\" No passage describes a ruler who ruled in place of a king or queen."
+  },
+  {
+    "question_id": "2hop__13965_14002",
+    "label": "insufficient",
+    "justification": "Henry Daniel Mills is Emma Swan's son whom \"Regina Mills adopted,\" and Henry Fielding Dickens was \"the eighth of ten children born to\" Charles Dickens. No passage names anyone's favorite child."
+  },
+  {
+    "question_id": "2hop__143039_20122",
+    "label": "sufficient",
+    "justification": "\"How Many More Times\" \"is credited in the album liner to Jimmy Page, John Paul Jones, and John Bonham, but Robert Plant was later added to the ASCAP credits,\" which states the creation credit directly."
+  },
+  {
+    "question_id": "2hop__160277_140895",
+    "label": "ambiguous",
+    "justification": "After a proxy marriage, Anne of Denmark \"sailed for Scotland but was forced by storms to the coast of Norway,\" and after the Oslo wedding the couple \"returned to Scotland ... after stays at Elsinore and Copenhagen.\" Anne of Bohemia and Anne Shirley supply no comparable post-marriage destination, so neither the person nor a single place is fixed."
+  },
+  {
+    "question_id": "2hop__161414_54206",
+    "label": "insufficient",
+    "justification": "The passages describe the United States Virgin Islands as \"a group of islands in the Caribbean and an unincorporated and organized territory,\" plus Heard Island and Elephant Island. No creature is mentioned, so where \"the creature\" is found cannot be established."
+  },
+  {
+    "question_id": "2hop__171922_90536",
+    "label": "sufficient",
+    "justification": "\"Logan was a member of the Chelsea side that reached the 1915 FA Cup Final,\" and the same passage says he \"had a good scoring ratio for Falkirk\" and was \"capped by Scotland.\""
+  },
+  {
+    "question_id": "2hop__27670_27669",
+    "label": "sufficient",
+    "justification": "\"St. John's is one of the oldest settlements in North America,\" and the next passage states that St. John's \"is the capital and largest city in Newfoundland and Labrador\" and \"is considered by some to be the oldest English-founded city in North America.\""
+  },
+  {
+    "question_id": "2hop__298969_373394",
+    "label": "ambiguous",
+    "justification": "Separate passages call Union Township \"a township in Jefferson County, Pennsylvania,\" \"one of the two townships of Butte County, South Dakota,\" and \"one of the fourteen townships of Lawrence County, Ohio.\" The name matches three locations equally."
+  },
+  {
+    "question_id": "2hop__33326_79217",
+    "label": "ambiguous",
+    "justification": "One passage cites \"proposals ... to annex some or all of the Central American republics,\" and another lists Guam, the U.S. Virgin Islands, the Northern Mariana Islands, American Samoa, and other Pacific entities as statehood contenders. Several territories are equally described as suggested additions."
+  },
+  {
+    "question_id": "2hop__355966_131909",
+    "label": "ambiguous",
+    "justification": "\"Carolus Maneken was born circa 1419 in either Ghent or Kassel.\" The sentence gives two birthplaces and does not decide between them."
+  },
+  {
+    "question_id": "2hop__445594_77937",
+    "label": "sufficient",
+    "justification": "Jim Tyrer \"was an American football offensive tackle in the American Football League for the Dallas Texans/Kansas City Chiefs\" and \"also played in the National Football League for the Chiefs and the Washington Redskins.\""
+  },
+  {
+    "question_id": "2hop__533801_81842",
+    "label": "ambiguous",
+    "justification": "\"Wilton is a city in Burleigh and McLean counties in the State of North Dakota,\" while another passage says \"Wilton is a historic home located at Wye Mills, Queen Anne's County, Maryland.\" The two Wiltons sit in different administrative entities."
+  },
+  {
+    "question_id": "2hop__685392_91983",
+    "label": "sufficient",
+    "justification": "\"WIAL (94.1 FM) is a radio station in the Eau Claire area of Wisconsin, with its studio/offices located in Altoona, Wisconsin,\" and \"its transmitter is located in Eau Claire, Wisconsin.\""
+  },
+  {
+    "question_id": "2hop__694936_91422",
+    "label": "sufficient",
+    "justification": "Anthony Weaver \"played college football for Notre Dame\" and \"was drafted by the Baltimore Ravens,\" which states team membership; he \"is currently the defensive line coach for the Houston Texans.\""
+  },
+  {
+    "question_id": "2hop__70910_65477",
+    "label": "ambiguous",
+    "justification": "Villanova \"have won the National Championship three times: 1985, 2016, and 2018,\" while the 2016–17 team was \"upset by No. 8-seeded Wisconsin in the Second Round.\" Nothing identifies which season is \"last year.\""
+  },
+  {
+    "question_id": "2hop__71102_23138",
+    "label": "ambiguous",
+    "justification": "The nominal-GDP table begins with \"Nigeria 376.284,\" while its per-capita column peaks at Seychelles \"15,685.955,\" and Gabon is only \"the fourth highest GDP per capita (PPP) (after Mauritius, Equatorial Guinea and Seychelles).\" \"Richest\" is not tied to one measure."
+  },
+  {
+    "question_id": "2hop__734425_46283",
+    "label": "sufficient",
+    "justification": "\"Michal was originally David's wife, but Saul gave her to Palti after she helped David escape from Saul.\" That sentence states her spouses; the Michal Jordán passage gives none."
+  },
+  {
+    "question_id": "2hop__73458_71236",
+    "label": "ambiguous",
+    "justification": "One table lists the January 8, 2018 game as Alabama \"26 -- 23\" over Georgia and later seasons as \"TBD,\" while another lists \"2017 January 8, 2018 TBD.\" \"Last\" is unanchored, and the latest game's winner is not stated consistently."
+  },
+  {
+    "question_id": "2hop__76169_93848",
+    "label": "insufficient",
+    "justification": "\"All bills for raising revenue, generally tax bills, must originate in the House of Representatives,\" and appropriation bills originate there only \"traditionally,\" while \"the Senate and House each drafts and considers its own appropriation bill.\" Where bills in general start is not established."
+  },
+  {
+    "question_id": "2hop__814145_7606",
+    "label": "sufficient",
+    "justification": "Malott \"went on to study at the University of Kansas,\" \"graduated in 1921 with a degree in economics, and he went on to the Harvard Business School,\" with a \"1923 graduation.\""
+  },
+  {
+    "question_id": "2hop__820059_26382",
+    "label": "sufficient",
+    "justification": "Orazio Attanasio \"is ... the Jeremy Bentham Chair of Economics at University College London\" and \"currently he is also a Research Director at the Institute for Fiscal Studies (IFS) in London.\""
+  },
+  {
+    "question_id": "2hop__85884_37771",
+    "label": "insufficient",
+    "justification": "\"The concepts codified in these amendments are built upon those found in several earlier documents, including the Virginia Declaration of Rights and the English Bill of Rights,\" along with Magna Carta. The passages name source documents, not a person who proposed the concept; Madison \"crafted\" the amendments themselves."
+  },
+  {
+    "question_id": "2hop__863824_91422",
+    "label": "sufficient",
+    "justification": "Johnathan Joseph \"is an American football cornerback for the Houston Texans of the National Football League,\" \"played college football at South Carolina, and was drafted by the Cincinnati Bengals.\""
+  },
+  {
+    "question_id": "2hop__87418_71972",
+    "label": "ambiguous",
+    "justification": "\"Reggie Jackson holds the record for the most career strikeouts by a batter with 2,597,\" while \"Nolan Ryan has the most career strikeouts in Major League Baseball\" with 5,714. The question does not say whether the record is for batting or pitching."
+  },
+  {
+    "question_id": "2hop__91724_64652",
+    "label": "ambiguous",
+    "justification": "Dorothy is \"an orphan raised by her aunt and uncle in the bleak landscape of a Kansas farm,\" but \"eventually goes to live in an apartment in the Emerald City's palace\" and is described as \"permanently settling\" in Oz. Both residences are stated, and the question does not fix a time."
+  }
+]

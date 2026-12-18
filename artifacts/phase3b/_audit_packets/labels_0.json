@@ -1,0 +1,157 @@
+[
+  {
+    "question_id": "2hop__100474_35202",
+    "label": "insufficient",
+    "justification": "The Pisidia passage says it \"was a region of ancient Asia Minor\" corresponding \"roughly to the modern-day province of Antalya in Turkey,\" which names a region and a country but does not state a continent."
+  },
+  {
+    "question_id": "2hop__101936_23142",
+    "label": "insufficient",
+    "justification": "The passage says Hassan Muhammed Gusau \"was elected Senator for the Zamfara Central constituency of Zamfara State, Nigeria,\" which gives his legislative seat, but it never states his citizenship."
+  },
+  {
+    "question_id": "2hop__105522_374419",
+    "label": "insufficient",
+    "justification": "The passage says Willett Pot Still Reserve is \"produced in Bardstown, Kentucky\" and is \"a Kentucky straight bourbon whiskey,\" so the only place named is a state."
+  },
+  {
+    "question_id": "2hop__106185_374419",
+    "label": "insufficient",
+    "justification": "The Ezra Brooks passage says only that it \"is a brand of Kentucky straight bourbon whiskey,\" and the other passages describe Brooks, California and Oklahoma rather than a country of origin for the brand."
+  },
+  {
+    "question_id": "2hop__136505_4632",
+    "label": "ambiguous",
+    "justification": "The same passage calls G.O.R.A. \"a 2004 Turkish science-fiction comedy film\" and also \"the planet G.O.R.A.,\" so \"which place is G.O.R.A. in\" does not pick out one relation."
+  },
+  {
+    "question_id": "2hop__144760_75679",
+    "label": "insufficient",
+    "justification": "The Wang Xiaolong passage says he had \"the chance to return to his hometown and join reigning champions Beijing Guoan\" and would \"switch from Shandong to Beijing,\" but it never states a city of birth."
+  },
+  {
+    "question_id": "2hop__145957_89481",
+    "label": "insufficient",
+    "justification": "The lead reads \"Eliseo Grenet Sánchez (12 June 1893 in Havana – 4 December 1950),\" so Havana is attached to the birth date and the death date has no city."
+  },
+  {
+    "question_id": "2hop__150654_15822",
+    "label": "insufficient",
+    "justification": "The passage says Vertical Force \"was developed by Hudson Soft and released in 1995,\" which names a developer and a year, but no publisher."
+  },
+  {
+    "question_id": "2hop__152961_63766",
+    "label": "insufficient",
+    "justification": "The passage says Drobný played in the Czechoslovak league and that the 1947 championships were \"in Prague,\" so Prague is the tournament site and no home city is given."
+  },
+  {
+    "question_id": "2hop__177131_646483",
+    "label": "insufficient",
+    "justification": "The passage says Auestadion \"is the home stadium of KSV Hessen Kassel\" in Kassel, Germany, but it never says who owns the stadium."
+  },
+  {
+    "question_id": "2hop__185014_543261",
+    "label": "insufficient",
+    "justification": "The passage gives \"Cornelius Harnett (April 10, 1723 – April 28, 1781)\" and says he was \"from Wilmington, North Carolina,\" but it does not give a place of death."
+  },
+  {
+    "question_id": "2hop__186145_121880",
+    "label": "insufficient",
+    "justification": "No passage mentions Live: Take No Prisoners; the live-album sentence is about \"Live at Memory Lane,\" a record by Nat Adderley."
+  },
+  {
+    "question_id": "2hop__20139_699691",
+    "label": "insufficient",
+    "justification": "No passage mentions the Concert for the People of Kampuchea; the nearest organizing sentence is that the 1907 Tiflis bank robbery was \"organised by Bolshevik leaders.\""
+  },
+  {
+    "question_id": "2hop__20862_261307",
+    "label": "insufficient",
+    "justification": "The dance-music passage says EDM \"acquired mainstream popularity in Europe\" without naming who popularized it, and the hip-hop passage credits crews with \"the spread of breaking, locking, and popping.\""
+  },
+  {
+    "question_id": "2hop__231817_781580",
+    "label": "insufficient",
+    "justification": "The passage says Sahakdukht \"was an Armenian composer of hymns, poet, and pedagogue\" and glosses her name as \"Armenian: Սահակադուխտ,\" but it never states a language she spoke, wrote, or signed."
+  },
+  {
+    "question_id": "2hop__2542_44959",
+    "label": "insufficient",
+    "justification": "The telethon passage says Myers spoke, West then said \"George Bush doesn't care about black people,\" and the producer \"cut off the microphone,\" but it never says West grabbed a microphone from anyone."
+  },
+  {
+    "question_id": "2hop__264617_351187",
+    "label": "sufficient",
+    "justification": "The KZRR passage states that the station is \"broadcasting to the Albuquerque-Santa Fe, New Mexico, area.\""
+  },
+  {
+    "question_id": "2hop__26571_26548",
+    "label": "insufficient",
+    "justification": "No passage says who managed religious and regional political affairs; the closest sentence says Hassan Khaled \"presided over Islamic courts in Lebanon\" and served as head of an Islamic coalition."
+  },
+  {
+    "question_id": "2hop__298197_46031",
+    "label": "insufficient",
+    "justification": "Each passage describes A Tale of Two Cities as \"a novel by Charles Dickens\" and never mentions a screenwriter or a filmed adaptation."
+  },
+  {
+    "question_id": "2hop__300257_5370",
+    "label": "insufficient",
+    "justification": "The KRMP passage says it \"is an urban adult contemporary radio station in Oklahoma City, Oklahoma\" and locates its studios and transmitter in the city, but it does not state where the station is licensed to broadcast."
+  },
+  {
+    "question_id": "2hop__304567_556534",
+    "label": "ambiguous",
+    "justification": "The passage says Ahmed III \"was Sultan of the Ottoman Empire\" and \"was born at Hacıoğlu Pazarcık, in Dobruja,\" but it never uses the name \"Sultan Ahmed,\" so that birthplace cannot be assigned unambiguously to the person asked about."
+  },
+  {
+    "question_id": "2hop__31240_59695",
+    "label": "insufficient",
+    "justification": "The passage says \"Captain Juan Pardo led an expedition to claim the area for the Spanish colony,\" which describes the colony he served and does not state his nationality."
+  },
+  {
+    "question_id": "2hop__323052_176951",
+    "label": "insufficient",
+    "justification": "No passage mentions Zouk Mikael; the country passages describe Libya, North Korea, and Iran only."
+  },
+  {
+    "question_id": "2hop__325458_24352",
+    "label": "insufficient",
+    "justification": "The passage says Sarah-Quita Offringa was \"born 4 July 1991\" with no place and that she \"is a Dutch professional sailor from Aruba,\" which does not state a place of birth."
+  },
+  {
+    "question_id": "2hop__348885_2702",
+    "label": "insufficient",
+    "justification": "No passage mentions Casseurs Flowters; the nearest title is the film \"Le casseur de pierres,\" described only as a short drama."
+  },
+  {
+    "question_id": "2hop__353907_3315",
+    "label": "insufficient",
+    "justification": "The passage says \"Can't Let Go\" \"is a song by American singer Mariah Carey\" and does not name a composer; writers are credited only for other songs."
+  },
+  {
+    "question_id": "2hop__35411_62561",
+    "label": "insufficient",
+    "justification": "No passage mentions the game chuck-guk; the closest sentences describe North Korea, Chuck Brown's go-go music, and a Chuck Jones cartoon."
+  },
+  {
+    "question_id": "2hop__390106_500442",
+    "label": "insufficient",
+    "justification": "The Robert Lyon passages give family and political details but no place of death; the sentence \"He died from cancer at the Hertford British Hospital in Paris\" is about Robert Wilton."
+  },
+  {
+    "question_id": "2hop__414653_161223",
+    "label": "insufficient",
+    "justification": "No passage mentions Mbarara; the place sentences describe Gurara in Niger State, Nigeria, the country Djibouti, and Beyra in Somalia."
+  },
+  {
+    "question_id": "2hop__416490_32467",
+    "label": "insufficient",
+    "justification": "Neither Charles P. Snyder passage gives a birthplace; the politician passage says only that \"He died in Vineland, New Jersey.\""
+  },
+  {
+    "question_id": "2hop__465488_159937",
+    "label": "insufficient",
+    "justification": "No passage mentions Muharraq Island; the passages describe the Marshall Islands, India, and Polynesia."
+  }
+]

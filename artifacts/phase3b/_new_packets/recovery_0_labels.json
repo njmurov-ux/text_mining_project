@@ -1,0 +1,242 @@
+[
+  {
+    "question_id": "2hop__713863_65075",
+    "label": "sufficient",
+    "justification": "The KHWI passage states that KHWI \"is a radio station in Holualoa, Hawaii,\" which places the station in that administrative location."
+  },
+  {
+    "question_id": "2hop__251426_55948",
+    "label": "ambiguous",
+    "justification": "The Matthews passage says he \"earned a Super Bowl ring with the Giants\" and \"was also a member of the New England Patriots, Detroit Lions, Buffalo Bills, Indianapolis Colts, and Virginia Destroyers,\" so several teams equally satisfy membership."
+  },
+  {
+    "question_id": "2hop__735172_86395",
+    "label": "sufficient",
+    "justification": "The Guyanese dollar passage states that it \"has been the unit of account in Guyana (formerly British Guiana) since 29 January 1839,\" which establishes the country."
+  },
+  {
+    "question_id": "2hop__103706_52230",
+    "label": "sufficient",
+    "justification": "The Abel Kirui passage states that he \"is a long-distance runner from Kenya,\" which directly says where he was from."
+  },
+  {
+    "question_id": "2hop__105143_62561",
+    "label": "sufficient",
+    "justification": "The Hwangnam-ppang passage states that Gyeongju bread \"is a local specialty of Gyeongju City, South Korea,\" which names the country."
+  },
+  {
+    "question_id": "2hop__593564_86395",
+    "label": "sufficient",
+    "justification": "The Rappu Falls passage states that it \"is a waterfall on the Essequibo River, Guyana,\" which names the country."
+  },
+  {
+    "question_id": "2hop__14202_53794",
+    "label": "sufficient",
+    "justification": "The Macintosh passage states that \"in 1987 Apple took advantage of the new Motorola technology and introduced the Macintosh II,\" which identifies whose technology was used."
+  },
+  {
+    "question_id": "2hop__302269_78714",
+    "label": "ambiguous",
+    "justification": "One passage calls him a \"pioneer winemaker in Wisconsin and California\" and founder of a winery \"in Sonoma, California,\" while another says he was \"the first Hungarian to settle permanently in the United States\" and was remembered \"in San Diego,\" so more than one residence is supported."
+  },
+  {
+    "question_id": "2hop__129451_61167",
+    "label": "sufficient",
+    "justification": "The Neon Museum passage states that the museum is \"in Las Vegas, Nevada, United States,\" which names the state."
+  },
+  {
+    "question_id": "2hop__20858_20779",
+    "label": "sufficient",
+    "justification": "The Madonna passage states that \"Throughout her career Madonna has been involved in writing and producing most of her own music,\" which matches the question; the other passages do not say that of anyone else."
+  },
+  {
+    "question_id": "2hop__72949_62561",
+    "label": "sufficient",
+    "justification": "The Names of Korea passage says the expression \"The Land of the Morning Calm\" was given \"for Korea,\" and the Korea passage says \"Korea as a whole is referred to as\" the name literally meaning \"(land of the) Morning Calm.\""
+  },
+  {
+    "question_id": "2hop__323991_47102",
+    "label": "sufficient",
+    "justification": "The Stratobowl passage states that it is \"a compact natural depression within the limits of Black Hills National Forest in South Dakota,\" which places it in that administrative entity."
+  },
+  {
+    "question_id": "2hop__415111_47465",
+    "label": "ambiguous",
+    "justification": "Separate passages place an Elk River \"in southeastern Kansas,\" another \"in southwestern Missouri and northeastern Oklahoma,\" and a third \"at the Elk River in Avery County, North Carolina,\" so more than one administrative location is supported."
+  },
+  {
+    "question_id": "2hop__677070_87112",
+    "label": "sufficient",
+    "justification": "The Helaman Ferguson passage states that he was \"born 1940 in Salt Lake City, Utah,\" which gives the place of birth."
+  },
+  {
+    "question_id": "2hop__663218_87112",
+    "label": "sufficient",
+    "justification": "The Chris Cannon passage states \"He was born in Salt Lake City, Utah,\" which gives the place of birth; the Wakefield sentence is about Chris Westwood."
+  },
+  {
+    "question_id": "2hop__64210_377721",
+    "label": "sufficient",
+    "justification": "The song passage states that \"The recording includes a lead guitar part played by Eric Clapton,\" and a later sentence says \"Clapton overdubbed a lead guitar part.\""
+  },
+  {
+    "question_id": "2hop__95552_417288",
+    "label": "sufficient",
+    "justification": "The Wedding Pact passage states that the film is \"starring Haylie Duff and Chris Soldevilla,\" which names the stars as a set."
+  },
+  {
+    "question_id": "2hop__189261_178527",
+    "label": "insufficient",
+    "justification": "No passage locates a place called Greenleaf; the Robert K. Greenleaf sentence only says he \"was the founder of the modern Servant leadership movement and the Greenleaf Center for Servant Leadership.\""
+  },
+  {
+    "question_id": "2hop__654334_829081",
+    "label": "sufficient",
+    "justification": "The Watson's passage states that the chain \"was a department store chain based in Knoxville, Tennessee,\" which gives the headquarters location."
+  },
+  {
+    "question_id": "2hop__752834_90536",
+    "label": "ambiguous",
+    "justification": "The Albert Ferrer passage says he \"represented local Barcelona for almost a decade\" and \"went on to appear for England's Chelsea until his retirement,\" so two teams equally answer membership."
+  },
+  {
+    "question_id": "2hop__793983_75878",
+    "label": "sufficient",
+    "justification": "The Dance of Death passage states that it \"is the thirteenth studio album by English heavy metal band Iron Maiden,\" which identifies the performer; the other title is \"Dance of the Dead.\""
+  },
+  {
+    "question_id": "2hop__336142_565667",
+    "label": "sufficient",
+    "justification": "The Wingas passage states that \"Wingas GmbH is a gas distribution company located in Kassel, Germany,\" which gives the company location; the Dallas headquarters sentence is about Wingstop."
+  },
+  {
+    "question_id": "2hop__80508_313216",
+    "label": "sufficient",
+    "justification": "Each Jesse Stone film passage states that it was \"Filmed on location in Nova Scotia,\" so the filming place is the same across the films described."
+  },
+  {
+    "question_id": "2hop__80584_158749",
+    "label": "sufficient",
+    "justification": "The Little House passage says the family moved \"to an area near Walnut Grove, Minnesota,\" which places that Walnut Grove in Minnesota; the Washington passage is not tied to the book."
+  },
+  {
+    "question_id": "2hop__104387_58554",
+    "label": "sufficient",
+    "justification": "The Robert Fausset passage states that he \"is a former Fine Gael politician from County Cavan in Ireland,\" which names the country."
+  },
+  {
+    "question_id": "2hop__512525_835542",
+    "label": "sufficient",
+    "justification": "The William Doherty passage gives \"May 25, 1901 Nairobi\" and states that \"He died of dysentery while in Nairobi,\" which gives the place of death."
+  },
+  {
+    "question_id": "2hop__5983_849321",
+    "label": "sufficient",
+    "justification": "The Pub passage states that \"Charles Dickens is known to have visited the Cheshire Cheese, the Prospect of Whitby, Ye Olde Cock Tavern and many others,\" which is the only writer tied to both named pubs."
+  },
+  {
+    "question_id": "2hop__131631_599261",
+    "label": "sufficient",
+    "justification": "The Pawnee National Grassland passage states that it \"is a United States National Grassland located in northeastern Colorado,\" which names the state."
+  },
+  {
+    "question_id": "2hop__178405_748934",
+    "label": "sufficient",
+    "justification": "The Hampton Township passage states that it \"is a township in Sussex County, New Jersey, United States,\" which places that township in its administrative entity."
+  },
+  {
+    "question_id": "2hop__454055_63644",
+    "label": "sufficient",
+    "justification": "The Hymn for My Soul passage states that it \"is the twentieth studio album by Joe Cocker,\" which identifies the performer."
+  },
+  {
+    "question_id": "2hop__823272_297038",
+    "label": "sufficient",
+    "justification": "The Rangel passage states that it is a district of Luanda, \"the capital of Angola,\" which names the country."
+  },
+  {
+    "question_id": "2hop__129597_66008",
+    "label": "sufficient",
+    "justification": "The chapel passage states that \"St. Mark's Episcopal Chapel is a small Gothic Revival chapel in Corinna Township, Minnesota,\" which names the state; the other passages are about a church and a cathedral."
+  },
+  {
+    "question_id": "2hop__469671_421384",
+    "label": "sufficient",
+    "justification": "The Nguyễn Huy Thiệp passage opens \"Nguyễn Huy Thiệp (Hanoi, 29 April 1950-),\" the birthplace-and-date form that places his birth there."
+  },
+  {
+    "question_id": "2hop__603256_8682",
+    "label": "sufficient",
+    "justification": "The Adrian Aymes passage states that he was \"born 4 June 1964 in Southampton, England,\" which gives the place of birth."
+  },
+  {
+    "question_id": "2hop__797175_31296",
+    "label": "insufficient",
+    "justification": "The society passage says it \"was established in 1935 by a group of colleagues in Knoxville, Tennessee in an organizational meeting,\" which locates the founding meeting rather than an administrative entity where the society itself is located."
+  },
+  {
+    "question_id": "2hop__274688_23198",
+    "label": "sufficient",
+    "justification": "The Nkwerre passage states that it \"is one of the Local Government Areas in Imo State, Nigeria,\" which names the country."
+  },
+  {
+    "question_id": "2hop__609454_56101",
+    "label": "sufficient",
+    "justification": "The Paul D'Amour passage states that he \"is an American musician and the first bass guitarist for Tool,\" which identifies the instrument."
+  },
+  {
+    "question_id": "2hop__33326_81382",
+    "label": "insufficient",
+    "justification": "The United States passages describe existing states and unnamed territories, and the North American Union passage only discusses \"concepts for a union among Canada, Mexico and the United States,\" not a territory suggested as a new addition."
+  },
+  {
+    "question_id": "2hop__414653_90697",
+    "label": "sufficient",
+    "justification": "The Ssekandi passage states that he was \"born 29 September 1940 in Mbarara, Uganda,\" which places Mbarara in that country."
+  },
+  {
+    "question_id": "2hop__382303_14960",
+    "label": "ambiguous",
+    "justification": "One passage places the Leckie Range in \"Enderby Land, Antarctica,\" while another places a Leckie Range \"in southwestern British Columbia, Canada,\" so the name is not tied to a single continent."
+  },
+  {
+    "question_id": "2hop__96782_94210",
+    "label": "sufficient",
+    "justification": "The painting passage states that the portrait is \"housed in the Uffizi Gallery, Florence,\" which names the place where it is kept."
+  },
+  {
+    "question_id": "2hop__571268_3983",
+    "label": "sufficient",
+    "justification": "The club passage states that \"AS Mabela a Bana is a football club in Mwene-Ditu, Democratic Republic of Congo,\" which names the country."
+  },
+  {
+    "question_id": "2hop__159005_88700",
+    "label": "sufficient",
+    "justification": "The HD 217107 b passage states that the companion had \"a minimum mass slightly greater than that of Jupiter,\" which is the only \"slightly greater\" comparison in the passages."
+  },
+  {
+    "question_id": "2hop__129098_83815",
+    "label": "sufficient",
+    "justification": "The Bluffton Airport passage states that it is located \"in Hancock County, Ohio, United States,\" which names the state."
+  },
+  {
+    "question_id": "2hop__756789_61463",
+    "label": "sufficient",
+    "justification": "The Meat City passage states that it is \"a song written by John Lennon, released as the 12th and final track on his 1973 album 'Mind Games,'\" which identifies the album performer."
+  },
+  {
+    "question_id": "2hop__106197_35376",
+    "label": "insufficient",
+    "justification": "The Game pie passage says only that \"Game pies were consumed by the wealthy in the days of the Roman Empire,\" which does not name a country for that dish; the Scotland sentence is about Scotch pie."
+  },
+  {
+    "question_id": "2hop__136275_240540",
+    "label": "sufficient",
+    "justification": "The Russell's teapot passage states that it \"is an analogy, formulated by the philosopher Bertrand Russell,\" under that name; the \"named after John Russell\" sentence is about Bedford Row."
+  },
+  {
+    "question_id": "2hop__64129_25092",
+    "label": "sufficient",
+    "justification": "Each World Cup passage states that \"Brazil have won five times,\" while \"Germany and Italy\" have \"four titles each,\" so the passages agree on who has the most titles."
+  }
+]

@@ -1,0 +1,191 @@
+[
+  {
+    "question_id": "2hop__106652_36388",
+    "dataset": "development",
+    "subquestion": "What country released Konstsamfundet?",
+    "original": "sufficient",
+    "revised": "insufficient",
+    "new_justification": "The passage calls Konstsamfundet \"a Finnish association\" that \"was founded in 1940 by\" Amos Anderson, but it never says that a country released it.",
+    "old_justification": "Konstsamfundet \"is a Finnish association\" supporting the Swedish-speaking minority of Finland."
+  },
+  {
+    "question_id": "2hop__136505_4632",
+    "dataset": "calibration",
+    "subquestion": "Which place is G.O.R.A. in?",
+    "original": "insufficient",
+    "revised": "ambiguous",
+    "new_justification": "The same passage calls G.O.R.A. \"a 2004 Turkish science-fiction comedy film\" and also \"the planet G.O.R.A.,\" so \"which place is G.O.R.A. in\" does not pick out one relation.",
+    "old_justification": "G.O.R.A. is called a Turkish film and a planet, but no place it is set or located in is stated."
+  },
+  {
+    "question_id": "2hop__13965_14002",
+    "dataset": "calibration",
+    "subquestion": "Who was Henry's favorite child?",
+    "original": "ambiguous",
+    "revised": "insufficient",
+    "new_justification": "Henry Daniel Mills is Emma Swan's son whom \"Regina Mills adopted,\" and Henry Fielding Dickens was \"the eighth of ten children born to\" Charles Dickens. No passage names anyone's favorite child.",
+    "old_justification": "\"Henry\" is not tied to one person, and no passage states anyone's favorite child."
+  },
+  {
+    "question_id": "2hop__143039_20122",
+    "dataset": "calibration",
+    "subquestion": "Who created How Many More Times?",
+    "original": "ambiguous",
+    "revised": "sufficient",
+    "new_justification": "\"How Many More Times\" \"is credited in the album liner to Jimmy Page, John Paul Jones, and John Bonham, but Robert Plant was later added to the ASCAP credits,\" which states the creation credit directly.",
+    "old_justification": "The song \"is credited in the album liner to Jimmy Page, John Paul Jones, and John Bonham, but Robert Plant was later added to the ASCAP credits,\" so the creator list is not unique."
+  },
+  {
+    "question_id": "2hop__159005_88700",
+    "dataset": "development",
+    "subquestion": "What planet was the minimum mass a little bit bigger than?",
+    "original": "insufficient",
+    "revised": "ambiguous",
+    "new_justification": "The Neptune passage says Neptune \"is slightly more massive than its near-twin Uranus,\" which is \"slightly larger than Neptune,\" but no passage mentions a \"minimum mass,\" so the question's referent and whether \"bigger\" means mass or size are not unambiguous.",
+    "old_justification": "The passages never mention a minimum mass; they only say Neptune is slightly more massive than Uranus."
+  },
+  {
+    "question_id": "2hop__161414_54206",
+    "dataset": "calibration",
+    "subquestion": "What island and U.S territory can the creature be found in?",
+    "original": "ambiguous",
+    "revised": "insufficient",
+    "new_justification": "The passages describe the United States Virgin Islands as \"a group of islands in the Caribbean and an unincorporated and organized territory,\" plus Heard Island and Elephant Island. No creature is mentioned, so where \"the creature\" is found cannot be established.",
+    "old_justification": "\"The creature\" is never identified, and no passage states that a creature is found on a U.S. island territory."
+  },
+  {
+    "question_id": "2hop__171922_90536",
+    "dataset": "calibration",
+    "subquestion": "For \"Tommy Logan\", identify the following: member of sports team.",
+    "original": "ambiguous",
+    "revised": "sufficient",
+    "new_justification": "\"Logan was a member of the Chelsea side that reached the 1915 FA Cup Final,\" and the same passage says he \"had a good scoring ratio for Falkirk\" and was \"capped by Scotland.\"",
+    "old_justification": "The passage calls him a member of the Chelsea side, gives him a scoring record for Falkirk, and says he was capped by Scotland."
+  },
+  {
+    "question_id": "2hop__264617_351187",
+    "dataset": "calibration",
+    "subquestion": "For \"KZRR\", identify the following: licensed to broadcast to.",
+    "original": "insufficient",
+    "revised": "sufficient",
+    "new_justification": "The KZRR passage states that the station is \"broadcasting to the Albuquerque-Santa Fe, New Mexico, area.\"",
+    "old_justification": "KZRR is \"located in Albuquerque\" and \"broadcasting to the Albuquerque-Santa Fe\" area, but the passages never say where it is licensed to broadcast."
+  },
+  {
+    "question_id": "2hop__27670_27669",
+    "dataset": "calibration",
+    "subquestion": "Which city is considered one of the oldest settlements in North America?",
+    "original": "ambiguous",
+    "revised": "sufficient",
+    "new_justification": "\"St. John's is one of the oldest settlements in North America,\" and the next passage states that St. John's \"is the capital and largest city in Newfoundland and Labrador\" and \"is considered by some to be the oldest English-founded city in North America.\"",
+    "old_justification": "St. John's is called one of the oldest settlements, but the passages also name older ones, including Jamestown, Cupids, Harbour Grace, and St. George's, with no way to pick a single city."
+  },
+  {
+    "question_id": "2hop__304567_556534",
+    "dataset": "calibration",
+    "subquestion": "For \"Sultan Ahmed\", identify the following: place of birth.",
+    "original": "insufficient",
+    "revised": "ambiguous",
+    "new_justification": "The passage says Ahmed III \"was Sultan of the Ottoman Empire\" and \"was born at Hac\u0131o\u011flu Pazarc\u0131k, in Dobruja,\" but it never uses the name \"Sultan Ahmed,\" so that birthplace cannot be assigned unambiguously to the person asked about.",
+    "old_justification": "The passages say Ahmed III was born at Hac\u0131o\u011flu Pazarc\u0131k, but they never identify a person named Sultan Ahmed or give his birthplace."
+  },
+  {
+    "question_id": "2hop__445594_77937",
+    "dataset": "calibration",
+    "subquestion": "For \"Jim Tyrer\", identify the following: member of sports team.",
+    "original": "ambiguous",
+    "revised": "sufficient",
+    "new_justification": "Jim Tyrer \"was an American football offensive tackle in the American Football League for the Dallas Texans/Kansas City Chiefs\" and \"also played in the National Football League for the Chiefs and the Washington Redskins.\"",
+    "old_justification": "He played for the Dallas Texans/Kansas City Chiefs and also \"for the Chiefs and the Washington Redskins,\" so more than one team is stated."
+  },
+  {
+    "question_id": "2hop__446714_84477",
+    "dataset": "calibration",
+    "subquestion": "For \"Edward Smith\", identify the following: employer.",
+    "original": "sufficient",
+    "revised": "ambiguous",
+    "new_justification": "The passage says he \"left school early to join the Merchant Navy and the Royal Naval Reserve\" and later \"entered the service of the White Star Line,\" so more than one employer is stated.",
+    "old_justification": "The passage states that Edward Smith \"entered the service of the White Star Line.\""
+  },
+  {
+    "question_id": "2hop__685392_91983",
+    "dataset": "calibration",
+    "subquestion": "For \"WIAL\", identify the following: located in the administrative territorial entity.",
+    "original": "ambiguous",
+    "revised": "sufficient",
+    "new_justification": "\"WIAL (94.1 FM) is a radio station in the Eau Claire area of Wisconsin, with its studio/offices located in Altoona, Wisconsin,\" and \"its transmitter is located in Eau Claire, Wisconsin.\"",
+    "old_justification": "WIAL is \"in the Eau Claire area of Wisconsin,\" with studios in Altoona and the transmitter in Eau Claire, so the administrative entity is not unique."
+  },
+  {
+    "question_id": "2hop__694936_91422",
+    "dataset": "calibration",
+    "subquestion": "For \"Anthony Weaver\", identify the following: member of sports team.",
+    "original": "ambiguous",
+    "revised": "sufficient",
+    "new_justification": "Anthony Weaver \"played college football for Notre Dame\" and \"was drafted by the Baltimore Ravens,\" which states team membership; he \"is currently the defensive line coach for the Houston Texans.\"",
+    "old_justification": "He is defensive line coach \"for the Houston Texans,\" \"was drafted by the Baltimore Ravens,\" and \"played college football for Notre Dame,\" so the passages name more than one team."
+  },
+  {
+    "question_id": "2hop__734425_46283",
+    "dataset": "calibration",
+    "subquestion": "For \"Michal\", identify the following: spouse.",
+    "original": "ambiguous",
+    "revised": "sufficient",
+    "new_justification": "\"Michal was originally David's wife, but Saul gave her to Palti after she helped David escape from Saul.\" That sentence states her spouses; the Michal Jord\u00e1n passage gives none.",
+    "old_justification": "Michal \"was originally David's wife,\" and Saul later \"gave her to Palti,\" so both David and Palti are named as spouses."
+  },
+  {
+    "question_id": "2hop__76169_93848",
+    "dataset": "calibration",
+    "subquestion": "do bills start in the house or senate",
+    "original": "ambiguous",
+    "revised": "insufficient",
+    "new_justification": "\"All bills for raising revenue, generally tax bills, must originate in the House of Representatives,\" and appropriation bills originate there only \"traditionally,\" while \"the Senate and House each drafts and considers its own appropriation bill.\" Where bills in general start is not established.",
+    "old_justification": "The passages say revenue bills must originate in the House and appropriation bills traditionally do, but they also say each chamber drafts appropriation bills, so bills in general have no single answer."
+  },
+  {
+    "question_id": "2hop__814145_7606",
+    "dataset": "calibration",
+    "subquestion": "For \"Deane Waldo Malott\", identify the following: educated at.",
+    "original": "ambiguous",
+    "revised": "sufficient",
+    "new_justification": "Malott \"went on to study at the University of Kansas,\" \"graduated in 1921 with a degree in economics, and he went on to the Harvard Business School,\" with a \"1923 graduation.\"",
+    "old_justification": "He \"went on to study at the University of Kansas\" and then \"went on to the Harvard Business School,\" so two schools are stated."
+  },
+  {
+    "question_id": "2hop__820059_26382",
+    "dataset": "calibration",
+    "subquestion": "For \"Orazio Attanasio\", identify the following: employer.",
+    "original": "ambiguous",
+    "revised": "sufficient",
+    "new_justification": "Orazio Attanasio \"is ... the Jeremy Bentham Chair of Economics at University College London\" and \"currently he is also a Research Director at the Institute for Fiscal Studies (IFS) in London.\"",
+    "old_justification": "He holds the Jeremy Bentham Chair at University College London and is \"currently\" also a Research Director at the Institute for Fiscal Studies, so two employers are stated."
+  },
+  {
+    "question_id": "2hop__85884_37771",
+    "dataset": "calibration",
+    "subquestion": "the bill of rights derived from the concept of rights proposed by",
+    "original": "ambiguous",
+    "revised": "insufficient",
+    "new_justification": "\"The concepts codified in these amendments are built upon those found in several earlier documents, including the Virginia Declaration of Rights and the English Bill of Rights,\" along with Magna Carta. The passages name source documents, not a person who proposed the concept; Madison \"crafted\" the amendments themselves.",
+    "old_justification": "The passages say the concepts are built upon the Virginia Declaration of Rights, the English Bill of Rights, and Magna Carta, and they name no single proposer."
+  },
+  {
+    "question_id": "2hop__863824_91422",
+    "dataset": "calibration",
+    "subquestion": "For \"Johnathan Joseph\", identify the following: member of sports team.",
+    "original": "ambiguous",
+    "revised": "sufficient",
+    "new_justification": "Johnathan Joseph \"is an American football cornerback for the Houston Texans of the National Football League,\" \"played college football at South Carolina, and was drafted by the Cincinnati Bengals.\"",
+    "old_justification": "He is a cornerback \"for the Houston Texans,\" was \"drafted by the Cincinnati Bengals,\" and \"played college football at South Carolina,\" with no way to choose one team."
+  },
+  {
+    "question_id": "2hop__89126_52135",
+    "dataset": "calibration",
+    "subquestion": "which metro station is nearest to delhi railway station",
+    "original": "insufficient",
+    "revised": "ambiguous",
+    "new_justification": "The New Delhi metro passage says the station \"is within walking distance from the Indian Railways New Delhi station\" and \"is on the Ajmeri Gate (Platform Number 16) side of the New Delhi Railway Station,\" while another passage lists \"New Delhi railway station\" and \"Old Delhi\" as separate stations, so the question's \"delhi railway station\" and the word \"nearest\" are not unambiguously settled.",
+    "old_justification": "New Delhi metro is only \"within walking distance\" of New Delhi railway station, and no passage states which metro station is nearest to Delhi railway station."
+  }
+]

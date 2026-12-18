@@ -1,0 +1,157 @@
+[
+  {
+    "question_id": "2hop__469799_699691",
+    "label": "insufficient",
+    "justification": "The Ram album passage says it \"is a studio album by Paul McCartney and Linda McCartney\" and that Lennon \"perceived verbal slights in the lyrics to songs such as 'Too Many People,'\" but it never identifies who wrote the lyrics."
+  },
+  {
+    "question_id": "2hop__49056_134827",
+    "label": "insufficient",
+    "justification": "The passages state that \"How Sweet It Is (To Be Loved by You)\" \"is a 1964 song written by\" Holland–Dozier–Holland and list Holland–Dozier–Holland as songwriter, but they include no lyric text."
+  },
+  {
+    "question_id": "2hop__547769_126070",
+    "label": "insufficient",
+    "justification": "No passage mentions EGREM. They instead place CJ CheilJedang near Dongdaemun, describe Egress Peak in Antarctica, and say \"GE is a multinational conglomerate headquartered in Fairfield, Connecticut.\""
+  },
+  {
+    "question_id": "2hop__560264_55584",
+    "label": "insufficient",
+    "justification": "The passage says \"The Jirapa District is a district of Ghana in the Upper West Region of Ghana,\" but it never mentions \"Jirapa Municipal,\" so that entity's country is not established."
+  },
+  {
+    "question_id": "2hop__575587_90536",
+    "label": "insufficient",
+    "justification": "The passages describe John Moses, John Russell, and John Jack, \"who played for the Celtic and Greenock Morton football clubs,\" and never mention John Hollins or a team he played for."
+  },
+  {
+    "question_id": "2hop__589356_135304",
+    "label": "insufficient",
+    "justification": "The Antártida passage calls it \"the soundtrack album by\" John Cale and \"the original music score for Manuel Huerga's film 'Antártida,'\" but it does not name a producer."
+  },
+  {
+    "question_id": "2hop__593753_160137",
+    "label": "insufficient",
+    "justification": "The Nguyễn Lộc passage says that in 1938 he \"introduced his style 'Vovinam' to the public\" and that there was \"a demonstration in 1939 in Hanoi,\" but it never states a place of birth."
+  },
+  {
+    "question_id": "2hop__594560_131886",
+    "label": "insufficient",
+    "justification": "The William Barber passage says \"His family came to Canada from County Antrim in Ulster, Ireland in 1822,\" which states the family's origin rather than his place of birth."
+  },
+  {
+    "question_id": "2hop__614608_565667",
+    "label": "insufficient",
+    "justification": "The Arnold Bode passage says \"Arnold was born in Kassel, Germany\" and that \"He returned to his home town of Kassel following the war,\" but it never states a place of death."
+  },
+  {
+    "question_id": "2hop__642638_66204",
+    "label": "insufficient",
+    "justification": "No passage mentions the Anti-Administration Party. The nearest texts discuss Democratic-Republican factions after 1824 and say the Anti-Masonic Party \"had been almost entirely supplanted by the Whigs.\""
+  },
+  {
+    "question_id": "2hop__645266_1857",
+    "label": "insufficient",
+    "justification": "No passage locates an entity named \"The Kitchen.\" The closest texts say \"The Kitchen God's Wife\" \"is set largely in early 90s California and China\" and that Kitchen \"is a 1997 Hong Kong drama film.\""
+  },
+  {
+    "question_id": "2hop__64591_24815",
+    "label": "insufficient",
+    "justification": "Darwin \"was among the first to suggest that physiological changes caused by an emotion had a direct impact\" on that emotion, and the evolutionary view of facial expressions \"can be traced back to Darwin,\" but no passage says facial expressions are pre-verbal or names a first researcher for that claim."
+  },
+  {
+    "question_id": "2hop__647199_55257",
+    "label": "insufficient",
+    "justification": "The passages are about Nicolas Vallar, Alberto Nahmias, and Gerard Piqué, who \"plays as a centre-back for Barcelona,\" and never mention Willy Taveras or a team he belonged to."
+  },
+  {
+    "question_id": "2hop__653338_68183",
+    "label": "insufficient",
+    "justification": "The passages discuss European sub-regions such as \"the Iberian Peninsula and the Italian Peninsula\" and list countries by area, but none mention the Teso sub-region."
+  },
+  {
+    "question_id": "2hop__675122_31296",
+    "label": "insufficient",
+    "justification": "One passage calls Cal Johnson \"an American film stuntman,\" and the other says he was \"Born into slavery\" and \"active primarily in Knoxville, Tennessee,\" but neither states a place of birth."
+  },
+  {
+    "question_id": "2hop__68999_11125",
+    "label": "insufficient",
+    "justification": "The ranking table lists Mumbai and New Delhi among many cities, and other passages call Paris an \"international capital of high fashion\" and say it \"holds the name of global fashion capital,\" but none identify a fashion capital of India."
+  },
+  {
+    "question_id": "2hop__752850_556534",
+    "label": "insufficient",
+    "justification": "The passages say Tolga Kashif is \"British born,\" Kad Merad \"was born in Sidi Bel Abbès, Algeria,\" and Ibrahim ibn Muhammad \"was born in the last month of the year 8 AH,\" but none mention Kashif Ibrahim."
+  },
+  {
+    "question_id": "2hop__76656_85807",
+    "label": "insufficient",
+    "justification": "Manchester United \"holds the record for most top-division titles\" and Community Shields, Arsenal \"hold the record number of wins\" in the FA Cup, and Newcastle \"has the ninth highest total of trophies won by an English club,\" but no passage names the club with the most trophies overall."
+  },
+  {
+    "question_id": "2hop__78979_77980",
+    "label": "insufficient",
+    "justification": "The passages discuss Marlin Briscoe, James Harris, and Jordan White, who \"played college football at Western Michigan University,\" and never mention a white-out or who started one."
+  },
+  {
+    "question_id": "2hop__821002_500443",
+    "label": "insufficient",
+    "justification": "The Eldorado passage says the EP \"is an EP released only in Japan and Australia by Neil Young\" but names no producer, while the \"Produced by Brook Breton Bonne Radford\" and \"produced by DreamWorks Animation\" credits belong to The Road to El Dorado."
+  },
+  {
+    "question_id": "2hop__836904_501351",
+    "label": "insufficient",
+    "justification": "The passages discuss Kenneth King, Sue Clifford as a lecturer \"at University College London,\" and John Edward King as \"Fellow and Tutor of Lincoln College, Oxford,\" and never mention Steven King or where he was educated."
+  },
+  {
+    "question_id": "2hop__852082_31296",
+    "label": "insufficient",
+    "justification": "The Shea passage says he \"was born in Knoxville, Tennessee\" and \"was appointed to the Diocese of Evansville,\" but it never states a residence."
+  },
+  {
+    "question_id": "2hop__853662_646483",
+    "label": "insufficient",
+    "justification": "The Karl-Heinz Metzner passage says \"During his club career he played for Hessen Kassel\" and that he was on the 1954 World Cup team, but it never states a place of death."
+  },
+  {
+    "question_id": "2hop__89126_52135",
+    "label": "ambiguous",
+    "justification": "The New Delhi metro passage says the station \"is within walking distance from the Indian Railways New Delhi station\" and \"is on the Ajmeri Gate (Platform Number 16) side of the New Delhi Railway Station,\" while another passage lists \"New Delhi railway station\" and \"Old Delhi\" as separate stations, so the question's \"delhi railway station\" and the word \"nearest\" are not unambiguously settled."
+  },
+  {
+    "question_id": "2hop__92155_11179",
+    "label": "insufficient",
+    "justification": "The Independence Day passage says \"The National Flag of India\" is \"hoisted at the Red Fort in Delhi\" on 15 August, and 26 January appears only as the date the flag has served the Republic \"since\" 26 January 1950, not as a place of hoisting."
+  },
+  {
+    "question_id": "2hop__934_1094",
+    "label": "insufficient",
+    "justification": "The iPod passages say the line is \"designed and marketed by Apple Inc.\" and that Apple decided to \"develop its own,\" but they never state which company manufactures it."
+  },
+  {
+    "question_id": "2hop__104870_93486",
+    "label": "insufficient",
+    "justification": "The Kaakie passage says she attended school \"in Dansoman,\" continued to Achimota School, and \"holds a BSc Midwifery degree from the University of Ghana,\" but it never states a citizenship."
+  },
+  {
+    "question_id": "2hop__106197_35376",
+    "label": "insufficient",
+    "justification": "The Game pie passage says \"Game pies were consumed by the wealthy in the days of the Roman Empire\" and that Augustus ate pies of chicken, pheasant, pigeon, and duck, but it names no country for the dish."
+  },
+  {
+    "question_id": "2hop__128804_351187",
+    "label": "insufficient",
+    "justification": "The passages describe Nepeuskun as \"a town in Winnebago County, Wisconsin,\" Kaindy as a city in Kyrgyzstan, and Klaipėda as a city in Lithuania, and never mention KPEK or a town of license."
+  },
+  {
+    "question_id": "2hop__136166_23249",
+    "label": "insufficient",
+    "justification": "The Ferronigerite passage says it \"was first discovered in the Kabba provence of central Nigeria in 1944\" and \"was originally named Nigerite,\" but it never says whom or what it was named after."
+  },
+  {
+    "question_id": "2hop__159005_88700",
+    "label": "ambiguous",
+    "justification": "The Neptune passage says Neptune \"is slightly more massive than its near-twin Uranus,\" which is \"slightly larger than Neptune,\" but no passage mentions a \"minimum mass,\" so the question's referent and whether \"bigger\" means mass or size are not unambiguous."
+  }
+]

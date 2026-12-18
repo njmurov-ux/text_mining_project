@@ -1,0 +1,152 @@
+[
+  {
+    "question_id": "2hop__180158_92444",
+    "label": "ambiguous",
+    "justification": "The My World Tour passage says the tour \"was the debut concert tour by Canadian recording artist Justin Bieber\" and that it had \"supporting acts of Mindless Behavior, Sean Kingston and Jessica Jarrell,\" with The Stunners and Jasmine Villegas also joining, so several participants are equally supported."
+  },
+  {
+    "question_id": "2hop__189261_178527",
+    "label": "ambiguous",
+    "justification": "One passage says Greenleaf \"is an unincorporated census-designated place in Brown County, Wisconsin\" \"in the town of Wrightstown,\" while another says Greenleaf \"is a city in Washington County, Kansas,\" so the name matches more than one administrative location."
+  },
+  {
+    "question_id": "2hop__251426_55948",
+    "label": "ambiguous",
+    "justification": "The passage says Matthews \"earned a Super Bowl ring with the Giants\" and \"was also a member of the New England Patriots, Detroit Lions, Buffalo Bills, Indianapolis Colts, and Virginia Destroyers,\" so several teams are equally supported."
+  },
+  {
+    "question_id": "2hop__302269_78714",
+    "label": "ambiguous",
+    "justification": "He is called the \"first Hungarian to settle permanently in the United States,\" a pioneer winemaker \"in Wisconsin and California,\" founder of a winery \"in Sonoma, California,\" and San Diego's \"first town marshal,\" so more than one residence is supported."
+  },
+  {
+    "question_id": "2hop__33326_81382",
+    "label": "ambiguous",
+    "justification": "The passages describe \"proposals\" to annex Central American republics and say Guam, the United States Virgin Islands, the Northern Mariana Islands, and American Samoa could seek statehood, with further proposals to combine territories, so several suggested additions are equally supported."
+  },
+  {
+    "question_id": "2hop__382303_14960",
+    "label": "ambiguous",
+    "justification": "One passage places the Leckie Range in \"Enderby Land, Antarctica,\" while another describes a Leckie Range \"in southwestern British Columbia, Canada,\" and the continent passage never links that Canadian range to a continent."
+  },
+  {
+    "question_id": "2hop__415111_47465",
+    "label": "ambiguous",
+    "justification": "One passage says the Elk River is \"in southeastern Kansas,\" while another says the Elk River is \"in southwestern Missouri and northeastern Oklahoma\" and that its tributaries \"also drain a small portion of northwestern Arkansas.\""
+  },
+  {
+    "question_id": "2hop__64129_25092",
+    "label": "ambiguous",
+    "justification": "The Club World Cup passage says \"Barcelona hold the record for most victories\" and that \"Teams from Spain have won the tournament five times, the most for any nation,\" while both World Cup passages say \"Brazil have won five times,\" so different competitions support different leaders."
+  },
+  {
+    "question_id": "2hop__752834_90536",
+    "label": "ambiguous",
+    "justification": "The passage says that, \"Having represented local Barcelona for almost a decade, he went on to appear for England's Chelsea until his retirement,\" so two teams are equally supported."
+  },
+  {
+    "question_id": "2hop__841732_701819",
+    "label": "ambiguous",
+    "justification": "Newcastle upon Tyne \"is a city in Tyne and Wear, North East England,\" while another Newcastle is \"shown within County Down\" with \"County County Down\" and \"Country Northern Ireland,\" so two administrative locations match the name."
+  },
+  {
+    "question_id": "2hop__127786_781580",
+    "label": "sufficient",
+    "justification": "The passage states that Marmnamarz was \"Published in Armenian language by Shavarsh Krissian.\""
+  },
+  {
+    "question_id": "2hop__129644_83815",
+    "label": "sufficient",
+    "justification": "The passage states \"Timken High School was a high school in Canton, Ohio.\""
+  },
+  {
+    "question_id": "2hop__146459_430",
+    "label": "sufficient",
+    "justification": "The passage states that Jan Białostocki \"died December 25, 1988 in Warsaw.\""
+  },
+  {
+    "question_id": "2hop__14658_34844",
+    "label": "sufficient",
+    "justification": "The passage states that the attack \"was a surprise military strike by the Imperial Japanese Navy Air Service against the United States naval base at Pearl Harbor.\""
+  },
+  {
+    "question_id": "2hop__208743_71652",
+    "label": "sufficient",
+    "justification": "The passage states \"Sebeliau is a riverside village in the Lubok Antu division of Sarawak, Malaysia.\""
+  },
+  {
+    "question_id": "2hop__254791_82827",
+    "label": "sufficient",
+    "justification": "The passage states \"\\\"Whatchulookinat\\\" is a 2002 single released by American R&B/pop singer Whitney Houston\" and that it is \"the initial single from Houston's fifth studio album.\""
+  },
+  {
+    "question_id": "2hop__27241_79562",
+    "label": "sufficient",
+    "justification": "The passage states that the Battle of Plassey \"was a decisive victory of the British East India Company over the Nawab of Bengal and his French allies.\""
+  },
+  {
+    "question_id": "2hop__326175_85512",
+    "label": "sufficient",
+    "justification": "The passage states \"Compromising Positions is a 1985 American film released by Paramount and directed by Frank Perry,\" identifying the company that released the film."
+  },
+  {
+    "question_id": "2hop__406216_58450",
+    "label": "sufficient",
+    "justification": "The passage states \"\\\"Hope Set High\\\" is a 1991 single by American Christian music and pop music singer Amy Grant.\""
+  },
+  {
+    "question_id": "2hop__446714_84477",
+    "label": "ambiguous",
+    "justification": "The passage says he \"left school early to join the Merchant Navy and the Royal Naval Reserve\" and later \"entered the service of the White Star Line,\" so more than one employer is stated."
+  },
+  {
+    "question_id": "2hop__503331_37261",
+    "label": "sufficient",
+    "justification": "The passage states Bey Hamam \"is a Turkish bathhouse located along Egnatia Street in Thessaloniki, east of Panagia Chalkeon.\""
+  },
+  {
+    "question_id": "2hop__728077_178527",
+    "label": "sufficient",
+    "justification": "The passage states \"Haddam is a city in Washington County, Kansas, United States.\""
+  },
+  {
+    "question_id": "2hop__740073_52448",
+    "label": "sufficient",
+    "justification": "The passage states \"\\\"Can't Be Tamed\\\" is a song by American recording artist Miley Cyrus for her third studio album of the same name.\""
+  },
+  {
+    "question_id": "2hop__744038_25910",
+    "label": "sufficient",
+    "justification": "The passage states \"Concord International Centre is a supertall skyscraper under construction in Chongqing, China.\""
+  },
+  {
+    "question_id": "2hop__84294_47878",
+    "label": "sufficient",
+    "justification": "The passage states \"Boney M. was a German vocal group\" created by a German producer and \"Originally based in West Germany,\" which places the group itself; the Jamaica, Montserrat, and Aruba phrases are attributed to individual members."
+  },
+  {
+    "question_id": "2hop__849185_10690",
+    "label": "sufficient",
+    "justification": "The passage states \"Praia is a \\\"concelho\\\" (municipality) of Cape Verde\" and that its seat is \"the city Praia, the capital of Cape Verde.\""
+  },
+  {
+    "question_id": "2hop__106652_36388",
+    "label": "insufficient",
+    "justification": "The passage calls Konstsamfundet \"a Finnish association\" that \"was founded in 1940 by\" Amos Anderson, but it never says that a country released it."
+  },
+  {
+    "question_id": "2hop__593564_86395",
+    "label": "sufficient",
+    "justification": "The passage states \"Rappu Falls is a waterfall on the Essequibo River, Guyana.\""
+  },
+  {
+    "question_id": "2hop__793983_75878",
+    "label": "sufficient",
+    "justification": "The passage states \"Dance of Death is the thirteenth studio album by English heavy metal band Iron Maiden.\""
+  },
+  {
+    "question_id": "2hop__796602_52453",
+    "label": "sufficient",
+    "justification": "The passage states \"Vongvanij was born in Hawaii but grew up in Thailand.\""
+  }
+]

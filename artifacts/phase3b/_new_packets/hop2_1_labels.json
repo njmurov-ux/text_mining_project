@@ -1,0 +1,217 @@
+[
+  {
+    "question_id": "2hop__756789_61463",
+    "label": "insufficient",
+    "justification": "The passages state that \"'Heroes' is a song recorded by the English musician David Bowie, written by Brian Eno and Bowie\" and that \"The Man Who Sold the World is a song written and performed by David Bowie.\" John Lennon is never mentioned, so no song written by him for Bowie is established."
+  },
+  {
+    "question_id": "2hop__136275_240540",
+    "label": "sufficient",
+    "justification": "The passage states that John Conrad Russell \"was the eldest son of the philosopher and mathematician Bertrand Russell (the 3rd Earl) and his second wife, Dora Black.\" That sentence establishes the child relationship, and no other child is named."
+  },
+  {
+    "question_id": "2hop__130689_768304",
+    "label": "ambiguous",
+    "justification": "The sentence \"Enterprise is an unincorporated community located in the town of Enterprise, Oneida County, Wisconsin, United States\" names the town of Enterprise, Oneida County, and Wisconsin. Each is an administrative territorial entity, and the wording does not single one out."
+  },
+  {
+    "question_id": "2hop__64129_25092",
+    "label": "sufficient",
+    "justification": "The passage states, \"In Brazil, the Supreme Federal Tribunal (Supremo Tribunal Federal) is the highest court.\" The later description of the Superior Court of Justice as \"Brazil's highest appellate court for non-constitutional issues\" is limited to that subset and does not compete with the unqualified statement."
+  },
+  {
+    "question_id": "2hop__180158_92444",
+    "label": "sufficient",
+    "justification": "The Baby passage states, \"After the second verse, Ludacris comes in with the verse-rap, an anecdote of young love when he was thirteen.\" That sentence identifies who performs the rap in that song; the Jaden Smith rap belongs to a different song."
+  },
+  {
+    "question_id": "2hop__3880_85088",
+    "label": "insufficient",
+    "justification": "The Brahmaputra passage gives a Tibetan name, \"Wylie: yar klung gtsang po Yarlung Tsangpo,\" and other names in Assamese, Sanskrit, and Chinese. It says the river flows through Bangladesh but never gives a name used there."
+  },
+  {
+    "question_id": "2hop__152290_5303",
+    "label": "sufficient",
+    "justification": "The passage states, \"Peter Edge became the new CEO of the RCA Records unit.\" Barry Weiss is described as CEO of the RCA/Jive Label Group who left, not as the person who became CEO of RCA Records."
+  },
+  {
+    "question_id": "2hop__656795_55584",
+    "label": "insufficient",
+    "justification": "Peter Ala Adjetey \"was the Speaker of the Parliament of Ghana from 2001 to 2005,\" and Kofi Asante Ofori-Atta \"was ... the fourth Speaker of the Parliament of Ghana.\" Both are former holders, and no sentence identifies who the speaker is."
+  },
+  {
+    "question_id": "2hop__14167_1094",
+    "label": "insufficient",
+    "justification": "The passages describe a Nokia lithium-ion battery, the Motorola MPx200 phone, and losses at Motorola, Umax, and Power Computing after the Mac clone line ended. None states a price for a replacement battery from those companies."
+  },
+  {
+    "question_id": "2hop__131380_555599",
+    "label": "ambiguous",
+    "justification": "The sentence \"Robinson is an unincorporated community in Delaware County, Iowa, United States\" places it in both Delaware County and Iowa. Both are administrative territorial entities, so the slot is not uniquely filled."
+  },
+  {
+    "question_id": "2hop__230279_47336",
+    "label": "insufficient",
+    "justification": "The passages list Leaders of the Opposition for Manitoba, Jamaica, and Ontario, including \"Wab Kinew NDP 2017 Present.\" Winnipeg Beach is never mentioned, so two opposition leaders there are not established."
+  },
+  {
+    "question_id": "2hop__47356_66008",
+    "label": "ambiguous",
+    "justification": "One passage says the Eastern Dakota \"reside in the eastern Dakotas, central Minnesota and northern Iowa,\" while another places the Shakopee Mdewakanton Sioux Community \"within parts of the cities of Prior Lake and Shakopee in Scott County, Minnesota.\" Those are different Minnesota locations, both supported."
+  },
+  {
+    "question_id": "2hop__666244_6660",
+    "label": "sufficient",
+    "justification": "The passage states, \"Besiberri Sud is a mountain of the Massís del Besiberri, Catalonia, Spain. Located in the Pyrenees, it has an altitude of 3023.4 metres above sea level.\" The massif is thereby placed in the Pyrenees in Catalonia, Spain, and the other passages describe different mountains."
+  },
+  {
+    "question_id": "2hop__798439_64689",
+    "label": "ambiguous",
+    "justification": "The passage calls Santa Rosa the county seat of Sonoma County \"in California's Wine Country\" and \"the largest city in California's Redwood Empire, Wine Country and the North Bay,\" and also places it in the San Francisco Bay Area. Several different parts of California are equally indicated."
+  },
+  {
+    "question_id": "2hop__466197_55630",
+    "label": "insufficient",
+    "justification": "The Mississippi passage lists \"Salary $122,160 (2013)\" for the Governor of Mississippi. No passage mentions Gulfport–Biloxi or a governor of that place, so the asked salary is not established."
+  },
+  {
+    "question_id": "2hop__199053_161358",
+    "label": "sufficient",
+    "justification": "The passage states, \"Megadeth has sold over 38 million records worldwide, earned platinum certification in the United States for five of its fifteen studio albums.\" That sentence directly establishes the worldwide sales figure."
+  },
+  {
+    "question_id": "2hop__665127_66282",
+    "label": "sufficient",
+    "justification": "The passage states, \"The company received a Royal Charter from Queen Elizabeth I on 31 December 1600, making it the oldest among several similarly formed European East India Companies.\" A charter from the queen places the founding in her reign, and another sentence says the company reported \"to a board of directors in London.\""
+  },
+  {
+    "question_id": "2hop__642226_492916",
+    "label": "sufficient",
+    "justification": "The passage calls the album \"the first album by Norwegian singer Maria Arredondo, released in Norway on March 17, 2003.\" Describing her as a Norwegian singer establishes the country of citizenship."
+  },
+  {
+    "question_id": "2hop__589629_54210",
+    "label": "sufficient",
+    "justification": "The passage states that the Finnish markka \"was the currency of Finland from 1860 until 28 February 2002\" and that \"The markka was replaced by the euro.\" The other passages discuss the euro's introduction and other countries' former currencies, not a different Finnish currency."
+  },
+  {
+    "question_id": "2hop__146459_42277",
+    "label": "sufficient",
+    "justification": "The passage states, \"Other big forest area is Kabaty Forest by the southern city border.\" Bielany Forest is described as \"located within the borders of Warsaw,\" not by the southern border."
+  },
+  {
+    "question_id": "2hop__3444_71986",
+    "label": "sufficient",
+    "justification": "The passage says \"Fantasia was crowned as the winner\" in the same account that mentions \"Hudson, who placed seventh,\" and the season passage says the third season \"was won by Fantasia Barrino\" and \"featured Jennifer Hudson.\" Those sentences tie the winner to the season Hudson was on."
+  },
+  {
+    "question_id": "2hop__26947_59695",
+    "label": "insufficient",
+    "justification": "The numero-sign passage defines \"No.\" as \"a typographic abbreviation of the word number(s)\" in US and UK English. No passage gives an abbreviation for the Spanish word for number."
+  },
+  {
+    "question_id": "2hop__628665_44959",
+    "label": "sufficient",
+    "justification": "The passage states, \"New characters introduced in the film are Audrey (voiced by Taylor Swift), Aloysius O'Hare (Rob Riggle).\" That sentence identifies the role she performs in The Lorax."
+  },
+  {
+    "question_id": "2hop__144908_351187",
+    "label": "insufficient",
+    "justification": "The passages describe the New Mexico Territory and the state of New Mexico, including that \"It was admitted to the Union as the 47th state on January 6, 1912.\" Albuquerque is never mentioned, so its administrative location is not established."
+  },
+  {
+    "question_id": "2hop__737534_93486",
+    "label": "sufficient",
+    "justification": "The passage states, \"The current Chief Justice is Sophia Akuffo.\" The following sentence says she succeeded Georgina Wood, and the Nigeria list is about a different country."
+  },
+  {
+    "question_id": "2hop__841732_701819",
+    "label": "insufficient",
+    "justification": "The Rivière-Verte passage says only that \"It is located 15 kilometres southeast of Edmundston along the Saint John River and the Riviere Verte,\" and it is about New Brunswick. No passage names an entity that Rivière-Verte in North East England shares a border with."
+  },
+  {
+    "question_id": "2hop__106299_159597",
+    "label": "sufficient",
+    "justification": "The passage states, \"The native language of 89% of the population is Finnish,\" and that \"Finnish predominates nationwide.\" The Russian-language passage gives much smaller shares, so it does not compete."
+  },
+  {
+    "question_id": "2hop__134180_278446",
+    "label": "insufficient",
+    "justification": "The passages say the club was \"Formed in 1892 in the then-working class Melbourne suburb of Collingwood\" and that it \"initially represented the inner Melbourne suburb of Collingwood.\" They never state what the club was named after."
+  },
+  {
+    "question_id": "2hop__197516_181429",
+    "label": "insufficient",
+    "justification": "The passages describe the album Born This Way, the fragrance Lady Gaga Fame, and the song \"Poker Face.\" None states that Lady Gaga was founded by anyone."
+  },
+  {
+    "question_id": "2hop__572363_32631",
+    "label": "sufficient",
+    "justification": "The passage states that Göring \"would refuse to make available any air units to destroy British dockyards, ports, port facilities, or shipping in dock or at sea, lest Kriegsmarine gain control of more Luftwaffe units.\" That clause states what he believed further support would let the Kriegsmarine gain."
+  },
+  {
+    "question_id": "2hop__99245_15014",
+    "label": "insufficient",
+    "justification": "The passages say Antarctica \"is surrounded by the Southern Ocean\" and give a coastline \"mostly characterized by ice formations,\" and they describe the Antarctic Peninsula as \"the northernmost part of the mainland.\" None mentions a continental limit."
+  },
+  {
+    "question_id": "2hop__796602_52453",
+    "label": "insufficient",
+    "justification": "The passages attribute the overthrow to \"foreign residents residing in Honolulu, mostly United States citizens,\" \"businessmen,\" and \"resident American and European capitalists and landholders.\" John L. Stevens is only the minister they \"prevailed upon\" to call in Marines, not a named leader of the movement."
+  },
+  {
+    "question_id": "2hop__92702_731379",
+    "label": "sufficient",
+    "justification": "The passage states that the Cincinnatian Hotel is \"a registered historic building in Downtown Cincinnati, Ohio,\" and another places a building \"in downtown Cincinnati, Ohio.\" Those sentences locate Downtown Cincinnati in Ohio, and no competing administrative entity is named."
+  },
+  {
+    "question_id": "2hop__157763_297392",
+    "label": "insufficient",
+    "justification": "The passages discuss Malaysian states and the settlements Kelasen and Rumah Baka in Sarawak. Kumasi is never mentioned, so its administrative location is not established."
+  },
+  {
+    "question_id": "2hop__635510_565667",
+    "label": "insufficient",
+    "justification": "The passage states that Kassel \"is a city located on the Fulda River in northern Hesse, Germany.\" It names the river and the state it is in, but not any entity it shares a border with."
+  },
+  {
+    "question_id": "2hop__25478_69291",
+    "label": "ambiguous",
+    "justification": "One passage says \"Puerto Rico finally received its sovereignty in 1897 through a Carta de Autonomía,\" while another says Spain ceded Puerto Rico, \"then under Spanish sovereignty,\" to the United States under a treaty \"which went into effect on April 11, 1899.\" The two sentences support different dates and do not yield one judgment."
+  },
+  {
+    "question_id": "2hop__106652_36388",
+    "label": "sufficient",
+    "justification": "The passage states, \"As the Grand Duchy of Finland was part of the Russian Empire from 1809 to 1918, a number of Russian speakers have remained in Finland.\" The \"from 1809\" clause establishes when Finland became part of the empire."
+  },
+  {
+    "question_id": "2hop__107159_91469",
+    "label": "ambiguous",
+    "justification": "One passage says Hong Kong was \"under British Crown rule from 1842 to 1997,\" while the parallel passage says \"from 1841 to 1997,\" and a third dates the cession to \"the 1842 Treaty of Nanking.\" The start of British rule is given as two different years."
+  },
+  {
+    "question_id": "2hop__653743_20315",
+    "label": "insufficient",
+    "justification": "The passage says that in \"the mainly Christian Indian state of Mizoram, the Presbyterian denomination is the largest denomination; it was brought to the region with missionaries from Wales in 1894.\" Aizawl district is never named, so the year is not tied to that district."
+  },
+  {
+    "question_id": "2hop__377365_61952",
+    "label": "ambiguous",
+    "justification": "The passage says that in 1971 \"He intended one of them to be a space opera,\" and that \"On April 17, 1973\" he began a draft that \"was renamed The Star Wars.\" Those sentences place the space-opera intention and the Star Wars draft in different years, and neither says when he came up with the idea."
+  },
+  {
+    "question_id": "2hop__129041_58935",
+    "label": "sufficient",
+    "justification": "The rivalry table's 1999 Baton Rouge row lists Auburn as the winner (\"1999 Baton Rouge, LA # 24 Auburn 41 -- 7\"), and every later Baton Rouge row through \"2017 Baton Rouge, LA LSU 27 -- 23\" lists LSU as the winner. The table therefore identifies the latest Auburn win there."
+  },
+  {
+    "question_id": "2hop__647527_68172",
+    "label": "sufficient",
+    "justification": "The passage states, \"It was first contested at the 1928 Winter Olympics in St. Moritz and again in 1948 Winter Olympics, after which it was discontinued as an Olympic sport.\" The 2002 sentence describes reintroduction after that discontinuation, not a competing first date."
+  },
+  {
+    "question_id": "2hop__607743_160851",
+    "label": "sufficient",
+    "justification": "The passage states, \"Dominica first competed at the Olympic Games in 1996, and has participated in each Games since then.\" The 1964 sentence is about the Dominican Republic, a different country."
+  }
+]

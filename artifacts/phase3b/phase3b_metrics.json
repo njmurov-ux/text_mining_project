@@ -1,0 +1,945 @@
+{
+  "calibration_and_development": {
+    "brier_differences_vs_s0": {
+      "Raw": {
+        "auroc_difference_ci95": [
+          0.32793290733477926,
+          0.503934836644649
+        ],
+        "auroc_difference_mean": 0.41643630731892556,
+        "auroc_one_class_draws_excluded": 0,
+        "brier_difference_ci95": [
+          -0.10189561058285879,
+          -0.026201534921081807
+        ],
+        "brier_difference_mean": -0.0639643000447401,
+        "draws": 5000,
+        "interpretation": "Resampling fixed predictions quantifies evaluation uncertainty. It does not refit the model or redraw annotations.",
+        "seed": 20261217
+      },
+      "S1": {
+        "auroc_difference_ci95": [
+          0.30833699801629894,
+          0.4935852785275139
+        ],
+        "auroc_difference_mean": 0.4019452977173281,
+        "auroc_one_class_draws_excluded": 0,
+        "brier_difference_ci95": [
+          -0.10392705681942044,
+          -0.052237427728599586
+        ],
+        "brier_difference_mean": -0.07756439064790781,
+        "draws": 5000,
+        "interpretation": "Resampling fixed predictions quantifies evaluation uncertainty. It does not refit the model or redraw annotations.",
+        "seed": 20261217
+      },
+      "S2": {
+        "auroc_difference_ci95": [
+          0.17088759412660606,
+          0.37878374518999525
+        ],
+        "auroc_difference_mean": 0.2755896919268438,
+        "auroc_one_class_draws_excluded": 0,
+        "brier_difference_ci95": [
+          -0.04743841342838584,
+          -0.015083878539575827
+        ],
+        "brier_difference_mean": -0.030775670657034675,
+        "draws": 5000,
+        "interpretation": "Resampling fixed predictions quantifies evaluation uncertainty. It does not refit the model or redraw annotations.",
+        "seed": 20261217
+      },
+      "S3": {
+        "auroc_difference_ci95": [
+          0.2887467783614337,
+          0.4761319773988901
+        ],
+        "auroc_difference_mean": 0.38305173918790997,
+        "auroc_one_class_draws_excluded": 0,
+        "brier_difference_ci95": [
+          -0.10248096154417884,
+          -0.05073712524153564
+        ],
+        "brier_difference_mean": -0.07606025407269028,
+        "draws": 5000,
+        "interpretation": "Resampling fixed predictions quantifies evaluation uncertainty. It does not refit the model or redraw annotations.",
+        "seed": 20261217
+      }
+    },
+    "calibration": {
+      "Raw": {
+        "auroc": 0.9135529608006673,
+        "average_precision_insufficient": 0.8178114763851532,
+        "baseline_brier": 0.16087880948121874,
+        "brier": 0.09681125793470968,
+        "brier_skill_vs_s0": 0.398234868551712,
+        "log_loss": 0.9880767990388526,
+        "lowest_quintile": {
+          "n": 55,
+          "precision_insufficient": 0.7272727272727273,
+          "recall_insufficient": 0.7272727272727273
+        },
+        "n": 273,
+        "n_insufficient": 55,
+        "n_sufficient": 218,
+        "note": "Unfitted score. The AUROC is not an out-of-fold estimate.",
+        "prevalence_sufficient": 0.7985347985347986
+      },
+      "S1": {
+        "auroc": 0.8989991659716431,
+        "average_precision_insufficient": 0.8070185369991835,
+        "baseline_brier": 0.16087880948121874,
+        "brier": 0.08320741985390938,
+        "brier_skill_vs_s0": 0.48279440827399245,
+        "folds": [
+          {
+            "C": 0.1,
+            "auroc": 0.9524793388429752,
+            "coefficients": [
+              1.234939913108593
+            ],
+            "converged": 1,
+            "fold": 0,
+            "intercept": 1.7465732227006234,
+            "n_insufficient": 11,
+            "n_iter": 6,
+            "n_sufficient": 44,
+            "pair_weight": 484,
+            "scaler_mean": [
+              16.61410551222676
+            ],
+            "scaler_scale": [
+              13.223080819822489
+            ],
+            "status": "fit",
+            "train_prevalence": 0.7981651376146789
+          },
+          {
+            "C": 0.1,
+            "auroc": 0.871900826446281,
+            "coefficients": [
+              1.2998033403245155
+            ],
+            "converged": 1,
+            "fold": 1,
+            "intercept": 1.7932240779987454,
+            "n_insufficient": 11,
+            "n_iter": 6,
+            "n_sufficient": 44,
+            "pair_weight": 484,
+            "scaler_mean": [
+              16.150802756882737
+            ],
+            "scaler_scale": [
+              13.575597726373395
+            ],
+            "status": "fit",
+            "train_prevalence": 0.7981651376146789
+          },
+          {
+            "C": 0.1,
+            "auroc": 0.9793388429752066,
+            "coefficients": [
+              1.177895464350977
+            ],
+            "converged": 1,
+            "fold": 2,
+            "intercept": 1.7211783196284118,
+            "n_insufficient": 11,
+            "n_iter": 6,
+            "n_sufficient": 44,
+            "pair_weight": 484,
+            "scaler_mean": [
+              16.73509174649551
+            ],
+            "scaler_scale": [
+              12.926588134789387
+            ],
+            "status": "fit",
+            "train_prevalence": 0.7981651376146789
+          },
+          {
+            "C": 0.1,
+            "auroc": 0.9682875264270613,
+            "coefficients": [
+              1.2111616856304885
+            ],
+            "converged": 1,
+            "fold": 3,
+            "intercept": 1.7341763751245447,
+            "n_insufficient": 11,
+            "n_iter": 6,
+            "n_sufficient": 43,
+            "pair_weight": 473,
+            "scaler_mean": [
+              17.007420103163
+            ],
+            "scaler_scale": [
+              13.174253137401005
+            ],
+            "status": "fit",
+            "train_prevalence": 0.7990867579908676
+          },
+          {
+            "C": 0.1,
+            "auroc": 0.7780126849894291,
+            "coefficients": [
+              1.3918302672125349
+            ],
+            "converged": 1,
+            "fold": 4,
+            "intercept": 1.829118009088685,
+            "n_insufficient": 11,
+            "n_iter": 7,
+            "n_sufficient": 43,
+            "pair_weight": 473,
+            "scaler_mean": [
+              16.837328767066094
+            ],
+            "scaler_scale": [
+              13.301592772160566
+            ],
+            "status": "fit",
+            "train_prevalence": 0.7990867579908676
+          }
+        ],
+        "log_loss": 0.2940452566721843,
+        "lowest_quintile": {
+          "n": 55,
+          "precision_insufficient": 0.7272727272727273,
+          "recall_insufficient": 0.7272727272727273
+        },
+        "n": 273,
+        "n_insufficient": 55,
+        "n_sufficient": 218,
+        "pooled_auroc": 0.8989991659716431,
+        "prevalence_sufficient": 0.7985347985347986,
+        "weighted_within_fold_auroc": 0.9103419516263553
+      },
+      "S2": {
+        "auroc": 0.7723936613844872,
+        "average_precision_insufficient": 0.5555399569083578,
+        "baseline_brier": 0.16087880948121874,
+        "brier": 0.13009965673594623,
+        "brier_skill_vs_s0": 0.19131887440319306,
+        "folds": [
+          {
+            "C": 0.1,
+            "auroc": 0.7644628099173554,
+            "coefficients": [
+              0.6622038022032859,
+              0.4148183370158582,
+              0.0481418370562488,
+              0.2286467465128627
+            ],
+            "converged": 1,
+            "fold": 0,
+            "intercept": 1.6611155087757252,
+            "n_insufficient": 11,
+            "n_iter": 6,
+            "n_sufficient": 44,
+            "pair_weight": 484,
+            "scaler_mean": [
+              0.7408017163429785,
+              0.06565872600319189,
+              0.33792048929663626,
+              0.48448557049474483
+            ],
+            "scaler_scale": [
+              0.051789261797509235,
+              0.04646000211854998,
+              0.20313385160994957,
+              0.19283138527420648
+            ],
+            "status": "fit",
+            "train_prevalence": 0.7981651376146789
+          },
+          {
+            "C": 0.1,
+            "auroc": 0.8057851239669421,
+            "coefficients": [
+              0.5000269934917119,
+              0.4715540809251095,
+              0.2688528716821278,
+              0.08070191393946136
+            ],
+            "converged": 1,
+            "fold": 1,
+            "intercept": 1.6364662789071796,
+            "n_insufficient": 11,
+            "n_iter": 6,
+            "n_sufficient": 44,
+            "pair_weight": 484,
+            "scaler_mean": [
+              0.7408709876034238,
+              0.06791053835405123,
+              0.3562691131498471,
+              0.4878117550135898
+            ],
+            "scaler_scale": [
+              0.052905230083139486,
+              0.0480809534433081,
+              0.21413825821921292,
+              0.18903570279327261
+            ],
+            "status": "fit",
+            "train_prevalence": 0.7981651376146789
+          },
+          {
+            "C": 0.1,
+            "auroc": 0.7582644628099173,
+            "coefficients": [
+              0.5832067882319216,
+              0.5691272703466956,
+              0.15746436371042305,
+              0.0049583273943207854
+            ],
+            "converged": 1,
+            "fold": 2,
+            "intercept": 1.6658843061142796,
+            "n_insufficient": 11,
+            "n_iter": 6,
+            "n_sufficient": 44,
+            "pair_weight": 484,
+            "scaler_mean": [
+              0.7421724976749595,
+              0.06897523971872592,
+              0.36085626911314994,
+              0.48684798891220926
+            ],
+            "scaler_scale": [
+              0.050441145317084185,
+              0.0459014107961553,
+              0.20507545846237296,
+              0.18721909893243782
+            ],
+            "status": "fit",
+            "train_prevalence": 0.7981651376146789
+          },
+          {
+            "C": 0.1,
+            "auroc": 0.8520084566596194,
+            "coefficients": [
+              0.5672379516158635,
+              0.4234862633378308,
+              0.1741708982317155,
+              0.1351812460540883
+            ],
+            "converged": 1,
+            "fold": 3,
+            "intercept": 1.6206461577843136,
+            "n_insufficient": 11,
+            "n_iter": 6,
+            "n_sufficient": 43,
+            "pair_weight": 473,
+            "scaler_mean": [
+              0.7418856092783959,
+              0.0644729556558339,
+              0.34398782343987827,
+              0.47520638924748526
+            ],
+            "scaler_scale": [
+              0.050823059727046094,
+              0.043444685150051746,
+              0.2073928613489131,
+              0.19086880057785832
+            ],
+            "status": "fit",
+            "train_prevalence": 0.7990867579908676
+          },
+          {
+            "C": 0.1,
+            "auroc": 0.693446088794926,
+            "coefficients": [
+              0.5450322114511388,
+              0.5449365828439846,
+              0.24605647836598385,
+              0.1621716651036582
+            ],
+            "converged": 1,
+            "fold": 4,
+            "intercept": 1.690956386773057,
+            "n_insufficient": 11,
+            "n_iter": 6,
+            "n_sufficient": 43,
+            "pair_weight": 473,
+            "scaler_mean": [
+              0.7423086577354501,
+              0.06448244803572355,
+              0.3470319634703198,
+              0.48813197203608166
+            ],
+            "scaler_scale": [
+              0.05273946255847,
+              0.046190580301185946,
+              0.20964822435157993,
+              0.19652856610096853
+            ],
+            "status": "fit",
+            "train_prevalence": 0.7990867579908676
+          }
+        ],
+        "log_loss": 0.4212296605120413,
+        "lowest_quintile": {
+          "n": 55,
+          "precision_insufficient": 0.4727272727272727,
+          "recall_insufficient": 0.4727272727272727
+        },
+        "n": 273,
+        "n_insufficient": 55,
+        "n_sufficient": 218,
+        "pooled_auroc": 0.7723936613844872,
+        "prevalence_sufficient": 0.7985347985347986,
+        "weighted_within_fold_auroc": 0.7748123436196831
+      },
+      "S3": {
+        "auroc": 0.8801501251042536,
+        "average_precision_insufficient": 0.7839553432606527,
+        "baseline_brier": 0.16087880948121874,
+        "brier": 0.0847097096148011,
+        "brier_skill_vs_s0": 0.47345638690414205,
+        "folds": [
+          {
+            "C": 0.1,
+            "auroc": 0.8842975206611571,
+            "coefficients": [
+              1.087103290269492,
+              0.33847971705072843,
+              0.20319250592982285,
+              -0.034133439894285314,
+              0.2144519735551101
+            ],
+            "converged": 1,
+            "fold": 0,
+            "intercept": 1.8542987394665038,
+            "n_insufficient": 11,
+            "n_iter": 7,
+            "n_sufficient": 44,
+            "pair_weight": 484,
+            "scaler_mean": [
+              16.61410551222676,
+              0.7408017163429785,
+              0.06565872600319189,
+              0.33792048929663626,
+              0.48448557049474483
+            ],
+            "scaler_scale": [
+              13.223080819822487,
+              0.051789261797509235,
+              0.04646000211854998,
+              0.20313385160994957,
+              0.19283138527420648
+            ],
+            "status": "fit",
+            "train_prevalence": 0.7981651376146789
+          },
+          {
+            "C": 0.1,
+            "auroc": 0.9297520661157025,
+            "coefficients": [
+              1.167873156873607,
+              0.19724082361289805,
+              0.21369767101379858,
+              0.17361275841317075,
+              0.005241435014196488
+            ],
+            "converged": 1,
+            "fold": 1,
+            "intercept": 1.8739288500107243,
+            "n_insufficient": 11,
+            "n_iter": 7,
+            "n_sufficient": 44,
+            "pair_weight": 484,
+            "scaler_mean": [
+              16.15080275688274,
+              0.7408709876034238,
+              0.06791053835405123,
+              0.3562691131498471,
+              0.4878117550135898
+            ],
+            "scaler_scale": [
+              13.575597726373399,
+              0.052905230083139486,
+              0.0480809534433081,
+              0.21413825821921292,
+              0.18903570279327261
+            ],
+            "status": "fit",
+            "train_prevalence": 0.7981651376146789
+          },
+          {
+            "C": 0.1,
+            "auroc": 0.9152892561983471,
+            "coefficients": [
+              1.0073942556270636,
+              0.26567667431449354,
+              0.3717259466161481,
+              0.10438364820022318,
+              -0.0002824073487480177
+            ],
+            "converged": 1,
+            "fold": 2,
+            "intercept": 1.8389985195393925,
+            "n_insufficient": 11,
+            "n_iter": 7,
+            "n_sufficient": 44,
+            "pair_weight": 484,
+            "scaler_mean": [
+              16.73509174649551,
+              0.7421724976749595,
+              0.06897523971872592,
+              0.36085626911314994,
+              0.48684798891220926
+            ],
+            "scaler_scale": [
+              12.926588134789382,
+              0.050441145317084185,
+              0.0459014107961553,
+              0.20507545846237296,
+              0.18721909893243782
+            ],
+            "status": "fit",
+            "train_prevalence": 0.7981651376146789
+          },
+          {
+            "C": 0.1,
+            "auroc": 0.974630021141649,
+            "coefficients": [
+              1.0705826049206613,
+              0.24179002265029556,
+              0.14577016067406906,
+              0.09793627285251641,
+              0.05452682171563848
+            ],
+            "converged": 1,
+            "fold": 3,
+            "intercept": 1.791934825606327,
+            "n_insufficient": 11,
+            "n_iter": 7,
+            "n_sufficient": 43,
+            "pair_weight": 473,
+            "scaler_mean": [
+              17.007420103163003,
+              0.7418856092783959,
+              0.0644729556558339,
+              0.34398782343987827,
+              0.47520638924748526
+            ],
+            "scaler_scale": [
+              13.174253137401003,
+              0.050823059727046094,
+              0.043444685150051746,
+              0.2073928613489131,
+              0.19086880057785832
+            ],
+            "status": "fit",
+            "train_prevalence": 0.7990867579908676
+          },
+          {
+            "C": 0.1,
+            "auroc": 0.7526427061310782,
+            "coefficients": [
+              1.2561346044076573,
+              0.16420024350044726,
+              0.30875159939303864,
+              0.1321983209268021,
+              0.12124652518090231
+            ],
+            "converged": 1,
+            "fold": 4,
+            "intercept": 1.9186471465146022,
+            "n_insufficient": 11,
+            "n_iter": 7,
+            "n_sufficient": 43,
+            "pair_weight": 473,
+            "scaler_mean": [
+              16.837328767066097,
+              0.7423086577354501,
+              0.06448244803572355,
+              0.3470319634703198,
+              0.48813197203608166
+            ],
+            "scaler_scale": [
+              13.301592772160564,
+              0.05273946255847,
+              0.046190580301185946,
+              0.20964822435157993,
+              0.19652856610096853
+            ],
+            "status": "fit",
+            "train_prevalence": 0.7990867579908676
+          }
+        ],
+        "log_loss": 0.2970833068749456,
+        "lowest_quintile": {
+          "n": 55,
+          "precision_insufficient": 0.7090909090909091,
+          "recall_insufficient": 0.7090909090909091
+        },
+        "n": 273,
+        "n_insufficient": 55,
+        "n_sufficient": 218,
+        "pooled_auroc": 0.8801501251042536,
+        "prevalence_sufficient": 0.7985347985347986,
+        "weighted_within_fold_auroc": 0.8915763135946623
+      }
+    },
+    "development": {
+      "Raw": {
+        "auroc": 0.9642094017094017,
+        "average_precision_insufficient": 0.7903212800271625,
+        "baseline_brier": 0.12019750701069384,
+        "brier": 0.08017293474077977,
+        "brier_skill_vs_s0": 0.3329900366931331,
+        "log_loss": 0.44991182012955494,
+        "lowest_quintile": {
+          "n": 18,
+          "precision_insufficient": 0.6111111111111112,
+          "recall_insufficient": 0.9166666666666666
+        },
+        "n": 90,
+        "n_insufficient": 12,
+        "n_sufficient": 78,
+        "prevalence_sufficient": 0.8666666666666667
+      },
+      "S0": {
+        "auroc": 0.5,
+        "average_precision_insufficient": 0.13333333333333333,
+        "baseline_brier": 0.12019750701069384,
+        "brier": 0.12019750701069384,
+        "brier_skill_vs_s0": 0.0,
+        "log_loss": 0.40859831607008645,
+        "lowest_quintile": {
+          "n": 18,
+          "precision_insufficient": 0.0,
+          "recall_insufficient": 0.0
+        },
+        "n": 90,
+        "n_insufficient": 12,
+        "n_sufficient": 78,
+        "prevalence_sufficient": 0.8666666666666667
+      },
+      "S1": {
+        "auroc": 0.9642094017094017,
+        "average_precision_insufficient": 0.7903212800271625,
+        "baseline_brier": 0.12019750701069384,
+        "brier": 0.056715787670395014,
+        "brier_skill_vs_s0": 0.5281450582386116,
+        "coefficients": [
+          1.327718718834979
+        ],
+        "intercept": 1.7977193994650607,
+        "log_loss": 0.20956825794223707,
+        "lowest_quintile": {
+          "n": 18,
+          "precision_insufficient": 0.6111111111111112,
+          "recall_insufficient": 0.9166666666666666
+        },
+        "n": 90,
+        "n_insufficient": 12,
+        "n_sufficient": 78,
+        "prevalence_sufficient": 0.8666666666666667
+      },
+      "S2": {
+        "auroc": 0.8514957264957265,
+        "average_precision_insufficient": 0.570376461988304,
+        "baseline_brier": 0.12019750701069384,
+        "brier": 0.09249530519870781,
+        "brier_skill_vs_s0": 0.23047234922702176,
+        "coefficients": [
+          0.5953022071672507,
+          0.5056007001278505,
+          0.18204454413357618,
+          0.12842329000751146
+        ],
+        "intercept": 1.6725546860102947,
+        "log_loss": 0.3171235504461946,
+        "lowest_quintile": {
+          "n": 18,
+          "precision_insufficient": 0.4444444444444444,
+          "recall_insufficient": 0.6666666666666666
+        },
+        "n": 90,
+        "n_insufficient": 12,
+        "n_sufficient": 78,
+        "prevalence_sufficient": 0.8666666666666667
+      },
+      "S3": {
+        "auroc": 0.9711538461538463,
+        "average_precision_insufficient": 0.7825998075998077,
+        "baseline_brier": 0.12019750701069384,
+        "brier": 0.05144731845090887,
+        "brier_skill_vs_s0": 0.5719768260557047,
+        "coefficients": [
+          1.1778554574844118,
+          0.23289930565001213,
+          0.25148485422725175,
+          0.09714229772039729,
+          0.08324458911987496
+        ],
+        "intercept": 1.8805589876295066,
+        "log_loss": 0.19730041074203644,
+        "lowest_quintile": {
+          "n": 18,
+          "precision_insufficient": 0.6666666666666666,
+          "recall_insufficient": 1.0
+        },
+        "n": 90,
+        "n_insufficient": 12,
+        "n_sufficient": 78,
+        "prevalence_sufficient": 0.8666666666666667
+      }
+    },
+    "sensitivity": {
+      "S1": {
+        "coefficients": [
+          1.3205569258114773
+        ],
+        "development": {
+          "auroc": 0.9642094017094017,
+          "average_precision_insufficient": 0.7903212800271625,
+          "baseline_brier": 0.11794383797759266,
+          "brier": 0.055523375606164174,
+          "brier_skill_vs_s0": 0.5292388601368672,
+          "log_loss": 0.2009041435159553,
+          "lowest_quintile": {
+            "n": 18,
+            "precision_insufficient": 0.6111111111111112,
+            "recall_insufficient": 0.9166666666666666
+          },
+          "n": 90,
+          "n_insufficient": 12,
+          "n_sufficient": 78,
+          "prevalence_sufficient": 0.8666666666666667
+        },
+        "intercept": 1.9847948915741493,
+        "n_linked_excluded": 37,
+        "n_unlinked_calibration": 236
+      },
+      "S3": {
+        "coefficients": [
+          1.2053804652917404,
+          0.21528967396615992,
+          0.13171795553141533,
+          0.06078724348732563,
+          0.08405422483150614
+        ],
+        "development": {
+          "auroc": 0.9722222222222222,
+          "average_precision_insufficient": 0.811620275436065,
+          "baseline_brier": 0.11794383797759266,
+          "brier": 0.05135264754540767,
+          "brier_skill_vs_s0": 0.5646008437069531,
+          "log_loss": 0.1920373633238078,
+          "lowest_quintile": {
+            "n": 18,
+            "precision_insufficient": 0.6111111111111112,
+            "recall_insufficient": 0.9166666666666666
+          },
+          "n": 90,
+          "n_insufficient": 12,
+          "n_sufficient": 78,
+          "prevalence_sufficient": 0.8666666666666667
+        },
+        "intercept": 2.0364901343879422,
+        "n_linked_excluded": 37,
+        "n_unlinked_calibration": 236
+      }
+    }
+  },
+  "counts": {
+    "output_format_failure": 0,
+    "reader_abstention_despite_sufficient": 2,
+    "reader_exact_miss_despite_sufficient": 22
+  },
+  "examples": {
+    "extraction_failure": {
+      "evidence": "insufficient",
+      "justification": "The society passage says it \"was established in 1935 by a group of colleagues in Knoxville, Tennessee in an organizational meeting,\" which locates the founding meeting rather than an administrative entity where the society itself is located.",
+      "passages": [
+        "The Southern Sociological Society (SSS) was established in 1935 by a group of colleagues in Knoxville, Tennessee in an organizational meeting April 20\u201321. This meeting emerged from an earlier gathering of Southern sociologists at the American Sociological Society (now the American Sociological Association) in 1934 between Charles S. Johnson, E. T. Krueger, Wilson Gee, and probably Rupert Vance (who worked for Johnson). The organization of the Knoxville meeting was chaired by E.T. Krueger, the pr",
+        "SCA Group (Social Care in Action) is a social enterprise health and social care organisation based in Southampton, Hampshire, England. It operates across the south coast of England.",
+        "Longs is a small unincorporated community in Horry County, South Carolina, United States. It lies directly west and northwest of North Myrtle Beach, located at the intersection of S.C. 9 and S.C. 905. Longs consists of many new developments, planned communities, a few golf courses, and many locally-owned businesses. The area is growing at a steady pace along with the other suburbs and communities of the Grand Strand."
+      ],
+      "prediction": "Knoxville, Tennessee",
+      "question_id": "2hop__797175_31296",
+      "subquestion": "For \"Southern Sociological Society\", identify the following: located in the administrative territorial entity.",
+      "support_recall": 1.0,
+      "titles": [
+        "Southern Sociological Society",
+        "SCA Group",
+        "Longs, South Carolina"
+      ]
+    },
+    "final_answer_regression": {
+      "baseline": {
+        "evidence": "sufficient",
+        "justification": "The Two Eleven passage says the album \"served as the singer's debut release with Chameleon Entertainment and RCA Records after departing from Epic Records.\" Two labels are jointly credited for the release, so neither is singled out.",
+        "passages": [
+          "Twice Branded is a 1936 British drama film directed by Maclean Rogers and starring James Mason, Robert Rendel and Lucille Lisle. It was made at Walton Studios as a quota quickie.",
+          "Two Eleven is the sixth studio album by American recording artist Brandy Norwood. Released on October 12, 2012, it served as the singer's debut release with Chameleon Entertainment and RCA Records after departing from Epic Records soon after releasing her previous album, \"Human\" (2008). The album's title is taken from Norwood's birthday; it is also the day on which her idol and friend, entertainer Whitney Houston died eight months prior to \"Two Eleven\"s release.",
+          "Apple Records is a record label founded by the Beatles in 1968 as a division of Apple Corps Ltd. It was initially intended as a creative outlet for the Beatles, both as a group and individually, plus a selection of other artists including Mary Hopkin, James Taylor, Badfinger, and Billy Preston. In practice, the roster had become dominated by the mid-1970s with releases of the former Beatles as solo artists. Allen Klein managed the label from 1969 to 1973, then it was managed by Neil Aspinall on "
+        ],
+        "prediction": "RCA Records",
+        "question_id": "2hop__152290_5303",
+        "subquestion": "What label was responsible for Two Eleven?",
+        "support_recall": 1.0,
+        "titles": [
+          "Twice Branded",
+          "Two Eleven",
+          "Apple Records"
+        ]
+      },
+      "recovery": {
+        "evidence": "ambiguous",
+        "justification": "The Two Eleven passage says the album \"served as the singer's debut release with Chameleon Entertainment and RCA Records after departing from Epic Records.\" Two labels are jointly credited for the release, so neither is singled out.",
+        "passages": [
+          "Two Eleven is the sixth studio album by American recording artist Brandy Norwood. Released on October 12, 2012, it served as the singer's debut release with Chameleon Entertainment and RCA Records after departing from Epic Records soon after releasing her previous album, \"Human\" (2008). The album's title is taken from Norwood's birthday; it is also the day on which her idol and friend, entertainer Whitney Houston died eight months prior to \"Two Eleven\"s release.",
+          "``You Beat Me to the Punch ''is a soul single by Motown singer Mary Wells, released on the Motown label in 1962. It was co-written by Smokey Robinson of the Miracles, who was responsible for the majority of hits released by Wells while she was a Motown artist, and another Miracles member, Ronnie White.",
+          "Apple Records is a record label founded by the Beatles in 1968 as a division of Apple Corps Ltd. It was initially intended as a creative outlet for the Beatles, both as a group and individually, plus a selection of other artists including Mary Hopkin, James Taylor, Badfinger, and Billy Preston. In practice, the roster had become dominated by the mid-1970s with releases of the former Beatles as solo artists. Allen Klein managed the label from 1969 to 1973, then it was managed by Neil Aspinall on "
+        ],
+        "prediction": "Chameleon Entertainment and RCA Records",
+        "question_id": "2hop__152290_5303",
+        "subquestion": "What label was responsible for Two Eleven?",
+        "support_recall": 1.0,
+        "titles": [
+          "Two Eleven",
+          "You Beat Me to the Punch",
+          "Apple Records"
+        ]
+      }
+    },
+    "reader_failure": {
+      "evidence": "sufficient",
+      "justification": "The Any Road passage says the track \"is a song by George Harrison\" and that \"Harrison began writing the song in 1988.\" The other passages credit writers of different songs.",
+      "passages": [
+        "\"Any Road\" is a song by George Harrison and is the opening track to his posthumous album \"Brainwashed\". Harrison began writing the song in 1988, during the making of a video for his 1987 album \"Cloud Nine\".",
+        "While a case could be made for the sigh being one of satisfaction, the critical ``regret ''analysis supports the interpretation that this poem is about the human tendency to look back and attribute blame to minor events in one's life, or to attribute more meaning to things than they may deserve. In 1961, Frost commented that`` The Road Not Taken'' is ``a tricky poem, very tricky '', implying that people generally misinterpret this poem as evidence of the benefit of free thinking and not followin",
+        "``Life Is a Highway ''is a song written by Tom Cochrane, from his 1991 album Mad Mad World. The song was Cochrane's most famous song, as it was a number one hit in his native Canada. The song also peaked at number six on the Billboard charts in the United States in 1992. The song has been covered by Rascal Flatts for the Cars soundtrack, as well as by Chris LeDoux, Jerry Jeff Walker, and Home Free."
+      ],
+      "prediction": "insufficient evidence",
+      "question_id": "2hop__250315_64214",
+      "subquestion": "For \"Any Road\", identify the following: lyrics by.",
+      "support_recall": 1.0,
+      "titles": [
+        "Any Road",
+        "The Road Not Taken",
+        "Life Is a Highway"
+      ]
+    },
+    "recovered_missing_evidence": {
+      "baseline": {
+        "evidence": "insufficient",
+        "justification": "The Ssekandi passage states that he was \"born 29 September 1940 in Mbarara, Uganda,\" which places Mbarara in that country.",
+        "passages": [
+          "Gurara is a Local Government Area in Niger State, Nigeria, adjoining the Federal Capital Territory. Its headquarters are in the town of Gawu.",
+          "Djibouti ( (listen) jih-BOO-tee; Afar: Yibuuti, Arabic: \u062c\u064a\u0628\u0648\u062a\u064a\u200e J\u012bb\u016bt\u012b, French: Djibouti, Somali: Jabuuti, officially the Republic of Djibouti) is a country located in the Horn of Africa. It is bordered by Eritrea in the north, Ethiopia in the west and south, and Somalia in the southeast. The remainder of the border is formed by the Red Sea and the Gulf of Aden at the east. Djibouti occupies a total area of 23,200 km2 (8,958 sq mi). The state of Djibouti is predominantly inhabited by two ethnic ",
+          "Beyra is a small town in the north-central Mudug region of Somalia. It is situated between Galdogob and Galkayo, in the autonomous Puntland region. It has schools and electricity."
+        ],
+        "prediction": "insufficient evidence",
+        "question_id": "2hop__414653_90697",
+        "subquestion": "For \"Mbarara\", identify the following: country.",
+        "support_recall": 0.0,
+        "titles": [
+          "Gurara",
+          "Djibouti",
+          "Beyra"
+        ]
+      },
+      "recovery": {
+        "evidence": "sufficient",
+        "justification": "The Ssekandi passage states that he was \"born 29 September 1940 in Mbarara, Uganda,\" which places Mbarara in that country.",
+        "passages": [
+          "Burundi (, ), officially the Republic of Burundi (, ; , or ), is a landlocked country amid the African Great Lakes region where East and Central Africa converge. It is bordered by Rwanda to the north, Tanzania to the east and southeast, and the Democratic Republic of the Congo to the west; Lake Tanganyika lies along its southwestern border. The capital is Gitega, having moved from Bujumbura in February 2019.",
+          "Francis M. Ssekandi (born 29 September 1940 in Mbarara, Uganda), is a Professor of Law at the Columbia Law School and, since 1 July 2007, a Judge of the World Bank Administrative Tribunal. He has published on Law and Development, Human Rights, and Good Governance. Ssekandi is a former Judge, High Court/Justice of Appeal (1972\u20131974), and member, Uganda Supreme Court (1974\u20131979).",
+          "Eritrea (/\u02cc\u025br\u1d7b\u02c8tre\u026a.\u0259/ or /\u02cc\u025br\u1d7b\u02c8tri\u02d0\u0259/;, officially the State of Eritrea, is a country in East Africa. With its capital at Asmara, it is bordered by Sudan in the west, Ethiopia in the south, and Djibouti in the southeast. The northeastern and eastern parts of Eritrea have an extensive coastline along the Red Sea. The nation has a total area of approximately 117,600 km2 (45,406 sq mi), and includes the Dahlak Archipelago and several of the Hanish Islands. Its name Eritrea is based on the Greek na"
+        ],
+        "prediction": "Uganda",
+        "question_id": "2hop__414653_90697",
+        "subquestion": "For \"Mbarara\", identify the following: country.",
+        "support_recall": 1.0,
+        "titles": [
+          "Burundi",
+          "Francis M. Ssekandi",
+          "Eritrea"
+        ]
+      }
+    }
+  },
+  "hop_comparison": {
+    "hop1": {
+      "n_definite": 90,
+      "prevalence_sufficient": 0.8666666666666667,
+      "raw_auroc": 0.9642094017094017,
+      "raw_brier": 0.08017293474077977,
+      "s1_auroc": 0.9642094017094017,
+      "s1_brier": 0.056715787670395014,
+      "support_recall": 0.86
+    },
+    "hop2": {
+      "mean_raw_hop1": 0.8302241680404532,
+      "mean_raw_hop2": 0.719670783607726,
+      "mean_s1_hop1": 0.8056094344279571,
+      "mean_s1_hop2": 0.708207900768962,
+      "n_ambiguous": 16,
+      "n_attempted": 87,
+      "n_definite": 71,
+      "n_insufficient": 29,
+      "n_sufficient": 42,
+      "prevalence_sufficient": 0.5915492957746479,
+      "raw_auroc": 0.8571428571428572,
+      "raw_brier": 0.2250875148281339,
+      "s0_brier": 0.2844617247960385,
+      "s1_auroc": 0.8571428571428572,
+      "s1_brier": 0.17429947633444162,
+      "support_recall": 0.7701149425287356
+    }
+  },
+  "label_status": "provisional_coding_agent",
+  "preferred_model": "S1",
+  "recoverability_by_failure_type": {
+    "extraction_type_failure": {
+      "ambiguous_after": 0,
+      "n": 4,
+      "recovered": 0,
+      "unsuccessful": 4
+    },
+    "retrieval_failure": {
+      "ambiguous_after": 0,
+      "n": 8,
+      "recovered": 3,
+      "unsuccessful": 5
+    }
+  },
+  "recovery_transitions": {
+    "ambiguous_context": 20,
+    "recovered": 3,
+    "retained": 68,
+    "unsuccessful": 9
+  },
+  "researcher_review_pending": true,
+  "selective_recovery": {
+    "all_final_em_change": 0.02,
+    "all_questions_bootstrap": {
+      "ci95": [
+        -0.0196078431372549,
+        0.061224489795918366
+      ],
+      "draws": 5000,
+      "mean": 0.02,
+      "one_class_excluded": 0
+    },
+    "baseline_insufficient": 11,
+    "evidence_recovered": 3,
+    "evidence_unsuccessful": 8,
+    "final_em_change": 0.15,
+    "final_em_gains": 3,
+    "final_em_losses": 0,
+    "n": 20,
+    "random_20_ci95": [
+      -0.05,
+      0.1
+    ],
+    "random_20_mean_of_means": 0.01977
+  }
+}

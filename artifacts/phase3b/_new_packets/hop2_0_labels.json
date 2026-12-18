@@ -1,0 +1,222 @@
+[
+  {
+    "question_id": "2hop__713863_65075",
+    "label": "insufficient",
+    "justification": "The List of Hawaii hurricanes passage says Hurricane Lane’s rainbands caused flooding “especially in the Island of Hawaiʻi” and records rain at Mountainview, but no sentence names Holualoa or states that a hurricane hit it, so neither the place nor a last occurrence can be established."
+  },
+  {
+    "question_id": "2hop__251426_55948",
+    "label": "insufficient",
+    "justification": "The 2008 Detroit Lions passage says the Lions “lost all sixteen of their games” and “stood 0--10,” while the 2008 Patriots passage says they finished “11--5,” and no sentence gives a 0-5 record for the Bills, Colts, or Virginia Destroyers."
+  },
+  {
+    "question_id": "2hop__735172_86395",
+    "label": "sufficient",
+    "justification": "The Caribbean Community passage lists “Guyana 1 August 1973 One of the four founding members,” which states when Guyana joined CARICOM."
+  },
+  {
+    "question_id": "2hop__103706_52230",
+    "label": "insufficient",
+    "justification": "The Mau Mau Uprising passage says “On 20 October 1952, Governor Baring signed an order declaring a State of Emergency” in connection with Nairobi, but it never names Kenya, and the Kenya passage never mentions a state of emergency."
+  },
+  {
+    "question_id": "2hop__105143_62561",
+    "label": "sufficient",
+    "justification": "The Academic term passage states that in South Korea “the second term usually resumes in late August and runs until mid-February,” which establishes when the school year ends."
+  },
+  {
+    "question_id": "2hop__593564_86395",
+    "label": "sufficient",
+    "justification": "The Caribbean Community passage lists “Guyana 1 August 1973 One of the four founding members,” which states when Guyana joined CARICOM."
+  },
+  {
+    "question_id": "2hop__14202_53794",
+    "label": "sufficient",
+    "justification": "The Motorola StarTAC passage says the phone “was released on January 3, 1996, being the first ever clamshell / flip mobile phone,” and identifies it as manufactured by Motorola."
+  },
+  {
+    "question_id": "2hop__129451_61167",
+    "label": "sufficient",
+    "justification": "The History of Nevada passage says Mexico lost Alta California in 1848 and that “as part of the Mexican Cession (1848) … the state’s area evolved,” after stating that Nevada had been part of Alta California."
+  },
+  {
+    "question_id": "2hop__20858_20779",
+    "label": "sufficient",
+    "justification": "The Madonna passage states, “Her relationship with Carlos Leon ended in May 1997.”"
+  },
+  {
+    "question_id": "2hop__72949_62561",
+    "label": "sufficient",
+    "justification": "The Academic term passage states that in South Korea “the second term usually resumes in late August and runs until mid-February,” which establishes when the school year ends."
+  },
+  {
+    "question_id": "2hop__323991_47102",
+    "label": "insufficient",
+    "justification": "None of the passages names DeSmet or Black Hills National Forest; the Forest Hill passage only says “The population was 456 at the 2000 census” for Forest Hill, Louisiana."
+  },
+  {
+    "question_id": "2hop__415111_47465",
+    "label": "sufficient",
+    "justification": "The Kansas’s congressional districts passage states, “Kansas is currently divided into 4 congressional districts.”"
+  },
+  {
+    "question_id": "2hop__677070_87112",
+    "label": "sufficient",
+    "justification": "The Salt Lake City passage states, “With an estimated population of 190,884 in 2014, the city is the core of the Salt Lake City metropolitan area.”"
+  },
+  {
+    "question_id": "2hop__597832_160837",
+    "label": "ambiguous",
+    "justification": "The question does not say which percentage is meant, and the passages equally support several: agriculture “accounts for approximately 3% of GDP, 10% of the labor force,” while the 1993 election passage says Caldera “received 30.5% of the vote” and “turnout was 60.2%.”"
+  },
+  {
+    "question_id": "2hop__663218_87112",
+    "label": "sufficient",
+    "justification": "The Salt Lake City passage states, “With an estimated population of 190,884 in 2014, the city is the core of the Salt Lake City metropolitan area.”"
+  },
+  {
+    "question_id": "2hop__64210_377721",
+    "label": "ambiguous",
+    "justification": "The History of Eric Clapton passage says the compilation was “released in 1972 by Polydor Records in the United Kingdom, and Atco Records in the United States,” so two record labels are equally supported and no sentence names a single label."
+  },
+  {
+    "question_id": "2hop__95552_417288",
+    "label": "insufficient",
+    "justification": "In Search of Santa says the film stars “Hilary Duff and her older sister Haylie Duff,” but no sentence gives a sibling for Chris Soldevilla or states that Haylie Duff and Chris Soldevilla are siblings."
+  },
+  {
+    "question_id": "2hop__189261_178527",
+    "label": "insufficient",
+    "justification": "The Madison passage says the city “shares borders with its largest suburb, Sun Prairie, and three other suburbs, Middleton, McFarland, and Fitchburg,” which are city borders, and no sentence names a state that borders Wisconsin."
+  },
+  {
+    "question_id": "2hop__654334_829081",
+    "label": "sufficient",
+    "justification": "The Tennessee passage states, “The capital is Nashville, though Knoxville, Kingston, and Murfreesboro have all served as state capitals in the past,” establishing the state of which Knoxville was a capital."
+  },
+  {
+    "question_id": "2hop__752834_90536",
+    "label": "sufficient",
+    "justification": "The List of Chelsea F.C. managers passage lists “Roberto Di Matteo Italy 2012 2012 FA Cup 2012 UEFA Champions League,” tying that manager to the Champions League honour."
+  },
+  {
+    "question_id": "2hop__793983_75878",
+    "label": "ambiguous",
+    "justification": "The wording does not ask for one fact, and the passages equally support different details, including that the song is “the second single from their 1982 studio album” and that a documentary “about the making of the album” was “released on 26 November 2001.”"
+  },
+  {
+    "question_id": "2hop__336142_565667",
+    "label": "insufficient",
+    "justification": "The Kassel passage says the city is “located on the Fulda River in northern Hesse, Germany,” but no sentence names any place Kassel shares a border with."
+  },
+  {
+    "question_id": "2hop__80508_313216",
+    "label": "ambiguous",
+    "justification": "The Dean passage places the community “along the Halifax Regional Municipality/Colchester County county line, in the Canadian province of Nova Scotia,” so more than one administrative entity is equally supported."
+  },
+  {
+    "question_id": "2hop__80584_158749",
+    "label": "insufficient",
+    "justification": "The Walnut Grove, Minnesota passages give “The population was 871 at the 2010 census” and an “Estimate (2016) 813,” and no sentence states a population by 1900."
+  },
+  {
+    "question_id": "2hop__104387_58554",
+    "label": "sufficient",
+    "justification": "The Capital punishment in Ireland passage says, “The only woman executed after independence was Annie Walsh in 1925,” and “She was hanged aged 31,” which identifies the woman hanged and that no other woman was executed after independence."
+  },
+  {
+    "question_id": "2hop__512525_835542",
+    "label": "sufficient",
+    "justification": "The Jericho, Nairobi passage states that Jericho “is an estate in Nairobi, Kenya just east of the Nairobi Province.”"
+  },
+  {
+    "question_id": "2hop__5983_849321",
+    "label": "sufficient",
+    "justification": "The Francis Dickens passage calls him a child of “Charles Dickens and his wife Catherine Dickens née Hogarth,” and the other passages likewise call Catherine his wife."
+  },
+  {
+    "question_id": "2hop__131631_599261",
+    "label": "ambiguous",
+    "justification": "The Humboldt Peak passage calls it “a high mountain summit of the Crestones in the Sangre de Cristo Range of the Rocky Mountains” and places it “in the Sangre de Cristo Wilderness of San Isabel National Forest,” so several containing entities are equally supported."
+  },
+  {
+    "question_id": "2hop__178405_748934",
+    "label": "ambiguous",
+    "justification": "The Hopewell passage says it is “an unincorporated community located within Sparta Township in Sussex County, New Jersey, United States,” so several administrative entities all answer the question."
+  },
+  {
+    "question_id": "2hop__454055_63644",
+    "label": "sufficient",
+    "justification": "The Up Where We Belong passage says the song “was recorded by Joe Cocker (lead vocals) and Jennifer Warnes (lead and background vocals).”"
+  },
+  {
+    "question_id": "2hop__823272_297038",
+    "label": "ambiguous",
+    "justification": "The German campaign passage says troops “clashed several times on the border between German South West Africa and Portuguese Angola” and that the Germans occupied “the Humbe region of southern Angola,” so more than one location is equally supported."
+  },
+  {
+    "question_id": "2hop__129597_66008",
+    "label": "ambiguous",
+    "justification": "The Dakota people passage says the Eastern Dakota “reside in the eastern Dakotas, central Minnesota and northern Iowa,” while the Shakopee passage locates Mdewakanton Dakota people “within parts of the cities of Prior Lake and Shakopee in Scott County, Minnesota.”"
+  },
+  {
+    "question_id": "2hop__469671_421384",
+    "label": "insufficient",
+    "justification": "No passage mentions Hanoi; the Geography of Vietnam passage describes the Gulf of Thailand, Gulf of Tonkin, and Pacific Sea for the country, and the Mekong Delta passage does not name Hanoi."
+  },
+  {
+    "question_id": "2hop__603256_8682",
+    "label": "sufficient",
+    "justification": "The Southampton passage states, “The current and 793rd Mayor of Southampton is Linda Norris.”"
+  },
+  {
+    "question_id": "2hop__797175_31296",
+    "label": "sufficient",
+    "justification": "The Tennessee passage states, “The Confederates, led by General James Longstreet, did attack General Burnside’s Fort Sanders at Knoxville and lost.”"
+  },
+  {
+    "question_id": "2hop__274688_23198",
+    "label": "sufficient",
+    "justification": "The States of Nigeria passage states, “There are 36 States in Nigeria,” and the Nigeria passage says the country “is divided into thirty-six states and one Federal Capital Territory.”"
+  },
+  {
+    "question_id": "2hop__609454_56101",
+    "label": "insufficient",
+    "justification": "No passage mentions a Rickenbacker 4001CS; the electric-motor passages discuss motors from 1832 and 1834, and the ER1 passage says that trainset “was manufactured by Rīgas Vagonbūves Rūpnīca between 1957 and 1962.”"
+  },
+  {
+    "question_id": "2hop__33326_81382",
+    "label": "insufficient",
+    "justification": "The passages call Guam and the Northern Mariana Islands “the only Spanish outpost in the Pacific” and say the Northern Marianas “had become a Japanese protectorate,” but no sentence mentions a commonwealth or what the islands were immediately before one."
+  },
+  {
+    "question_id": "2hop__382303_14960",
+    "label": "sufficient",
+    "justification": "The Antarctica passage states, “At 14,000,000 square kilometres (5,400,000 square miles), it is the fifth-largest continent in area.”"
+  },
+  {
+    "question_id": "2hop__96782_94210",
+    "label": "ambiguous",
+    "justification": "The Uffizi passage says the complex “was begun by Giorgio Vasari in 1560” and that “construction was later continued by Alfonso Parigi and Bernardo Buontalenti,” so three people are equally supported and none is singled out as the designer."
+  },
+  {
+    "question_id": "2hop__50509_228553",
+    "label": "sufficient",
+    "justification": "The Billy Joel Band passage states, “The Billy Joel Band is the band that backs singer-songwriter and pianist Billy Joel on both studio and live recordings,” and later calls that group “Joel’s touring band.”"
+  },
+  {
+    "question_id": "2hop__571268_3983",
+    "label": "insufficient",
+    "justification": "The Republic of the Congo passage says “Fulbert Youlou ruled as the country’s first president” after independence from France, which is not the Democratic Republic of the Congo, and the Joseph Kabila passage does not identify the first leader of an independent DRC."
+  },
+  {
+    "question_id": "2hop__159005_88700",
+    "label": "insufficient",
+    "justification": "The Saturn passage says “Saturn’s gravity was used to direct the spacecraft’s trajectory towards Uranus,” which is a use of Saturn’s gravity, and no sentence says a spacecraft used the gravitational pull of Uranus."
+  },
+  {
+    "question_id": "2hop__129098_83815",
+    "label": "sufficient",
+    "justification": "The Campbell Hill passage states, “Campbell Hill is, at 1,550 feet (470 m), the highest point in elevation in the U.S. state of Ohio.”"
+  }
+]

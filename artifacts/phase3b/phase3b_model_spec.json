@@ -1,0 +1,1298 @@
+{
+  "development_fit": {
+    "S1": {
+      "C": 0.1,
+      "class_weight": null,
+      "coefficients": [
+        1.327718718834979
+      ],
+      "converged": true,
+      "intercept": 1.7977193994650607,
+      "n_iter": 6,
+      "scaler_mean": [
+        16.669413924891998
+      ],
+      "scaler_scale": [
+        13.245032681880534
+      ],
+      "train_prevalence": 0.7985347985347986
+    },
+    "S2": {
+      "C": 0.1,
+      "class_weight": null,
+      "coefficients": [
+        0.5953022071672507,
+        0.5056007001278505,
+        0.18204454413357618,
+        0.12842329000751146
+      ],
+      "converged": true,
+      "intercept": 1.6725546860102947,
+      "n_iter": 6,
+      "scaler_mean": [
+        0.7416087897705944,
+        0.06629664404488309,
+        0.3492063492063492,
+        0.48449155646957853
+      ],
+      "scaler_scale": [
+        0.05175316820439231,
+        0.046073991352562765,
+        0.20807953026700762,
+        0.1913888925333623
+      ],
+      "train_prevalence": 0.7985347985347986
+    },
+    "S3": {
+      "C": 0.1,
+      "class_weight": null,
+      "coefficients": [
+        1.1778554574844118,
+        0.23289930565001213,
+        0.25148485422725175,
+        0.09714229772039729,
+        0.08324458911987496
+      ],
+      "converged": true,
+      "intercept": 1.8805589876295066,
+      "n_iter": 7,
+      "scaler_mean": [
+        16.669413924891998,
+        0.7416087897705944,
+        0.06629664404488309,
+        0.3492063492063492,
+        0.48449155646957853
+      ],
+      "scaler_scale": [
+        13.245032681880534,
+        0.05175316820439231,
+        0.046073991352562765,
+        0.20807953026700762,
+        0.1913888925333623
+      ],
+      "train_prevalence": 0.7985347985347986
+    }
+  },
+  "excluded_label": "ambiguous",
+  "features": {
+    "S1": [
+      "sufficiency_logit"
+    ],
+    "S2": [
+      "dense_max_score",
+      "dense_score_margin",
+      "retriever_agreement",
+      "question_token_recall"
+    ],
+    "S3": [
+      "sufficiency_logit",
+      "dense_max_score",
+      "dense_score_margin",
+      "retriever_agreement",
+      "question_token_recall"
+    ]
+  },
+  "folds": {
+    "S1": [
+      {
+        "C": 0.1,
+        "auroc": 0.9524793388429752,
+        "coefficients": [
+          1.234939913108593
+        ],
+        "converged": true,
+        "fold": 0,
+        "intercept": 1.7465732227006234,
+        "n_insufficient": 11,
+        "n_iter": 6,
+        "n_sufficient": 44,
+        "pair_weight": 484,
+        "scaler_mean": [
+          16.61410551222676
+        ],
+        "scaler_scale": [
+          13.223080819822489
+        ],
+        "status": "fit",
+        "train_prevalence": 0.7981651376146789
+      },
+      {
+        "C": 0.1,
+        "auroc": 0.871900826446281,
+        "coefficients": [
+          1.2998033403245155
+        ],
+        "converged": true,
+        "fold": 1,
+        "intercept": 1.7932240779987454,
+        "n_insufficient": 11,
+        "n_iter": 6,
+        "n_sufficient": 44,
+        "pair_weight": 484,
+        "scaler_mean": [
+          16.150802756882737
+        ],
+        "scaler_scale": [
+          13.575597726373395
+        ],
+        "status": "fit",
+        "train_prevalence": 0.7981651376146789
+      },
+      {
+        "C": 0.1,
+        "auroc": 0.9793388429752066,
+        "coefficients": [
+          1.177895464350977
+        ],
+        "converged": true,
+        "fold": 2,
+        "intercept": 1.7211783196284118,
+        "n_insufficient": 11,
+        "n_iter": 6,
+        "n_sufficient": 44,
+        "pair_weight": 484,
+        "scaler_mean": [
+          16.73509174649551
+        ],
+        "scaler_scale": [
+          12.926588134789387
+        ],
+        "status": "fit",
+        "train_prevalence": 0.7981651376146789
+      },
+      {
+        "C": 0.1,
+        "auroc": 0.9682875264270613,
+        "coefficients": [
+          1.2111616856304885
+        ],
+        "converged": true,
+        "fold": 3,
+        "intercept": 1.7341763751245447,
+        "n_insufficient": 11,
+        "n_iter": 6,
+        "n_sufficient": 43,
+        "pair_weight": 473,
+        "scaler_mean": [
+          17.007420103163
+        ],
+        "scaler_scale": [
+          13.174253137401005
+        ],
+        "status": "fit",
+        "train_prevalence": 0.7990867579908676
+      },
+      {
+        "C": 0.1,
+        "auroc": 0.7780126849894291,
+        "coefficients": [
+          1.3918302672125349
+        ],
+        "converged": true,
+        "fold": 4,
+        "intercept": 1.829118009088685,
+        "n_insufficient": 11,
+        "n_iter": 7,
+        "n_sufficient": 43,
+        "pair_weight": 473,
+        "scaler_mean": [
+          16.837328767066094
+        ],
+        "scaler_scale": [
+          13.301592772160566
+        ],
+        "status": "fit",
+        "train_prevalence": 0.7990867579908676
+      }
+    ],
+    "S2": [
+      {
+        "C": 0.1,
+        "auroc": 0.7644628099173554,
+        "coefficients": [
+          0.6622038022032859,
+          0.4148183370158582,
+          0.0481418370562488,
+          0.2286467465128627
+        ],
+        "converged": true,
+        "fold": 0,
+        "intercept": 1.6611155087757252,
+        "n_insufficient": 11,
+        "n_iter": 6,
+        "n_sufficient": 44,
+        "pair_weight": 484,
+        "scaler_mean": [
+          0.7408017163429785,
+          0.06565872600319189,
+          0.33792048929663626,
+          0.48448557049474483
+        ],
+        "scaler_scale": [
+          0.051789261797509235,
+          0.04646000211854998,
+          0.20313385160994957,
+          0.19283138527420648
+        ],
+        "status": "fit",
+        "train_prevalence": 0.7981651376146789
+      },
+      {
+        "C": 0.1,
+        "auroc": 0.8057851239669421,
+        "coefficients": [
+          0.5000269934917119,
+          0.4715540809251095,
+          0.2688528716821278,
+          0.08070191393946136
+        ],
+        "converged": true,
+        "fold": 1,
+        "intercept": 1.6364662789071796,
+        "n_insufficient": 11,
+        "n_iter": 6,
+        "n_sufficient": 44,
+        "pair_weight": 484,
+        "scaler_mean": [
+          0.7408709876034238,
+          0.06791053835405123,
+          0.3562691131498471,
+          0.4878117550135898
+        ],
+        "scaler_scale": [
+          0.052905230083139486,
+          0.0480809534433081,
+          0.21413825821921292,
+          0.18903570279327261
+        ],
+        "status": "fit",
+        "train_prevalence": 0.7981651376146789
+      },
+      {
+        "C": 0.1,
+        "auroc": 0.7582644628099173,
+        "coefficients": [
+          0.5832067882319216,
+          0.5691272703466956,
+          0.15746436371042305,
+          0.0049583273943207854
+        ],
+        "converged": true,
+        "fold": 2,
+        "intercept": 1.6658843061142796,
+        "n_insufficient": 11,
+        "n_iter": 6,
+        "n_sufficient": 44,
+        "pair_weight": 484,
+        "scaler_mean": [
+          0.7421724976749595,
+          0.06897523971872592,
+          0.36085626911314994,
+          0.48684798891220926
+        ],
+        "scaler_scale": [
+          0.050441145317084185,
+          0.0459014107961553,
+          0.20507545846237296,
+          0.18721909893243782
+        ],
+        "status": "fit",
+        "train_prevalence": 0.7981651376146789
+      },
+      {
+        "C": 0.1,
+        "auroc": 0.8520084566596194,
+        "coefficients": [
+          0.5672379516158635,
+          0.4234862633378308,
+          0.1741708982317155,
+          0.1351812460540883
+        ],
+        "converged": true,
+        "fold": 3,
+        "intercept": 1.6206461577843136,
+        "n_insufficient": 11,
+        "n_iter": 6,
+        "n_sufficient": 43,
+        "pair_weight": 473,
+        "scaler_mean": [
+          0.7418856092783959,
+          0.0644729556558339,
+          0.34398782343987827,
+          0.47520638924748526
+        ],
+        "scaler_scale": [
+          0.050823059727046094,
+          0.043444685150051746,
+          0.2073928613489131,
+          0.19086880057785832
+        ],
+        "status": "fit",
+        "train_prevalence": 0.7990867579908676
+      },
+      {
+        "C": 0.1,
+        "auroc": 0.693446088794926,
+        "coefficients": [
+          0.5450322114511388,
+          0.5449365828439846,
+          0.24605647836598385,
+          0.1621716651036582
+        ],
+        "converged": true,
+        "fold": 4,
+        "intercept": 1.690956386773057,
+        "n_insufficient": 11,
+        "n_iter": 6,
+        "n_sufficient": 43,
+        "pair_weight": 473,
+        "scaler_mean": [
+          0.7423086577354501,
+          0.06448244803572355,
+          0.3470319634703198,
+          0.48813197203608166
+        ],
+        "scaler_scale": [
+          0.05273946255847,
+          0.046190580301185946,
+          0.20964822435157993,
+          0.19652856610096853
+        ],
+        "status": "fit",
+        "train_prevalence": 0.7990867579908676
+      }
+    ],
+    "S3": [
+      {
+        "C": 0.1,
+        "auroc": 0.8842975206611571,
+        "coefficients": [
+          1.087103290269492,
+          0.33847971705072843,
+          0.20319250592982285,
+          -0.034133439894285314,
+          0.2144519735551101
+        ],
+        "converged": true,
+        "fold": 0,
+        "intercept": 1.8542987394665038,
+        "n_insufficient": 11,
+        "n_iter": 7,
+        "n_sufficient": 44,
+        "pair_weight": 484,
+        "scaler_mean": [
+          16.61410551222676,
+          0.7408017163429785,
+          0.06565872600319189,
+          0.33792048929663626,
+          0.48448557049474483
+        ],
+        "scaler_scale": [
+          13.223080819822487,
+          0.051789261797509235,
+          0.04646000211854998,
+          0.20313385160994957,
+          0.19283138527420648
+        ],
+        "status": "fit",
+        "train_prevalence": 0.7981651376146789
+      },
+      {
+        "C": 0.1,
+        "auroc": 0.9297520661157025,
+        "coefficients": [
+          1.167873156873607,
+          0.19724082361289805,
+          0.21369767101379858,
+          0.17361275841317075,
+          0.005241435014196488
+        ],
+        "converged": true,
+        "fold": 1,
+        "intercept": 1.8739288500107243,
+        "n_insufficient": 11,
+        "n_iter": 7,
+        "n_sufficient": 44,
+        "pair_weight": 484,
+        "scaler_mean": [
+          16.15080275688274,
+          0.7408709876034238,
+          0.06791053835405123,
+          0.3562691131498471,
+          0.4878117550135898
+        ],
+        "scaler_scale": [
+          13.575597726373399,
+          0.052905230083139486,
+          0.0480809534433081,
+          0.21413825821921292,
+          0.18903570279327261
+        ],
+        "status": "fit",
+        "train_prevalence": 0.7981651376146789
+      },
+      {
+        "C": 0.1,
+        "auroc": 0.9152892561983471,
+        "coefficients": [
+          1.0073942556270636,
+          0.26567667431449354,
+          0.3717259466161481,
+          0.10438364820022318,
+          -0.0002824073487480177
+        ],
+        "converged": true,
+        "fold": 2,
+        "intercept": 1.8389985195393925,
+        "n_insufficient": 11,
+        "n_iter": 7,
+        "n_sufficient": 44,
+        "pair_weight": 484,
+        "scaler_mean": [
+          16.73509174649551,
+          0.7421724976749595,
+          0.06897523971872592,
+          0.36085626911314994,
+          0.48684798891220926
+        ],
+        "scaler_scale": [
+          12.926588134789382,
+          0.050441145317084185,
+          0.0459014107961553,
+          0.20507545846237296,
+          0.18721909893243782
+        ],
+        "status": "fit",
+        "train_prevalence": 0.7981651376146789
+      },
+      {
+        "C": 0.1,
+        "auroc": 0.974630021141649,
+        "coefficients": [
+          1.0705826049206613,
+          0.24179002265029556,
+          0.14577016067406906,
+          0.09793627285251641,
+          0.05452682171563848
+        ],
+        "converged": true,
+        "fold": 3,
+        "intercept": 1.791934825606327,
+        "n_insufficient": 11,
+        "n_iter": 7,
+        "n_sufficient": 43,
+        "pair_weight": 473,
+        "scaler_mean": [
+          17.007420103163003,
+          0.7418856092783959,
+          0.0644729556558339,
+          0.34398782343987827,
+          0.47520638924748526
+        ],
+        "scaler_scale": [
+          13.174253137401003,
+          0.050823059727046094,
+          0.043444685150051746,
+          0.2073928613489131,
+          0.19086880057785832
+        ],
+        "status": "fit",
+        "train_prevalence": 0.7990867579908676
+      },
+      {
+        "C": 0.1,
+        "auroc": 0.7526427061310782,
+        "coefficients": [
+          1.2561346044076573,
+          0.16420024350044726,
+          0.30875159939303864,
+          0.1321983209268021,
+          0.12124652518090231
+        ],
+        "converged": true,
+        "fold": 4,
+        "intercept": 1.9186471465146022,
+        "n_insufficient": 11,
+        "n_iter": 7,
+        "n_sufficient": 43,
+        "pair_weight": 473,
+        "scaler_mean": [
+          16.837328767066097,
+          0.7423086577354501,
+          0.06448244803572355,
+          0.3470319634703198,
+          0.48813197203608166
+        ],
+        "scaler_scale": [
+          13.301592772160564,
+          0.05273946255847,
+          0.046190580301185946,
+          0.20964822435157993,
+          0.19652856610096853
+        ],
+        "status": "fit",
+        "train_prevalence": 0.7990867579908676
+      }
+    ]
+  },
+  "groups_built_before_ambiguous_filter": true,
+  "logistic": {
+    "C": 0.1,
+    "class_weight": null,
+    "penalty": "l2",
+    "standardize": "training_fold_only"
+  },
+  "metrics": {
+    "ambiguous_calibration": 0,
+    "calibration": {
+      "Raw": {
+        "auroc": 0.9135529608006673,
+        "average_precision_insufficient": 0.8178114763851532,
+        "baseline_brier": 0.16087880948121874,
+        "brier": 0.09681125793470968,
+        "brier_skill_vs_s0": 0.398234868551712,
+        "log_loss": 0.9880767990388526,
+        "lowest_quintile": {
+          "n": 55,
+          "precision_insufficient": 0.7272727272727273,
+          "recall_insufficient": 0.7272727272727273
+        },
+        "n": 273,
+        "n_insufficient": 55,
+        "n_sufficient": 218,
+        "note": "Unfitted score. The AUROC is not an out-of-fold estimate.",
+        "prevalence_sufficient": 0.7985347985347986
+      },
+      "S1": {
+        "auroc": 0.8989991659716431,
+        "average_precision_insufficient": 0.8070185369991835,
+        "baseline_brier": 0.16087880948121874,
+        "brier": 0.08320741985390938,
+        "brier_skill_vs_s0": 0.48279440827399245,
+        "folds": [
+          {
+            "C": 0.1,
+            "auroc": 0.9524793388429752,
+            "coefficients": [
+              1.234939913108593
+            ],
+            "converged": 1,
+            "fold": 0,
+            "intercept": 1.7465732227006234,
+            "n_insufficient": 11,
+            "n_iter": 6,
+            "n_sufficient": 44,
+            "pair_weight": 484,
+            "scaler_mean": [
+              16.61410551222676
+            ],
+            "scaler_scale": [
+              13.223080819822489
+            ],
+            "status": "fit",
+            "train_prevalence": 0.7981651376146789
+          },
+          {
+            "C": 0.1,
+            "auroc": 0.871900826446281,
+            "coefficients": [
+              1.2998033403245155
+            ],
+            "converged": 1,
+            "fold": 1,
+            "intercept": 1.7932240779987454,
+            "n_insufficient": 11,
+            "n_iter": 6,
+            "n_sufficient": 44,
+            "pair_weight": 484,
+            "scaler_mean": [
+              16.150802756882737
+            ],
+            "scaler_scale": [
+              13.575597726373395
+            ],
+            "status": "fit",
+            "train_prevalence": 0.7981651376146789
+          },
+          {
+            "C": 0.1,
+            "auroc": 0.9793388429752066,
+            "coefficients": [
+              1.177895464350977
+            ],
+            "converged": 1,
+            "fold": 2,
+            "intercept": 1.7211783196284118,
+            "n_insufficient": 11,
+            "n_iter": 6,
+            "n_sufficient": 44,
+            "pair_weight": 484,
+            "scaler_mean": [
+              16.73509174649551
+            ],
+            "scaler_scale": [
+              12.926588134789387
+            ],
+            "status": "fit",
+            "train_prevalence": 0.7981651376146789
+          },
+          {
+            "C": 0.1,
+            "auroc": 0.9682875264270613,
+            "coefficients": [
+              1.2111616856304885
+            ],
+            "converged": 1,
+            "fold": 3,
+            "intercept": 1.7341763751245447,
+            "n_insufficient": 11,
+            "n_iter": 6,
+            "n_sufficient": 43,
+            "pair_weight": 473,
+            "scaler_mean": [
+              17.007420103163
+            ],
+            "scaler_scale": [
+              13.174253137401005
+            ],
+            "status": "fit",
+            "train_prevalence": 0.7990867579908676
+          },
+          {
+            "C": 0.1,
+            "auroc": 0.7780126849894291,
+            "coefficients": [
+              1.3918302672125349
+            ],
+            "converged": 1,
+            "fold": 4,
+            "intercept": 1.829118009088685,
+            "n_insufficient": 11,
+            "n_iter": 7,
+            "n_sufficient": 43,
+            "pair_weight": 473,
+            "scaler_mean": [
+              16.837328767066094
+            ],
+            "scaler_scale": [
+              13.301592772160566
+            ],
+            "status": "fit",
+            "train_prevalence": 0.7990867579908676
+          }
+        ],
+        "log_loss": 0.2940452566721843,
+        "lowest_quintile": {
+          "n": 55,
+          "precision_insufficient": 0.7272727272727273,
+          "recall_insufficient": 0.7272727272727273
+        },
+        "n": 273,
+        "n_insufficient": 55,
+        "n_sufficient": 218,
+        "pooled_auroc": 0.8989991659716431,
+        "prevalence_sufficient": 0.7985347985347986,
+        "weighted_within_fold_auroc": 0.9103419516263553
+      },
+      "S2": {
+        "auroc": 0.7723936613844872,
+        "average_precision_insufficient": 0.5555399569083578,
+        "baseline_brier": 0.16087880948121874,
+        "brier": 0.13009965673594623,
+        "brier_skill_vs_s0": 0.19131887440319306,
+        "folds": [
+          {
+            "C": 0.1,
+            "auroc": 0.7644628099173554,
+            "coefficients": [
+              0.6622038022032859,
+              0.4148183370158582,
+              0.0481418370562488,
+              0.2286467465128627
+            ],
+            "converged": 1,
+            "fold": 0,
+            "intercept": 1.6611155087757252,
+            "n_insufficient": 11,
+            "n_iter": 6,
+            "n_sufficient": 44,
+            "pair_weight": 484,
+            "scaler_mean": [
+              0.7408017163429785,
+              0.06565872600319189,
+              0.33792048929663626,
+              0.48448557049474483
+            ],
+            "scaler_scale": [
+              0.051789261797509235,
+              0.04646000211854998,
+              0.20313385160994957,
+              0.19283138527420648
+            ],
+            "status": "fit",
+            "train_prevalence": 0.7981651376146789
+          },
+          {
+            "C": 0.1,
+            "auroc": 0.8057851239669421,
+            "coefficients": [
+              0.5000269934917119,
+              0.4715540809251095,
+              0.2688528716821278,
+              0.08070191393946136
+            ],
+            "converged": 1,
+            "fold": 1,
+            "intercept": 1.6364662789071796,
+            "n_insufficient": 11,
+            "n_iter": 6,
+            "n_sufficient": 44,
+            "pair_weight": 484,
+            "scaler_mean": [
+              0.7408709876034238,
+              0.06791053835405123,
+              0.3562691131498471,
+              0.4878117550135898
+            ],
+            "scaler_scale": [
+              0.052905230083139486,
+              0.0480809534433081,
+              0.21413825821921292,
+              0.18903570279327261
+            ],
+            "status": "fit",
+            "train_prevalence": 0.7981651376146789
+          },
+          {
+            "C": 0.1,
+            "auroc": 0.7582644628099173,
+            "coefficients": [
+              0.5832067882319216,
+              0.5691272703466956,
+              0.15746436371042305,
+              0.0049583273943207854
+            ],
+            "converged": 1,
+            "fold": 2,
+            "intercept": 1.6658843061142796,
+            "n_insufficient": 11,
+            "n_iter": 6,
+            "n_sufficient": 44,
+            "pair_weight": 484,
+            "scaler_mean": [
+              0.7421724976749595,
+              0.06897523971872592,
+              0.36085626911314994,
+              0.48684798891220926
+            ],
+            "scaler_scale": [
+              0.050441145317084185,
+              0.0459014107961553,
+              0.20507545846237296,
+              0.18721909893243782
+            ],
+            "status": "fit",
+            "train_prevalence": 0.7981651376146789
+          },
+          {
+            "C": 0.1,
+            "auroc": 0.8520084566596194,
+            "coefficients": [
+              0.5672379516158635,
+              0.4234862633378308,
+              0.1741708982317155,
+              0.1351812460540883
+            ],
+            "converged": 1,
+            "fold": 3,
+            "intercept": 1.6206461577843136,
+            "n_insufficient": 11,
+            "n_iter": 6,
+            "n_sufficient": 43,
+            "pair_weight": 473,
+            "scaler_mean": [
+              0.7418856092783959,
+              0.0644729556558339,
+              0.34398782343987827,
+              0.47520638924748526
+            ],
+            "scaler_scale": [
+              0.050823059727046094,
+              0.043444685150051746,
+              0.2073928613489131,
+              0.19086880057785832
+            ],
+            "status": "fit",
+            "train_prevalence": 0.7990867579908676
+          },
+          {
+            "C": 0.1,
+            "auroc": 0.693446088794926,
+            "coefficients": [
+              0.5450322114511388,
+              0.5449365828439846,
+              0.24605647836598385,
+              0.1621716651036582
+            ],
+            "converged": 1,
+            "fold": 4,
+            "intercept": 1.690956386773057,
+            "n_insufficient": 11,
+            "n_iter": 6,
+            "n_sufficient": 43,
+            "pair_weight": 473,
+            "scaler_mean": [
+              0.7423086577354501,
+              0.06448244803572355,
+              0.3470319634703198,
+              0.48813197203608166
+            ],
+            "scaler_scale": [
+              0.05273946255847,
+              0.046190580301185946,
+              0.20964822435157993,
+              0.19652856610096853
+            ],
+            "status": "fit",
+            "train_prevalence": 0.7990867579908676
+          }
+        ],
+        "log_loss": 0.4212296605120413,
+        "lowest_quintile": {
+          "n": 55,
+          "precision_insufficient": 0.4727272727272727,
+          "recall_insufficient": 0.4727272727272727
+        },
+        "n": 273,
+        "n_insufficient": 55,
+        "n_sufficient": 218,
+        "pooled_auroc": 0.7723936613844872,
+        "prevalence_sufficient": 0.7985347985347986,
+        "weighted_within_fold_auroc": 0.7748123436196831
+      },
+      "S3": {
+        "auroc": 0.8801501251042536,
+        "average_precision_insufficient": 0.7839553432606527,
+        "baseline_brier": 0.16087880948121874,
+        "brier": 0.0847097096148011,
+        "brier_skill_vs_s0": 0.47345638690414205,
+        "folds": [
+          {
+            "C": 0.1,
+            "auroc": 0.8842975206611571,
+            "coefficients": [
+              1.087103290269492,
+              0.33847971705072843,
+              0.20319250592982285,
+              -0.034133439894285314,
+              0.2144519735551101
+            ],
+            "converged": 1,
+            "fold": 0,
+            "intercept": 1.8542987394665038,
+            "n_insufficient": 11,
+            "n_iter": 7,
+            "n_sufficient": 44,
+            "pair_weight": 484,
+            "scaler_mean": [
+              16.61410551222676,
+              0.7408017163429785,
+              0.06565872600319189,
+              0.33792048929663626,
+              0.48448557049474483
+            ],
+            "scaler_scale": [
+              13.223080819822487,
+              0.051789261797509235,
+              0.04646000211854998,
+              0.20313385160994957,
+              0.19283138527420648
+            ],
+            "status": "fit",
+            "train_prevalence": 0.7981651376146789
+          },
+          {
+            "C": 0.1,
+            "auroc": 0.9297520661157025,
+            "coefficients": [
+              1.167873156873607,
+              0.19724082361289805,
+              0.21369767101379858,
+              0.17361275841317075,
+              0.005241435014196488
+            ],
+            "converged": 1,
+            "fold": 1,
+            "intercept": 1.8739288500107243,
+            "n_insufficient": 11,
+            "n_iter": 7,
+            "n_sufficient": 44,
+            "pair_weight": 484,
+            "scaler_mean": [
+              16.15080275688274,
+              0.7408709876034238,
+              0.06791053835405123,
+              0.3562691131498471,
+              0.4878117550135898
+            ],
+            "scaler_scale": [
+              13.575597726373399,
+              0.052905230083139486,
+              0.0480809534433081,
+              0.21413825821921292,
+              0.18903570279327261
+            ],
+            "status": "fit",
+            "train_prevalence": 0.7981651376146789
+          },
+          {
+            "C": 0.1,
+            "auroc": 0.9152892561983471,
+            "coefficients": [
+              1.0073942556270636,
+              0.26567667431449354,
+              0.3717259466161481,
+              0.10438364820022318,
+              -0.0002824073487480177
+            ],
+            "converged": 1,
+            "fold": 2,
+            "intercept": 1.8389985195393925,
+            "n_insufficient": 11,
+            "n_iter": 7,
+            "n_sufficient": 44,
+            "pair_weight": 484,
+            "scaler_mean": [
+              16.73509174649551,
+              0.7421724976749595,
+              0.06897523971872592,
+              0.36085626911314994,
+              0.48684798891220926
+            ],
+            "scaler_scale": [
+              12.926588134789382,
+              0.050441145317084185,
+              0.0459014107961553,
+              0.20507545846237296,
+              0.18721909893243782
+            ],
+            "status": "fit",
+            "train_prevalence": 0.7981651376146789
+          },
+          {
+            "C": 0.1,
+            "auroc": 0.974630021141649,
+            "coefficients": [
+              1.0705826049206613,
+              0.24179002265029556,
+              0.14577016067406906,
+              0.09793627285251641,
+              0.05452682171563848
+            ],
+            "converged": 1,
+            "fold": 3,
+            "intercept": 1.791934825606327,
+            "n_insufficient": 11,
+            "n_iter": 7,
+            "n_sufficient": 43,
+            "pair_weight": 473,
+            "scaler_mean": [
+              17.007420103163003,
+              0.7418856092783959,
+              0.0644729556558339,
+              0.34398782343987827,
+              0.47520638924748526
+            ],
+            "scaler_scale": [
+              13.174253137401003,
+              0.050823059727046094,
+              0.043444685150051746,
+              0.2073928613489131,
+              0.19086880057785832
+            ],
+            "status": "fit",
+            "train_prevalence": 0.7990867579908676
+          },
+          {
+            "C": 0.1,
+            "auroc": 0.7526427061310782,
+            "coefficients": [
+              1.2561346044076573,
+              0.16420024350044726,
+              0.30875159939303864,
+              0.1321983209268021,
+              0.12124652518090231
+            ],
+            "converged": 1,
+            "fold": 4,
+            "intercept": 1.9186471465146022,
+            "n_insufficient": 11,
+            "n_iter": 7,
+            "n_sufficient": 43,
+            "pair_weight": 473,
+            "scaler_mean": [
+              16.837328767066097,
+              0.7423086577354501,
+              0.06448244803572355,
+              0.3470319634703198,
+              0.48813197203608166
+            ],
+            "scaler_scale": [
+              13.301592772160564,
+              0.05273946255847,
+              0.046190580301185946,
+              0.20964822435157993,
+              0.19652856610096853
+            ],
+            "status": "fit",
+            "train_prevalence": 0.7990867579908676
+          }
+        ],
+        "log_loss": 0.2970833068749456,
+        "lowest_quintile": {
+          "n": 55,
+          "precision_insufficient": 0.7090909090909091,
+          "recall_insufficient": 0.7090909090909091
+        },
+        "n": 273,
+        "n_insufficient": 55,
+        "n_sufficient": 218,
+        "pooled_auroc": 0.8801501251042536,
+        "prevalence_sufficient": 0.7985347985347986,
+        "weighted_within_fold_auroc": 0.8915763135946623
+      }
+    },
+    "calibration_brier_difference_vs_s0": {
+      "Raw": {
+        "auroc_difference_ci95": [
+          0.32793290733477926,
+          0.503934836644649
+        ],
+        "auroc_difference_mean": 0.41643630731892556,
+        "auroc_one_class_draws_excluded": 0,
+        "brier_difference_ci95": [
+          -0.10189561058285879,
+          -0.026201534921081807
+        ],
+        "brier_difference_mean": -0.0639643000447401,
+        "draws": 5000,
+        "interpretation": "Resampling fixed predictions quantifies evaluation uncertainty. It does not refit the model or redraw annotations.",
+        "seed": 20261217
+      },
+      "S1": {
+        "auroc_difference_ci95": [
+          0.30833699801629894,
+          0.4935852785275139
+        ],
+        "auroc_difference_mean": 0.4019452977173281,
+        "auroc_one_class_draws_excluded": 0,
+        "brier_difference_ci95": [
+          -0.10392705681942044,
+          -0.052237427728599586
+        ],
+        "brier_difference_mean": -0.07756439064790781,
+        "draws": 5000,
+        "interpretation": "Resampling fixed predictions quantifies evaluation uncertainty. It does not refit the model or redraw annotations.",
+        "seed": 20261217
+      },
+      "S2": {
+        "auroc_difference_ci95": [
+          0.17088759412660606,
+          0.37878374518999525
+        ],
+        "auroc_difference_mean": 0.2755896919268438,
+        "auroc_one_class_draws_excluded": 0,
+        "brier_difference_ci95": [
+          -0.04743841342838584,
+          -0.015083878539575827
+        ],
+        "brier_difference_mean": -0.030775670657034675,
+        "draws": 5000,
+        "interpretation": "Resampling fixed predictions quantifies evaluation uncertainty. It does not refit the model or redraw annotations.",
+        "seed": 20261217
+      },
+      "S3": {
+        "auroc_difference_ci95": [
+          0.2887467783614337,
+          0.4761319773988901
+        ],
+        "auroc_difference_mean": 0.38305173918790997,
+        "auroc_one_class_draws_excluded": 0,
+        "brier_difference_ci95": [
+          -0.10248096154417884,
+          -0.05073712524153564
+        ],
+        "brier_difference_mean": -0.07606025407269028,
+        "draws": 5000,
+        "interpretation": "Resampling fixed predictions quantifies evaluation uncertainty. It does not refit the model or redraw annotations.",
+        "seed": 20261217
+      }
+    },
+    "development": {
+      "Raw": {
+        "auroc": 0.9642094017094017,
+        "average_precision_insufficient": 0.7903212800271625,
+        "baseline_brier": 0.12019750701069384,
+        "brier": 0.08017293474077977,
+        "brier_skill_vs_s0": 0.3329900366931331,
+        "log_loss": 0.44991182012955494,
+        "lowest_quintile": {
+          "n": 18,
+          "precision_insufficient": 0.6111111111111112,
+          "recall_insufficient": 0.9166666666666666
+        },
+        "n": 90,
+        "n_insufficient": 12,
+        "n_sufficient": 78,
+        "prevalence_sufficient": 0.8666666666666667
+      },
+      "S0": {
+        "auroc": 0.5,
+        "average_precision_insufficient": 0.13333333333333333,
+        "baseline_brier": 0.12019750701069384,
+        "brier": 0.12019750701069384,
+        "brier_skill_vs_s0": 0.0,
+        "log_loss": 0.40859831607008645,
+        "lowest_quintile": {
+          "n": 18,
+          "precision_insufficient": 0.0,
+          "recall_insufficient": 0.0
+        },
+        "n": 90,
+        "n_insufficient": 12,
+        "n_sufficient": 78,
+        "prevalence_sufficient": 0.8666666666666667
+      },
+      "S1": {
+        "auroc": 0.9642094017094017,
+        "average_precision_insufficient": 0.7903212800271625,
+        "baseline_brier": 0.12019750701069384,
+        "brier": 0.056715787670395014,
+        "brier_skill_vs_s0": 0.5281450582386116,
+        "coefficients": [
+          1.327718718834979
+        ],
+        "intercept": 1.7977193994650607,
+        "log_loss": 0.20956825794223707,
+        "lowest_quintile": {
+          "n": 18,
+          "precision_insufficient": 0.6111111111111112,
+          "recall_insufficient": 0.9166666666666666
+        },
+        "n": 90,
+        "n_insufficient": 12,
+        "n_sufficient": 78,
+        "prevalence_sufficient": 0.8666666666666667
+      },
+      "S2": {
+        "auroc": 0.8514957264957265,
+        "average_precision_insufficient": 0.570376461988304,
+        "baseline_brier": 0.12019750701069384,
+        "brier": 0.09249530519870781,
+        "brier_skill_vs_s0": 0.23047234922702176,
+        "coefficients": [
+          0.5953022071672507,
+          0.5056007001278505,
+          0.18204454413357618,
+          0.12842329000751146
+        ],
+        "intercept": 1.6725546860102947,
+        "log_loss": 0.3171235504461946,
+        "lowest_quintile": {
+          "n": 18,
+          "precision_insufficient": 0.4444444444444444,
+          "recall_insufficient": 0.6666666666666666
+        },
+        "n": 90,
+        "n_insufficient": 12,
+        "n_sufficient": 78,
+        "prevalence_sufficient": 0.8666666666666667
+      },
+      "S3": {
+        "auroc": 0.9711538461538463,
+        "average_precision_insufficient": 0.7825998075998077,
+        "baseline_brier": 0.12019750701069384,
+        "brier": 0.05144731845090887,
+        "brier_skill_vs_s0": 0.5719768260557047,
+        "coefficients": [
+          1.1778554574844118,
+          0.23289930565001213,
+          0.25148485422725175,
+          0.09714229772039729,
+          0.08324458911987496
+        ],
+        "intercept": 1.8805589876295066,
+        "log_loss": 0.19730041074203644,
+        "lowest_quintile": {
+          "n": 18,
+          "precision_insufficient": 0.6666666666666666,
+          "recall_insufficient": 1.0
+        },
+        "n": 90,
+        "n_insufficient": 12,
+        "n_sufficient": 78,
+        "prevalence_sufficient": 0.8666666666666667
+      }
+    },
+    "n_calibration_eligible": 273,
+    "n_development_eligible": 90,
+    "sensitivity_excluding_development_links": {
+      "S1": {
+        "coefficients": [
+          1.3205569258114773
+        ],
+        "development": {
+          "auroc": 0.9642094017094017,
+          "average_precision_insufficient": 0.7903212800271625,
+          "baseline_brier": 0.11794383797759266,
+          "brier": 0.055523375606164174,
+          "brier_skill_vs_s0": 0.5292388601368672,
+          "log_loss": 0.2009041435159553,
+          "lowest_quintile": {
+            "n": 18,
+            "precision_insufficient": 0.6111111111111112,
+            "recall_insufficient": 0.9166666666666666
+          },
+          "n": 90,
+          "n_insufficient": 12,
+          "n_sufficient": 78,
+          "prevalence_sufficient": 0.8666666666666667
+        },
+        "intercept": 1.9847948915741493,
+        "n_linked_excluded": 37,
+        "n_unlinked_calibration": 236
+      },
+      "S3": {
+        "coefficients": [
+          1.2053804652917404,
+          0.21528967396615992,
+          0.13171795553141533,
+          0.06078724348732563,
+          0.08405422483150614
+        ],
+        "development": {
+          "auroc": 0.9722222222222222,
+          "average_precision_insufficient": 0.811620275436065,
+          "baseline_brier": 0.11794383797759266,
+          "brier": 0.05135264754540767,
+          "brier_skill_vs_s0": 0.5646008437069531,
+          "log_loss": 0.1920373633238078,
+          "lowest_quintile": {
+            "n": 18,
+            "precision_insufficient": 0.6111111111111112,
+            "recall_insufficient": 0.9166666666666666
+          },
+          "n": 90,
+          "n_insufficient": 12,
+          "n_sufficient": 78,
+          "prevalence_sufficient": 0.8666666666666667
+        },
+        "intercept": 2.0364901343879422,
+        "n_linked_excluded": 37,
+        "n_unlinked_calibration": 236
+      }
+    }
+  },
+  "n_calibration_groups": 251,
+  "target": "P(evidence sufficient | pre-answer features)"
+}

@@ -1,0 +1,242 @@
+[
+  {
+    "question_id": "2hop__104870_93486",
+    "label": "insufficient",
+    "justification": "The Kaakie passage says she attended school in Dansoman and Achimota and \"holds a BSc Midwifery degree from the University of Ghana,\" but it never states a citizenship. The other passages assign citizenship only to Telman Ismailov and Luke Thompson."
+  },
+  {
+    "question_id": "2hop__180158_92444",
+    "label": "ambiguous",
+    "justification": "The My World Tour passage calls it \"the debut concert tour by Canadian recording artist Justin Bieber\" and also names \"supporting acts of Mindless Behavior, Sean Kingston and Jessica Jarrell,\" plus The Stunners and Jasmine Villegas. Several named parties are all described as taking part."
+  },
+  {
+    "question_id": "2hop__3880_85088",
+    "label": "sufficient",
+    "justification": "Paul Danahar is quoted as saying, \"People who criticise the media for their coverage in Tibet should acknowledge that we were and still are banned from reporting there.\" The other passages describe works the BBC banned, not a place where the BBC was banned from reporting."
+  },
+  {
+    "question_id": "2hop__152290_5303",
+    "label": "ambiguous",
+    "justification": "The Two Eleven passage says the album \"served as the singer's debut release with Chameleon Entertainment and RCA Records after departing from Epic Records.\" Two labels are jointly credited for the release, so neither is singled out."
+  },
+  {
+    "question_id": "2hop__656795_55584",
+    "label": "sufficient",
+    "justification": "The Tarkwa mine passage states that it \"is one of the largest gold mines in the Ghana and in the world\" and that \"the mine is located in the south-west of the country.\""
+  },
+  {
+    "question_id": "2hop__14167_1094",
+    "label": "sufficient",
+    "justification": "The Macintosh passage states that the clones \"hurt Apple financially as existing Apple customers began to buy cheaper clones which cannibalized the sales of Apple's higher-margin Macintosh systems.\" A later sentence attributes losses at Motorola, Umax, and Power Computing to the decision that ended the clone line, not to the clones themselves."
+  },
+  {
+    "question_id": "2hop__85475_8322",
+    "label": "insufficient",
+    "justification": "The passages list kings and queens, say Lady Jane Grey was \"proclaimed queen,\" and describe Sir Robert Walpole as a minister while a monarch still reigned. None identifies a person who ruled Britain in place of a king or queen."
+  },
+  {
+    "question_id": "2hop__131380_555599",
+    "label": "sufficient",
+    "justification": "The Glick–Sower House passage states that the house \"is located in Marshalltown, Iowa.\" The Oklahoma and Georgia passages are not about the house."
+  },
+  {
+    "question_id": "2hop__230279_47336",
+    "label": "ambiguous",
+    "justification": "The CJIE-FM passage says the station broadcasts \"in Winnipeg Beach, Manitoba and rebroadcasts its signal at 99.5 CJIE-FM-1 in Arborg, Manitoba, Canada.\" More than one administrative entity is named for the station."
+  },
+  {
+    "question_id": "2hop__47356_66008",
+    "label": "sufficient",
+    "justification": "The Saint Paul passage states that Saint Paul \"is the capital and second-most populous city of the U.S. state of Minnesota.\" The capitol passage likewise places the Minnesota State Capitol \"in its capital city of Saint Paul.\""
+  },
+  {
+    "question_id": "2hop__250315_64214",
+    "label": "sufficient",
+    "justification": "The Any Road passage says the track \"is a song by George Harrison\" and that \"Harrison began writing the song in 1988.\" The other passages credit writers of different songs."
+  },
+  {
+    "question_id": "2hop__666244_6660",
+    "label": "ambiguous",
+    "justification": "The Punta Senyalada passage calls it \"a mountain of Catalonia, Spain\" and adds that it is \"Located in the Besiberri Massif, Pyrenees.\" Catalonia and Spain are both named as containing entities, so one administrative entity is not singled out."
+  },
+  {
+    "question_id": "2hop__798439_64689",
+    "label": "ambiguous",
+    "justification": "The Russian River Brewing Company passage says it \"is a brewery and brewpub in downtown Santa Rosa, California, with a second location in Windsor.\" Two locations are stated."
+  },
+  {
+    "question_id": "2hop__466197_55630",
+    "label": "ambiguous",
+    "justification": "The WGCM-FM passage says the station \"is a classic hits formatted radio station based in Gulfport–Biloxi, Mississippi.\" That wording names more than one administrative place and does not designate a single entity."
+  },
+  {
+    "question_id": "2hop__199053_161358",
+    "label": "ambiguous",
+    "justification": "Sherilyn Fenn is described as known for \"the television sitcom Rude Awakening (1998 -- 2001),\" while another passage says \"Rude Awakening is the first live album by American heavy metal band Megadeth.\" Two different works each supply a performer."
+  },
+  {
+    "question_id": "2hop__665127_66282",
+    "label": "sufficient",
+    "justification": "The Saunders Alexius Abbott passage states that he \"was an army officer in the British East India Company.\" The other passages are about Horace Abbott and Tony Abbott."
+  },
+  {
+    "question_id": "2hop__642226_492916",
+    "label": "ambiguous",
+    "justification": "One passage says \"In Love with an Angel\" \"was the third and most famous single released by Maria Arredondo,\" and another says it was \"a duet with Christian Ingebrigtsen.\" Two performers are named."
+  },
+  {
+    "question_id": "2hop__589629_54210",
+    "label": "sufficient",
+    "justification": "The Postipuu School passage states that it \"is a primary school in Espoo, Finland.\" The Togo and Uganda passages are not about the school."
+  },
+  {
+    "question_id": "2hop__146459_42277",
+    "label": "sufficient",
+    "justification": "The Jan Białostocki passage states that he was \"born August 14, 1921 in Saratov, Russia; died December 25, 1988 in Warsaw.\" The death place is stated directly."
+  },
+  {
+    "question_id": "2hop__3444_71986",
+    "label": "sufficient",
+    "justification": "The American Idol passage says \"Hudson, who placed seventh, became the only Idol contestant so far to win both an Academy Award and a Grammy,\" and the season passage says \"Jennifer Hudson, who would subsequently win the 2006 Academy Award for Best Supporting Actress.\""
+  },
+  {
+    "question_id": "2hop__26947_59695",
+    "label": "sufficient",
+    "justification": "The Oklahoma passage states, \"Spanish is the second most commonly spoken language in the state, with 141,060 speakers counted in 2000.\""
+  },
+  {
+    "question_id": "2hop__628665_44959",
+    "label": "sufficient",
+    "justification": "The passage titled \"Innocent (Taylor Swift song)\" says \"Innocent\" \"is a song written and recorded by American singer-songwriter Taylor Swift.\" No other passage discusses a song called Innocent."
+  },
+  {
+    "question_id": "2hop__144908_351187",
+    "label": "sufficient",
+    "justification": "The Helen Hardin passage states that she \"was born in May 28, 1943 in Albuquerque, New Mexico.\" The other passages give birthplaces of different people."
+  },
+  {
+    "question_id": "2hop__737534_93486",
+    "label": "sufficient",
+    "justification": "The Awutu Senya District passage states that it \"is one of the seventeen (17) districts in the Central Region of Ghana.\" The Eritrea and Canada passages are not about the district."
+  },
+  {
+    "question_id": "2hop__74152_68700",
+    "label": "insufficient",
+    "justification": "No passage mentions \"consider the lilies of the field.\" The closest sentence says the films \"were based on a 1921 play of the same name by William J. Hurlbut,\" and that name in the passage is \"Lilies of the Field.\""
+  },
+  {
+    "question_id": "2hop__841732_701819",
+    "label": "ambiguous",
+    "justification": "The Newcastle upon Tyne passage says Newcastle, \"commonly known as Newcastle, is a city in Tyne and Wear, North East England.\" More than one administrative entity is named, and the Northern Territory passage does not mention Newcastle."
+  },
+  {
+    "question_id": "2hop__128804_351187",
+    "label": "insufficient",
+    "justification": "The KPEK passage says the station \"is a commercial radio station located in Albuquerque, New Mexico\" and places its studios and transmitter, but it never states the town where it is licensed."
+  },
+  {
+    "question_id": "2hop__106299_159597",
+    "label": "sufficient",
+    "justification": "The Nightwish passage states that it \"is a symphonic metal band from Kitee, Finland,\" and the single passage calls it a \"Finnish symphonic metal band.\""
+  },
+  {
+    "question_id": "2hop__134180_278446",
+    "label": "sufficient",
+    "justification": "The Rupert Betheras passage says he \"poured his heart and soul into the Collingwood Football Club\" and refers to his \"delisting from the squad.\" The other passages describe different teams."
+  },
+  {
+    "question_id": "2hop__136166_23249",
+    "label": "insufficient",
+    "justification": "The Ferronigerite-2N1S passage says it \"was first discovered in the Kabba provence of central Nigeria in 1944\" and \"was originally named Nigerite,\" but it never says whom or what it was named after. The Pasteur and Gregory XIII sentences are about other names."
+  },
+  {
+    "question_id": "2hop__20875_261307",
+    "label": "sufficient",
+    "justification": "The Madonna passage states, \"She also grew up listening to David Bowie, whose show was the first rock concert she ever attended.\" The Guillen sentence mentions Bowie High School, not listening to David Bowie."
+  },
+  {
+    "question_id": "2hop__197516_181429",
+    "label": "ambiguous",
+    "justification": "The Christmas Tree passage says it \"is a song by American singer Lady Gaga\" and that Space Cowboy \"also provides guest vocals.\" Two performers are named; the other passages are about physical trees."
+  },
+  {
+    "question_id": "2hop__572363_32631",
+    "label": "sufficient",
+    "justification": "The U-546 passage states that the submarine \"was a Type IXC/40 U-boat operated by Nazi Germany's Kriegsmarine during World War II.\""
+  },
+  {
+    "question_id": "2hop__796602_52453",
+    "label": "sufficient",
+    "justification": "The Arnond Vongvanij passage states, \"Vongvanij was born in Hawaii but grew up in Thailand.\""
+  },
+  {
+    "question_id": "2hop__92702_731379",
+    "label": "ambiguous",
+    "justification": "The film passage says principal photography began \"in Cincinnati, filming at The Christ Hospital,\" that it \"was also shot in the Hyde Park and Northside neighborhoods,\" and that school scenes \"were shot at Roger Bacon High School.\" Several filming places are named."
+  },
+  {
+    "question_id": "2hop__157763_297392",
+    "label": "sufficient",
+    "justification": "The Coomassie Brilliant Blue passage says British forces \"had occupied the town of Coomassie (modern-day Kumasi in Ghana).\""
+  },
+  {
+    "question_id": "2hop__635510_565667",
+    "label": "sufficient",
+    "justification": "The K+S passage states that the firm \"is a German chemical company headquartered in Kassel.\" The other headquarters mentioned belong to different organizations."
+  },
+  {
+    "question_id": "2hop__680238_39199",
+    "label": "insufficient",
+    "justification": "No passage mentions Arthur Bliss. The named officer is Alexander Bliss, \"assistant quartermaster general of the Union forces and a colonel in the United States Army,\" and the other passages describe the United States Air Force."
+  },
+  {
+    "question_id": "2hop__25478_69291",
+    "label": "sufficient",
+    "justification": "The a cappella passage says The Sing-Off \"featured eight a cappella groups from the United States and Puerto Rico\" and \"was won by an all-male group from Puerto Rico called Nota.\""
+  },
+  {
+    "question_id": "2hop__106652_36388",
+    "label": "sufficient",
+    "justification": "The Konstsamfundet passage states that it \"is a Finnish association\" supporting \"the Swedish-speaking minority of Finland.\" The North Korea and Latvia passages are unrelated."
+  },
+  {
+    "question_id": "2hop__107159_91469",
+    "label": "sufficient",
+    "justification": "The All About Ah-Long passage states that it \"is a 1989 Hong Kong family drama film.\" \"Taiwan title\" only marks an alternate title, and the Ah Long Pte Ltd passage is a different work."
+  },
+  {
+    "question_id": "2hop__653743_20315",
+    "label": "ambiguous",
+    "justification": "The North Lungpher passage calls it \"a village in Mizoram, India\" and says it is \"located in Thingsulthliah RD Block of Aizawl district, Mizoram.\" Several administrative entities are named."
+  },
+  {
+    "question_id": "2hop__377365_61952",
+    "label": "sufficient",
+    "justification": "Both Clone Wars passages state that the series was \"created by George Lucas.\" Dave Filoni is identified only as \"the supervising director.\""
+  },
+  {
+    "question_id": "2hop__129041_58935",
+    "label": "sufficient",
+    "justification": "The WYNK-FM passage says the station \"is a country music formatted radio station licensed to Baton Rouge, Louisiana\" and that its studios are \"east of downtown Baton Rouge.\" The Plaquemine sentence places only the transmitter, not a second city of service."
+  },
+  {
+    "question_id": "2hop__647527_68172",
+    "label": "sufficient",
+    "justification": "The Rebecca Sorensen passage states that she \"is an American skeleton racer who has competed since 2002.\" The other passages concern different sports and a different Sorensen."
+  },
+  {
+    "question_id": "2hop__607743_160851",
+    "label": "sufficient",
+    "justification": "The Dublanc passage states that it \"is a village in Saint Peter parish on the west coast of Dominica.\" The river passage likewise places the Dublanc River \"in Dominica.\""
+  },
+  {
+    "question_id": "2hop__441183_4192",
+    "label": "insufficient",
+    "justification": "The Charles Lawrence passage says only that \"After his PhD graduation, Lawrence became the assistant professor\" at Rensselaer Polytechnic Institute, without naming the institution that educated him. The other passages are about the University of Kansas and Harold Marks."
+  },
+  {
+    "question_id": "2hop__115618_120682",
+    "label": "sufficient",
+    "justification": "The USRA Light Mikado passage states that it \"was a USRA standard class of steam locomotive designed under the control of the United States Railroad Administration.\" The American Locomotive Company sentence says that firm built one locomotive of that already standard class."
+  }
+]
