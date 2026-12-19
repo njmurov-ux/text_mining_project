@@ -1,0 +1,466 @@
+[
+  {
+    "context_key": "2hop__373759_136043||2||What is Don Johnson named after?||w008391,w096280,w024675",
+    "question_id": "2hop__373759_136043",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages cover Robert Johnson, Don J. Jenkins, and the Don Johnson song Heartbeat. None of them states what Don Johnson is named after.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__373759_136043||2||What is Don Johnson named after?||w024644,w024675,w011107",
+    "question_id": "2hop__373759_136043",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages describe Lyndon B. Johnson, the song Heartbeat, and Johnson & Johnson. None of them states what Don Johnson is named after.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__543853_124498||1||For \"Labo M\", identify the following: performer.||w085823,w042150,w025069",
+    "question_id": "2hop__543853_124498",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Labo M passage states that the album is by French singer-songwriter Matthieu Chedid in his persona as -M-. The other passages concern Matthieu Chedid himself and a different musician.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__543853_124498||2||The father of -M- is whom?||w085822,w009870,w038586",
+    "question_id": "2hop__543853_124498",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Louis Chedid passage states that Louis Chedid is the father of Matthieu Chedid, better known as -M-. The other passages do not name a competing father.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__65202_712629||1||who does the british virgin islands belong to||w094705,w054990,w047777",
+    "question_id": "2hop__65202_712629",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The British Virgin Islands passage states that the territory is a British Overseas Territory established as a dependency of the United Kingdom. The United States Virgin Islands passage concerns a different territory.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__65202_712629||2||For \"The British Virgin Islands belong to the United Kingdom as a British Overseas Territory.\", identify the following: spouse.||w094705,w054990,w062281",
+    "question_id": "2hop__65202_712629",
+    "hop": 2,
+    "label": "ambiguous",
+    "justification": "The hop question asks for the spouse of a quoted territorial statement rather than of a named person. The passages mention Elizabeth II as monarch and several office-holders, but they do not identify a single person whose spouse is the target.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__532383_768138||1||For \"Nothin' My Love Can't Fix\", identify the following: performer.||w004107,w030100,w013184",
+    "question_id": "2hop__532383_768138",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Nothin' My Love Can't Fix passage states that the single is from Joey Lawrence. The other passages are about different songs by Miley Cyrus and Lionel Richie.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__532383_768138||2||For \"Joey Lawrence\", identify the following: sibling.||w088597,w007649,w088585",
+    "question_id": "2hop__532383_768138",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages discuss the fictional Joey Potter, a Family Guy episode, and the sitcom Melissa & Joey. None of them names a sibling of Joey Lawrence.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__532383_768138||2||For \"Joey Lawrence\", identify the following: sibling.||w088591,w088585,w093094",
+    "question_id": "2hop__532383_768138",
+    "hop": 2,
+    "label": "ambiguous",
+    "justification": "The Jumping Ship passage states that the film stars brothers Joey Lawrence, Matthew Lawrence, and Andy Lawrence. Two siblings are named, and the question does not identify which one is the target.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__307719_121900||1||For \"2011 Australian Open \u2013 Men's Doubles\", identify the following: winner.||w090885,w091012,w010155",
+    "question_id": "2hop__307719_121900",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The 2011 Australian Open Men's Doubles passage states that Bob and Mike Bryan successfully defended their title and defeated Mahesh Bhupathi and Leander Paes in the final. The other passages concern a different doubles event and a later singles final.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__307719_121900||2||What college did Bob and Mike Bryan go to?||w038059,w020757,w050128",
+    "question_id": "2hop__307719_121900",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The Mike Bryan passage states that Mike played for Stanford University and won the NCAA doubles title with his twin brother Bob, but it does not state that Bob attended Stanford. The other passages concern a different Bryan and Bryan Lee O'Malley.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__512773_346751||1||For \"Bancroft\", identify the following: located in the administrative territorial entity.||w022705,w057067,w060028",
+    "question_id": "2hop__512773_346751",
+    "hop": 1,
+    "label": "ambiguous",
+    "justification": "The Bancroft, Maine passage states that Bancroft was a town in Aroostook County, Maine, United States. County, state, and country are all named as containing entities, and the question does not specify which administrative level is the target.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__512773_346751||2||For \"Aroostook County, Maine, United States\", identify the following: shares border with.||w045573,w084108,w030718",
+    "question_id": "2hop__512773_346751",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages mention Aroostook County in a Maine counties list, locate E Township inside the county, and describe Durham in Androscoggin County. None of them states what Aroostook County shares a border with.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__512773_346751||2||For \"Aroostook County, Maine, United States\", identify the following: shares border with.||w022705,w084108,w074281",
+    "question_id": "2hop__512773_346751",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages place Bancroft, E Township, and the North Branch Birch River in Aroostook County. None of them states a neighboring entity that shares a border with the county.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__42578_55840||1||monarch at the end of world war 2||w078341,w094755,w024451",
+    "question_id": "2hop__42578_55840",
+    "hop": 1,
+    "label": "ambiguous",
+    "justification": "The question asks for a monarch at the end of World War II without naming a country. The passages mention Nicholas II, Princess Elizabeth, and King George VI, and they do not identify a single monarchy or state who reigned at the war's end.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__42578_55840||2||who played king Elizabeth II in the king's speech||w011075,w086937,w086581",
+    "question_id": "2hop__42578_55840",
+    "hop": 2,
+    "label": "ambiguous",
+    "justification": "The question asks who played \"king Elizabeth II,\" which does not identify a single role. The cast list names Colin Firth as King George VI, Helena Bonham Carter as Queen Elizabeth, and Freya Wilson as Princess Elizabeth.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__42578_55840||2||who played king Elizabeth II in the king's speech||w011075,w086581,w086937",
+    "question_id": "2hop__42578_55840",
+    "hop": 2,
+    "label": "ambiguous",
+    "justification": "The question asks who played \"king Elizabeth II,\" which does not identify a single role. The cast list names Colin Firth as King George VI, Helena Bonham Carter as Queen Elizabeth, and Freya Wilson as Princess Elizabeth.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__44522_58556||1||who has the authority to decide if a drug is marketed as an otc or prescription-only product||w001355,w088471,w088435",
+    "question_id": "2hop__44522_58556",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The passages discuss internet prescriptions, pharmacists supplying scheduled drugs, and pharmaceutical advertising. None of them states who decides whether a drug is sold over the counter or by prescription only.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__44522_58556||1||who has the authority to decide if a drug is marketed as an otc or prescription-only product||w088471,w093912,w039226",
+    "question_id": "2hop__44522_58556",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The passages discuss pharmacist regulation, drug patents, and the 1906 Pure Food and Drug Act. None of them states who has authority to decide OTC versus prescription-only marketing.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__44522_58556||2||the Food and Drug Administration 's food safety system is known as||w088437,w088442,w071752",
+    "question_id": "2hop__44522_58556",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages describe the Food Safety Modernization Act, the Federal Food, Drug, and Cosmetic Act, and the Pure Food and Drug Act. None of them names the FDA's food safety system.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__44522_58556||2||the Food and Drug Administration 's food safety system is known as||w071752,w088442,w088437",
+    "question_id": "2hop__44522_58556",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages describe the Pure Food and Drug Act, the Federal Food, Drug, and Cosmetic Act, and the Food Safety Modernization Act. None of them states the name of the FDA's food safety system.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__275891_55984||1||For \"Rhapsody Originals\", identify the following: performer.||w089130,w006472,w032473",
+    "question_id": "2hop__275891_55984",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Rhapsody Originals passage states that the EP is by Brandi Carlile. The other passages are about Madonna and a drummer and do not name a competing performer of that EP.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__275891_55984||2||who wrote the song the story sung by Brandi Carlile||w000473,w089135,w089130",
+    "question_id": "2hop__275891_55984",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Story (song) passage states that the Brandi Carlile single was written by Phil Hanseroth. The album and EP passages do not name a different writer of the song.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__135822_46621||1||What is Solgr\u00e4nd named after?||w087346,w093153,w020937",
+    "question_id": "2hop__135822_46621",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The Solgr\u00e4nd passage translates the name as \"Sun Alley\" and locates the alley in Gamla stan. It does not state what Solgr\u00e4nd is named after.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__135822_46621||2||when was the Sun Alley discovered to be the center of the solar system||w096470,w087380,w067161",
+    "question_id": "2hop__135822_46621",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages discuss asteroid discoveries and the history of heliocentrism. None of them mentions Sun Alley or a date when that alley was found to be the center of the solar system.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__135822_46621||2||when was the Sun Alley discovered to be the center of the solar system||w004398,w087328,w087380",
+    "question_id": "2hop__135822_46621",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages discuss Neptune's orbit, heliocentrism, and the history of solar-system discovery. None of them mentions Sun Alley or a discovery date for that alley.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__44259_747874||1||who won men's us open tennis 2012||w091071,w008657,w090881",
+    "question_id": "2hop__44259_747874",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The 2012 US Open Men's Singles final passage states that Andy Murray defeated Novak Djokovic and won the 2012 US Open. The other passages concern the 2016 and 2018 tournaments.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__44259_747874||2||For \"Andy Murray\", identify the following: sibling.||w092860,w087900,w028435",
+    "question_id": "2hop__44259_747874",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages describe a squash player, the surname McMillan, and footballer Ryan McLaughlin. None of them mentions Andy Murray or names a sibling of his.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__44259_747874||2||For \"Andy Murray\", identify the following: sibling.||w091071,w091012,w004215",
+    "question_id": "2hop__44259_747874",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The 2011 Valencia Open passage names Andy Murray and Jamie Murray as defending champions, but it does not state that they are siblings. The other passages do not identify a sibling of Andy Murray.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__29339_40482||1||Besides Georgia, what other state primary did Edwards win?||w076841,w061860,w089096",
+    "question_id": "2hop__29339_40482",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The 2004 United States presidential election passage states that Edwards finished behind Kerry in Georgia and won only South Carolina. The Georgia passages do not name another primary win.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__29339_40482||2||From whom did the Huguenots in South Carolina purchase land from?||w077141,w101105,w081717",
+    "question_id": "2hop__29339_40482",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The first Huguenots passage states that Charleston-area Huguenots purchased plantations from the British Landgrave Edmund Bellinger. The other Huguenots passages concern Virginia settlement and later descendants.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__29339_40482||1||Besides Georgia, what other state primary did Edwards win?||w076841,w076822,w076827",
+    "question_id": "2hop__29339_40482",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The 2004 election passages state that Edwards won the South Carolina primary and that he won no state other than South Carolina. The John Kerry passage does not name a different Edwards primary win.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__703493_162341||1||For \"Jack Goes Boating\", identify the following: director.||w086601,w015946,w033804",
+    "question_id": "2hop__703493_162341",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Jack Goes Boating passage states that the 2010 film was directed by Philip Seymour Hoffman. The other passages list directors of unrelated films.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__703493_162341||2||Philip Seymour Hoffman received what recognition?||w056614,w086553,w086557",
+    "question_id": "2hop__703493_162341",
+    "hop": 2,
+    "label": "ambiguous",
+    "justification": "The Capote passage states that Hoffman won several awards, including the Academy Award for Best Actor, and the Charlie Wilson's War passage states that he was nominated for Best Supporting Actor. The question does not identify which recognition is the target.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__414193_176917||1||For \"Carolina Moon\", identify the following: cast member.||w089192,w059140,w028828",
+    "question_id": "2hop__414193_176917",
+    "hop": 1,
+    "label": "ambiguous",
+    "justification": "The Carolina Moon passage states that the 2007 film stars Claire Forlani and Oliver Hudson. Two equally supported cast members are named, and the question does not identify one.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__414193_176917||2||For \"Claire Forlani\", identify the following: spouse.||w001656,w030898,w018076",
+    "question_id": "2hop__414193_176917",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages describe Remo Forlani, the fictional Claire Littleton, and the Grace and Frankie cast. None of them names a spouse of Claire Forlani.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__414193_176917||2||For \"Claire Forlani\", identify the following: spouse.||w081228,w089192,w018076",
+    "question_id": "2hop__414193_176917",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages list Claire Forlani among the casts of Love's Kitchen and Carolina Moon and describe Grace and Frankie. None of them names her spouse.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__701895_752697||1||For \"Ciudad Deportiva\", identify the following: owned by.||w084469,w050379,w101420",
+    "question_id": "2hop__701895_752697",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The Ciudad Deportiva (Nuevo Laredo) passage describes the sports complex and its tenant teams but names no owner. The other passages concern a football-team owner and a different Mexican city.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__701895_752697||1||For \"Ciudad Deportiva\", identify the following: owned by.||w084462,w024122,w084469",
+    "question_id": "2hop__701895_752697",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The passages mention Ciudad Deportiva Magdalena Mixhuca as a Grand Prix venue and Ciudad Deportiva in Nuevo Laredo as a sports complex. Neither passage names an owner of Ciudad Deportiva.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__59612_42352||1||where does the london broil cut come from||w095578,w003687,w032615",
+    "question_id": "2hop__59612_42352",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The London broil passage says the dish is made from marinated beef and that the terminology is North American. It does not name the cut of beef the dish comes from.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__59612_42352||2||How many people were in British North America Colonies?||w101640,w022786,w055677",
+    "question_id": "2hop__59612_42352",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The British America and Thirteen Colonies passages describe the colonies and their later political history. None of them states a population figure.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__59612_42352||2||How many people were in British North America Colonies?||w055677,w095577,w061452",
+    "question_id": "2hop__59612_42352",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The French and Indian War passage states that at the start of the war the British North American colonies had a population of 2 million. The other passages do not give a competing population figure.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__35418_22458||1||What organization has said that there is no historical connection to association football with any other game outside of Europe?||w072460,w000765,w001102",
+    "question_id": "2hop__35418_22458",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The first Association football passage states that FIFA have recognised that no historical connection exists with any game played in antiquity outside Europe. The other passages do not name a different organization making that claim.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__35418_22458||2||What does FIFA stand for?||w001137,w001122,w096786",
+    "question_id": "2hop__35418_22458",
+    "hop": 2,
+    "label": "ambiguous",
+    "justification": "The FIFA World Cup passage expands FIFA as F\u00e9d\u00e9ration Internationale de Football Association, while the Association football passage also gives International Federation of Association Football. Both expansions are stated, and the question does not pick one.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__511296_2684||1||For \"Terminator\", identify the following: performer.||w094229,w084319,w076400",
+    "question_id": "2hop__511296_2684",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Terminator character passage states that the character is portrayed by Arnold Schwarzenegger, with unnamed stand-ins overlaid with his likeness. The only named performer is Schwarzenegger.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__511296_2684||2||What was the name of the law passed by Arnold Schwarzenegger ?||w034696,w034698,w081184",
+    "question_id": "2hop__511296_2684",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The Arnold Schwarzenegger passages state that he served as governor of California and discuss his citizenship and the death penalty. None of them names a law that he passed.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__511296_2684||2||What was the name of the law passed by Arnold Schwarzenegger ?||w034698,w034696,w030289",
+    "question_id": "2hop__511296_2684",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Kanye West passage states that California governor Arnold Schwarzenegger signed the Donda West Law. The other passages identify Schwarzenegger as governor but do not name a different law.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__147212_60904||1||Where did Hank Moonjean live when he died?||w093233,w004971,w024083",
+    "question_id": "2hop__147212_60904",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Hank Moonjean passage states that he died at his Hollywood Hills residence on October 7, 2012. The other passages concern different people and do not give another residence.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__147212_60904||2||rehabilitation center at Hollywood Hills who owns it||w087854,w067317,w024457",
+    "question_id": "2hop__147212_60904",
+    "hop": 2,
+    "label": "ambiguous",
+    "justification": "The Rehabilitation Center at Hollywood Hills passage states that it was owned by Jack Michel and that it was acquired by Hollywood Property Investments in 2015. Two ownership statements are given, and the question does not specify which owner is the target.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__276637_126089||1||For \"Pavillion Welgelegen\", identify the following: occupant.||w048244,w028985,w051238",
+    "question_id": "2hop__276637_126089",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The passages describe Villa Welgelegen, Unit\u00e9 d'habitation, and Welden. None of them mentions Pavillion Welgelegen or names its occupant.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__133241_33564||1||Which company is known as the manufacturer of Agni-V?||w085374,w085375,w085364",
+    "question_id": "2hop__133241_33564",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Agni-V passage states that the missile was developed by the Defence Research and Development Organisation (DRDO) of India. The other passages concern a film and Agni-I and do not name a competing manufacturer.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__133241_33564||2||During what era was Defence Research and Development Organisation (DRDO) founded?||w081622,w029516,w085374",
+    "question_id": "2hop__133241_33564",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages discuss the U.S. Department of the Air Force, the Reichswehr, and Agni-V. None of them states when DRDO was founded or in what era.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__133241_33564||2||During what era was Defence Research and Development Organisation (DRDO) founded?||w086509,w085374,w050004",
+    "question_id": "2hop__133241_33564",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages mention A. P. J. Abdul Kalam's work at DRDO, Agni-V, and a Ministry of Defence officials list. None of them states the era in which DRDO was founded.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__57209_67668||1||who plays barney from how i met your mother||w090170,w015124,w027019",
+    "question_id": "2hop__57209_67668",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The How I Met Your Mother passages state that Barney Stinson is played by Neil Patrick Harris. No competing actor is named for that role.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__57209_67668||2||who does Neil Patrick Harris play in batman under the red hood||w002973,w090123,w090165",
+    "question_id": "2hop__57209_67668",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Batman: Under the Red Hood passages state that Neil Patrick Harris plays Nightwing / Dick Grayson. The Neil Patrick Harris biography lists other roles but does not name a different Red Hood character.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__85931_108632||1||what was the full name of the godfather||w019127,w041510,w019176",
+    "question_id": "2hop__85931_108632",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Godfather passages identify Vito Corleone as the Godfather, and the Vito Corleone passage gives his full name as Vito Andolini Corleone. No other full name is stated for that character.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__85931_108632||2||What artist was responsible for the creation of Vito Corleone ?||w082124,w019176,w063350",
+    "question_id": "2hop__85931_108632",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Vito Corleone passages state that he is a fictional character in Mario Puzo's novel The Godfather. The Adriano Buergo passage names a painter but does not connect him to the character.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__85931_108632||2||What artist was responsible for the creation of Vito Corleone ?||w019176,w082124,w082127",
+    "question_id": "2hop__85931_108632",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Vito Corleone passages state that the character appears in Mario Puzo's novel The Godfather, and the Mary Corleone passage says she was created by Mario Puzo. No other creator of Vito Corleone is named.",
+    "provenance": "coding_agent_provisional"
+  }
+]

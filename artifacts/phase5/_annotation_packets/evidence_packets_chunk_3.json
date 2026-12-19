@@ -1,0 +1,1220 @@
+[
+  {
+    "context_key": "2hop__50068_494136||2||For \"Dennis Quaid\", identify the following: spouse.||w009204,w028689,w025301",
+    "question_id": "2hop__50068_494136",
+    "hop": 2,
+    "question": "For \"Dennis Quaid\", identify the following: spouse.",
+    "passages": [
+      {
+        "title": "Dennis Crosby",
+        "text": "Dennis Michael Crosby (July 13, 1934 \u2013 May 4, 1991) was an American singer and occasional actor, the son of singer and actor Bing Crosby and his first wife Dixie Lee, and twin brother of Phillip Crosby. He was the father of actress Denise Crosby and screenwriter/film producer Gregory Crosby (\"Hacksaw Ridge\")."
+      },
+      {
+        "title": "Dennis the Menace (1959 TV series)",
+        "text": "Mrs. Martha Wilson (Sylvia Field) is George Wilson's wife, a loving, grandmotherly type neighbor who enjoys Dennis's company. The Wilsons had no children. Martha Wilson was written out of the series after Joseph Kearns' death (90 episodes, 1959 -- 62)."
+      },
+      {
+        "title": "Dennis Holahan",
+        "text": "Dennis Holahan (born November 7, 1942, in Stamford, Connecticut) is an American actor and attorney. He is a partner in the San Francisco office of Lewis Brisbois Bisgaard & Smith, California\u2019s largest law firm, where he specializes in entertainment, media and intellectual property cases as well as more general matters in the firm\u2019s commercial litigation practice. Prior to joining Lewis Brisbois in 2014, Dennis maintained one of the top entertainment and business-related litigation boutiques in Los Angeles for more than 20 years."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__50068_494136||2||For \"Dennis Quaid\", identify the following: spouse.||w043326,w045832,w028988",
+    "question_id": "2hop__50068_494136",
+    "hop": 2,
+    "question": "For \"Dennis Quaid\", identify the following: spouse.",
+    "passages": [
+      {
+        "title": "I Can Only Imagine (film)",
+        "text": "I Can Only Imagine is a 2018 American Christian drama film directed by the Erwin Brothers and written by Alex Cramer, Jon Erwin and Brent McCorkle, based on the story behind the MercyMe song of the same name, the best - selling Christian single of all time. The film stars J. Michael Finley as Bart Millard, the lead singer who wrote the song about his relationship with his father (Dennis Quaid). Madeline Carroll, Priscilla Shirer, Cloris Leachman, and Trace Adkins also star."
+      },
+      {
+        "title": "Flesh and Bone (film)",
+        "text": "Flesh and Bone is a 1993 neo noir film drama written and directed by Steve Kloves that stars Meg Ryan, Dennis Quaid and James Caan. Gwyneth Paltrow is featured in an early role. Janet Maslin of \"The New York Times\" described Paltrow as a scene-stealer \"who is Blythe Danner's daughter and has her mother's way of making a camera fall in love with her.\""
+      },
+      {
+        "title": "Smart People",
+        "text": "Smart People is a 2008 American comedy-drama film starring Dennis Quaid, Sarah Jessica Parker, Ellen Page, and Thomas Haden Church. The film was directed by Noam Murro, written by Mark Poirier and produced by Michael London, with Omar Amanat serving as executive producer. \"Smart People\" was filmed on location in Pittsburgh, Pennsylvania, including several scenes at Carnegie Mellon University and the Pittsburgh International Airport. Premiering at the 2008 Sundance Film Festival, North American distribution rights were acquired by Miramax Films and the film was released widely on April 11, 2008."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__109131_343058||1||Who is Absolutely Fabulous by?||w086840,w045814,w024417",
+    "question_id": "2hop__109131_343058",
+    "hop": 1,
+    "question": "Who is Absolutely Fabulous by?",
+    "passages": [
+      {
+        "title": "Absolutely Fabulous",
+        "text": "Absolutely Fabulous, also known as Ab Fab, is a former British television sitcom created by, written by and starring Jennifer Saunders. It is based on the 1990 \"French & Saunders\" sketch \"Modern Mother and Daughter\", created by Saunders and Dawn French."
+      },
+      {
+        "title": "Absolutely Fabulous: The Movie",
+        "text": "In Cannes, Edina and Patsy call upon Patsy's ex-lover, billionaire Charlie (Barry Humphries). After Charlie rejects them, they seek help from Edina's mother (June Whitfield), who is celebrating her cousin Violet's birthday. During this party, they encounter the Richest Woman in the World. To attract the Woman and get quick money, Patsy quickly changes her identity to a male alter - ego, ``Pat ''Stone. The following day, Patsy marries the Rich Woman and Edina and Patsy find the wealth they were looking for as they stay in a high - class hotel with Dame Joan Collins and Dame Edna Everage as fellow guests."
+      },
+      {
+        "title": "Fabulous Five Inc.",
+        "text": "The Fabulous Five Inc. (also known as Fab 5) is a reggae and soca band formed in Jamaica in the late 1960s. Over a 45-year career, they have released 26 albums, had many number\u00a01 hits in Jamaica, and were the featured musicians on Johnny Nash's platinum album \"I Can See Clearly Now\"."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__109131_343058||2||For \"Jennifer Saunders\", identify the following: spouse.||w085249,w086840,w007633",
+    "question_id": "2hop__109131_343058",
+    "hop": 2,
+    "question": "For \"Jennifer Saunders\", identify the following: spouse.",
+    "passages": [
+      {
+        "title": "Jennifer Saunders",
+        "text": "Jennifer Jane Saunders (born 6 July 1958) is an English comedian, screenwriter, and actress. She has won three BAFTAs (including the BAFTA Fellowship), an International Emmy Award, a British Comedy Award, a Rose d'Or Light Entertainment Festival Award, two Writers' Guild of Great Britain Awards, and a People's Choice Award."
+      },
+      {
+        "title": "Absolutely Fabulous",
+        "text": "Absolutely Fabulous, also known as Ab Fab, is a former British television sitcom created by, written by and starring Jennifer Saunders. It is based on the 1990 \"French & Saunders\" sketch \"Modern Mother and Daughter\", created by Saunders and Dawn French."
+      },
+      {
+        "title": "List of This Is Us characters",
+        "text": "Rebecca Pearson n\u00e9e Malone (born 1950 or 1951), portrayed by Mandy Moore, is Jack's widow, Miguel Rivas' second wife (after Jack died), and the mother of Kevin, Kate, and Randall."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__109131_343058||2||For \"Jennifer Saunders\", identify the following: spouse.||w085249,w034916,w086840",
+    "question_id": "2hop__109131_343058",
+    "hop": 2,
+    "question": "For \"Jennifer Saunders\", identify the following: spouse.",
+    "passages": [
+      {
+        "title": "Jennifer Saunders",
+        "text": "Jennifer Jane Saunders (born 6 July 1958) is an English comedian, screenwriter, and actress. She has won three BAFTAs (including the BAFTA Fellowship), an International Emmy Award, a British Comedy Award, a Rose d'Or Light Entertainment Festival Award, two Writers' Guild of Great Britain Awards, and a People's Choice Award."
+      },
+      {
+        "title": "Jam & Jerusalem",
+        "text": "Jam & Jerusalem is a British sitcom that aired on BBC One from 2006 to 2009. Written by Jennifer Saunders and Abigail Wilson, it starred Sue Johnston, Jennifer Saunders, Pauline McLynn, Dawn French, Maggie Steed, David Mitchell, and Sally Phillips. Earlier episodes also starred Joanna Lumley and Doreen Mantle. On BBC America the first series was aired as Clatterford."
+      },
+      {
+        "title": "Absolutely Fabulous",
+        "text": "Absolutely Fabulous, also known as Ab Fab, is a former British television sitcom created by, written by and starring Jennifer Saunders. It is based on the 1990 \"French & Saunders\" sketch \"Modern Mother and Daughter\", created by Saunders and Dawn French."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__200391_44187||1||For \"Vance Page\", identify the following: place of death.||w095161,w065196,w023605",
+    "question_id": "2hop__200391_44187",
+    "hop": 1,
+    "question": "For \"Vance Page\", identify the following: place of death.",
+    "passages": [
+      {
+        "title": "Vance Page",
+        "text": "Vance Linwood Page (September 15, 1905 in Elm City, North Carolina \u2013 July 14, 1951 in Wilson, North Carolina), was a professional baseball player who played pitcher in the Major Leagues from 1938 to 1941. He played for the Chicago Cubs."
+      },
+      {
+        "title": "Kay Hammond",
+        "text": "Kay Hammond died in Brighton, aged 71, from undisclosed causes, on 4 May 1980. She was cremated and her ashes scattered in the memorial garden at Downs Crematorium, Brighton, East Sussex"
+      },
+      {
+        "title": "Alexander Graham Bell",
+        "text": "Bell died of complications arising from diabetes on August 2, 1922, at his private estate, Beinn Bhreagh, Nova Scotia, at age 75. Bell had also been afflicted with pernicious anemia. His last view of the land he had inhabited was by moonlight on his mountain estate at 2:00 a.m.[N 29][N 30] While tending to him after his long illness, Mabel, his wife, whispered, \"Don't leave me.\" By way of reply, Bell traced the sign for \"no\" in the air \u2014and then he died."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__200391_44187||2||what is Wilson, North Carolina in the tom hanks movie castaway||w016573,w068681,w058580",
+    "question_id": "2hop__200391_44187",
+    "hop": 2,
+    "question": "what is Wilson, North Carolina in the tom hanks movie castaway",
+    "passages": [
+      {
+        "title": "Cast Away",
+        "text": "In the film, Wilson the volleyball serves as Chuck Noland's personified friend and only companion during the four years that Noland spends alone on a deserted island. Named after the volleyball's manufacturer, Wilson Sporting Goods, the character was created by screenwriter William Broyles, Jr... While researching for the film, he consulted with professional survival experts, and then chose to deliberately strand himself for one week on an isolated beach in the Gulf of California, to force himself to search for water and food, and obtain his own shelter. During this time, a volleyball washed up on shore. This was the inspiration for the film's inanimate companion. From a screenwriting point of view, Wilson also serves to realistically allow dialogue in a one - person - only situation."
+      },
+      {
+        "title": "Wilson Bethel",
+        "text": "Stephen Wilson Bethel (born February 24, 1984), professionally known as Wilson Bethel, is an American actor. He is known for his roles as Wade Kinsella on Hart of Dixie, as Ryder Callahan on the CBS daytime soap opera The Young and the Restless and as Bullseye in the Netflix original TV series Daredevil. He is also the star and creator of the web series Stupid Hype on the CW's new online platform CWD (CW Digital Studio)."
+      },
+      {
+        "title": "Wilson, Ohio County, West Virginia",
+        "text": "Wilson is a ghost town in Ohio County, West Virginia, United States. Wilson was located on the Ohio River opposite Tiltonsville, Ohio. Wilson appeared on West Virginia Geological Survey maps as late as 1906."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__200391_44187||2||what is Wilson, North Carolina in the tom hanks movie castaway||w016573,w087741,w042396",
+    "question_id": "2hop__200391_44187",
+    "hop": 2,
+    "question": "what is Wilson, North Carolina in the tom hanks movie castaway",
+    "passages": [
+      {
+        "title": "Cast Away",
+        "text": "In the film, Wilson the volleyball serves as Chuck Noland's personified friend and only companion during the four years that Noland spends alone on a deserted island. Named after the volleyball's manufacturer, Wilson Sporting Goods, the character was created by screenwriter William Broyles, Jr... While researching for the film, he consulted with professional survival experts, and then chose to deliberately strand himself for one week on an isolated beach in the Gulf of California, to force himself to search for water and food, and obtain his own shelter. During this time, a volleyball washed up on shore. This was the inspiration for the film's inanimate companion. From a screenwriting point of view, Wilson also serves to realistically allow dialogue in a one - person - only situation."
+      },
+      {
+        "title": "Monuriki",
+        "text": "Modriki Island was featured as the anonymous island in the 2000 Robert Zemeckis film, Cast Away, starring Tom Hanks (see below); some tourists and travel agents refer to Modriki as' Cast Away Island ', which is not to be confused with Castaway Island, or Qalito, an actual Fijian island within the Mamanuca Islands."
+      },
+      {
+        "title": "Ross Malinger",
+        "text": "Ross Aaron Malinger (born July 7, 1984) is an American actor. He is best known for his roles as Jonah Baldwin in the 1993 movie Sleepless in Seattle, starring Tom Hanks, and as Bobby Jameson in the 1997 Disney comedy film Toothless, starring Kirstie Alley. He and Alley both co-starred in the 1995 television film Peter and the Wolf. He played Adam Lippman, the Bar Mitzvah boy who liked Elaine's ``Shiksa appeal '', in the Seinfeld episode`` The Serenity Now''."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__132854_417697||1||What company makes Datsun Type 12?||w091446,w084506,w091445",
+    "question_id": "2hop__132854_417697",
+    "hop": 1,
+    "question": "What company makes Datsun Type 12?",
+    "passages": [
+      {
+        "title": "Datsun Type 12",
+        "text": "The 1933 Datsun Type 12 was a small car produced by the Nissan corporation. The name Datsun was used by DAT for their line of small cars. After the DAT corporation was absorbed into Nissan, these cars continued to be produced, and the original model name was maintained. The Type 12 was basically similar to the earlier 1932 Type 11, but had a larger engine."
+      },
+      {
+        "title": "Datsun",
+        "text": "Datsun (, ) is an automobile brand owned by Nissan. Datsun's original production run began in 1931. From 1958 to 1986, only vehicles exported by Nissan were identified as Datsun. By 1986 Nissan had phased out the Datsun name, but re-launched it in June 2013 as the brand for low-cost vehicles manufactured for emerging markets."
+      },
+      {
+        "title": "Datsun Sports",
+        "text": "The Datsun Sports (called Datsun Fairlady in the Japanese and Australian markets), was a series of roadsters produced by Nissan in the 1960s. The series was a predecessor to the Z-car in the Fairlady line, and offered a competitor to the European MG, Triumph, Fiat and Alfa Romeo sports cars. The line began with the 1959 S211 and continued through 1970 with the SP311 and SR311 lines."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__132854_417697||2||For \"Mohamed Atta's Nissan\", identify the following: instance of.||w084506,w091424,w028213",
+    "question_id": "2hop__132854_417697",
+    "hop": 2,
+    "question": "For \"Mohamed Atta's Nissan\", identify the following: instance of.",
+    "passages": [
+      {
+        "title": "Datsun",
+        "text": "Datsun (, ) is an automobile brand owned by Nissan. Datsun's original production run began in 1931. From 1958 to 1986, only vehicles exported by Nissan were identified as Datsun. By 1986 Nissan had phased out the Datsun name, but re-launched it in June 2013 as the brand for low-cost vehicles manufactured for emerging markets."
+      },
+      {
+        "title": "Mohamed Atta's Nissan",
+        "text": "]A 2001 Nissan Altima, 1N4DL01D81C212547 is the VIN of a blue rental car belonging to Alamo Rent a Car, that was found in the Portland International Jetport parking lot, following the September 11, 2001 attacks. It was issued a Massachusetts license plate 3335 VI."
+      },
+      {
+        "title": "Dacia Duster",
+        "text": "The Dacia Duster (also the Renault Duster) is a compact sport utility vehicle (SUV) produced jointly by the French manufacturer Renault and its Romanian subsidiary Dacia since 2010. It is currently in its second generation, launched in the autumn of 2017. It is marketed as the Renault Duster in certain markets such as India, Iran, Kazakhstan, Russia, Mexico, Egypt, South Africa, Ukraine, the UAE and South America. The first generation was rebadged as the Nissan Terrano in Russia and India. It is the third model of the Dacia brand based on the Logan platform, after the Sandero."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__95687_577502||1||Who featured in the film The 6th Day?||w094105,w079231,w025972",
+    "question_id": "2hop__95687_577502",
+    "hop": 1,
+    "question": "Who featured in the film The 6th Day?",
+    "passages": [
+      {
+        "title": "The 6th Day",
+        "text": "The 6th Day is a 2000 American science fiction action film directed by Roger Spottiswoode and starring Arnold Schwarzenegger, Tony Goldwyn, Michael Rapaport and Robert Duvall. In the film, a family man of the future is illegally cloned by accident as part of a vast conspiracy involving a shady billionaire businessman, and is thrust into a struggle to clear his name and protect his family from the conspirators who seek to keep the cloning a secret. The title refers to the Christian Genesis creation narrative, where God created mankind on the sixth day. The film was Terry Crews' acting debut."
+      },
+      {
+        "title": "Six Days, Seven Nights",
+        "text": "Six Days, Seven Nights is a 1998 adventure - comedy film directed by Ivan Reitman and starring Harrison Ford and Anne Heche. The screenplay was written by Michael Browning. It was filmed on location in Kauai, and released on June 12, 1998."
+      },
+      {
+        "title": "The Sixth Sense",
+        "text": "The Sixth Sense is a 1999 American supernatural horror drama film written and directed by M. Night Shyamalan. The film tells the story of Cole Sear (Haley Joel Osment), a boy who is able to see and talk to the dead, and Malcolm Crowe (Bruce Willis), a child psychologist who tries to help him. The film established Shyamalan as a writer and director, and introduced the cinema public to his traits, most notably his affinity for surprise endings."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__95687_577502||2||For \"Arnold Schwarzenegger, Tony Goldwyn, Michael Rapaport, and Robert Duvall\", identify the following: spouse.||w094272,w034698,w034696",
+    "question_id": "2hop__95687_577502",
+    "hop": 2,
+    "question": "For \"Arnold Schwarzenegger, Tony Goldwyn, Michael Rapaport, and Robert Duvall\", identify the following: spouse.",
+    "passages": [
+      {
+        "title": "Arnold Schwarzenegger",
+        "text": "Schwarzenegger married Maria Shriver, a niece of the 35th U.S. President John F. Kennedy and daughter of the 1972 Democratic vice presidential candidate and former Ambassador to France Sargent Shriver, in 1986. They separated in 2011 after he admitted to having fathered a child with another woman in 1997.As a Republican, Schwarzenegger was first elected on October 7, 2003, in a special recall election to replace then-Governor Gray Davis. He was sworn in on November 17, to serve the remainder of Davis' term. He was then re-elected in the 2006 California gubernatorial election, to serve a full term as governor. In 2011, he completed his second term as governor and returned to acting. Schwarzenegger was nicknamed \"the Austrian Oak\" in his bodybuilding days, \"Arnie\" or \"Schwarzy\" during his acting career, and \"The Governator\" (a portmanteau of \"Governor\" and \"Terminator\") during his political career."
+      },
+      {
+        "title": "Arnold Schwarzenegger",
+        "text": "Arnold Alois Schwarzenegger (/\u02c8\u0283w\u0254\u02d0rts\u0259n\u02cc\u025b\u0261\u0259r/; German: [\u02c8a\u0250\u032fn\u0254lt \u02c8al\u0254\u028fs \u02c8\u0283va\u0250\u032ftsn\u0329\u02cc\u025b\u0261\u0250]; born July 30, 1947) is an Austrian-American actor, filmmaker, businessman, investor, author, philanthropist, activist, former professional bodybuilder and politician. He served two terms as the 38th Governor of California from 2003 until 2011."
+      },
+      {
+        "title": "Arnold Schwarzenegger",
+        "text": "Arnold Alois Schwarzenegger (/ \u02c8\u0283v\u0251\u02d0rts\u0259n\u025b\u0261\u0259r /; German: (\u02c8a\u0250\u032fn\u0254lt \u02c8\u0283va\u0250\u032ftsn\u0329\u02cc\u0294\u025b\u0261\u0250); born July 30, 1947) is an Austrian - American actor, filmmaker, businessman, investor, author, philanthropist, activist, politician, and former professional bodybuilder. He served two terms as the 38th Governor of California from 2003 to 2011."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__754021_20057||1||For \"Defective by Design\", identify the following: founded by.||w097029,w029397,w026414",
+    "question_id": "2hop__754021_20057",
+    "hop": 1,
+    "question": "For \"Defective by Design\", identify the following: founded by.",
+    "passages": [
+      {
+        "title": "Defective by Design",
+        "text": "Defective by Design is an anti-DRM initiative by the Free Software Foundation. DRM technology, known as \"digital rights management\" technology by its supporters, restricts users' ability to freely use their purchased movies, music, literature, software, and hardware in ways they are accustomed to with ordinary non-restricted media (such as books and audio compact discs). As a result, DRM has been described as \"digital \"restrictions\" management\" or \"digital \"restrictions mechanisms\"\" by opponents."
+      },
+      {
+        "title": "MetaDesign",
+        "text": "MetaDesign is an international design consultancy known for branding and brand strategy, founded by Erik Spiekermann, Uli Mayer-Johanssen and Hans Ch. Kr\u00fcger. The business has offices in Berlin, Beijing, Geneva, D\u00fcsseldorf, Zurich and San Francisco and 250 employees."
+      },
+      {
+        "title": "A+D Museum",
+        "text": "A+D Museum was founded by Stephen Kanner and Bernard Zimmerman in 2001. Kanner was inspired by a similar museum he had visited in Helsinki, Finland."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__94507_654855||1||Which is the basis of Adversary in the House?||w086235,w087463,w024258",
+    "question_id": "2hop__94507_654855",
+    "hop": 1,
+    "question": "Which is the basis of Adversary in the House?",
+    "passages": [
+      {
+        "title": "Adversary in the House",
+        "text": "Adversary in the House (1947) is a biographical novel based on the life of Eugene V. Debs and of his wife Kate, who was opposed to socialism."
+      },
+      {
+        "title": "Party leaders of the United States House of Representatives",
+        "text": "The style and role of any minority leader is influenced by a variety of elements, including personality and contextual factors, such as the size and cohesion of the minority party, whether his or her party controls the White House, the general political climate in the House, and the controversy that is sometimes associated with the legislative agenda. Despite the variability of these factors, there are a number of institutional obligations associated with this position. Many of these assignments or roles are spelled out in the House rule book. Others have devolved upon the position in other ways. To be sure, the minority leader is provided with extra staff resources\u2014beyond those accorded him or her as a Representative\u2014to assist in carrying out diverse leadership functions. Worth emphasis is that there are limits on the institutional role of the minority leader, because the majority party exercises disproportionate influence over the agenda, partisan ratios on committees, staff resources, administrative operations, and the day-to-day schedule and management of floor activities."
+      },
+      {
+        "title": "Impeachment in the United States",
+        "text": "The proceedings unfold in the form of a trial, with each side having the right to call witnesses and perform cross-examinations. The House members, who are given the collective title of managers during the course of the trial, present the prosecution case, and the impeached official has the right to mount a defense with his own attorneys as well. Senators must also take an oath or affirmation that they will perform their duties honestly and with due diligence. After hearing the charges, the Senate usually deliberates in private. The Constitution requires a two thirds super majority to convict a person being impeached."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__94507_654855||2||For \"Eugene V. Debs and his wife Kate\", identify the following: member of political party.||w086240,w097770,w086235",
+    "question_id": "2hop__94507_654855",
+    "hop": 2,
+    "question": "For \"Eugene V. Debs and his wife Kate\", identify the following: member of political party.",
+    "passages": [
+      {
+        "title": "Eugene V. Debs",
+        "text": "Eugene Victor Debs (November 5, 1855 \u2013 October 20, 1926) was an American socialist, political activist, trade unionist, one of the founding members of the Industrial Workers of the World (IWW) and five times the candidate of the Socialist Party of America for President of the United States. Through his presidential candidacies as well as his work with labor movements, Debs eventually became one of the best-known socialists living in the United States."
+      },
+      {
+        "title": "Democratic Party of Oregon",
+        "text": "The Democratic Party of Oregon, based in Portland, is the official Oregon affiliate of the United States Democratic Party. It is recognized by the state of Oregon as a major political party, along with the Oregon Republican Party. The State Central Committee, made up of two delegates elected from each of Oregon's 36 counties and one additional delegate for every 15,000 registered Democrats, is the main authoritative body of the party. After Oregon was admitted into the Union in 1859, the Democratic party controlled the state. Oregon elected twice as many Democrats as Republicans between 1859 and 1879 in statewide elections for governor, secretary of state, state treasurer, and congressmen. The party holds 38 members in the State House that has 60 representatives total, and 18 members in the State Senate, out of 30 delegates total. The party also holds the Governor's office (Kate Brown), Attorney General (Ellen Rosenblum), Labor Commissioner (Val Hoyle), and State Treasurer (Tobias Read). The Democrats also have both U.S senate positions in their state and send four of the five U.S House representatives from Oregon to D.C."
+      },
+      {
+        "title": "Adversary in the House",
+        "text": "Adversary in the House (1947) is a biographical novel based on the life of Eugene V. Debs and of his wife Kate, who was opposed to socialism."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__94507_654855||1||Which is the basis of Adversary in the House?||w086235,w100701,w088684",
+    "question_id": "2hop__94507_654855",
+    "hop": 1,
+    "question": "Which is the basis of Adversary in the House?",
+    "passages": [
+      {
+        "title": "Adversary in the House",
+        "text": "Adversary in the House (1947) is a biographical novel based on the life of Eugene V. Debs and of his wife Kate, who was opposed to socialism."
+      },
+      {
+        "title": "United States House of Representatives",
+        "text": "The composition of the House is established by Article One of the United States Constitution. The House is composed of Representatives who sit in congressional districts that are allocated to each of the 50 states on a basis of population as measured by the U.S. Census, with each district entitled to one representative. Since its inception in 1789, all Representatives have been directly elected. The total number of voting representatives is fixed by law at 435. As of the 2010 Census, the largest delegation is that of California, with fifty - three representatives. Seven states have the smallest delegation possible, a single representative: Alaska, Delaware, Montana, North Dakota, South Dakota, Vermont, and Wyoming."
+      },
+      {
+        "title": "United States House of Representatives",
+        "text": "The composition and powers of the House are established by Article One of the United States Constitution. The House is composed of representatives who sit in congressional districts which are allocated to each of the 50 states on a basis of population as measured by the U.S. Census, with each district entitled one representative. Since its inception in 1789, all representatives are directly elected. The total number of voting representatives is fixed by law at 435. As of the 2010 Census, the largest delegation is that of California, with fifty - three representatives; seven states have the smallest delegation possible, a single representative: Alaska, Delaware, Montana, North Dakota, South Dakota, Vermont, and Wyoming."
+      }
+    ],
+    "reason": "p5_hop1_recovery"
+  },
+  {
+    "context_key": "2hop__207476_625987||1||For \"Philippe, Duke of Orl\u00e9ans\", identify the following: father.||w084540,w084548,w084543",
+    "question_id": "2hop__207476_625987",
+    "hop": 1,
+    "question": "For \"Philippe, Duke of Orl\u00e9ans\", identify the following: father.",
+    "passages": [
+      {
+        "title": "Philippe I, Duke of Orl\u00e9ans",
+        "text": "Philippe, Duke of Orl\u00e9ans (21 September 1640\u00a0\u2013 9 June 1701) was the younger son of Louis XIII of France and his wife, Anne of Austria. His older brother was the famous \"Sun King\", Louis XIV. Styled Duke of Anjou from birth, Philippe became Duke of Orl\u00e9ans upon the death of his uncle Gaston in 1660. In 1661, Philippe also received the dukedoms of Valois and Chartres. Following Philippe's victory in battle in 1671, Louis XIV added the dukedom of Nemours, the marquisates of Coucy and Folembray, and the countships of Dourdan and Romorantin. During the reign of his brother he was known simply as \"Monsieur\", the traditional style at the court of France for the younger brother of the king."
+      },
+      {
+        "title": "Louis Philippe I",
+        "text": "Louis Philippe I (6 October 1773 \u2013 26 August 1850) was King of the French from 1830 to 1848. His father Louis Philippe II, Duke of Orl\u00e9ans had taken the name \"Philippe \u00c9galit\u00e9\" because he initially supported the French Revolution. However, following the deposition and execution of his cousin King Louis XVI, Louis Philippe fled the country. His father denounced his actions and voted for his death, but was imprisoned and executed that same year. Louis Philippe spent the next 21 years in exile before returning during the Bourbon Restoration. He was proclaimed king in 1830 after his cousin Charles X was forced to abdicate by the July Revolution. The reign of Louis Philippe is known as the July Monarchy and was dominated by wealthy industrialists and bankers. He followed conservative policies, especially under the influence of French statesman Fran\u00e7ois Guizot during the period 1840\u201348. He also promoted friendship with Britain and sponsored colonial expansion, notably the French conquest of Algeria. His popularity faded as economic conditions in France deteriorated in 1847, and he was forced to abdicate after the outbreak of the French Revolution of 1848. He lived out his life in exile in the United Kingdom. His supporters were known as Orl\u00e9anists, as opposed to Legitimists who supported the main line of the House of Bourbon."
+      },
+      {
+        "title": "Fran\u00e7ois d'Orl\u00e9ans, Prince of Joinville",
+        "text": "Fran\u00e7ois-Ferdinand-Philippe-Louis-Marie d'Orl\u00e9ans, prince de Joinville (14 August 1818 \u2013 16 June 1900) was the third son of Louis Philippe, Duke of Orl\u00e9ans, afterwards king of the French and his wife Marie Amalie of Bourbon-Sicilies. He was an admiral of the French Navy, and a talented artist."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__207476_625987||2||For \"Louis XIII of France of France\", identify the following: mother.||w084546,w084549,w031262",
+    "question_id": "2hop__207476_625987",
+    "hop": 2,
+    "question": "For \"Louis XIII of France of France\", identify the following: mother.",
+    "passages": [
+      {
+        "title": "Leonora Dori",
+        "text": "Leonora Dori Galiga\u00ef (19 May 1568 \u2013 8 July 1617) was a French courtier of Italian origin, an influential favourite of the French regent Marie de' Medici, mother of King Louis XIII of France. Galiga\u00ef was married to Concino Concini, the later marquis and then marshal d'Ancre, during Marie's reign as Queen Mother and Regent of France."
+      },
+      {
+        "title": "Louise \u00c9lisabeth d'Orl\u00e9ans",
+        "text": "Louise \u00c9lisabeth d'Orl\u00e9ans was one of the seven daughters of Philippe II, Duke of Orl\u00e9ans, and his wife, Fran\u00e7oise Marie de Bourbon. Her mother was a legitimised daughter of Louis XIV of France and his mistress, Madame de Montespan. She was known as \u00c9lisabeth. As a member of the reigning House of Bourbon, \u00c9lisabeth was a \"princesse du sang\"."
+      },
+      {
+        "title": "Catherine of France, Countess of Montpensier",
+        "text": "Catherine of France (4 February 1378 \u2013 November 1388) was the youngest child of Charles V of France and Joanna of Bourbon, who were cousins. She was a sibling of Charles VI of France and Louis of Valois, Duke of Orl\u00e9ans."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__82713_84616||1||who was the actress in my fair lady||w096706,w091900,w028416",
+    "question_id": "2hop__82713_84616",
+    "hop": 1,
+    "question": "who was the actress in my fair lady",
+    "passages": [
+      {
+        "title": "My Fair Lady (film)",
+        "text": "The film stars Audrey Hepburn and Rex Harrison as Eliza Doolittle and Henry Higgins respectively, with Stanley Holloway, Gladys Cooper and Wilfrid Hyde - White in supporting roles. A critical and commercial success, it won eight Academy Awards, including Best Picture, Best Actor, and Best Director. In 1998, the American Film Institute named it the 91st greatest American film of all time."
+      },
+      {
+        "title": "My Fair Lady (film)",
+        "text": "The film stars Audrey Hepburn as Eliza Doolittle and Rex Harrison as Henry Higgins, with Stanley Holloway, Gladys Cooper and Wilfrid Hyde - White in supporting roles. A critical and commercial success, it won eight Academy Awards, including Best Picture, Best Actor, and Best Director. In 1998, the American Film Institute named it the 91st greatest American film of all time."
+      },
+      {
+        "title": "My Fair Lady (film)",
+        "text": "Audrey Hepburn as Eliza Doolittle Marni Nixon as Eliza's singing voice (uncredited) Rex Harrison as Professor Henry Higgins Stanley Holloway as Alfred P. Doolittle Wilfrid Hyde - White as Colonel Hugh Pickering Gladys Cooper as Mrs. Higgins Jeremy Brett as Freddy Eynsford - Hill Bill Shirley as Freddy's singing voice (uncredited) Theodore Bikel as Zoltan Karpathy Mona Washbourne as Mrs. Pearce, Higgins' housekeeper Isobel Elsom as Mrs. Eynsford - Hill John Holland as the Butler"
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__82713_84616||2||what did Audrey Hepburn won a tony for||w084668,w091900,w096706",
+    "question_id": "2hop__82713_84616",
+    "hop": 2,
+    "question": "what did Audrey Hepburn won a tony for",
+    "passages": [
+      {
+        "title": "List of awards and honours received by Audrey Hepburn",
+        "text": "Audrey Hepburn received numerous awards and honors during her career. Hepburn won, or was nominated for, awards for her work in motion pictures, television, spoken - word recording, on stage, and humanitarian work. She was five - times nominated for an Academy Award, and was awarded the 1954 Academy Award for Best Actress for her performance in Roman Holiday and the Jean Hersholt Humanitarian Award in 1993, post-humously, for her humanitarian work. She won a record three BAFTA Awards for Best British Actress in a Leading Role, from five nominations, and received a Lifetime Achievement Award in 1992. Hepburn received 10 Golden Globe Award nominations, winning two, and was the recipient of the Cecil B. DeMille Award in 1990. She also won the 1954 Tony Award for Best Performance by a Leading Actress in a Play in Ondine, and received a Special Tony Award in 1968."
+      },
+      {
+        "title": "My Fair Lady (film)",
+        "text": "The film stars Audrey Hepburn as Eliza Doolittle and Rex Harrison as Henry Higgins, with Stanley Holloway, Gladys Cooper and Wilfrid Hyde - White in supporting roles. A critical and commercial success, it won eight Academy Awards, including Best Picture, Best Actor, and Best Director. In 1998, the American Film Institute named it the 91st greatest American film of all time."
+      },
+      {
+        "title": "My Fair Lady (film)",
+        "text": "The film stars Audrey Hepburn and Rex Harrison as Eliza Doolittle and Henry Higgins respectively, with Stanley Holloway, Gladys Cooper and Wilfrid Hyde - White in supporting roles. A critical and commercial success, it won eight Academy Awards, including Best Picture, Best Actor, and Best Director. In 1998, the American Film Institute named it the 91st greatest American film of all time."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__31124_31093||1||Who is a notable subjective idealist?||w094684,w021504,w018078",
+    "question_id": "2hop__31124_31093",
+    "hop": 1,
+    "question": "Who is a notable subjective idealist?",
+    "passages": [
+      {
+        "title": "Idealism",
+        "text": "Subjective idealists like George Berkeley are anti-realists in terms of a mind-independent world, whereas transcendental idealists like Immanuel Kant are strong skeptics of such a world, affirming epistemological and not metaphysical idealism. Thus Kant defines idealism as \"the assertion that we can never be certain whether all of our putative outer experience is not mere imagining\". He claimed that, according to idealism, \"the reality of external objects does not admit of strict proof. On the contrary, however, the reality of the object of our internal sense (of myself and state) is clear immediately through consciousness.\"  However, not all idealists restrict the real or the knowable to our immediate subjective experience. Objective idealists make claims about a transempirical world, but simply deny that this world is essentially divorced from or ontologically prior to the mental. Thus Plato and Gottfried Leibniz affirm an objective and knowable reality transcending our subjective awareness\u2014a rejection of epistemological idealism\u2014but propose that this reality is grounded in ideal entities, a form of metaphysical idealism. Nor do all metaphysical idealists agree on the nature of the ideal; for Plato, the fundamental entities were non-mental abstract forms, while for Leibniz they were proto-mental and concrete monads."
+      },
+      {
+        "title": "Idealism",
+        "text": "Beginning with Immanuel Kant, German idealists such as G. W. F. Hegel, Johann Gottlieb Fichte, Friedrich Wilhelm Joseph Schelling, and Arthur Schopenhauer dominated 19th-century philosophy. This tradition, which emphasized the mental or \"ideal\" character of all phenomena, gave birth to idealistic and subjectivist schools ranging from British idealism to phenomenalism to existentialism. The historical influence of this branch of idealism remains central even to the schools that rejected its metaphysical assumptions, such as Marxism, pragmatism and positivism."
+      },
+      {
+        "title": "Idealism",
+        "text": "Absolute idealism is G. W. F. Hegel's account of how existence is comprehensible as an all-inclusive whole. Hegel called his philosophy \"absolute\" idealism in contrast to the \"subjective idealism\" of Berkeley and the \"transcendental idealism\" of Kant and Fichte, which were not based on a critique of the finite and a dialectical philosophy of history as Hegel's idealism was. The exercise of reason and intellect enables the philosopher to know ultimate historical reality, the phenomenological constitution of self-determination, the dialectical development of self-awareness and personality in the realm of History."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__31124_31093||2||What nationality was George Berkeley ?||w009840,w066352,w077243",
+    "question_id": "2hop__31124_31093",
+    "hop": 2,
+    "question": "What nationality was George Berkeley ?",
+    "passages": [
+      {
+        "title": "Thomas de Berkeley, 5th Baron Berkeley",
+        "text": "Thomas de Berkeley, 5th Baron Berkeley (5 January 1352/53 \u2013 13 July 1417), \"The Magnificent\", of Berkeley Castle and of Wotton-under-Edge in Gloucestershire, was an English peer and an admiral. His epithet, and that of each previous and subsequent head of his family, was coined by John Smyth of Nibley (d.1641), steward of the Berkeley estates, the biographer of the family and author of \"Lives of the Berkeleys\"."
+      },
+      {
+        "title": "George J. Bates",
+        "text": "George Joseph Bates (February 25, 1891 \u2013 November 1, 1949) was a member of the United States House of Representatives from the state of Massachusetts. Born in Salem, Massachusetts, he served in the Massachusetts House of Representatives 1918-1924. Bates was then elected Mayor of Salem in 1924 at the age of 33. He served as mayor until 1937, at which time he was sworn in as a Republican member of the House in the 75th Congress. He was re-elected six times."
+      },
+      {
+        "title": "George Lunt",
+        "text": "George Lunt (December 31, 1803 \u2013 May 17, 1885) was an American editor, lawyer, author, and politician. George's ancestor, Henry Lunt, was one of the original settlers of Newbury (1635). His grandfather's exploits with John Paul Jones were chronicled by James Fenimore Cooper."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__31124_31093||2||What nationality was George Berkeley ?||w033115,w094657,w034698",
+    "question_id": "2hop__31124_31093",
+    "hop": 2,
+    "question": "What nationality was George Berkeley ?",
+    "passages": [
+      {
+        "title": "Empiricism",
+        "text": "A generation later, the Irish Anglican bishop, George Berkeley (1685\u20131753), determined that Locke's view immediately opened a door that would lead to eventual atheism. In response to Locke, he put forth in his Treatise Concerning the Principles of Human Knowledge (1710) an important challenge to empiricism in which things only exist either as a result of their being perceived, or by virtue of the fact that they are an entity doing the perceiving. (For Berkeley, God fills in for humans by doing the perceiving whenever humans are not around to do it.) In his text Alciphron, Berkeley maintained that any order humans may see in nature is the language or handwriting of God. Berkeley's approach to empiricism would later come to be called subjective idealism."
+      },
+      {
+        "title": "A Treatise Concerning the Principles of Human Knowledge",
+        "text": "A Treatise Concerning the Principles of Human Knowledge (commonly called Treatise when referring to Berkeley's works) is a 1710 work, in English, by Irish Empiricist philosopher George Berkeley. This book largely seeks to refute the claims made by Berkeley's contemporary John Locke about the nature of human perception. Whilst, like all the Empiricist philosophers, both Locke and Berkeley agreed that we are having experiences, regardless of whether material objects exist, Berkeley sought to prove that the outside world (the world which causes the ideas one has within one's mind) is also composed \"solely\" of ideas. Berkeley did this by suggesting that \"Ideas can only resemble Ideas\" \u2013 the mental ideas that we possess can only resemble other ideas (not material objects) and thus the external world consists not of physical form, but rather of ideas. This world is (or, at least, was) given logic and regularity by some other force, which Berkeley concludes is God."
+      },
+      {
+        "title": "Arnold Schwarzenegger",
+        "text": "Arnold Alois Schwarzenegger (/\u02c8\u0283w\u0254\u02d0rts\u0259n\u02cc\u025b\u0261\u0259r/; German: [\u02c8a\u0250\u032fn\u0254lt \u02c8al\u0254\u028fs \u02c8\u0283va\u0250\u032ftsn\u0329\u02cc\u025b\u0261\u0250]; born July 30, 1947) is an Austrian-American actor, filmmaker, businessman, investor, author, philanthropist, activist, former professional bodybuilder and politician. He served two terms as the 38th Governor of California from 2003 until 2011."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__502852_75487||1||For \"John Lynch-Staunton\", identify the following: member of political party.||w093315,w087504,w007148",
+    "question_id": "2hop__502852_75487",
+    "hop": 1,
+    "question": "For \"John Lynch-Staunton\", identify the following: member of political party.",
+    "passages": [
+      {
+        "title": "John Lynch-Staunton",
+        "text": "John George Lynch-Staunton (June 19, 1930 \u2013 August 17, 2012) was a Canadian senator, who served as interim leader of the Conservative Party of Canada, from December 2003 to March 2004. He represented the Senate division of Grandville, Quebec."
+      },
+      {
+        "title": "Political party",
+        "text": "At the same time, the political party reached its modern form, with a membership disciplined through the use of a party whip and the implementation of efficient structures of control. The Home Rule League Party, campaigning for Home Rule for Ireland in the British Parliament was fundamentally changed by the great Irish political leader Charles Stewart Parnell in the 1880s. In 1882, he changed his party's name to the Irish Parliamentary Party and created a well-organized grass roots structure, introducing membership to replace \"ad hoc\" informal groupings. He created a new selection procedure to ensure the professional selection of party candidates committed to taking their seats, and in 1884 he imposed a firm 'party pledge' which obliged MPs to vote as a bloc in parliament on all occasions. The creation of a strict party whip and a formal party structure was unique at the time. His party's efficient structure and control contrasted with the loose rules and flexible informality found in the main British parties; \u2013 they soon came to model themselves on the Parnellite model."
+      },
+      {
+        "title": "Ray Strachey",
+        "text": "Ray Strachey, born Rachel Pearsall Conn Costelloe (4 June 1887 London \u2013 16 July 1940), was a British feminist politician, artist and writer."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__502852_75487||2||federal leader of Conservative Party of Canada||w093289,w093309,w017151",
+    "question_id": "2hop__502852_75487",
+    "hop": 2,
+    "question": "federal leader of Conservative Party of Canada",
+    "passages": [
+      {
+        "title": "2017 Conservative Party of Canada leadership election",
+        "text": "The 2017 Conservative Party of Canada leadership election was held on May 27, 2017. Party members chose Andrew Scheer as leader, replacing Stephen Harper, who led the Conservative Party of Canada as its leader from 2004 following the merger of the Canadian Alliance and Progressive Conservative parties. Harper led the party through five federal elections: the party increased its seat count in the House of Commons in 2004, formed two minority governments in 2006, and 2008, and then a majority government in 2011. Following the defeat of the party in the 2015 federal election on October 19, Harper tendered his resignation as party leader. In a statement, Conservative Party President Harry Walsh said he had spoken to Harper, ``and he has instructed me to reach out to the newly elected parliamentary caucus to appoint an Interim Leader and to implement the leadership selection process. ''"
+      },
+      {
+        "title": "Leader of the Official Opposition (Canada)",
+        "text": "The position is currently held by Andrew Scheer, leader of the Conservative Party, having been elected by the Conservative caucus on May 27, 2017."
+      },
+      {
+        "title": "Prime Minister of Canada",
+        "text": "The Prime Minister of Canada (French: Premier ministre du Canada) is the primary minister of the Crown, chairman of the Cabinet, and thus head of the Government of Canada, charged with advising the Canadian monarch or federal viceroy on the exercise of the executive powers vested in them by the constitution. Not outlined in any constitutional document, the office exists only as per long - established convention (originating in Canada's former colonial power, the United Kingdom) that stipulates the monarch's representative, the governor general, must select as prime minister the person most likely to command the confidence of the elected House of Commons; this individual is typically the leader of the political party that holds the largest number of seats in that chamber. Canadian prime ministers are styled as The Right Honourable (French: Le Tr\u00e8s Honorable), a privilege maintained for life."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__83785_461854||1||who was the leading lady in gone with the wind||w095047,w095040,w095079",
+    "question_id": "2hop__83785_461854",
+    "hop": 1,
+    "question": "who was the leading lady in gone with the wind",
+    "passages": [
+      {
+        "title": "Ona Munson",
+        "text": "Ona Munson (born Owena Wolcott; June 16, 1903 -- February 11, 1955) was an American actress perhaps best known for her portrayal of madam Belle Watling in Gone with the Wind (1939)."
+      },
+      {
+        "title": "Gone with the Wind (film)",
+        "text": "Gone with the Wind is a 1939 American epic historical romance film, adapted from Margaret Mitchell's 1936 novel of the same name. The film was produced by David O. Selznick of Selznick International Pictures and directed by Victor Fleming. Set in the American South against the backdrop of the American Civil War and the Reconstruction era, the film tells the story of Scarlett O'Hara, the strong - willed daughter of a Georgia plantation owner. It follows her romantic pursuit of Ashley Wilkes, who is married to his cousin, Melanie Hamilton, and her subsequent marriage to Rhett Butler. The leading roles are played by Vivien Leigh (Scarlett), Clark Gable (Rhett), Leslie Howard (Ashley), and Olivia de Havilland (Melanie)."
+      },
+      {
+        "title": "Gone with the Wind (film)",
+        "text": "Gone with the Wind is a 1939 American epic historical romance film adapted from Margaret Mitchell's 1936 novel of the same name. The film was produced by David O. Selznick of Selznick International Pictures and directed by Victor Fleming. Set in the American South against the backdrop of the American Civil War and Reconstruction era, the film tells the story of Scarlett O'Hara, the strong - willed daughter of a Georgia plantation owner, from her romantic pursuit of Ashley Wilkes, who is married to his cousin, Melanie Hamilton, to her marriage to Rhett Butler. The leading roles are portrayed by Vivien Leigh (Scarlett), Clark Gable (Rhett), Leslie Howard (Ashley), and Olivia de Havilland (Melanie)."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__83785_461854||2||For \"Vivien Leigh\", identify the following: spouse.||w008159,w095062,w075252",
+    "question_id": "2hop__83785_461854",
+    "hop": 2,
+    "question": "For \"Vivien Leigh\", identify the following: spouse.",
+    "passages": [
+      {
+        "title": "Vivien Leigh",
+        "text": "Vivien Leigh (born Vivian Mary Hartley, and also known as Lady Olivier after 1947; 5 November 1913 -- 8 July 1967) was an English stage and film actress. She won two Academy Awards for Best Actress, for her iconic performances as Scarlett O'Hara in Gone with the Wind (1939) and Blanche DuBois in the film version of A Streetcar Named Desire (1951), a role she had also played on stage in London's West End in 1949. She also won a Tony Award for her work in the Broadway musical version of Tovarich (1963)."
+      },
+      {
+        "title": "Suzanne Farrington",
+        "text": "Suzanne Farrington (n\u00e9e Holman; 12 October 1933 \u2013 1 March 2015) was a British actress. She was the only child of Vivien Leigh and her first husband, Herbert Leigh Holman. Upon her mother's death, Farrington was bequeathed her mother's papers, including her letters, photographs, contracts and diaries."
+      },
+      {
+        "title": "Richard Leigh (author)",
+        "text": "Richard Harris Leigh (16 August 1943 \u2013 21 November 2007) was a novelist and short story writer born in New Jersey, United States to a British father and an American mother, who spent most of his life in the UK. Leigh earned a BA from Tufts University, a master's degree from the University of Chicago, and a Ph.D. from the State University of New York at Stony Brook."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__83785_461854||2||For \"Vivien Leigh\", identify the following: spouse.||w094271,w008159,w063948",
+    "question_id": "2hop__83785_461854",
+    "hop": 2,
+    "question": "For \"Vivien Leigh\", identify the following: spouse.",
+    "passages": [
+      {
+        "title": "Scarlett O'Hara",
+        "text": "Scarlett O'Hara Scarlett O'Hara as portrayed by Vivien Leigh in the 1939 film adaptation of Gone with the Wind First appearance Gone with the Wind Created by Margaret Mitchell Portrayed by Vivien Leigh (Gone with the Wind) Joanne Whalley (Scarlett) Information Full name Katie Scarlett O'Hara Gender Female Family Gerald O'Hara (father, deceased) Ellen Robillard O'Hara (mother, deceased) Susan Elinor ``Suellen ''O'Hara Benteen (sister) Caroline Irene`` Carreen'' O'Hara (sister) Gerald O'Hara Jr. (name of 3 brothers, all deceased) Spouse (s) Charles Hamilton (1st; deceased) Frank Kennedy (2nd; deceased) Rhett Butler (3rd) Children Wade Hampton Hamilton (son with Charles) Ella Lorena Kennedy (daughter with Frank) Eugenie Victoria ``Bonnie Blue ''Butler (daughter with Rhett; deceased) Katie Colum`` Cat'' Butler (daughter with Rhett in Scarlett) Relatives Langston Butler (father - in - law named in Scarlett; deceased) Eleanor Butler (mother - in - law in sequel Scarlett) Ross Butler (brother - in - law named in Scarlett) Rosemary Butler (sister - in - law) Pauline Robillard (maternal aunt) Eulalie Robillard (maternal aunt) Philippe Robillard (cousin of her mother) James O'Hara (paternal uncle) Andrew O'Hara (paternal uncle) Pierre Robillard (maternal grandfather) Solange Prudhomme Robillard (maternal grandmother) Katie Scarlett O'Hara (paternal grandmother) Will Benteen (brother - in - law) Unnamed Benteen (niece or nephew, via Suellen and Will) Melanie Hamilton (sister - in - law) Beau Wilkes (nephew) Religion Roman Catholicism Nationality Confederate, American"
+      },
+      {
+        "title": "Vivien Leigh",
+        "text": "Vivien Leigh (born Vivian Mary Hartley, and also known as Lady Olivier after 1947; 5 November 1913 -- 8 July 1967) was an English stage and film actress. She won two Academy Awards for Best Actress, for her iconic performances as Scarlett O'Hara in Gone with the Wind (1939) and Blanche DuBois in the film version of A Streetcar Named Desire (1951), a role she had also played on stage in London's West End in 1949. She also won a Tony Award for her work in the Broadway musical version of Tovarich (1963)."
+      },
+      {
+        "title": "Vivien Leigh",
+        "text": "Hollywood was in the midst of a widely publicized search to find an actress to portray Scarlett O'Hara in David O. Selznick's production of Gone with the Wind (1939). At the time, Myron Selznick\u2014David's brother and Leigh's American theatrical agent\u2014was the London representative of the Myron Selznick Agency. In February 1938, Leigh made a request to Myron Selznick that she be considered to play the part of Scarlett O'Hara.David O. Selznick watched her performances that month in Fire Over England and A Yank at Oxford and thought that she was excellent but in no way a possible Scarlett because she was \"too British\". Leigh travelled to Los Angeles, however, to be with Olivier and to try to convince David Selznick that she was the right person for the part. Myron Selznick also represented Olivier and when he met Leigh, he felt that she possessed the qualities that his brother was searching for. According to legend, Myron Selznick took Leigh and Olivier to the set where the burning of the Atlanta Depot scene was being filmed and stage-managed an encounter, where he introduced Leigh, derisively addressing his younger brother, \"Hey, genius, meet your Scarlett O'Hara.\" The following day, Leigh read a scene for Selznick, who organized a screen test with director George Cukor and wrote to his wife, \"She's the Scarlett dark horse and looks damn good. Not for anyone's ear but your own: it's narrowed down to Paulette Goddard, Jean Arthur, Joan Bennett and Vivien Leigh\". The director, George Cukor, concurred and praised Leigh's \"incredible wildness\". She secured the role of Scarlett soon after."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__63483_786853||1||who plays batman in the lego batman movie||w090132,w090175,w090133",
+    "question_id": "2hop__63483_786853",
+    "hop": 1,
+    "question": "who plays batman in the lego batman movie",
+    "passages": [
+      {
+        "title": "The Lego Batman Movie",
+        "text": "The Lego Batman Movie is a 2017 3D computer - animated superhero comedy film, produced by Warner Animation Group. It was directed by Chris McKay, and written by Seth Grahame - Smith, Chris McKenna, Erik Sommers, Jared Stern and John Whittington, and produced by Dan Lin, Roy Lee, Phil Lord and Christopher Miller. Based on the Lego Batman toy line, the film is an international co-production of the United States, Australia, and Denmark, and the first spin - off installment of The Lego Movie franchise. The story focuses on the DC Comics character Batman as he attempts to overcome his greatest fear to stop The Joker's latest plan, with Will Arnett reprising his role as Batman for the film, along with Zach Galifianakis, Michael Cera, Rosario Dawson, and Ralph Fiennes."
+      },
+      {
+        "title": "The Lego Batman Movie",
+        "text": "The Lego Batman Movie is a 2017 3D computer - animated superhero comedy film, produced by Warner Animation Group. It was directed by Chris McKay, and written by Seth Grahame - Smith, Chris McKenna, Erik Sommers, Jared Stern and John Whittington, and produced by Dan Lin, Roy Lee, Phil Lord and Christopher Miller. Based on the Lego Batman toy line, the film is an international co-production of the United States, Australia, and Denmark, and the first spin - off installment of The Lego Movie. The story focuses on the DC Comics character Batman as he attempts to overcome his greatest fear to stop the Joker's latest plan, with Will Arnett reprising his role as Batman for the film, along with Zach Galifianakis, Michael Cera, Rosario Dawson, and Ralph Fiennes."
+      },
+      {
+        "title": "The Lego Batman Movie",
+        "text": "The Lego Batman Movie premiered in Dublin, Ireland on January 29, 2017, and was released in the United States on February 10, 2017. Internationally, the film was released in 3D, RealD 3D, Dolby Cinema, and IMAX 3D and Premium Theaters Cinemark XD, RPX, AMC Prime, Ultrascreen and BigD. The film received positive reviews from critics, who praised its animation, vocal performances, musical score, visual style and humor and grossed $312 million worldwide."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__63483_786853||2||For \"Will Arnett\", identify the following: spouse.||w034721,w052863,w036660",
+    "question_id": "2hop__63483_786853",
+    "hop": 2,
+    "question": "For \"Will Arnett\", identify the following: spouse.",
+    "passages": [
+      {
+        "title": "Arlene Kramer Richards",
+        "text": "Arlene Kramer Richards lives in an apartment in Manhattan and house in Garrison, New York with her husband Arnold Richards."
+      },
+      {
+        "title": "Mr William Collins",
+        "text": "Upon the first night of his visit he spends time dining with the family and reading to them from Fordyce's Sermons in their parlour. It is at this point that Mr Collins seems to take a fancy to the eldest daughter, Jane Bennet. When discussing his intentions with Mrs. Bennet he is told that Jane may very soon be engaged. It takes Mr Collins only a few moments to redirect his attentions to Elizabeth Bennet, who in he believes in ``birth and beauty '', succeeds her sister."
+      },
+      {
+        "title": "Will Horton",
+        "text": "Will Horton is a fictional character from the American soap opera Days of Our Lives, known for award - winning storylines including a highly - praised coming out story, award - winning performances by actor Chandler Massey, and as one half of US daytime drama's first male gay wedding and marriage. The character first appeared on November 16, 1995, as a newborn child who is initially called Will Reed. His mother Sami Brady (Alison Sweeney) acts as if Austin Reed (Austin Peck) is the father so Austin might marry her, and when Sami later realizes that Will must actually be the son of Lucas Roberts (Bryan Dattilo), she tries to prevent others finding out. Two years later the truth comes out, and Will, who is renamed Will Roberts, has a ``tumultuous upbringing ''due to his parents' ever - changing love lives, and their machinations as they fight each other for custody. As a child, Will does everything he can to bring his parents together, so they can be a`` real family''; whereas his grandma Kate Roberts (Lauren Koslow) schemes to keep his parents apart. In 2007, Lucas, now in love with Sami and angry at Kate's interference, changes his and Will's surname to Horton (after Lucas's father)."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__63483_786853||2||For \"Will Arnett\", identify the following: spouse.||w090132,w090175,w090126",
+    "question_id": "2hop__63483_786853",
+    "hop": 2,
+    "question": "For \"Will Arnett\", identify the following: spouse.",
+    "passages": [
+      {
+        "title": "The Lego Batman Movie",
+        "text": "The Lego Batman Movie is a 2017 3D computer - animated superhero comedy film, produced by Warner Animation Group. It was directed by Chris McKay, and written by Seth Grahame - Smith, Chris McKenna, Erik Sommers, Jared Stern and John Whittington, and produced by Dan Lin, Roy Lee, Phil Lord and Christopher Miller. Based on the Lego Batman toy line, the film is an international co-production of the United States, Australia, and Denmark, and the first spin - off installment of The Lego Movie franchise. The story focuses on the DC Comics character Batman as he attempts to overcome his greatest fear to stop The Joker's latest plan, with Will Arnett reprising his role as Batman for the film, along with Zach Galifianakis, Michael Cera, Rosario Dawson, and Ralph Fiennes."
+      },
+      {
+        "title": "The Lego Batman Movie",
+        "text": "The Lego Batman Movie is a 2017 3D computer - animated superhero comedy film, produced by Warner Animation Group. It was directed by Chris McKay, and written by Seth Grahame - Smith, Chris McKenna, Erik Sommers, Jared Stern and John Whittington, and produced by Dan Lin, Roy Lee, Phil Lord and Christopher Miller. Based on the Lego Batman toy line, the film is an international co-production of the United States, Australia, and Denmark, and the first spin - off installment of The Lego Movie. The story focuses on the DC Comics character Batman as he attempts to overcome his greatest fear to stop the Joker's latest plan, with Will Arnett reprising his role as Batman for the film, along with Zach Galifianakis, Michael Cera, Rosario Dawson, and Ralph Fiennes."
+      },
+      {
+        "title": "On Broadway (film)",
+        "text": "On Broadway is an independent film, shot in Boston in May 2006, starring Joey McIntyre, Jill Flint, Eliza Dushku, Mike O'Malley, Robert Wahlberg, Amy Poehler and Will Arnett."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__66_59409||1||Beyonce's first solo album in the U.S. with what artist in the lead single?||w036873,w090935,w088781",
+    "question_id": "2hop__66_59409",
+    "hop": 1,
+    "question": "Beyonce's first solo album in the U.S. with what artist in the lead single?",
+    "passages": [
+      {
+        "title": "Beyonc\u00e9",
+        "text": "Beyonc\u00e9's first solo recording was a feature on Jay Z's \"'03 Bonnie & Clyde\" that was released in October 2002, peaking at number four on the U.S. Billboard Hot 100 chart. Her first solo album Dangerously in Love was released on June 24, 2003, after Michelle Williams and Kelly Rowland had released their solo efforts. The album sold 317,000 copies in its first week, debuted atop the Billboard 200, and has since sold 11 million copies worldwide. The album's lead single, \"Crazy in Love\", featuring Jay Z, became Beyonc\u00e9's first number-one single as a solo artist in the US. The single \"Baby Boy\" also reached number one, and singles, \"Me, Myself and I\" and \"Naughty Girl\", both reached the top-five. The album earned Beyonc\u00e9 a then record-tying five awards at the 46th Annual Grammy Awards; Best Contemporary R&B Album, Best Female R&B Vocal Performance for \"Dangerously in Love 2\", Best R&B Song and Best Rap/Sung Collaboration for \"Crazy in Love\", and Best R&B Performance by a Duo or Group with Vocals for \"The Closer I Get to You\" with Luther Vandross."
+      },
+      {
+        "title": "Beyonc\u00e9",
+        "text": "Beyonc\u00e9 Giselle Knowles-Carter (/bi\u02d0\u02c8j\u0252nse\u026a/ bee-YON-say) (born September 4, 1981) is an American singer, songwriter, record producer and actress. Born and raised in Houston, Texas, she performed in various singing and dancing competitions as a child, and rose to fame in the late 1990s as lead singer of R&B girl-group Destiny's Child. Managed by her father, Mathew Knowles, the group became one of the world's best-selling girl groups of all time. Their hiatus saw the release of Beyonc\u00e9's debut album, Dangerously in Love (2003), which established her as a solo artist worldwide, earned five Grammy Awards and featured the Billboard Hot 100 number-one singles \"Crazy in Love\" and \"Baby Boy\"."
+      },
+      {
+        "title": "Beyonc\u00e9",
+        "text": "Beyonc\u00e9's first solo recording was a feature on Jay - Z's ``'03 Bonnie & Clyde ''that was released in October 2002, peaking at number four on the U.S. Billboard Hot 100 chart. Her first solo album Dangerously in Love was released on June 24, 2003, after Michelle Williams and Kelly Rowland had released their solo efforts. The album sold 317,000 copies in its first week, debuted atop the Billboard 200, and has since sold 11 million copies worldwide. The album's lead single,`` Crazy in Love'', featuring Jay - Z, became Beyonc\u00e9's first number - one single as a solo artist in the US. The single ``Baby Boy ''also reached number one, and singles,`` Me, Myself and I'' and ``Naughty Girl '', both reached the top - five. The album earned Beyonc\u00e9 a then record - tying five awards at the 46th Annual Grammy Awards; Best Contemporary R&B Album, Best Female R&B Vocal Performance for`` Dangerously in Love 2'', Best R&B Song and Best Rap / Sung Collaboration for ``Crazy in Love '', and Best R&B Performance by a Duo or Group with Vocals for`` The Closer I Get to You'' with Luther Vandross. During the ceremony, she performed with Prince."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__66_59409||2||who was Jay Z talking about in song cry||w028462,w037790,w037768",
+    "question_id": "2hop__66_59409",
+    "hop": 2,
+    "question": "who was Jay Z talking about in song cry",
+    "passages": [
+      {
+        "title": "Song Cry",
+        "text": "In an interview with Bill Maher, Jay - Z stated that this song was actually inspired by three different relationships he had in the past, and he wrote about his different experiences all together in different verses."
+      },
+      {
+        "title": "Song Cry",
+        "text": "\"Song Cry\" is a song by American rapper Jay-Z and produced by Just Blaze. It was the fourth and final single from his sixth studio album \"The Blueprint\" and also appears on the 2001 live album \"\"."
+      },
+      {
+        "title": "Glory (Jay-Z song)",
+        "text": "\"Glory\" is a song by American rapper Jay-Z featuring his daughter Blue Ivy Carter (credited as B.I.C.) and background vocals from Pharrell Williams. Produced by The Neptunes, it premiered on Jay-Z's official website LifeandTimes.com on January 9, 2012, two days after his wife Beyonc\u00e9 Knowles gave birth to the couple's first child Blue. \"Glory\" impacted US urban contemporary radio stations on January 17, 2012. The melodic hip hop is an emotional homage to Jay-Z's baby girl and wife. Lyrically, \"Glory\" is about the experience and the happiness of becoming a father for the first time. It also details the heartbreak the couple suffered over a previous miscarriage. The song opens with Blue's first heartbeat, and includes a sample of Blue's cries towards the end."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__71871_494136||1||who played bart's father in i can only imagine||w022558,w043326,w020065",
+    "question_id": "2hop__71871_494136",
+    "hop": 1,
+    "question": "who played bart's father in i can only imagine",
+    "passages": [
+      {
+        "title": "I Can Only Imagine (film)",
+        "text": "J. Michael Finley as Bart Millard Brody Rose as Young Bart Dennis Quaid as Arthur Millard, Bart's father Cloris Leachman as Meemaw, Bart's grandmother Madeline Carroll as Shannon, Bart's girlfriend Taegen Burns as Young Shannon Trace Adkins as Scott Brickell, MercyMe's manager Priscilla Shirer as Mrs. Fincher, Bart's teacher Nicole DuPort as Amy Grant Jake B. Miller as Michael W. Smith Mark Furze as Nathan"
+      },
+      {
+        "title": "I Can Only Imagine (film)",
+        "text": "I Can Only Imagine is a 2018 American Christian drama film directed by the Erwin Brothers and written by Alex Cramer, Jon Erwin and Brent McCorkle, based on the story behind the MercyMe song of the same name, the best - selling Christian single of all time. The film stars J. Michael Finley as Bart Millard, the lead singer who wrote the song about his relationship with his father (Dennis Quaid). Madeline Carroll, Priscilla Shirer, Cloris Leachman, and Trace Adkins also star."
+      },
+      {
+        "title": "I Can Only Imagine (film)",
+        "text": "J. Michael Finley as Bart Millard Brody Rose as Young Bart Dennis Quaid as Arthur Millard, Bart's father Tanya Clarke as Adele Cloris Leachman as Meemaw, Bart's grandmother Madeline Carroll as Shannon, Bart's girlfriend Taegen Burns as Young Shannon Trace Adkins as Scott Brickell, MercyMe's manager Priscilla Shirer as Mrs. Fincher, Bart's teacher Nicole DuPort as Amy Grant Jake B. Miller as Michael W. Smith Mark Furze as Nathan"
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__71871_494136||2||For \"Dennis Quaid\", identify the following: spouse.||w009204,w028689,w025301",
+    "question_id": "2hop__71871_494136",
+    "hop": 2,
+    "question": "For \"Dennis Quaid\", identify the following: spouse.",
+    "passages": [
+      {
+        "title": "Dennis Crosby",
+        "text": "Dennis Michael Crosby (July 13, 1934 \u2013 May 4, 1991) was an American singer and occasional actor, the son of singer and actor Bing Crosby and his first wife Dixie Lee, and twin brother of Phillip Crosby. He was the father of actress Denise Crosby and screenwriter/film producer Gregory Crosby (\"Hacksaw Ridge\")."
+      },
+      {
+        "title": "Dennis the Menace (1959 TV series)",
+        "text": "Mrs. Martha Wilson (Sylvia Field) is George Wilson's wife, a loving, grandmotherly type neighbor who enjoys Dennis's company. The Wilsons had no children. Martha Wilson was written out of the series after Joseph Kearns' death (90 episodes, 1959 -- 62)."
+      },
+      {
+        "title": "Dennis Holahan",
+        "text": "Dennis Holahan (born November 7, 1942, in Stamford, Connecticut) is an American actor and attorney. He is a partner in the San Francisco office of Lewis Brisbois Bisgaard & Smith, California\u2019s largest law firm, where he specializes in entertainment, media and intellectual property cases as well as more general matters in the firm\u2019s commercial litigation practice. Prior to joining Lewis Brisbois in 2014, Dennis maintained one of the top entertainment and business-related litigation boutiques in Los Angeles for more than 20 years."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__71871_494136||2||For \"Dennis Quaid\", identify the following: spouse.||w043326,w045832,w028988",
+    "question_id": "2hop__71871_494136",
+    "hop": 2,
+    "question": "For \"Dennis Quaid\", identify the following: spouse.",
+    "passages": [
+      {
+        "title": "I Can Only Imagine (film)",
+        "text": "I Can Only Imagine is a 2018 American Christian drama film directed by the Erwin Brothers and written by Alex Cramer, Jon Erwin and Brent McCorkle, based on the story behind the MercyMe song of the same name, the best - selling Christian single of all time. The film stars J. Michael Finley as Bart Millard, the lead singer who wrote the song about his relationship with his father (Dennis Quaid). Madeline Carroll, Priscilla Shirer, Cloris Leachman, and Trace Adkins also star."
+      },
+      {
+        "title": "Flesh and Bone (film)",
+        "text": "Flesh and Bone is a 1993 neo noir film drama written and directed by Steve Kloves that stars Meg Ryan, Dennis Quaid and James Caan. Gwyneth Paltrow is featured in an early role. Janet Maslin of \"The New York Times\" described Paltrow as a scene-stealer \"who is Blythe Danner's daughter and has her mother's way of making a camera fall in love with her.\""
+      },
+      {
+        "title": "Smart People",
+        "text": "Smart People is a 2008 American comedy-drama film starring Dennis Quaid, Sarah Jessica Parker, Ellen Page, and Thomas Haden Church. The film was directed by Noam Murro, written by Mark Poirier and produced by Michael London, with Omar Amanat serving as executive producer. \"Smart People\" was filmed on location in Pittsburgh, Pennsylvania, including several scenes at Carnegie Mellon University and the Pittsburgh International Airport. Premiering at the 2008 Sundance Film Festival, North American distribution rights were acquired by Miramax Films and the film was released widely on April 11, 2008."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__40270_11402||1||Who considers Los Angeles County to be a separate metropolitan area?||w086746,w042789,w063016",
+    "question_id": "2hop__40270_11402",
+    "hop": 1,
+    "question": "Who considers Los Angeles County to be a separate metropolitan area?",
+    "passages": [
+      {
+        "title": "Southern California",
+        "text": "Traveling south on Interstate 5, the main gap to continued urbanization is Camp Pendleton. The cities and communities along Interstate 15 and Interstate 215 are so inter-related that Temecula and Murrieta have as much connection with the San Diego metropolitan area as they do with the Inland Empire. To the east, the United States Census Bureau considers the San Bernardino and Riverside County areas, Riverside-San Bernardino area as a separate metropolitan area from Los Angeles County. While many commute to L.A. and Orange Counties, there are some differences in development, as most of San Bernardino and Riverside Counties (the non-desert portions) were developed in the 1980s and 1990s. Newly developed exurbs formed in the Antelope Valley north of Los Angeles, the Victor Valley and the Coachella Valley with the Imperial Valley. Also, population growth was high in the Bakersfield-Kern County, Santa Maria and San Luis Obispo areas."
+      },
+      {
+        "title": "Bell Gardens, California",
+        "text": "Bell Gardens is a city in Los Angeles County, California. The population was 42,072 at the 2010 census, down from 44,054 at the 2000 census. Bell Gardens is part of the Gateway Cities Region, or Southeast Los Angeles County (also shortened to SELA), a largely urbanized region located in southeastern Los Angeles County between the City of Los Angeles, Orange County, and the Pacific Ocean."
+      },
+      {
+        "title": "Metropolitan, California",
+        "text": "Metropolitan is an unincorporated community in Humboldt County, California. It is located on McDairmid Prairie, on the north side of the Eel River floodplain three miles downstream of Scotia, at an elevation of 72 feet (22 m)."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__31585_61048||1||Where did Feynman work on the \"Wateer Boiler\"?||w045763,w024662,w086219",
+    "question_id": "2hop__31585_61048",
+    "hop": 1,
+    "question": "Where did Feynman work on the \"Wateer Boiler\"?",
+    "passages": [
+      {
+        "title": "Richard Feynman",
+        "text": "Feynman's other work at Los Alamos included calculating neutron equations for the Los Alamos \"Water Boiler\", a small nuclear reactor, to measure how close an assembly of fissile material was to criticality. On completing this work he was transferred to the Oak Ridge facility, where he aided engineers in devising safety procedures for material storage so that criticality accidents (for example, due to sub-critical amounts of fissile material inadvertently stored in proximity on opposite sides of a wall) could be avoided. He also did theoretical work and calculations on the proposed uranium hydride bomb, which later proved not to be feasible."
+      },
+      {
+        "title": "Richard Feynman",
+        "text": "Richard Phillips Feynman (; May 11, 1918 \u2013 February 15, 1988) was an American theoretical physicist, known for his work in the path integral formulation of quantum mechanics, the theory of quantum electrodynamics, and the physics of the superfluidity of supercooled liquid helium, as well as in particle physics for which he proposed the parton model. For contributions to the development of quantum electrodynamics, Feynman received the Nobel Prize in Physics in 1965 jointly with Julian Schwinger and Shin'ichir\u014d Tomonaga."
+      },
+      {
+        "title": "Richard Feynman",
+        "text": "Richard Phillips Feynman (/\u02c8fa\u026anm\u0259n/; May 11, 1918 \u2013 February 15, 1988) was an American theoretical physicist known for his work in the path integral formulation of quantum mechanics, the theory of quantum electrodynamics, and the physics of the superfluidity of supercooled liquid helium, as well as in particle physics for which he proposed the parton model. For his contributions to the development of quantum electrodynamics, Feynman, jointly with Julian Schwinger and Sin-Itiro Tomonaga, received the Nobel Prize in Physics in 1965. He developed a widely used pictorial representation scheme for the mathematical expressions governing the behavior of subatomic particles, which later became known as Feynman diagrams. During his lifetime, Feynman became one of the best-known scientists in the world. In a 1999 poll of 130 leading physicists worldwide by the British journal Physics World he was ranked as one of the ten greatest physicists of all time."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__31585_61048||2||united states physicist who directed the project at Los Alamos that developed the first atomic bomb||w086224,w047823,w027939",
+    "question_id": "2hop__31585_61048",
+    "hop": 2,
+    "question": "united states physicist who directed the project at Los Alamos that developed the first atomic bomb",
+    "passages": [
+      {
+        "title": "John R. Dunning",
+        "text": "John Ray Dunning (September 24, 1907 \u2013 August 25, 1975) was an American physicist who played key roles in the Manhattan Project that developed the first atomic bombs. He specialized in neutron physics, and did pioneering work in gaseous diffusion for isotope separation. He was Dean of the School of Engineering and Applied Science at Columbia University from 1950 to 1969."
+      },
+      {
+        "title": "Manhattan Project",
+        "text": "The Manhattan Project was a research and development undertaking during World War II that produced the first nuclear weapons. It was led by the United States with the support of the United Kingdom and Canada. From 1942 to 1946, the project was under the direction of Major General Leslie Groves of the U.S. Army Corps of Engineers. Nuclear physicist Robert Oppenheimer was the director of the Los Alamos Laboratory that designed the actual bombs. The Army component of the project was designated the Manhattan District; ``Manhattan ''gradually superseded the official codename, Development of Substitute Materials, for the entire project. Along the way, the project absorbed its earlier British counterpart, Tube Alloys. The Manhattan Project began modestly in 1939, but grew to employ more than 130,000 people and cost nearly US $2 billion (about $22 billion in 2016 dollars). Over 90% of the cost was for building factories and to produce fissile material, with less than 10% for development and production of the weapons. Research and production took place at more than 30 sites across the United States, the United Kingdom, and Canada."
+      },
+      {
+        "title": "Richard Feynman",
+        "text": "At Princeton, the physicist Robert R. Wilson encouraged Feynman to participate in the Manhattan Project\u2014the wartime U.S. Army project at Los Alamos developing the atomic bomb. Feynman said he was persuaded to join this effort to build it before Nazi Germany developed their own bomb. He was assigned to Hans Bethe's theoretical division and impressed Bethe enough to be made a group leader. He and Bethe developed the Bethe\u2013Feynman formula for calculating the yield of a fission bomb, which built upon previous work by Robert Serber."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__128608_82341||1||What city is WOCA located?||w096581,w032749,w040644",
+    "question_id": "2hop__128608_82341",
+    "hop": 1,
+    "question": "What city is WOCA located?",
+    "passages": [
+      {
+        "title": "WOCA",
+        "text": "WOCA is a commercial radio station in Ocala, Florida, broadcasting to the Ocala area on 1370 AM. WOCA broadcasts a variety of syndicated and conservative-leaning programs, including \"The Glenn Beck Program\" and \"The Clark Howard Show\" each weekday, and Fox Sports Radio on weekends. The station also produces shows for a number of local commentators. WOCA signed on on November 19, 1957 as WHYS. In 1959, the call letters were changed to WKOS. In 1965, the station adopted a Top 40 format as WWKE. The station then switched to the current calls, WOCA in 1983."
+      },
+      {
+        "title": "Washtenaw Community College",
+        "text": "Washtenaw Community College (WCC) is a community college located in Ann Arbor Charter Township, Michigan. Founded in 1965, WCC welcomes more than 20,000 students from over 100 countries to study each year, and grants certificates and degrees to over 2,600 students annually."
+      },
+      {
+        "title": "WOLT",
+        "text": "WOLT (103.3 FM, \"ALT 103.3\") is an FM radio station in Indianapolis, Indiana. The alternative rock-formatted station is owned by iHeartMedia. The studios are located at 6161 Fall Creek Road on the northeast side of Indianapolis. The transmitter and antenna are located on the northwest side of Indianapolis."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__128608_82341||2||where is Ocala in the state of florida||w096531,w011133,w060606",
+    "question_id": "2hop__128608_82341",
+    "hop": 2,
+    "question": "where is Ocala in the state of florida",
+    "passages": [
+      {
+        "title": "Ocala, Florida",
+        "text": "Ocala (/ o\u028a \u02c8k\u00e6l\u0259 / oh - KAL - \u0259) is a city located in Northern Florida. As of the 2013 census, its population, estimated by the United States Census Bureau, was 57,468, making it the 45th most populated city in Florida."
+      },
+      {
+        "title": "Florida",
+        "text": "Florida i/\u02c8fl\u0252r\u026ad\u0259/ (Spanish for \"flowery land\") is a state located in the southeastern region of the United States. The state is bordered to the west by the Gulf of Mexico, to the north by Alabama and Georgia, to the east by the Atlantic Ocean, and to the south by the Straits of Florida and the sovereign state of Cuba. Florida is the 22nd most extensive, the 3rd most populous, and the 8th most densely populated of the United States. Jacksonville is the most populous city in Florida, and the largest city by area in the contiguous United States. The Miami metropolitan area is the eighth-largest metropolitan area in the United States. Tallahassee is the state capital."
+      },
+      {
+        "title": "Florida State Road 500",
+        "text": "State Road 500 (SR 500) is a major state highway running through Florida as a mostly unsigned route under several U.S. Highways. From Chiefland to Williston it is U.S. Highway 27 Alternate. From Williston to Ocala, it is U.S. Highway 27. From Ocala to Kissimmee, it is U.S. Highway 441. From Kissimmee to Indialantic it is U.S. Highway 192."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__559273_152023||1||For \"Delta Hardware\", identify the following: performer.||w037621,w057691,w009959",
+    "question_id": "2hop__559273_152023",
+    "hop": 1,
+    "question": "For \"Delta Hardware\", identify the following: performer.",
+    "passages": [
+      {
+        "title": "Delta Hardware",
+        "text": "Delta Hardware is the twenty fourth studio album by blues harp player and vocalist Charlie Musselwhite. The album was released in 2006, on Real World Records. It is Musselwhite's second release on Real World Records, his first being Sanctuary in 2004. Musselwhite also plays electric guitar on \"Town to Town\"."
+      },
+      {
+        "title": "Delta (TV series)",
+        "text": "Delta is an American sitcom starring Delta Burke that aired on ABC from September 15, 1992 to August 25, 1993. It was a new starring vehicle for Burke, as her return to television following her dismissal from the CBS sitcom \"Designing Women\" in the spring of 1991."
+      },
+      {
+        "title": "Tyler Hilton",
+        "text": "Tyler James Hilton (born November 22, 1983) is an American singer - songwriter and actor. Hilton began his professional career in music in 2000. Rolling Stone magazine compared him to his contemporary, Howie Day, while others have compared Hilton to Elton John, both vocally and instrumentally."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__559273_152023||2||What label was responsible for Charlie Musselwhite ?||w088833,w088798,w088827",
+    "question_id": "2hop__559273_152023",
+    "hop": 2,
+    "question": "What label was responsible for Charlie Musselwhite ?",
+    "passages": [
+      {
+        "title": "Sanctuary (Charlie Musselwhite album)",
+        "text": "Sanctuary is the twenty third studio album by American singer and harpist Charlie Musselwhite. It was released in 2004 on Peter Gabriel's Real World label, Musselwhite's debut release on this label."
+      },
+      {
+        "title": "Charlie Musselwhite",
+        "text": "In 1979, Musselwhite recorded \"The Harmonica According to Charlie Musselwhite\" in London for Kicking Mule Records, intended to accompany an instructional book; the album became so popular that it was released on CD. In June 2008, Blind Pig Records reissued the album on 180-gram vinyl with new cover art."
+      },
+      {
+        "title": "One Night in America",
+        "text": "One Night in America is the twenty first studio album by American blues singer and harmonica player Charlie Musselwhite. It was released in February 2002 on Telarc record label and it was Musselwhite's debut and only release on this label."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__130508_32379||1||What state is Borough House Plantation located?||w100471,w025219,w057069",
+    "question_id": "2hop__130508_32379",
+    "hop": 1,
+    "question": "What state is Borough House Plantation located?",
+    "passages": [
+      {
+        "title": "Borough House Plantation",
+        "text": "Borough House Plantation, also known as Borough House, Hillcrest Plantation and Anderson Place, is an historic plantation on South Carolina Highway 261, north of its intersection with U.S. Route 76/US Route 378 in Stateburg, in the High Hills of Santee near Sumter, South Carolina. A National Historic Landmark, the plantation is noted as the largest assemblage of high-style pis\u00e9 (rammed earth) structures in the United States. The main house and six buildings on the plantation were built using this technique, beginning in 1821. The plantation is also notable as the home of Confederate Army General Richard H. Anderson."
+      },
+      {
+        "title": "William S. Simmons Plantation",
+        "text": "The William S. Simmons Plantation, also known as the Wesley House, is a Greek Revival brick home located in Cave Spring, Georgia, United States, North America. The home was built in the 1840s, prior to the American Civil War, and was listed on the National Register of Historic Places in 1980."
+      },
+      {
+        "title": "Pomfret Plantation",
+        "text": "Pomfret Plantation is a historic house located at Marion, Somerset County, Maryland, United States. It is a two-story, four room plan gable roofed frame house constructed between 1810 and 1830. A two-story hyphen joins an early 19th-century kitchen wing to the main block. The property also includes a post-Civil War frame tenant house, and a 19th-century Coulbourne family cemetery. The Coulbourne family and their descendants owned the property through nine continuous generations beginning with William Coulbourne in 1663, and ending with the sale of the farm in 1921."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__130508_32379||2||What is the oldest college in South Carolina ?||w075610,w034738,w027117",
+    "question_id": "2hop__130508_32379",
+    "hop": 2,
+    "question": "What is the oldest college in South Carolina ?",
+    "passages": [
+      {
+        "title": "Charleston, South Carolina",
+        "text": "As Charles Town grew, so did the community's cultural and social opportunities, especially for the elite merchants and planters. The first theatre building in America was built in 1736 on the site of today's Dock Street Theatre. Benevolent societies were formed by different ethnic groups, from French Huguenots to free people of color to Germans to Jews. The Charles Towne Library Society was established in 1748 by well-born young men who wanted to share the financial cost to keep up with the scientific and philosophical issues of the day. This group also helped establish the College of Charles Towne in 1770, the oldest college in South Carolina. Until its transition to state ownership in 1970, this was the oldest municipally supported college in the United States."
+      },
+      {
+        "title": "Erskine College",
+        "text": "Erskine College is a private Christian college in Due West, South Carolina, United States. It offers an undergraduate liberal arts college and a graduate theological seminary. The college was founded in 1839 by the Associate Reformed Presbyterian Church, and its sports teams compete in NCAA Division II as a member of Conference Carolinas."
+      },
+      {
+        "title": "Long Creek Academy",
+        "text": "The Long Creek Academy is a former Christian school that is located at the intersection of Academy Road and South Carolina S-37-339 near U.S. Route 76 near Long Creek, South Carolina in Oconee County. It was named to the National Register of Historic Places on November 20, 1987. It is currently used by a whitewater rafting company."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__547045_131879||1||For \"Wipac\", identify the following: headquarters location.||w094141,w030455,w030457",
+    "question_id": "2hop__547045_131879",
+    "hop": 1,
+    "question": "For \"Wipac\", identify the following: headquarters location.",
+    "passages": [
+      {
+        "title": "Wipac",
+        "text": "Wipac is a British automotive engineering company based in Buckingham. The company resulted from a merger in 1941 of the British subsidiary of the American Witherbee Igniter Company (Wico) and British spark plug manufacturer Pacy to become the Wico-Pacy in Bletchley before eventually becoming the Wipac brand which became well known in the UK for car and motorbike accessories including driving lamps and windscreen wiper blades. Wipac moved to Buckingham in 1959 with 500 employees."
+      },
+      {
+        "title": "Headquarters of the United Nations",
+        "text": "The United Nations is headquartered in New York City, in a complex designed by Brazilian architect Oscar Niemeyer and built by the architectural firm Harrison & Abramovitz. The complex has served as the official headquarters of the United Nations since its completion in 1952. It is located in the Turtle Bay neighborhood of Manhattan, on 17 to 18 acres (6.9 to 7.3 ha) of grounds overlooking the East River. Its borders are First Avenue on the west, East 42nd Street to the south, East 48th Street on the north and the East River to the east. The term ``Turtle Bay ''is occasionally used as a metonym for the UN headquarters or for the United Nations as a whole."
+      },
+      {
+        "title": "Headquarters of the United Nations",
+        "text": "The United Nations is headquartered in New York City, in a complex designed by Brazilian architect Oscar Niemeyer. The complex has served as the official headquarters of the United Nations since its completion in 1952. It is located in the Turtle Bay neighborhood of Manhattan, on spacious grounds overlooking the East River. Its borders are First Avenue on the west, East 42nd Street to the south, East 48th Street on the north and the East River to the east. The term ``Turtle Bay ''is occasionally used as a metonym for the UN headquarters or for the United Nations as a whole."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__547045_131879||2||Which is the body of water by Buckingham ?||w101301,w101139,w081518",
+    "question_id": "2hop__547045_131879",
+    "hop": 2,
+    "question": "Which is the body of water by Buckingham ?",
+    "passages": [
+      {
+        "title": "Out of the Cradle",
+        "text": "Out of the Cradle is the third solo album by the American singer/songwriter Lindsey Buckingham. Released in 1992, it was Buckingham's first album after his much-publicised departure from Fleetwood Mac in 1987 (though Buckingham rejoined the band in the mid-1990s). The album reached #128 on the US \"Billboard 200\" album chart, #51 on the UK Albums Chart, and #70 on the Canada Albums Chart. In Canada, three singles charted within the Top 60."
+      },
+      {
+        "title": "Buckingham Chantry Chapel",
+        "text": "Buckingham Chantry Chapel (also known as the Old Latin School) is a 15th-century chapel and a National Trust property in Buckingham, Buckinghamshire, England. The chapel is the oldest building in Buckingham and is noted in particular for its Norman doorway. Few buildings in Buckingham date to before the 18th century, as a large fire destroyed much of the town in 1725. The chapel is a Grade II* listed building, being added to the list by English Heritage on 13 October 1952."
+      },
+      {
+        "title": "Buckingham Palace",
+        "text": "Buckingham Palace (UK: ) is the London residence and administrative headquarters of the monarch of the United Kingdom. Located in the City of Westminster, the palace is often at the centre of state occasions and royal hospitality. It has been a focal point for the British people at times of national rejoicing and mourning."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__547045_131879||2||Which is the body of water by Buckingham ?||w094114,w084980,w083568",
+    "question_id": "2hop__547045_131879",
+    "hop": 2,
+    "question": "Which is the body of water by Buckingham ?",
+    "passages": [
+      {
+        "title": "Buckingham",
+        "text": "Buckingham and the surrounding area has been settled for some time with evidence of Roman settlement found in several sites close the River Great Ouse, including a temple south of the A421 at Bourton Grounds which was excavated in the 1960s and dated to the 3rd century AD. A possible Roman building was identified at Castle Fields in the 19th century. Pottery, kiln furniture and areas of burning found at Buckingham industrial estate suggest the site of some early Roman pottery kilns here."
+      },
+      {
+        "title": "Buckingham Palace",
+        "text": "Buckingham Palace (UK: / \u02c8b\u028ck\u026a\u014b\u0259m \u02c8p\u00e6l\u026as /) is the London residence and administrative headquarters of the reigning monarch of the United Kingdom. Located in the City of Westminster, the palace is often at the centre of state occasions and royal hospitality. It has been a focal point for the British people at times of national rejoicing and mourning."
+      },
+      {
+        "title": "Sea of Sardinia",
+        "text": "The Sea of Sardinia is a body of water in the Mediterranean Sea between the Spanish archipelago of Balearic Islands and the Italian island of Sardinia."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__144658_599630||1||What is the birthplace of Ye Rongguang?||w060193,w087664,w022006",
+    "question_id": "2hop__144658_599630",
+    "hop": 1,
+    "question": "What is the birthplace of Ye Rongguang?",
+    "passages": [
+      {
+        "title": "Ye Rongguang",
+        "text": "Ye Rongguang (; born October 3, 1963 in Wenzhou, Zhejiang) is a retired Chinese chess Grandmaster, who in 1990, became the first ever Chinese player to gain the Grandmaster title. He was for more than ten years the coach of women's world chess champion Zhu Chen. He lives in the Netherlands, and was appointed Vice-Chairman of the Netherlands Chinese Photographic Society."
+      },
+      {
+        "title": "Zou Rong",
+        "text": "Zou Rong (; 1885 \u2013 1905) was a Chinese nationalist, racialist and revolutionary martyr of the anti-Qing movement. He was born in Chongqing, Sichuan Province, his ancestors having moved there from Meizhou, Guangdong area. Zou was sent to Japan at an early age, where he studied the successful Japanese way of modernization."
+      },
+      {
+        "title": "Xiang Rong",
+        "text": "Xiang Rong (; 18019August 1856) born in Wuxi County, Chongqing, was a general promoted from the rank of a foot soldier during the later years of the Qing dynasty (16361912). He was involved in early military operations against the Taiping Rebellion in Henan from 1850 onwards. From then he was a Senior Colonel\uff0cafter one year the military promoted him be the \"tidu\" (\u63d0\u7763) of Guangxi, even though he failed, he made the Taiping believers flee Guangxi."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__144658_599630||2||For \"Wenzhou, Zhejiang\", identify the following: contains administrative territorial entity.||w087723,w031764,w053137",
+    "question_id": "2hop__144658_599630",
+    "hop": 2,
+    "question": "For \"Wenzhou, Zhejiang\", identify the following: contains administrative territorial entity.",
+    "passages": [
+      {
+        "title": "Zhejiang",
+        "text": "Zhejiang (help\u00b7info), formerly romanized as Chekiang, is an eastern coastal province of China. Zhejiang is bordered by Jiangsu province and Shanghai municipality to the north, Anhui province to the northwest, Jiangxi province to the west, and Fujian province to the south; to the east is the East China Sea, beyond which lie the Ryukyu Islands of Japan."
+      },
+      {
+        "title": "Zhejiang",
+        "text": "Catholicism arrived 400 years ago in the province and Protestantism 150 years ago. Zhejiang is one of the provinces of China with the largest concentrations of Protestants, especially notable in the city of Wenzhou. In 1999 Zhejiang's Protestant population comprised 2.8% of the provincial population, a small percentage but higher than the national average."
+      },
+      {
+        "title": "List of administrative divisions of Fujian",
+        "text": "Fujian is a province of China, with the vast majority administered by the People's Republic of China (PRC), and the offshore islands of Kinmen (Jinmen/Quemoy) and Matsu (Mazu) administered by the Republic of China (ROC) on Taiwan."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__72487_510545||1||who plays vision in avengers age of ultron||w076054,w073070,w037836",
+    "question_id": "2hop__72487_510545",
+    "hop": 1,
+    "question": "who plays vision in avengers age of ultron",
+    "passages": [
+      {
+        "title": "Paul Bettany",
+        "text": "Paul Bettany (born 27 May 1971) is an English actor. He is known for his voice role as J.A.R.V.I.S. and the Vision in the Marvel Cinematic Universe, specifically the films Iron Man (2008), Iron Man 2 (2010), The Avengers (2012), Iron Man 3 (2013), Avengers: Age of Ultron (2015) and Captain America: Civil War (2016), for which he garnered praise. He first came to the attention of mainstream audiences when he appeared in the British film Gangster No. 1 (2000), and director Brian Helgeland's film A Knight's Tale (2001). He has gone on to appear in a wide variety of films, including A Beautiful Mind (2001), Master and Commander: The Far Side of the World (2003), Dogville (2003), Wimbledon (2004), and the adaptation of the novel The Da Vinci Code (2006)."
+      },
+      {
+        "title": "Paul Bettany",
+        "text": "Paul Bettany (born 27 May 1971) is an English actor. He is known for his voice role as J.A.R.V.I.S. and the Vision in the Marvel Cinematic Universe, specifically the films Iron Man (2008), Iron Man 2 (2010), The Avengers (2012), Iron Man 3 (2013), Avengers: Age of Ultron (2015), and Captain America: Civil War (2016). He first came to the attention of mainstream audiences when he appeared in the British film Gangster No. 1 (2000), and director Brian Helgeland's film A Knight's Tale (2001). He has gone on to appear in a wide variety of films, including A Beautiful Mind (2001), Master and Commander: The Far Side of the World (2003), Dogville (2003), Wimbledon (2004), and the adaptation of the novel The Da Vinci Code (2006)."
+      },
+      {
+        "title": "Avengers: Age of Ultron",
+        "text": "Idris Elba as Heimdall: The all - seeing, all - hearing Asgardian sentry of the Bifr\u00f6st Bridge, based on the mythological deity of the same name."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__72487_510545||2||For \"Paul Bettany\", identify the following: spouse.||w073070,w076054,w000385",
+    "question_id": "2hop__72487_510545",
+    "hop": 2,
+    "question": "For \"Paul Bettany\", identify the following: spouse.",
+    "passages": [
+      {
+        "title": "Paul Bettany",
+        "text": "Paul Bettany (born 27 May 1971) is an English actor. He is known for his voice role as J.A.R.V.I.S. and the Vision in the Marvel Cinematic Universe, specifically the films Iron Man (2008), Iron Man 2 (2010), The Avengers (2012), Iron Man 3 (2013), Avengers: Age of Ultron (2015), and Captain America: Civil War (2016). He first came to the attention of mainstream audiences when he appeared in the British film Gangster No. 1 (2000), and director Brian Helgeland's film A Knight's Tale (2001). He has gone on to appear in a wide variety of films, including A Beautiful Mind (2001), Master and Commander: The Far Side of the World (2003), Dogville (2003), Wimbledon (2004), and the adaptation of the novel The Da Vinci Code (2006)."
+      },
+      {
+        "title": "Paul Bettany",
+        "text": "Paul Bettany (born 27 May 1971) is an English actor. He is known for his voice role as J.A.R.V.I.S. and the Vision in the Marvel Cinematic Universe, specifically the films Iron Man (2008), Iron Man 2 (2010), The Avengers (2012), Iron Man 3 (2013), Avengers: Age of Ultron (2015) and Captain America: Civil War (2016), for which he garnered praise. He first came to the attention of mainstream audiences when he appeared in the British film Gangster No. 1 (2000), and director Brian Helgeland's film A Knight's Tale (2001). He has gone on to appear in a wide variety of films, including A Beautiful Mind (2001), Master and Commander: The Far Side of the World (2003), Dogville (2003), Wimbledon (2004), and the adaptation of the novel The Da Vinci Code (2006)."
+      },
+      {
+        "title": "Paul Mactire",
+        "text": "Paul Mactire, also known as Paul MacTyre, and Paul M'Tyre, was a 14th-century Scotsman who lived in the north of Scotland. He appears in several contemporary records, as well as in a 15th-century genealogy which records his supposed ancestry. He is known to have married a niece of the brother of the Earl of Ross. According to later tradition, he was a notorious robber, or freebooter in the north of Scotland; and, according to local tradition, he was the builder of a now ruinous fortress in Sutherland. He is said to be the ancestor of several Scottish families. According to some sources Paul Mactire's father was Leod Macgilleandrais."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__72487_510545||2||For \"Paul Bettany\", identify the following: spouse.||w073070,w076054,w092644",
+    "question_id": "2hop__72487_510545",
+    "hop": 2,
+    "question": "For \"Paul Bettany\", identify the following: spouse.",
+    "passages": [
+      {
+        "title": "Paul Bettany",
+        "text": "Paul Bettany (born 27 May 1971) is an English actor. He is known for his voice role as J.A.R.V.I.S. and the Vision in the Marvel Cinematic Universe, specifically the films Iron Man (2008), Iron Man 2 (2010), The Avengers (2012), Iron Man 3 (2013), Avengers: Age of Ultron (2015), and Captain America: Civil War (2016). He first came to the attention of mainstream audiences when he appeared in the British film Gangster No. 1 (2000), and director Brian Helgeland's film A Knight's Tale (2001). He has gone on to appear in a wide variety of films, including A Beautiful Mind (2001), Master and Commander: The Far Side of the World (2003), Dogville (2003), Wimbledon (2004), and the adaptation of the novel The Da Vinci Code (2006)."
+      },
+      {
+        "title": "Paul Bettany",
+        "text": "Paul Bettany (born 27 May 1971) is an English actor. He is known for his voice role as J.A.R.V.I.S. and the Vision in the Marvel Cinematic Universe, specifically the films Iron Man (2008), Iron Man 2 (2010), The Avengers (2012), Iron Man 3 (2013), Avengers: Age of Ultron (2015) and Captain America: Civil War (2016), for which he garnered praise. He first came to the attention of mainstream audiences when he appeared in the British film Gangster No. 1 (2000), and director Brian Helgeland's film A Knight's Tale (2001). He has gone on to appear in a wide variety of films, including A Beautiful Mind (2001), Master and Commander: The Far Side of the World (2003), Dogville (2003), Wimbledon (2004), and the adaptation of the novel The Da Vinci Code (2006)."
+      },
+      {
+        "title": "A Beautiful Mind (soundtrack)",
+        "text": "A Beautiful Mind is the original soundtrack album, on the Decca Records label, of the 2001 film \"A Beautiful Mind\" starring Russell Crowe, Jennifer Connelly (who won the Academy Award for Best Supporting Actress for her role as \"Alicia Nash\"), Christopher Plummer and Paul Bettany. The original score and songs were composed and conducted by James Horner."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__233551_746883||1||For \"William Clito\", identify the following: father.||w088070,w051899,w009189",
+    "question_id": "2hop__233551_746883",
+    "hop": 1,
+    "question": "For \"William Clito\", identify the following: father.",
+    "passages": [
+      {
+        "title": "Clito",
+        "text": "\"See also : William Clito (1102-1128), the son of Robert Curthose, Duke of Normandy, by his marriage with Sibylla of Conversano and count of Flanders.\""
+      },
+      {
+        "title": "Caio Fonseca",
+        "text": "Caio Fonseca (born 1959) is an American painter. He is the son of the Uruguayan sculptor Gonzalo Fonseca; the artist Bruno Fonseca was his brother, and the writer Isabel Fonseca is his sister."
+      },
+      {
+        "title": "Eston Hemings",
+        "text": "Eston Hemings Jefferson (May 21, 1808 \u2013 January 3, 1856) was born a slave at Monticello, the youngest son of Sally Hemings, a mixed-race slave. Most historians who have considered the question believe that his father was Thomas Jefferson, the United States president. Evidence from a 1998 DNA test showed that a descendant of Eston matched the Jefferson male line, and historical evidence also supports the conclusion that Thomas Jefferson was probably Eston's father. Many historians believe that Jefferson had a relationship with Sally Hemings and fathered her six children, four of whom survived to adulthood."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__233551_746883||2||For \"Robert Curthose\", identify the following: follows.||w064839,w007431,w021659",
+    "question_id": "2hop__233551_746883",
+    "hop": 2,
+    "question": "For \"Robert Curthose\", identify the following: follows.",
+    "passages": [
+      {
+        "title": "Robert Curthose",
+        "text": "In 1134, Robert died in Cardiff Castle in his early eighties. Robert Curthose, sometime Duke of Normandy, eldest son of the Conqueror, was buried in the abbey church of St. Peter in Gloucester. The exact place of his burial is difficult to establish \u2013 legend states that he requested to be buried before the High Altar. His effigy carved in bog oak, however, lies on a mortuary chest decorated with the attributed arms of the Nine Worthies (missing one \u2013 Joshua, and replaced with the arms of Edward the Confessor). The effigy dates from about 100 years after his death and the mortuary chest much later. The church subsequently has become Gloucester Cathedral."
+      },
+      {
+        "title": "Follow the Saint",
+        "text": "Follow the Saint is a collection of three mystery novellas by Leslie Charteris, featuring the criminal and crimefighter Simon Templar, alias The Saint. The collection was first published in 1938."
+      },
+      {
+        "title": "Robert Curthose",
+        "text": "In 1096, Robert formed an army and left for the Holy Land on the First Crusade. At the time of his departure he was reportedly so poor that he often had to stay in bed for lack of clothes. To raise money for the crusade he mortgaged his duchy to his brother William for the sum of 10,000 marks."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__742831_156034||1||For \"Kichi Sipi Bridge\", identify the following: crosses.||w086317,w090870,w039805",
+    "question_id": "2hop__742831_156034",
+    "hop": 1,
+    "question": "For \"Kichi Sipi Bridge\", identify the following: crosses.",
+    "passages": [
+      {
+        "title": "Kichi Sipi Bridge",
+        "text": "The Kichi Sipi Bridge spans a deep channel of the Nelson River south of Cross Lake, providing the only all-weather road link between eastern Manitoba and the rest of Canada and North America. Its origins are unusual and its technology innovative. At 850 feet, it is the second longest road bridge in Manitoba."
+      },
+      {
+        "title": "Kirumi Bridge",
+        "text": "Kirumi Bridge is a cable-stayed bridge in northern Tanzania across the Mara River. Its construction was financed via a loan from the African Development Fund. It was inaugurated in October 1985 by Julius Nyerere, the country's first president."
+      },
+      {
+        "title": "Jos\u00e9 Antunes Sobrinho",
+        "text": "The Juscelino Kubitschek bridge, also known as the 'President JK Bridge' or the 'JK Bridge', crosses Lake Parano\u00e1 in Bras\u00edlia. It is named after Juscelino Kubitschek de Oliveira, former president of Brazil. It was designed by architect Alexandre Chan and structural engineer M\u00e1rio Vila Verde. Chan won the Gustav Lindenthal Medal for this project at the 2003 International Bridge Conference in Pittsburgh due to \"...outstanding achievement demonstrating harmony with the environment, aesthetic merit and successful community participation\"."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__742831_156034||2||What is Nelson River a tributary of?||w002283,w101762,w090786",
+    "question_id": "2hop__742831_156034",
+    "hop": 2,
+    "question": "What is Nelson River a tributary of?",
+    "passages": [
+      {
+        "title": "Nelson River",
+        "text": "The Nelson River is a river of north-central North America, in the Canadian province of Manitoba. The river drains Lake Winnipeg and runs before it ends in Hudson Bay. Its full length (including the Saskatchewan River and Bow River) is , it has mean discharge of , and has a drainage basin of , of which is in the United States."
+      },
+      {
+        "title": "Snake River",
+        "text": "The Snake River is a major river of the greater Pacific Northwest in the United States. At 1,078 miles (1,735 km) long, it is the largest tributary of the Columbia River, the largest North American river that empties into the Pacific Ocean. Rising in western Wyoming, the river flows through the Snake River Plain of southern Idaho, then through the rugged Hells Canyon area via northeastern Oregon and the rolling Palouse Hills, to reach its mouth near the Washington Tri-Cities area, where it enters the Columbia. Its drainage basin encompasses parts of six U.S. states, and its average discharge is over 54,000 cubic feet per second (1,500 m / s)."
+      },
+      {
+        "title": "Bear River (Sustut River tributary)",
+        "text": "The Bear River is a river in northwestern British Columbia, Canada. It flows northwest into the Sustut River, which flows southwest into the upper Skeena River."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__742831_156034||2||What is Nelson River a tributary of?||w002283,w009113,w086286",
+    "question_id": "2hop__742831_156034",
+    "hop": 2,
+    "question": "What is Nelson River a tributary of?",
+    "passages": [
+      {
+        "title": "Nelson River",
+        "text": "The Nelson River is a river of north-central North America, in the Canadian province of Manitoba. The river drains Lake Winnipeg and runs before it ends in Hudson Bay. Its full length (including the Saskatchewan River and Bow River) is , it has mean discharge of , and has a drainage basin of , of which is in the United States."
+      },
+      {
+        "title": "Turtle River (North Dakota)",
+        "text": "The Turtle River is a tributary of the Red River of the North in northeastern North Dakota in the United States. It flows for almost its entire length in Grand Forks County. Via the Red River, Lake Winnipeg and the Nelson River, the Turtle River is part of the watershed of Hudson Bay."
+      },
+      {
+        "title": "Nelson River",
+        "text": "Fort Nelson, a historic Hudson's Bay Company trading post, was at the mouth of the Nelson River at Hudson Bay and was a key trading post in the early 18th century. After his pivotal role in establishing the Hudson's Bay Company, Pierre Esprit Radisson, noted French explorer, was chief director of trade at Fort Nelson during one of his sustained periods of service to England. Today, Fort Nelson no longer exists. Port Nelson, the abandoned shipping port, remains on the opposite side of the river mouth on Hudson Bay."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  }
+]

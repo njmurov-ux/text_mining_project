@@ -1,0 +1,492 @@
+[
+  {
+    "answer_id": "2hop__6827_55848::insufficient evidence",
+    "question_id": "2hop__6827_55848",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence instead of dating the first branch.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__6827_55848::1904",
+    "question_id": "2hop__6827_55848",
+    "semantic_label": "incorrect",
+    "justification": "1904 does not match the reference date November 3, 1930.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__748615_123956::15 February 1942",
+    "question_id": "2hop__748615_123956",
+    "semantic_label": "correct",
+    "justification": "The answer matches the reference date 15 February 1942.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__711639_110949::11 September 1962",
+    "question_id": "2hop__711639_110949",
+    "semantic_label": "correct",
+    "justification": "The answer matches the reference birth date 11 September 1962.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__2416_86208::insufficient evidence",
+    "question_id": "2hop__2416_86208",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence instead of naming the flood month.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__75207_46837::insufficient evidence",
+    "question_id": "2hop__75207_46837",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence instead of naming the winter start month.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__175168_110222::10 June 1819",
+    "question_id": "2hop__175168_110222",
+    "semantic_label": "correct",
+    "justification": "The answer matches the reference birth date 10 June 1819.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__61714_89309::insufficient evidence",
+    "question_id": "2hop__61714_89309",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence instead of dating Pam's marriage.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__278022_71701::1938",
+    "question_id": "2hop__278022_71701",
+    "semantic_label": "incorrect",
+    "justification": "1938 is a year and does not match the reference date November 5.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__278022_71701::2011",
+    "question_id": "2hop__278022_71701",
+    "semantic_label": "incorrect",
+    "justification": "2011 does not match the reference date November 5.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__37097_86208::August 15",
+    "question_id": "2hop__37097_86208",
+    "semantic_label": "partial_ambiguous",
+    "justification": "August 15 includes the reference month August but adds a day the reference does not specify.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__37097_86208::The passages do not explicitly state the exact date when the Nile floods every year. While one passage mentions the rainy season from May to August and another refers to the",
+    "question_id": "2hop__37097_86208",
+    "semantic_label": "malformed",
+    "justification": "The output is truncated mid-sentence and never supplies a usable flood date.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__9238_9237::insufficient evidence",
+    "question_id": "2hop__9238_9237",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence instead of dating the first mosque opening.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__9238_9237::September 2012",
+    "question_id": "2hop__9238_9237",
+    "semantic_label": "correct",
+    "justification": "The answer matches the reference date September 2012.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__24661_66233::October 3, 2018",
+    "question_id": "2hop__24661_66233",
+    "semantic_label": "correct",
+    "justification": "The answer matches the reference season start date October 3, 2018.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__24661_66233::October 4, 2017",
+    "question_id": "2hop__24661_66233",
+    "semantic_label": "incorrect",
+    "justification": "October 4, 2017 does not match the reference date October 3, 2018.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__142699_67465::March 11, 2011",
+    "question_id": "2hop__142699_67465",
+    "semantic_label": "correct",
+    "justification": "The answer matches the reference release date March 11, 2011.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__136179_13529::June 1982",
+    "question_id": "2hop__136179_13529",
+    "semantic_label": "correct",
+    "justification": "The answer matches the reference signing date June 1982.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__136179_13529::1982",
+    "question_id": "2hop__136179_13529",
+    "semantic_label": "partial_ambiguous",
+    "justification": "1982 is the correct year but is underspecified relative to the reference June 1982.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__13548_13529::insufficient evidence",
+    "question_id": "2hop__13548_13529",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence instead of dating the Barcelona signing.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__13548_13529::June 1982",
+    "question_id": "2hop__13548_13529",
+    "semantic_label": "correct",
+    "justification": "The answer matches the reference signing date June 1982.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__13548_13529::1982",
+    "question_id": "2hop__13548_13529",
+    "semantic_label": "partial_ambiguous",
+    "justification": "1982 is the correct year but is underspecified relative to the reference June 1982.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__159741_161674::October",
+    "question_id": "2hop__159741_161674",
+    "semantic_label": "correct",
+    "justification": "The answer matches the reference month October.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__159741_161674::September",
+    "question_id": "2hop__159741_161674",
+    "semantic_label": "incorrect",
+    "justification": "September does not match the reference month October.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__159741_161674::insufficient evidence",
+    "question_id": "2hop__159741_161674",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence instead of naming the month of departure.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__635544_110949::insufficient evidence",
+    "question_id": "2hop__635544_110949",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence instead of giving the birth date.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__132472_120537::insufficient evidence",
+    "question_id": "2hop__132472_120537",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence instead of dating the company's abolition.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__818692_113442::13 August 1896",
+    "question_id": "2hop__818692_113442",
+    "semantic_label": "correct",
+    "justification": "The answer matches the reference death date 13 August 1896.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__198650_84856::January 20, 2017",
+    "question_id": "2hop__198650_84856",
+    "semantic_label": "correct",
+    "justification": "The answer matches the reference season start date January 20, 2017.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__198650_84856::January 19, 2018",
+    "question_id": "2hop__198650_84856",
+    "semantic_label": "incorrect",
+    "justification": "January 19, 2018 does not match the reference date January 20, 2017.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__293131_110222::10 June 1819",
+    "question_id": "2hop__293131_110222",
+    "semantic_label": "correct",
+    "justification": "The answer matches the reference birth date 10 June 1819.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__655505_110949::11 September 1962",
+    "question_id": "2hop__655505_110949",
+    "semantic_label": "correct",
+    "justification": "The answer matches the reference birth date 11 September 1962.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__9223_9237::insufficient evidence",
+    "question_id": "2hop__9223_9237",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence instead of dating the first mosque opening.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__24661_81961::October 3, 2018",
+    "question_id": "2hop__24661_81961",
+    "semantic_label": "incorrect",
+    "justification": "October 3, 2018 does not match the reference date October 4, 2017.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__24661_81961::October 4, 2017",
+    "question_id": "2hop__24661_81961",
+    "semantic_label": "correct",
+    "justification": "The answer matches the reference season start date October 4, 2017.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__503085_110222::10 June 1819",
+    "question_id": "2hop__503085_110222",
+    "semantic_label": "correct",
+    "justification": "The answer matches the reference birth date 10 June 1819.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__85463_66122::1953",
+    "question_id": "2hop__85463_66122",
+    "semantic_label": "incorrect",
+    "justification": "1953 does not match the reference stalemate start date began 10 July 1951.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__85463_66122::insufficient evidence",
+    "question_id": "2hop__85463_66122",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence instead of dating the stalemate.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__3739_13529::insufficient evidence",
+    "question_id": "2hop__3739_13529",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence instead of dating the Barcelona signing.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__3739_13529::June 1982",
+    "question_id": "2hop__3739_13529",
+    "semantic_label": "correct",
+    "justification": "The answer matches the reference signing date June 1982.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__3739_13529::1982",
+    "question_id": "2hop__3739_13529",
+    "semantic_label": "partial_ambiguous",
+    "justification": "1982 is the correct year but is underspecified relative to the reference June 1982.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__780238_110949::11 September 1962",
+    "question_id": "2hop__780238_110949",
+    "semantic_label": "correct",
+    "justification": "The answer matches the reference birth date 11 September 1962.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__156044_57816::100",
+    "question_id": "2hop__156044_57816",
+    "semantic_label": "correct",
+    "justification": "The answer matches the reference ranking 100.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__23459_35124::450",
+    "question_id": "2hop__23459_35124",
+    "semantic_label": "correct",
+    "justification": "The answer matches the reference book count 450.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__658472_5385::insufficient evidence",
+    "question_id": "2hop__658472_5385",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence instead of giving the staff count.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__658472_5385::11,900",
+    "question_id": "2hop__658472_5385",
+    "semantic_label": "correct",
+    "justification": "The answer matches the reference staff count 11,900.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__619265_45326::insufficient evidence",
+    "question_id": "2hop__619265_45326",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence instead of giving the episode count.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__13592_49388::insufficient evidence",
+    "question_id": "2hop__13592_49388",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence instead of giving the games-per-season count.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__20268_42014::2",
+    "question_id": "2hop__20268_42014",
+    "semantic_label": "correct",
+    "justification": "The answer matches the reference member count 2.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__494659_5385::insufficient evidence",
+    "question_id": "2hop__494659_5385",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence instead of giving the staff count.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__494659_5385::11,900",
+    "question_id": "2hop__494659_5385",
+    "semantic_label": "correct",
+    "justification": "The answer matches the reference staff count 11,900.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__47712_25719::insufficient evidence",
+    "question_id": "2hop__47712_25719",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence instead of naming the invasion year.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__754753_57816::100",
+    "question_id": "2hop__754753_57816",
+    "semantic_label": "correct",
+    "justification": "The answer matches the reference ranking 100.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__754753_57816::insufficient evidence",
+    "question_id": "2hop__754753_57816",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence instead of giving the law-school ranking.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__123509_5385::insufficient evidence",
+    "question_id": "2hop__123509_5385",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence instead of giving the staff count.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__123509_5385::11,900",
+    "question_id": "2hop__123509_5385",
+    "semantic_label": "correct",
+    "justification": "The answer matches the reference staff count 11,900.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__445963_6063::insufficient evidence",
+    "question_id": "2hop__445963_6063",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence instead of giving the birthplace population.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__445963_6063::4,255",
+    "question_id": "2hop__445963_6063",
+    "semantic_label": "correct",
+    "justification": "The answer matches the reference population 4,255.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__315072_120259::insufficient evidence",
+    "question_id": "2hop__315072_120259",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence instead of dating the country's abolition.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__510679_57816::100",
+    "question_id": "2hop__510679_57816",
+    "semantic_label": "correct",
+    "justification": "The answer matches the reference ranking 100.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__669837_31270::insufficient evidence",
+    "question_id": "2hop__669837_31270",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence instead of giving the distance from Nashville.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__445963_6098::insufficient evidence",
+    "question_id": "2hop__445963_6098",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence instead of giving the emancipation count.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__445963_6098::800",
+    "question_id": "2hop__445963_6098",
+    "semantic_label": "correct",
+    "justification": "The answer matches the reference emancipation count 800.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__813461_31270::insufficient evidence",
+    "question_id": "2hop__813461_31270",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence instead of giving the distance from Nashville.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__813461_31270::72",
+    "question_id": "2hop__813461_31270",
+    "semantic_label": "incorrect",
+    "justification": "72 does not match the reference distance of 45 miles.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__35566_17873::insufficient evidence",
+    "question_id": "2hop__35566_17873",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence instead of stating what happened to Buckingham.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__156700_63853::insufficient evidence",
+    "question_id": "2hop__156700_63853",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence instead of naming the river source.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__56806_7298::Michael Bublé",
+    "question_id": "2hop__56806_7298",
+    "semantic_label": "correct",
+    "justification": "The answer matches the reference pop artist Michael Bublé.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__75207_53316::insufficient evidence",
+    "question_id": "2hop__75207_53316",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence instead of naming the president.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__76402_653666::Emma Hale Smith",
+    "question_id": "2hop__76402_653666",
+    "semantic_label": "incorrect",
+    "justification": "Emma Hale Smith does not match the reference mother Lucy Mack Smith.",
+    "provenance": "coding_agent_provisional"
+  }
+]

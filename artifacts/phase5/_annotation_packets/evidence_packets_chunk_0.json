@@ -1,0 +1,1220 @@
+[
+  {
+    "context_key": "2hop__6827_55848||1||Who bought FleetBoston Financial?||w094133,w086093,w050332",
+    "question_id": "2hop__6827_55848",
+    "hop": 1,
+    "question": "Who bought FleetBoston Financial?",
+    "passages": [
+      {
+        "title": "Bank of America",
+        "text": "In 2004, Bank of America announced it would purchase Boston - based bank FleetBoston Financial for $47 billion in cash and stock. By merging with Bank of America, all of its banks and branches were given the Bank of America logo. At the time of merger, FleetBoston was the seventh largest bank in United States with $197 billion in assets, over 20 million customers and revenue of $12 billion. Hundreds of FleetBoston workers lost their jobs or were demoted, according to The Boston Globe."
+      },
+      {
+        "title": "James Finch",
+        "text": "James Finch (born 1950, Lynn Haven, Florida) is an American businessman. He is the owner of Phoenix Construction, a construction company that specializes in airport construction. He owned Phoenix Racing until late 2013 when he sold the team to Harry Scott. Finch began work in construction as a teenager, and later formed Phoenix Construction Services, whose first job was at Tyndall Air Force Base."
+      },
+      {
+        "title": "Rashid Hussain",
+        "text": "Tan Sri Abdul Rashid Hussain (born 1946 Singapore) is an entrepreneur in Malaysia. He is the founder of RHB Group. In less than a decade, he built a financial services conglomerate comprising a stockbroking firm, a commercial bank, a finance company and a merchant bank-RHB Bank. He began his financial services career in 1971 with Strauss Turnbull in Britain and returned to Malaysia in 1975 to work in Bumiputra Merchant Bankers Bhd. He then left Bumiputra Merchant Bankers in 1983 to start Rashid Hussain Securities. Under his stewardship, RHB Securities became one of the leading stockbrokers in Malaysia."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__6827_55848||2||when was the first Bank of America established||w094165,w002196,w094177",
+    "question_id": "2hop__6827_55848",
+    "hop": 2,
+    "question": "when was the first Bank of America established",
+    "passages": [
+      {
+        "title": "Bank of America",
+        "text": "The history of Bank of America dates back to October 17, 1904, when Amadeo Pietro Giannini founded the Bank of Italy in San Francisco. The Bank of Italy served the needs of many immigrants settling in the United States at that time, providing services denied to them by the existing American banks which typically discriminated against them and often denied service to all but the wealthiest. Giannini was raised by his mother and stepfather Lorenzo Scatena, as his father was fatally shot over a pay dispute with an employee. When the 1906 San Francisco earthquake struck, Giannini was able to save all deposits out of the bank building and away from the fires. Because San Francisco's banks were in smoldering ruins and unable to open their vaults, Giannini was able to use the rescued funds to commence lending within a few days of the disaster. From a makeshift desk consisting of a few planks over two barrels, he lent money to those who wished to rebuild."
+      },
+      {
+        "title": "First Bank of the United States",
+        "text": "The President, Directors and Company, of the Bank of the United States, commonly known as the First Bank of the United States, was a national bank, chartered for a term of twenty years, by the United States Congress on February 25, 1791. It followed the Bank of North America, the nation's first de facto central bank."
+      },
+      {
+        "title": "First Bank of the United States",
+        "text": "Establishment of the Bank of the United States was part of a three - part expansion of federal fiscal and monetary power, along with a federal mint and excise taxes, championed by Alexander Hamilton, first Secretary of the Treasury. Hamilton believed a national bank was necessary to stabilize and improve the nation's credit, and to improve handling of the financial business of the United States government under the newly enacted Constitution."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__6827_55848||2||when was the first Bank of America established||w094165,w002196,w017452",
+    "question_id": "2hop__6827_55848",
+    "hop": 2,
+    "question": "when was the first Bank of America established",
+    "passages": [
+      {
+        "title": "Bank of America",
+        "text": "The history of Bank of America dates back to October 17, 1904, when Amadeo Pietro Giannini founded the Bank of Italy in San Francisco. The Bank of Italy served the needs of many immigrants settling in the United States at that time, providing services denied to them by the existing American banks which typically discriminated against them and often denied service to all but the wealthiest. Giannini was raised by his mother and stepfather Lorenzo Scatena, as his father was fatally shot over a pay dispute with an employee. When the 1906 San Francisco earthquake struck, Giannini was able to save all deposits out of the bank building and away from the fires. Because San Francisco's banks were in smoldering ruins and unable to open their vaults, Giannini was able to use the rescued funds to commence lending within a few days of the disaster. From a makeshift desk consisting of a few planks over two barrels, he lent money to those who wished to rebuild."
+      },
+      {
+        "title": "First Bank of the United States",
+        "text": "The President, Directors and Company, of the Bank of the United States, commonly known as the First Bank of the United States, was a national bank, chartered for a term of twenty years, by the United States Congress on February 25, 1791. It followed the Bank of North America, the nation's first de facto central bank."
+      },
+      {
+        "title": "Second Bank of the United States",
+        "text": "Modeled on Alexander Hamilton's First Bank of the United States, the Second Bank was chartered by President James Madison in 1816 and began operations at its main branch in Philadelphia on January 7, 1817, managing twenty - five branch offices nationwide by 1832."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__748615_123956||1||For \"Marzuki Alie\", identify the following: place of birth.||w092326,w074210,w047362",
+    "question_id": "2hop__748615_123956",
+    "hop": 1,
+    "question": "For \"Marzuki Alie\", identify the following: place of birth.",
+    "passages": [
+      {
+        "title": "Marzuki Alie",
+        "text": "H. Marzuki Alie, Ph.D (Jawi: \u0645\u0631\u0632\u0648\u0642\u064a \u0639\u0644\u064a ; born in Palembang, South Sumatera on 6 November 1955) is the speaker of the People's Representative Council, 2009-2014 term, as a member of the Partai Demokrat. Marzuki Alie also served as Secretary General of Partai Demokrat, the party formed by Susilo Bambang Yudhoyono."
+      },
+      {
+        "title": "Marzuki (band)",
+        "text": "Marzuki was an indie folk rock band from Holland, Michigan, with a significant fan base in western Michigan in the mid to late 1990s. They were especially popular among Hope College, Calvin College, and Grand Valley State University students. Marzuki's members included Shannon Stephens on vocals and guitar, Jamie Kempkers on cello, Matthew Haseltine (brother of Jars of Clay's Dan Haseltine) on guitar and bass, and Sufjan Stevens on guitar, percussion, and the more exotic instruments (especially the recorder). Their lyrics often explored spiritual or romantic themes."
+      },
+      {
+        "title": "Ali Alilu",
+        "text": "Alilu was born in Tehran from the Azerbaijanis family from Shabestar in East Azerbaijan Province. He is a member of the present Islamic Consultative Assembly from the electorate of Shabestar. Alilu won with 16,214 (27.30%) votes."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__748615_123956||2||On what date did Battle of Palembang, South Sumatera end?||w092308,w076858,w076855",
+    "question_id": "2hop__748615_123956",
+    "hop": 2,
+    "question": "On what date did Battle of Palembang, South Sumatera end?",
+    "passages": [
+      {
+        "title": "Battle of Palembang",
+        "text": "The Battle of Palembang was a battle of the Pacific theatre of World War II. It occurred near Palembang, on Sumatra, on 13\u201315 February 1942. The Royal Dutch Shell oil refineries at nearby Pladju (or Pladjoe) were the major objectives for the Empire of Japan in the Pacific War, because of an oil embargo imposed on Japan by the United States, the Netherlands, and the United Kingdom. With the area's abundant fuel supply and airfield, Palembang offered significant potential as a military base to both the Allies and the Japanese."
+      },
+      {
+        "title": "Battle of Fort Sumter",
+        "text": "The Battle of Fort Sumter (April 12 -- 13, 1861) was the bombardment of Fort Sumter near Charleston, South Carolina by the Confederate States Army, and the return gunfire and subsequent surrender by the United States Army, that started the American Civil War. Following the declaration of secession by South Carolina on December 20, 1860, its authorities demanded that the U.S. Army abandon its facilities in Charleston Harbor. On December 26, Major Robert Anderson of the U.S. Army surreptitiously moved his small command from the vulnerable Fort Moultrie on Sullivan's Island to Fort Sumter, a substantial fortress built on an island controlling the entrance of Charleston Harbor. An attempt by U.S. President James Buchanan to reinforce and resupply Anderson using the unarmed merchant ship Star of the West failed when it was fired upon by shore batteries on January 9, 1861. South Carolina authorities then seized all Federal property in the Charleston area except for Fort Sumter."
+      },
+      {
+        "title": "Battle of Fort Sumter",
+        "text": "The Battle of Fort Sumter (April 12 -- 13, 1861) was the bombardment of Fort Sumter near Charleston, South Carolina by the Confederate States Army, and the return gunfire and subsequent surrender by the United States Army that started the American Civil War. Following declarations of secession by seven Southern states, South Carolina demanded that the U.S. Army abandon its facilities in Charleston Harbor. On December 26, 1860, Major Robert Anderson of the U.S. Army surreptitiously moved his small command from the vulnerable Fort Moultrie on Sullivan's Island to Fort Sumter, a substantial fortress built on an island controlling the entrance of Charleston Harbor. An attempt by U.S. President James Buchanan to reinforce and resupply Anderson using the unarmed merchant ship Star of the West failed when it was fired upon by shore batteries on January 9, 1861. South Carolina authorities then seized all Federal property in the Charleston area except for Fort Sumter."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__711639_110949||1||For \"Sarah\", identify the following: performer.||w048771,w094085,w038450",
+    "question_id": "2hop__711639_110949",
+    "hop": 1,
+    "question": "For \"Sarah\", identify the following: performer.",
+    "passages": [
+      {
+        "title": "Sarah Golden",
+        "text": "Sarah Golden (born October 24, 1983) is an American New-Folk Singer/Songwriter based out of Houston, TX. She was a contestant on the second season of the American reality talent show \"The Voice\", in 2012."
+      },
+      {
+        "title": "Sarah (Mauro Scocco song)",
+        "text": "\"Sarah\" is a song written and recorded by Mauro Scocco on the 1988 album \"Mauro Scocco\". The song charted at Svensktoppen for 14 veckor weeks between 7 October 1988-22 January 1989, topping the chart. The single was released in 1988, and topped the Swedish singles chart. Sarah also became the most popular Trackslistan song of 1988."
+      },
+      {
+        "title": "Sarah Sadler",
+        "text": "Sarah Sadler is an American Contemporary Christian singer-songwriter and author. She has released two full-length albums, appeared on numerous compilation projects and is the author of Southern Solstice. The first album is her self-titled debut which was released in 2002 on Essential Records. Songs from her self-titled debut have been featured in TV and Film worldwide. \"Beautiful,\" the first single from Sarah Sadler proved to be commercially successful and has been featured in numerous TV and Film projects as well as winning a Nielsen \"Scan Award\" for 30,000+ spins on CHR Radio. She released her second album called \"Where It Started\" on Audioluxe Records in 2008."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__711639_110949||2||What is the date of birth for Mauro Scocco ?||w006465,w094074,w094085",
+    "question_id": "2hop__711639_110949",
+    "hop": 2,
+    "question": "What is the date of birth for Mauro Scocco ?",
+    "passages": [
+      {
+        "title": "Mauro Scocco",
+        "text": "Mauro Scocco (born 11 September 1962) is a Swedish pop artist of Italian descent. He has been described as \"one of the sharpest songwriters in Sweden\". Scocco was the singer for the pop group Ratata (1980\u201383) transformed into a duo with Johan Ekelund (1983\u201389). After Ratata, Scocco has continued as a solo artist since. In 2014, he cooperated with Plura Jonsson releasing a joint album as \"Mauro & Plura\"."
+      },
+      {
+        "title": "Hits (Mauro Scocco album)",
+        "text": "Hits is the first greatest hits album by Swedish pop music artist Mauro Scocco. It was released in 1997 on Scocco's own record label Diesel Music and Hollywood Records in the United States and Canada."
+      },
+      {
+        "title": "Sarah (Mauro Scocco song)",
+        "text": "\"Sarah\" is a song written and recorded by Mauro Scocco on the 1988 album \"Mauro Scocco\". The song charted at Svensktoppen for 14 veckor weeks between 7 October 1988-22 January 1989, topping the chart. The single was released in 1988, and topped the Swedish singles chart. Sarah also became the most popular Trackslistan song of 1988."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__2416_86208||1||From what river did the engine pump water?||w053826,w090775,w088611",
+    "question_id": "2hop__2416_86208",
+    "hop": 1,
+    "question": "From what river did the engine pump water?",
+    "passages": [
+      {
+        "title": "Pittsburgh Steam Engine Company",
+        "text": "The Pittsburgh Steam Engine Company, originally the Pittsburgh Engine Company was a company founded in 1811 by Oliver Evans to manufacture high-pressure steam engines. It opened for business soon after Fulton's low-pressure \"New Orleans\" left Pittsburgh on her maiden voyage as the first steamboat west of the Appalachian Mountains. In addition to engines, the company made other heavy equipment and iron castings, including anchors used by Commodore Perry in the War of 1812 in Lake Erie. It manufactured rolling mills for the iron industry as well."
+      },
+      {
+        "title": "Hargrave River (Manitoba)",
+        "text": "The Hargrave River is a river in the Hudson Bay drainage basin in Northern Manitoba, Canada. It flows in a southeasterly direction from its source at Hargrave Lake to Hill Lake on the Minago River which flows into Cross Lake on the Nelson River."
+      },
+      {
+        "title": "Steam engine",
+        "text": "The first commercially successful true engine, in that it could generate power and transmit it to a machine, was the atmospheric engine, invented by Thomas Newcomen around 1712. It was an improvement over Savery's steam pump, using a piston as proposed by Papin. Newcomen's engine was relatively inefficient, and in most cases was used for pumping water. It worked by creating a partial vacuum by condensing steam under a piston within a cylinder. It was employed for draining mine workings at depths hitherto impossible, and also for providing a reusable water supply for driving waterwheels at factories sited away from a suitable \"head\". Water that had passed over the wheel was pumped back up into a storage reservoir above the wheel."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__2416_86208||1||From what river did the engine pump water?||w053828,w088615,w053819",
+    "question_id": "2hop__2416_86208",
+    "hop": 1,
+    "question": "From what river did the engine pump water?",
+    "passages": [
+      {
+        "title": "Steam power during the Industrial Revolution",
+        "text": "The industrial use of steam power started with Thomas Savery in 1698. He constructed and patented in London the first engine, which he called the ``Miner's Friend ''since he intended it to pump water from mines. Early versions used a soldered copper boiler which burst easily at low steam pressures. Later versions with iron boiler were capable of raising water about 46 meters (150 feet). The Savery engine had no moving parts other than hand - operated valves. The steam once admitted into the cylinder was first condensed by an external cold water spray, thus creating a partial vacuum which drew water up through a pipe from a lower level; then valves were opened and closed and a fresh charge of steam applied directly on to the surface of the water now in the cylinder, forcing it up an outlet pipe discharging at higher level. The engine was used as a low - lift water pump in a few mines and numerous water works, but it was not a success since it was limited in pumping height and prone to boiler explosions."
+      },
+      {
+        "title": "Davis Island Lock and Dam Site",
+        "text": "It is now owned by the West View Water Authority and is used primarily to pump water from the Ohio River, which then goes on to be purified and is used by the surrounding communities for drinking."
+      },
+      {
+        "title": "Steam engine",
+        "text": "The history of the steam engine stretches back as far as the first century AD; the first recorded rudimentary steam engine being the aeolipile described by Greek mathematician Hero of Alexandria. In the following centuries, the few steam-powered \"engines\" known were, like the aeolipile, essentially experimental devices used by inventors to demonstrate the properties of steam. A rudimentary steam turbine device was described by Taqi al-Din in 1551 and by Giovanni Branca in 1629. Jer\u00f3nimo de Ayanz y Beaumont received patents in 1606 for fifty steam powered inventions, including a water pump for draining inundated mines. Denis Papin, a Huguenot refugee, did some useful work on the steam digester in 1679, and first used a piston to raise weights in 1690."
+      }
+    ],
+    "reason": "p5_hop1_recovery"
+  },
+  {
+    "context_key": "2hop__2416_86208||2||when does Ohio River flood every year||w032313,w020636,w032307",
+    "question_id": "2hop__2416_86208",
+    "hop": 2,
+    "question": "when does Ohio River flood every year",
+    "passages": [
+      {
+        "title": "Ohio River",
+        "text": "The river then follows a roughly southwest and then west - northwest course until Cincinnati, before bending to a west - southwest course for most of its length. The course forms the northern borders of West Virginia and Kentucky; and the southern borders of Ohio, Indiana and Illinois, until it joins the Mississippi River near the city of Cairo, Illinois."
+      },
+      {
+        "title": "Great Flood of 1862",
+        "text": "The Great Flood of 1862 was the largest flood in the recorded history of Oregon, Nevada, and California, occurring from December 1861 to January 1862, caused by an ARkStorm. It was preceded by weeks of continuous rains and snows in the very high elevations that began in Oregon in November 1861 and continued into January 1862. This was followed by a record amount of rain from January 9\u201312, and contributed to a flood that extended from the Columbia River southward in western Oregon, and through California to San Diego, and extended as far inland as Idaho in the Washington Territory, Nevada and Utah in the Utah Territory, and Arizona in the western New Mexico Territory. The ARkStorm dumped an equivalent of 10 feet of rainfall in California, in the form of rain and snow, over a period of 43 days. Immense snowfalls in the mountains of the far western United States caused more flooding in Idaho, Arizona, New Mexico, and Sonora, Mexico the following spring and summer as the snow melted."
+      },
+      {
+        "title": "Ohio River",
+        "text": "The river then follows a roughly southwest and then west - northwest course until Cincinnati, before bending to a west - southwest course for most of its length. The course forms the northern borders of West Virginia and Kentucky; and the southern borders of Ohio, Indiana and Illinois, until it joins the Mississippi River at the city of Cairo, Illinois."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__2416_86208||2||when does Ohio River flood every year||w098363,w020636,w056405",
+    "question_id": "2hop__2416_86208",
+    "hop": 2,
+    "question": "when does Ohio River flood every year",
+    "passages": [
+      {
+        "title": "Ohio River",
+        "text": "The 1768 Treaty of Fort Stanwix opened Kentucky to colonial settlement and established the Ohio River as a southern boundary for American Indian territory. In 1774, the Quebec Act restored the land east of the Mississippi River and north of the Ohio River to Quebec, in effect making the Ohio the southern boundary of Canada. This appeased the Canadien British subjects but angered the Thirteen Colonies. Lord Dunmore's War south of the Ohio river also contributed to giving the land north to Quebec to stop further encroachment of the British colonials on native land. During the American Revolution, in 1776 the British military engineer John Montr\u00e9sor created a map of the river showing the strategic location of Fort Pitt, including specific navigational information about the Ohio River's rapids and tributaries in that area. However, the Treaty of Paris (1783) gave the entire Ohio Valley to the United States."
+      },
+      {
+        "title": "Great Flood of 1862",
+        "text": "The Great Flood of 1862 was the largest flood in the recorded history of Oregon, Nevada, and California, occurring from December 1861 to January 1862, caused by an ARkStorm. It was preceded by weeks of continuous rains and snows in the very high elevations that began in Oregon in November 1861 and continued into January 1862. This was followed by a record amount of rain from January 9\u201312, and contributed to a flood that extended from the Columbia River southward in western Oregon, and through California to San Diego, and extended as far inland as Idaho in the Washington Territory, Nevada and Utah in the Utah Territory, and Arizona in the western New Mexico Territory. The ARkStorm dumped an equivalent of 10 feet of rainfall in California, in the form of rain and snow, over a period of 43 days. Immense snowfalls in the mountains of the far western United States caused more flooding in Idaho, Arizona, New Mexico, and Sonora, Mexico the following spring and summer as the snow melted."
+      },
+      {
+        "title": "Oklahoma City",
+        "text": "The city is roughly bisected by the North Canadian River (recently renamed the Oklahoma River inside city limits). The North Canadian once had sufficient flow to flood every year, wreaking destruction on surrounding areas, including the central business district and the original Oklahoma City Zoo. In the 1940s, a dam was built on the river to manage the flood control and reduced its level. In the 1990s, as part of the citywide revitalization project known as MAPS, the city built a series of low-water dams, returning water to the portion of the river flowing near downtown. The city has three large lakes: Lake Hefner and Lake Overholser, in the northwestern quarter of the city; and the largest, Lake Stanley Draper, in the sparsely populated far southeast portion of the city."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__75207_46837||1||where do fuser and alberto meet the indigenous couple who were traveling to look for work||w046547,w062129,w018058",
+    "question_id": "2hop__75207_46837",
+    "hop": 1,
+    "question": "where do fuser and alberto meet the indigenous couple who were traveling to look for work",
+    "passages": [
+      {
+        "title": "Matt Saracen",
+        "text": "Julie visits Matt in Chicago on her way back to college after an incident with her History TA. Even though Julie says that she does not fit in Matt's life anymore, the two quickly resume their relationship. Before Julie leaves, Matt tells her that they will figure out a way to make things work. Matt surprises Julie and his grandmother by returning home for Christmas. He tells Julie that he wants to be with her forever and proposes, in front of the Alamo Freeze. Despite worries from Coach Taylor and Tami, the young couple convinces them that they are making the right choice. In the final moments of the series, which occurs eight months later, the two are shown happily living together in Chicago."
+      },
+      {
+        "title": "The Motorcycle Diaries (film)",
+        "text": "During their expedition, Guevara and Granado encounter the poverty of the indigenous peasants, and the movie assumes a greater seriousness once the men gain a better sense of the disparity between the ``haves ''(to which they belong) and the obviously exploited`` have - nots'' (who make up the majority of those they encounter) by traveling on foot. In Chile, for instance, they encounter a penniless and persecuted couple forced onto the road because of their communist beliefs. In a fire - lit scene, Guevara and Granado ashamedly admit to the couple that they are not out looking for work as well. The duo then accompanies the couple to the Chuquicamata copper mine, where Guevara becomes angry at the treatment of the workers."
+      },
+      {
+        "title": "List of McLeod's Daughters characters",
+        "text": "Tess and Nick eventually rekindle their relationship and get married. Not long after, Nick takes a job on a farm in Argentina, and they leave Drover's. Tess returns after a year, announcing that she's pregnant. While expecting Nick to follow her home shortly, Tess learns that his plane has gone missing and he is assumed dead. Tess begins to mourn him, but Nick is found alive and returns to Drover's. They decide to return to Argentina for another three years, and Tess is not seen on the show again, though she and Nick are referenced by other characters periodically."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__75207_46837||1||where do fuser and alberto meet the indigenous couple who were traveling to look for work||w062129,w046547,w010304",
+    "question_id": "2hop__75207_46837",
+    "hop": 1,
+    "question": "where do fuser and alberto meet the indigenous couple who were traveling to look for work",
+    "passages": [
+      {
+        "title": "The Motorcycle Diaries (film)",
+        "text": "During their expedition, Guevara and Granado encounter the poverty of the indigenous peasants, and the movie assumes a greater seriousness once the men gain a better sense of the disparity between the ``haves ''(to which they belong) and the obviously exploited`` have - nots'' (who make up the majority of those they encounter) by traveling on foot. In Chile, for instance, they encounter a penniless and persecuted couple forced onto the road because of their communist beliefs. In a fire - lit scene, Guevara and Granado ashamedly admit to the couple that they are not out looking for work as well. The duo then accompanies the couple to the Chuquicamata copper mine, where Guevara becomes angry at the treatment of the workers."
+      },
+      {
+        "title": "Matt Saracen",
+        "text": "Julie visits Matt in Chicago on her way back to college after an incident with her History TA. Even though Julie says that she does not fit in Matt's life anymore, the two quickly resume their relationship. Before Julie leaves, Matt tells her that they will figure out a way to make things work. Matt surprises Julie and his grandmother by returning home for Christmas. He tells Julie that he wants to be with her forever and proposes, in front of the Alamo Freeze. Despite worries from Coach Taylor and Tami, the young couple convinces them that they are making the right choice. In the final moments of the series, which occurs eight months later, the two are shown happily living together in Chicago."
+      },
+      {
+        "title": "Indigenous peoples of the Americas",
+        "text": "The \"General Law of Linguistic Rights of the Indigenous Peoples\" grants all indigenous languages spoken in Mexico, regardless of the number of speakers, the same validity as Spanish in all territories in which they are spoken, and indigenous peoples are entitled to request some public services and documents in their native languages. Along with Spanish, the law has granted them \u2014 more than 60 languages \u2014 the status of \"national languages\". The law includes all indigenous languages of the Americas regardless of origin; that is, it includes the indigenous languages of ethnic groups non-native to the territory. As such the National Commission for the Development of Indigenous Peoples recognizes the language of the Kickapoo, who immigrated from the United States, and recognizes the languages of the Guatemalan indigenous refugees. The Mexican government has promoted and established bilingual primary and secondary education in some indigenous rural communities. Nonetheless, of the indigenous peoples in Mexico, only about 67% of them (or 5.4% of the country's population) speak an indigenous language and about a sixth do not speak Spanish (1.2% of the country's population)."
+      }
+    ],
+    "reason": "p5_hop1_recovery"
+  },
+  {
+    "context_key": "2hop__175168_110222||1||For \"The Painter's Studio\", identify the following: creator.||w089782,w078833,w004596",
+    "question_id": "2hop__175168_110222",
+    "hop": 1,
+    "question": "For \"The Painter's Studio\", identify the following: creator.",
+    "passages": [
+      {
+        "title": "The Painter's Studio",
+        "text": "The Painter's Studio: A real allegory summing up seven years of my artistic and moral life (\"L'Atelier du peintre\") is an 1855 oil on canvas painting by Gustave Courbet. It is located in the Mus\u00e9e d'Orsay in Paris, France."
+      },
+      {
+        "title": "Luncheon in the Studio",
+        "text": "Luncheon in the Studio (or The Luncheon) is an 1868 oil painting by \u00c9douard Manet. Partially a portrait of 16-year-old L\u00e9on Leenhoff \u2014 the son of Suzanne Leenhoff before her 1863 marriage to Manet, and possibly the son of Manet or Manet's father Auguste \u2014 it is also an enigmatic work that has received limited attention within Manet's oeuvre. Critic Nan Stalnaker notes that \"despite continued questions about its meaning, the work is acknowledged to be brilliantly painted and a major Manet work\"."
+      },
+      {
+        "title": "The Creation of Adam",
+        "text": "The Creation of Adam () is a fresco painting by Italian artist Michelangelo, which forms part of the Sistine Chapel's ceiling, painted c. 1508\u20131512. It illustrates the Biblical creation narrative from the Book of Genesis in which God gives life to Adam, the first man. The fresco is part of a complex iconographic scheme and is chronologically the fourth in the series of panels depicting episodes from Genesis."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__175168_110222||2||The date of birth of Gustave Courbet is?||w007394,w056438,w089782",
+    "question_id": "2hop__175168_110222",
+    "hop": 2,
+    "question": "The date of birth of Gustave Courbet is?",
+    "passages": [
+      {
+        "title": "Gustave Courbet",
+        "text": "Jean D\u00e9sir\u00e9 Gustave Courbet (; 10 June 1819 \u2013 31 December 1877) was a French painter who led the Realism movement in 19th-century French painting. Committed to painting only what he could see, he rejected academic convention and the Romanticism of the previous generation of visual artists. His independence set an example that was important to later artists, such as the Impressionists and the Cubists. Courbet occupies an important place in 19th-century French painting as an innovator and as an artist willing to make bold social statements through his work."
+      },
+      {
+        "title": "A Burial At Ornans",
+        "text": "A Burial At Ornans (, also known as A Funeral At Ornans) is a painting of 1849\u201350 by Gustave Courbet, and one of the major turning points of 19th-century French art. The painting records the funeral in September 1848 of his great-uncle in the painter's birthplace, the small town of Ornans. It treats an ordinary provincial funeral with unflattering realism, and on the giant scale traditionally reserved for the heroic or religious scenes of history painting. Its exhibition at the 1850\u201351 Paris Salon created an \"explosive reaction\" and brought Courbet instant fame. It is currently displayed at the Mus\u00e9e d'Orsay in Paris, France."
+      },
+      {
+        "title": "The Painter's Studio",
+        "text": "The Painter's Studio: A real allegory summing up seven years of my artistic and moral life (\"L'Atelier du peintre\") is an 1855 oil on canvas painting by Gustave Courbet. It is located in the Mus\u00e9e d'Orsay in Paris, France."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__61714_89309||1||who is pam married to on the office||w092416,w092411,w092410",
+    "question_id": "2hop__61714_89309",
+    "hop": 1,
+    "question": "who is pam married to on the office",
+    "passages": [
+      {
+        "title": "Pam Beesly",
+        "text": "The ``will they or wo n't they ''tension between Jim and Pam is a strong storyline in the early episodes of The Office, encompassing much of Seasons 1 to 3. In the opener of Season 4, the two characters are revealed to be dating, and as such, other character romances, such as the romance between fellow co-workers Dwight Schrute and Angela Martin, begin to move more toward the forefront of episodes. In Season 6, Jim and Pam are married in the season's 4th and 5th episodes (hour long), a feat considered noteworthy by many television critics, as bringing together the two lead love interests in a television series is often thought to be a risky venture. Their child is born in the second half of the season, during another hour long,`` The Delivery''. Pam and Jim's second child is born during season 8. In season 9, their marriage becomes strained when Jim takes up a second job in Philadelphia. They ultimately decide to leave Dunder Mifflin together so Jim can pursue his dream job."
+      },
+      {
+        "title": "The Office (American TV series)",
+        "text": "Jim and Pam marry and have a baby named Cecelia Marie Halpert. Meanwhile, Andy and Erin develop mutual interest in one another, but find their inherent awkwardness inhibits his attempts to ask her out on a date. Rumors of bankruptcy begin to surround Dunder Mifflin, and by Christmas, Wallace announces to the branch that Dunder Mifflin has accepted a buyout from Sabre Corporation, a printer company. While Wallace and other executives are let go, the Scranton office survives due to its relative success within the company, and Michael Scott is now the highest level employee at Dunder Mifflin.  In the season finale, Dwight buys the office park. Michael agrees to make an announcement to the press regarding a case of faulty printers. When Jo Bennet, Sabre CEO, asks how she can repay him, Michael responds that she could bring Holly back to the Scranton branch."
+      },
+      {
+        "title": "Pam Beesly",
+        "text": "Pamela Morgan Halpert (n\u00e9e Beesly) is a fictional character on the U.S. television sitcom The Office, played by Jenna Fischer. Her counterpart in the original UK series of The Office is Dawn Tinsley. Her character is initially the receptionist at the paper distribution company Dunder Mifflin, before becoming a saleswoman and eventually office administrator until her termination in the series finale. Her character is shy, growing assertive but amiable, and artistically inclined, and shares romantic interest with Jim Halpert, whom she begins dating in the fourth season and marries and starts a family with as the series continues."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__61714_89309||2||what was the date of Jim Halpert and pams wedding||w092406,w092416,w092414",
+    "question_id": "2hop__61714_89309",
+    "hop": 2,
+    "question": "what was the date of Jim Halpert and pams wedding",
+    "passages": [
+      {
+        "title": "Pam Beesly",
+        "text": "Jim and Pam marry early in the season, at Niagara Falls, during the highly anticipated, hour long episode, ``Niagara ''. The ending of the episode, in which their co-workers dance down the aisle, is an imitation of a viral YouTube video -- JK Wedding Entrance Dance. Following the wedding, a multi-episode story arc begins in which it is revealed that Michael hooked up with Pam's mother the night of the wedding. The two break up during`` Double Date'', an episode that ends with Pam slapping Michael in response to his actions."
+      },
+      {
+        "title": "Pam Beesly",
+        "text": "The ``will they or wo n't they ''tension between Jim and Pam is a strong storyline in the early episodes of The Office, encompassing much of Seasons 1 to 3. In the opener of Season 4, the two characters are revealed to be dating, and as such, other character romances, such as the romance between fellow co-workers Dwight Schrute and Angela Martin, begin to move more toward the forefront of episodes. In Season 6, Jim and Pam are married in the season's 4th and 5th episodes (hour long), a feat considered noteworthy by many television critics, as bringing together the two lead love interests in a television series is often thought to be a risky venture. Their child is born in the second half of the season, during another hour long,`` The Delivery''. Pam and Jim's second child is born during season 8. In season 9, their marriage becomes strained when Jim takes up a second job in Philadelphia. They ultimately decide to leave Dunder Mifflin together so Jim can pursue his dream job."
+      },
+      {
+        "title": "Jim Halpert",
+        "text": "In ``The Merger '', Jim's and Pam's reunion is awkward. Pam is overjoyed, but Jim is clearly uncomfortable. He lets Pam know that he is seeing someone, and gradually Karen is introduced as his girlfriend. As Jim settles back in at Scranton, he uses his promotion as an excuse to avoid his old interactions and pranks with Pam, claiming that pulling pranks is not appropriate for his position. However, in time, Jim does return to his old ways, especially targeting Andy Bernard, a Stamford transfer, and Dwight."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__61714_89309||2||what was the date of Jim Halpert and pams wedding||w003511,w092405,w092416",
+    "question_id": "2hop__61714_89309",
+    "hop": 2,
+    "question": "what was the date of Jim Halpert and pams wedding",
+    "passages": [
+      {
+        "title": "Pam Beesly",
+        "text": "Pamela Morgan Halpert (n\u00e9e Beesly; born March 25, 1979) is a fictional character on the U.S. television sitcom The Office, played by Jenna Fischer. Her counterpart in the original UK series of The Office is Dawn Tinsley. Her character is initially the receptionist at the paper distribution company Dunder Mifflin, before becoming a saleswoman and eventually office administrator until her termination in the series finale. Her character is shy, growing assertive but amiable, and artistically inclined, and shares romantic interest with Jim Halpert, whom she begins dating in the fourth season and marries and starts a family with as the series continues."
+      },
+      {
+        "title": "Jim Halpert",
+        "text": "His character serves as the intelligent, mild - mannered straight man role to Michael, although it is also defined by a rivalrous pranking on fellow salesman Dwight Schrute and a romantic interest in receptionist Pam Beesly, whom he begins dating in the fourth season, marries in the sixth, and has children with in the sixth and eighth."
+      },
+      {
+        "title": "Pam Beesly",
+        "text": "The ``will they or wo n't they ''tension between Jim and Pam is a strong storyline in the early episodes of The Office, encompassing much of Seasons 1 to 3. In the opener of Season 4, the two characters are revealed to be dating, and as such, other character romances, such as the romance between fellow co-workers Dwight Schrute and Angela Martin, begin to move more toward the forefront of episodes. In Season 6, Jim and Pam are married in the season's 4th and 5th episodes (hour long), a feat considered noteworthy by many television critics, as bringing together the two lead love interests in a television series is often thought to be a risky venture. Their child is born in the second half of the season, during another hour long,`` The Delivery''. Pam and Jim's second child is born during season 8. In season 9, their marriage becomes strained when Jim takes up a second job in Philadelphia. They ultimately decide to leave Dunder Mifflin together so Jim can pursue his dream job."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__278022_71701||1||For \"Wang Yue\", identify the following: place of death.||w087666,w031162,w012209",
+    "question_id": "2hop__278022_71701",
+    "hop": 1,
+    "question": "For \"Wang Yue\", identify the following: place of death.",
+    "passages": [
+      {
+        "title": "Death of Wang Yue",
+        "text": "Wang Yue (), also known as \"Little Yue Yue\" (), was a two-year-old Chinese girl who was run over by two vehicles on the afternoon of 13 October 2011 in a narrow road in Foshan, Guangdong. As she lay bleeding on the road for more than seven minutes, at least 18 passers-by skirted around her body, ignoring her. She was eventually helped by a female rubbish scavenger and sent to a hospital for treatment, but succumbed to her injuries and died eight days later. The closed-circuit television recording of the incident was uploaded onto the Internet, and quickly stirred widespread reaction in China and overseas. Many commentators saw this as indicative of a growing apathy in contemporary Chinese society."
+      },
+      {
+        "title": "Peng Yue",
+        "text": "In 196 BC, Liu Bang led an army to suppress a rebellion by Chen Xi, the Marquis of Yangxia, and he requested reinforcements from Peng Yue. Peng Yue claimed to be ill and sent his subordinates to help Liu Bang in place of himself. After Chen Xi's rebellion was quelled, Liu Bang heard rumours that Peng Yue was intending to rebel against him as well, and he had Peng arrested. Peng Yue was demoted to the status of a commoner and exiled to the remote Qingyi County (in present-day Ya'an, Sichuan). Along the way, Peng Yue encountered Empress L\u00fc Zhi, who wanted to have him killed. He pleaded with her to spare his life and let him return home to Changyi, and the empress pretended to agree. Peng Yue was brought back to Luoyang where he was subsequently executed. Empress L\u00fc ordered his clan be put to death as well. Peng Yue's corpse was minced into pieces, salted like meat, and distributed to all the noble families of China, who found this very disturbing."
+      },
+      {
+        "title": "Wang Yanhan",
+        "text": "Wang Yanhan (\u738b\u5ef6\u7ff0) (died January 14, 927), courtesy name Ziyi (\u5b50\u9038), was a ruler of the Chinese Five Dynasties and Ten Kingdoms period state Min. He ruled briefly after the death of his father Wang Shenzhi (Prince Zhongyi) without a regal title, but later declared himself king. Just two months after declaring himself king, he was overthrown and killed in a revolt by his adoptive brother Wang Yanbing and younger biological brother Wang Yanjun. Wang Yanjun took over the state thereafter."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__278022_71701||2||what year did the japanese get to Foshan, Guangdong and the rest of guangdong province||w087652,w021725,w034495",
+    "question_id": "2hop__278022_71701",
+    "hop": 2,
+    "question": "what year did the japanese get to Foshan, Guangdong and the rest of guangdong province",
+    "passages": [
+      {
+        "title": "Twenty-First Army (Japan)",
+        "text": "On October 12, the 18th and 104th Divisions landed, followed by command units the following day. By October 21, the provincial capital of Guangzhou was under Japanese control. The IJA 5th Division continued to advance up the Pearl River and by November 5 had taken the city of Foshan. By the end of November, the entire province was under Japanese control."
+      },
+      {
+        "title": "Yunfu",
+        "text": "Yunfu, formerly romanized as Wanfow, is a prefecture-level city in western Guangdong province, People's Republic of China. It borders Zhaoqing to the north, Foshan to the east, Jiangmen to the southwest, Yangjiang to the south, Maoming to the southwest, and the autonomous region of Guangxi to the west."
+      },
+      {
+        "title": "Treaty of San Francisco",
+        "text": "Treaty of San Francisco (\u30b5\u30f3\u30d5\u30e9\u30f3\u30b7\u30b9\u30b3\u8b1b\u548c\u6761\u7d04, San - Furanshisuko k\u014dwa - J\u014dyaku), Peace Treaty with Japan (\u65e5\u672c\u56fd\u3068\u306e\u5e73\u548c\u6761\u7d04, Nihon - koku tono Heiwa - J\u014dyaku) or commonly known as the Treaty of Peace with Japan, Peace Treaty of San Francisco, or San Francisco Peace Treaty), mostly between Japan and the Allied Powers, was officially signed by 48 nations on September 8, 1951, in San Francisco. It came into force on April 28, 1952 and officially ended the American - led Allied Occupation of Japan. According to Article 11 of the Treaty, Japan accepts the judgments of the International Military Tribunal for the Far East and of other Allied War Crimes Courts imposed on Japan both within and outside Japan."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__278022_71701||1||For \"Wang Yue\", identify the following: place of death.||w087666,w012206,w003919",
+    "question_id": "2hop__278022_71701",
+    "hop": 1,
+    "question": "For \"Wang Yue\", identify the following: place of death.",
+    "passages": [
+      {
+        "title": "Death of Wang Yue",
+        "text": "Wang Yue (), also known as \"Little Yue Yue\" (), was a two-year-old Chinese girl who was run over by two vehicles on the afternoon of 13 October 2011 in a narrow road in Foshan, Guangdong. As she lay bleeding on the road for more than seven minutes, at least 18 passers-by skirted around her body, ignoring her. She was eventually helped by a female rubbish scavenger and sent to a hospital for treatment, but succumbed to her injuries and died eight days later. The closed-circuit television recording of the incident was uploaded onto the Internet, and quickly stirred widespread reaction in China and overseas. Many commentators saw this as indicative of a growing apathy in contemporary Chinese society."
+      },
+      {
+        "title": "Wang Yuanying",
+        "text": "Wang Yuanying (\u738b\u5143\u81ba) (892 \u2013 August 13, 913), courtesy name Changmei (\u660c\u7f8e), n\u00e9 Wang Zongyi (\u738b\u5b97\u61ff), named Wang Yuantan (\u738b\u5143\u5766) from 910 to 912, was a crown prince of the Chinese Five Dynasties and Ten Kingdoms period state Former Shu, during most of the reign of his father, the founding emperor Wang Jian (Emperor Taizu). He was killed during an uprising he started against the powerful official Tang Daoxi and posthumously demoted to commoner rank."
+      },
+      {
+        "title": "Pataliputra",
+        "text": "Two important early Buddhist councils are recorded in early Buddhist texts as being held here, the First Buddhist council immediately following the death of the Buddha and the Second Buddhist council in the reign of Ashoka. Jain and Brahmanical sources identify Udayabhadra, son of Ajatashatru, as the king who first established Pataliputra as the capital of Magadha."
+      }
+    ],
+    "reason": "p5_hop1_recovery"
+  },
+  {
+    "context_key": "2hop__37097_86208||1||Majority of Egypt people live near what river?||w064290,w100308,w068071",
+    "question_id": "2hop__37097_86208",
+    "hop": 1,
+    "question": "Majority of Egypt people live near what river?",
+    "passages": [
+      {
+        "title": "Egypt",
+        "text": "With over 90 million inhabitants, Egypt is the most populous country in North Africa and the Arab World, the third-most populous in Africa (after Nigeria and Ethiopia), and the fifteenth-most populous in the world. The great majority of its people live near the banks of the Nile River, an area of about 40,000 square kilometres (15,000 sq mi), where the only arable land is found. The large regions of the Sahara desert, which constitute most of Egypt's territory, are sparsely inhabited. About half of Egypt's residents live in urban areas, with most spread across the densely populated centres of greater Cairo, Alexandria and other major cities in the Nile Delta."
+      },
+      {
+        "title": "Egypt",
+        "text": "Ethnic Egyptians are by far the largest ethnic group in the country, constituting 91% of the total population. Ethnic minorities include the Abazas, Turks, Greeks, Bedouin Arab tribes living in the eastern deserts and the Sinai Peninsula, the Berber-speaking Siwis (Amazigh) of the Siwa Oasis, and the Nubian communities clustered along the Nile. There are also tribal Beja communities concentrated in the south-eastern-most corner of the country, and a number of Dom clans mostly in the Nile Delta and Faiyum who are progressively becoming assimilated as urbanisation increases."
+      },
+      {
+        "title": "Nile",
+        "text": "The Nile (Arabic: \u0627\u0644\u0646\u064a\u0644\u200e, written as al-N\u012bl; pronounced as an-N\u012bl) is a major north-flowing river in northeastern Africa, and is the longest river in Africa and the disputed longest river in the world (Brazilian government claims that the Amazon River is longer than the Nile). The Nile, which is about 6,650 km (4,130 mi) long, is an \"international\" river as its drainage basin covers eleven countries, namely, Tanzania, Uganda, Rwanda, Burundi, the Democratic Republic of the Congo, Kenya, Ethiopia, Eritrea, South Sudan, Republic of the Sudan and Egypt. In particular, the Nile is the primary water source of Egypt and Sudan.The river Nile has two major tributaries, the White Nile and Blue Nile. The White Nile is considered to be the headwaters and primary stream of the Nile itself. The Blue Nile, however, is the source of most of the water and silt. The White Nile is longer and rises in the Great Lakes region of central Africa, with the most distant source still undetermined but located in either Rwanda or Burundi. It flows north through Tanzania, Lake Victoria, Uganda and South Sudan.  The Blue Nile begins at Lake Tana in Ethiopia and flows into Sudan from the southeast. The two rivers meet just north of the Sudanese capital of Khartoum.The northern section of the river flows north almost entirely through the Sudanese desert to Egypt, then ends in a large delta and flows into the Mediterranean Sea. Egyptian civilization and Sudanese kingdoms have depended on the river since ancient times. Most of the population and cities of Egypt lie along those parts of the Nile valley north of Aswan, and nearly all the cultural and historical sites of Ancient Egypt are found along river banks."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__37097_86208||2||when does Nile flood every year||w068106,w061092,w068071",
+    "question_id": "2hop__37097_86208",
+    "hop": 2,
+    "question": "when does Nile flood every year",
+    "passages": [
+      {
+        "title": "Flooding of the Nile",
+        "text": "The flooding of the Nile (Arabic: \u0639\u064a\u062f \u0648\u0641\u0627\u0621 \u0627\u0644\u0646\u064a\u0644 \u200e, translit. eid wafa al - nayl) has been an important natural cycle in Egypt since ancient times. It is celebrated by Egyptians as an annual holiday for two weeks starting August 15, known as Wafaa El - Nil. It is also celebrated in the Coptic Church by ceremonially throwing a martyr's relic into the river, hence the name, The Martyr's Finger (Coptic: \u2ca1\u2c93\u2ca7\u2c8f\u2c83 \u2c9b\u2c99\u2c81\u2ca3\u2ca7\u2c8f\u2ca3\u2c9f\u2ca5, Arabic: Esba `al - shah\u012bd \u200e). Ancient Egyptians believed that the Nile flooded every year because of Isis's tears of sorrow for her dead husband, Osiris."
+      },
+      {
+        "title": "Flooding of the Nile",
+        "text": "The flooding of the Nile is the result of the yearly monsoon between May and August causing enormous precipitations on the Ethiopian Highlands whose summits reach heights of up to 4550 m (14,928 ft). Most of this rainwater is taken by the Blue Nile and by the Atbarah River into the Nile, a less important amount is flowing through the Sobat and the White Nile into the Nile. During this short period, those rivers contribute up to ninety percent of the water of the Nile and most of the sedimentation carried by it, but after the rainy season, dwindle to minor rivers."
+      },
+      {
+        "title": "Nile",
+        "text": "The Nile (Arabic: \u0627\u0644\u0646\u064a\u0644\u200e, written as al-N\u012bl; pronounced as an-N\u012bl) is a major north-flowing river in northeastern Africa, and is the longest river in Africa and the disputed longest river in the world (Brazilian government claims that the Amazon River is longer than the Nile). The Nile, which is about 6,650 km (4,130 mi) long, is an \"international\" river as its drainage basin covers eleven countries, namely, Tanzania, Uganda, Rwanda, Burundi, the Democratic Republic of the Congo, Kenya, Ethiopia, Eritrea, South Sudan, Republic of the Sudan and Egypt. In particular, the Nile is the primary water source of Egypt and Sudan.The river Nile has two major tributaries, the White Nile and Blue Nile. The White Nile is considered to be the headwaters and primary stream of the Nile itself. The Blue Nile, however, is the source of most of the water and silt. The White Nile is longer and rises in the Great Lakes region of central Africa, with the most distant source still undetermined but located in either Rwanda or Burundi. It flows north through Tanzania, Lake Victoria, Uganda and South Sudan.  The Blue Nile begins at Lake Tana in Ethiopia and flows into Sudan from the southeast. The two rivers meet just north of the Sudanese capital of Khartoum.The northern section of the river flows north almost entirely through the Sudanese desert to Egypt, then ends in a large delta and flows into the Mediterranean Sea. Egyptian civilization and Sudanese kingdoms have depended on the river since ancient times. Most of the population and cities of Egypt lie along those parts of the Nile valley north of Aswan, and nearly all the cultural and historical sites of Ancient Egypt are found along river banks."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__37097_86208||2||when does Nile flood every year||w061092,w068106,w089200",
+    "question_id": "2hop__37097_86208",
+    "hop": 2,
+    "question": "when does Nile flood every year",
+    "passages": [
+      {
+        "title": "Flooding of the Nile",
+        "text": "The flooding of the Nile is the result of the yearly monsoon between May and August causing enormous precipitations on the Ethiopian Highlands whose summits reach heights of up to 4550 m (14,928 ft). Most of this rainwater is taken by the Blue Nile and by the Atbarah River into the Nile, a less important amount is flowing through the Sobat and the White Nile into the Nile. During this short period, those rivers contribute up to ninety percent of the water of the Nile and most of the sedimentation carried by it, but after the rainy season, dwindle to minor rivers."
+      },
+      {
+        "title": "Flooding of the Nile",
+        "text": "The flooding of the Nile (Arabic: \u0639\u064a\u062f \u0648\u0641\u0627\u0621 \u0627\u0644\u0646\u064a\u0644 \u200e, translit. eid wafa al - nayl) has been an important natural cycle in Egypt since ancient times. It is celebrated by Egyptians as an annual holiday for two weeks starting August 15, known as Wafaa El - Nil. It is also celebrated in the Coptic Church by ceremonially throwing a martyr's relic into the river, hence the name, The Martyr's Finger (Coptic: \u2ca1\u2c93\u2ca7\u2c8f\u2c83 \u2c9b\u2c99\u2c81\u2ca3\u2ca7\u2c8f\u2ca3\u2c9f\u2ca5, Arabic: Esba `al - shah\u012bd \u200e). Ancient Egyptians believed that the Nile flooded every year because of Isis's tears of sorrow for her dead husband, Osiris."
+      },
+      {
+        "title": "Oxyrhynchus",
+        "text": "For more than 1000 years, the inhabitants of Bahnasa dumped garbage at a series of sites out in the desert sands beyond the town limits. The fact that the town was built on a canal rather than on the Nile itself was important, because this meant that the area did not flood every year with the rising of the river, as did the districts along the riverbank. When the canals dried up, the water table fell and never rose again. The area west of the Nile has virtually no rain, so the garbage dumps of Oxyrhynchus were gradually covered with sand and were forgotten for another 1000 years."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__9238_9237||1||Where is the Marshall Islands International Airport located?||w091498,w035634,w091484",
+    "question_id": "2hop__9238_9237",
+    "hop": 1,
+    "question": "Where is the Marshall Islands International Airport located?",
+    "passages": [
+      {
+        "title": "Marshall Islands International Airport",
+        "text": "Marshall Islands International Airport , also known as Amata Kabua International Airport, is located in the western part of Rairok on the south side of Majuro Atoll, the capital of the Republic of the Marshall Islands. The airport was built during World War II (1943) on Anenelibw and Lokojbar islets. It replaced Majuro Airfield, a coral-surfaced airstrip at Delap Island near the eastern end of Majuro Atoll that had been originally constructed by Japanese occupation forces in 1942."
+      },
+      {
+        "title": "Marshall Islands",
+        "text": "The Marshall Islands are served by the Marshall Islands International Airport in Majuro, the Bucholz Army Airfield in Kwajalein, and other small airports and airstrips."
+      },
+      {
+        "title": "Air Marshall Islands",
+        "text": "Air Marshall Islands is an airline based in Majuro, in the Marshall Islands. It is the flag carrier of the Marshall Islands, operating inter-island services in the Central Pacific. Its main base is Marshall Islands International Airport, Majuro."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__9238_9237||2||When did the first mosque in Rairok, Majuro Atoll, the capital of the Republic of the Marshall Islands open?||w091498,w043504,w091484",
+    "question_id": "2hop__9238_9237",
+    "hop": 2,
+    "question": "When did the first mosque in Rairok, Majuro Atoll, the capital of the Republic of the Marshall Islands open?",
+    "passages": [
+      {
+        "title": "Marshall Islands International Airport",
+        "text": "Marshall Islands International Airport , also known as Amata Kabua International Airport, is located in the western part of Rairok on the south side of Majuro Atoll, the capital of the Republic of the Marshall Islands. The airport was built during World War II (1943) on Anenelibw and Lokojbar islets. It replaced Majuro Airfield, a coral-surfaced airstrip at Delap Island near the eastern end of Majuro Atoll that had been originally constructed by Japanese occupation forces in 1942."
+      },
+      {
+        "title": "Marshall Islands",
+        "text": "The Marshall Islands, officially the Republic of the Marshall Islands (Marshallese: Aolep\u0101n Aor\u014dkin M\u0327aje\u013c),[note 1] is an island country located near the equator in the Pacific Ocean, slightly west of the International Date Line. Geographically, the country is part of the larger island group of Micronesia. The country's population of 53,158 people (at the 2011 Census) is spread out over 29 coral atolls, comprising 1,156 individual islands and islets. The islands share maritime boundaries with the Federated States of Micronesia to the west, Wake Island to the north,[note 2] Kiribati to the south-east, and Nauru to the south. About 27,797 of the islanders (at the 2011 Census) live on Majuro, which contains the capital."
+      },
+      {
+        "title": "Air Marshall Islands",
+        "text": "Air Marshall Islands is an airline based in Majuro, in the Marshall Islands. It is the flag carrier of the Marshall Islands, operating inter-island services in the Central Pacific. Its main base is Marshall Islands International Airport, Majuro."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__9238_9237||2||When did the first mosque in Rairok, Majuro Atoll, the capital of the Republic of the Marshall Islands open?||w046447,w043504,w091498",
+    "question_id": "2hop__9238_9237",
+    "hop": 2,
+    "question": "When did the first mosque in Rairok, Majuro Atoll, the capital of the Republic of the Marshall Islands open?",
+    "passages": [
+      {
+        "title": "Marshall Islands",
+        "text": "Major religious groups in the Republic of the Marshall Islands include the United Church of Christ (formerly Congregational), with 51.5% of the population; the Assemblies of God, 24.2%; the Roman Catholic Church, 8.4%; and The Church of Jesus Christ of Latter-day Saints (Mormons), 8.3%; Also represented are Bukot Nan Jesus (also known as Assembly of God Part Two), 2.2%; Baptist, 1.0%; Seventh-day Adventists, 0.9%; Full Gospel, 0.7%; and the Baha'i Faith, 0.6%; Persons without any religious affiliation account for a very small percentage of the population. There is also a small community of Ahmadiyya Muslims based in Majuro, with the first mosque opening in the capital in September 2012."
+      },
+      {
+        "title": "Marshall Islands",
+        "text": "The Marshall Islands, officially the Republic of the Marshall Islands (Marshallese: Aolep\u0101n Aor\u014dkin M\u0327aje\u013c),[note 1] is an island country located near the equator in the Pacific Ocean, slightly west of the International Date Line. Geographically, the country is part of the larger island group of Micronesia. The country's population of 53,158 people (at the 2011 Census) is spread out over 29 coral atolls, comprising 1,156 individual islands and islets. The islands share maritime boundaries with the Federated States of Micronesia to the west, Wake Island to the north,[note 2] Kiribati to the south-east, and Nauru to the south. About 27,797 of the islanders (at the 2011 Census) live on Majuro, which contains the capital."
+      },
+      {
+        "title": "Marshall Islands International Airport",
+        "text": "Marshall Islands International Airport , also known as Amata Kabua International Airport, is located in the western part of Rairok on the south side of Majuro Atoll, the capital of the Republic of the Marshall Islands. The airport was built during World War II (1943) on Anenelibw and Lokojbar islets. It replaced Majuro Airfield, a coral-surfaced airstrip at Delap Island near the eastern end of Majuro Atoll that had been originally constructed by Japanese occupation forces in 1942."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__24661_66233||1||What league do the Carolina Hurricanes belong to?||w087764,w010137,w070584",
+    "question_id": "2hop__24661_66233",
+    "hop": 1,
+    "question": "What league do the Carolina Hurricanes belong to?",
+    "passages": [
+      {
+        "title": "North Carolina",
+        "text": "North Carolina is home to three major league sports franchises: the Carolina Panthers of the National Football League and the Charlotte Hornets of the National Basketball Association are based in Charlotte, while the Raleigh-based Carolina Hurricanes play in the National Hockey League. The Panthers and Hurricanes are the only two major professional sports teams that have the same geographical designation while playing in different metropolitan areas. The Hurricanes are the only major professional team from North Carolina to have won a league championship, having captured the Stanley Cup in 2006. North Carolina is also home to Charlotte Hounds of the Major League Lacrosse."
+      },
+      {
+        "title": "Raleigh, North Carolina",
+        "text": "The National Hockey League's Carolina Hurricanes franchise moved to Raleigh in 1997 from Hartford, Connecticut (where it was known as the Hartford Whalers). The team played its first two seasons more than 60 miles away at Greensboro Coliseum while its home arena, Raleigh Entertainment and Sports Arena (later RBC Center and now PNC Arena), was under construction. The Hurricanes are the only major league (NFL, NHL, NBA, MLB) professional sports team in North Carolina to have won a championship, winning the Stanley Cup in 2006, over the Edmonton Oilers. The city played host to the 2011 NHL All-Star Game."
+      },
+      {
+        "title": "Raleigh, North Carolina",
+        "text": "Several other professional sports leagues have had former franchises (now defunct) in Raleigh, including the Raleigh IceCaps of the ECHL (1991\u20131998); Carolina Cobras of the Arena Football League (2000\u20132004); the Raleigh\u2013Durham Skyhawks of the World League of American Football (1991); the Raleigh Bullfrogs of the Global Basketball Association (1991\u20131992); the Raleigh Cougars of the United States Basketball League (1997\u20131999); and most recently, the Carolina Courage of the Women's United Soccer Association (2000\u20132001 in Chapel Hill, 2001\u20132003 in suburban Cary), which won that league's championship Founders Cup in 2002."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__24661_66233||2||when does the new season of National Hockey League start||w088016,w088048,w088056",
+    "question_id": "2hop__24661_66233",
+    "hop": 2,
+    "question": "when does the new season of National Hockey League start",
+    "passages": [
+      {
+        "title": "2018\u201319 NHL season",
+        "text": "The 2018 -- 19 NHL season will be the 102nd season of operation (101st season of play) of the National Hockey League. 31 teams will be competing in an 82 - game regular season. The regular season is scheduled to begin on October 3, 2018, and will end on April 6, 2019. The 2019 Stanley Cup playoffs will then begin a few days afterwards, with the Stanley Cup Finals held in early June."
+      },
+      {
+        "title": "2017\u201318 NHL season",
+        "text": "The 2017 -- 18 NHL season is the 101st season of operation (100th season of play) of the National Hockey League. With the addition of a new expansion team, the Vegas Golden Knights, 31 teams compete in an 82 - game regular season. The regular season began on October 4, 2017, and will end on April 7, 2018. The 2018 Stanley Cup playoffs will then begin a few days afterwards, with the Stanley Cup Finals held in early June."
+      },
+      {
+        "title": "2018\u201319 NHL season",
+        "text": "The 2018 -- 19 NHL season is the 102nd season of operation (101st season of play) of the National Hockey League. 31 teams are competing in an 82 - game regular season. The regular season began on October 3, 2018, and will end on April 6, 2019. The 2019 Stanley Cup playoffs will begin a few days afterwards, with the Stanley Cup Finals held in late May to early June."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__142699_67465||1||Which artist or group performed On and On and Beyond?||w090939,w012318,w100669",
+    "question_id": "2hop__142699_67465",
+    "hop": 1,
+    "question": "Which artist or group performed On and On and Beyond?",
+    "passages": [
+      {
+        "title": "On and On and Beyond",
+        "text": "On and On and Beyond is the debut extended play by American rapper Mac Miller. It was released digitally on March 29, 2011. The tracks \"Another Night\", and \"Live Free\" were previously released on Mac Miller's 2009 mixtape \"The High Life\", while \"Life Ain't Easy\", and \"In the Air\" are taken from 2011's \"Best Day Ever\". The EP entered the US \"Billboard\" 200 on April 16 2011 at number 55 on the chart."
+      },
+      {
+        "title": "Off & On",
+        "text": "\"Off & On\" is a pop song released by British recording artist Sophie Ellis-Bextor as the fifth overall single from her fourth studio album, \"Make a Scene\". It was released on 11 April 2011, exclusively in the Russian Federation as a digital download, a week before the release of the album there. Ellis-Bextor appeared on various talk shows in the United Kingdom to promote the song, including \"The Rob Brydon Show\", despite it not being released as a single there."
+      },
+      {
+        "title": "Live and Beyond",
+        "text": "Live And Beyond is the first, live album by Eric Johnson's side-project Alien Love Child. The album was recorded in 2000, Texas and features Chris Maresh on bass guitar and Bill Maddox on drums with guest vocals by Malford Milligan. It also features one studio recorded track, \"World of Trouble\". The song \"Rain\" written by Chris Maresh was nominated for a Grammy Award for Best Pop Instrumental Performance in 2002."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__142699_67465||2||when did Mac Miller release best day ever||w013338,w090939,w090965",
+    "question_id": "2hop__142699_67465",
+    "hop": 2,
+    "question": "when did Mac Miller release best day ever",
+    "passages": [
+      {
+        "title": "Best Day Ever (mixtape)",
+        "text": "Best Day Ever is the fifth mixtape by American rapper Mac Miller. This mixtape was released online March 11, 2011. Over 20,000 viewers joined Miller for a live video stream just prior to releasing the tape. The mixtape consists of 16 songs produced by nine producers (predominantly ID Labs)."
+      },
+      {
+        "title": "On and On and Beyond",
+        "text": "On and On and Beyond is the debut extended play by American rapper Mac Miller. It was released digitally on March 29, 2011. The tracks \"Another Night\", and \"Live Free\" were previously released on Mac Miller's 2009 mixtape \"The High Life\", while \"Life Ain't Easy\", and \"In the Air\" are taken from 2011's \"Best Day Ever\". The EP entered the US \"Billboard\" 200 on April 16 2011 at number 55 on the chart."
+      },
+      {
+        "title": "Blue Slide Park",
+        "text": "Blue Slide Park is the debut studio album by American rapper Mac Miller. It was released on November 8, 2011, by Rostrum Records. In July 2011, the title was announced, having been named after a section of Frick Park (which is known as \"Blue Slide Park\") in Pittsburgh. The park section is at the corner of Beechwood Blvd and Nicholson Street, which is just two blocks from Taylor Allderdice High School where Miller attended. The album cover was designed by his older brother Miller McCormick and Redtape Design."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__136179_13529||1||Who is the Iglesia Maradoniana named after?||w076390,w062116,w006925",
+    "question_id": "2hop__136179_13529",
+    "hop": 1,
+    "question": "Who is the Iglesia Maradoniana named after?",
+    "passages": [
+      {
+        "title": "Iglesia Maradoniana",
+        "text": "The Iglesia Maradoniana (; literally \"Maradonian Church\") is a religion, created by fans of the retired Argentine football player Diego Maradona, whom they believe to be the best player of all time."
+      },
+      {
+        "title": "Esteban Laureano Maradona",
+        "text": "Esteban Laureano Maradona (born Esperanza, provincia de Santa Fe, Argentina 4 July 1895 \u2013 died Rosario, Argentina January 14, 1995) was a country doctor, naturalist, writer, and philanthropist. Maradona practiced medicine in the village of Estanislao del Campo, in the remote province of Formosa, for 50 years. Maradona moved to Paraguay during the Chaco War, where he was appointed director of Asuncion's Naval Hospital. He also worked with indigenous communities on economic, cultural, humanitarian, and social issues."
+      },
+      {
+        "title": "Iglesia de la Madre de Dios",
+        "text": "Iglesia de la Madre de Dios is a Roman Catholic church located in Almagro, Spain. It is situated in what was the Hospital de Nuestra Se\u00f1ora de La Mayor, on lots purchased by the town in 1546. It features late Gothic and Renaissance styles, a pattern found in other parts of Castile-La Mancha as well. It is the largest church in the province, surpassing even the Cathedral of Ciudad Real. The facade, with large buttresses, has a large rose window of brick dated 1602. The tower, built unfinished on the right side of the facade, is the work of Benito de Soto."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__136179_13529||2||When was Diego Maradona signed by Barcelona?||w091164,w006486,w091248",
+    "question_id": "2hop__136179_13529",
+    "hop": 2,
+    "question": "When was Diego Maradona signed by Barcelona?",
+    "passages": [
+      {
+        "title": "FC Barcelona",
+        "text": "In June 1982, Diego Maradona was signed for a world record fee of \u00a35 million from Boca Juniors. In the following season, under coach Luis, Barcelona won the Copa del Rey, beating Real Madrid. However, Maradona's time with Barcelona was short-lived and he soon left for Napoli. At the start of the 1984\u201385 season, Terry Venables was hired as manager and he won La Liga with noteworthy displays by German midfielder Bernd Schuster. The next season, he took the team to their second European Cup final, only to lose on penalties to Steaua Bucure\u015fti during a dramatic evening in Seville."
+      },
+      {
+        "title": "Diego Maradona",
+        "text": "On 20 October 1976, Maradona made his professional debut for Argentinos Juniors, 10 days before his 16th birthday. He entered to the pitch wearing the number 16 jersey, and after the game said, \"That day I felt I had held the sky in my hands.\" Maradona scored his first goal in the Primera Divisi\u00f3n against Marplatense team San Lorenzo on 14 November 1976, two weeks after turning 16. Maradona spent five years at Argentinos Juniors, from 1976 to 1981, scoring 115 goals in 167 appearances before his US$ 4 million transfer to Boca Juniors. Maradona received offers to join other clubs, including River Plate who offered to make him the club's best paid player. Nevertheless, Maradona expressed his will to be transferred to Boca Juniors, the team he always wanted to play for.Maradona signed a contract with Boca Juniors on 20 February 1981. He made his debut two days later against Talleres de C\u00f3rdoba, scoring twice in the club's 4\u20131 win. On 10 April, Maradona played his first Supercl\u00e1sico against River Plate at La Bombonera stadium. Boca defeated River 3\u20130 with Maradona scoring a goal after dribbling past Alberto Tarantini and Fillol. Despite the distrustful relationship between Maradona and Boca Juniors manager, Silvio Marzolini, Boca had a successful season, winning the league title after securing a point against Racing Club. That would be the only title won by Maradona in the Argentine domestic league."
+      },
+      {
+        "title": "FC Barcelona",
+        "text": "Founded in 1899 by a group of Swiss, English and Catalan footballers led by Joan Gamper, the club has become a symbol of Catalan culture and Catalanism, hence the motto \"M\u00e9s que un club\" (More than a club). Unlike many other football clubs, the supporters own and operate Barcelona. It is the second most valuable sports team in the world, worth $3.16 billion, and the world's second richest football club in terms of revenue, with an annual turnover of \u20ac560.8 million. The official Barcelona anthem is the \"Cant del Bar\u00e7a\", written by Jaume Picas and Josep Maria Espin\u00e0s."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__13548_13529||1||To whom was Messi's goal in the first leg of the Copa del Rey compared?||w091170,w091162,w009155",
+    "question_id": "2hop__13548_13529",
+    "hop": 1,
+    "question": "To whom was Messi's goal in the first leg of the Copa del Rey compared?",
+    "passages": [
+      {
+        "title": "Lionel Messi",
+        "text": "Messi opened the 2015 -- 16 season by scoring twice from free kicks in Barcelona's 5 -- 4 victory (after extra time) over Sevilla in the UEFA Super Cup. A subsequent 5 -- 1 aggregate defeat against Athletic Bilbao in the Supercopa de Espa\u00f1a ended their expressed hopes of a second sextuple, with Messi scoring his side's only goal. On 16 September, he became the youngest player to make 100 appearances in the UEFA Champions League in a 1 -- 1 away draw to Roma. On 26 September, Messi sustained an injury in Barcelona's match against Las Palmas; tests later confirmed that he suffered a tear in the medial collateral ligament of his left knee, ruling him out for six to eight weeks. He finally returned to the pitch on 21 November, making a substitute appearance in Barcelona's 4 -- 0 away win over rivals Real Madrid in El Cl\u00e1sico. Messi capped off the year by winning the 2015 FIFA Club World Cup Final on 20 December, collecting his fifth club trophy of 2015 as Barcelona went on to defeat River Plate 3 -- 0 in Yokohama. Messi also won the tournament's Silver Ball, despite missing the semi-final. On 30 December, Messi scored on his 500th appearance for Barcelona, in a 4 -- 0 home win over Real Betis."
+      },
+      {
+        "title": "Lionel Messi",
+        "text": "After a year at Barcelona's youth academy, La Masia, Messi was finally enrolled in the Royal Spanish Football Federation (RFEF) in February 2002. Now playing in all competitions, he befriended his teammates, among whom were Cesc F\u00e0bregas and Gerard Piqu\u00e9. After completing his growth hormone treatment aged 14, Messi became an integral part of the ``Baby Dream Team '', Barcelona's greatest - ever youth side. During his first full season (2002 -- 03), he was top scorer with 36 goals in 30 games for the Cadetes A, who won an unprecedented treble of the league and both the Spanish and Catalan cups. The Copa Catalunya final, a 4 -- 1 victory over Espanyol, became known in club lore as the partido de la m\u00e1scara, the final of the mask. A week after suffering a broken cheekbone during a league match, Messi was allowed to start the game on the condition that he wear a plastic protector; soon hindered by the mask, he took it off and scored two goals in 10 minutes before his substitution. At the close of the season, he received an offer to join Arsenal, his first from a foreign club, but while F\u00e0bregas and Piqu\u00e9 soon left for England, he chose to remain in Barcelona."
+      },
+      {
+        "title": "Lionel Messi",
+        "text": "Lionel Andr\u00e9s Messi was born on 24 June 1987 in Rosario, the third of four children of Jorge Messi, a steel factory manager, and his wife Celia Cuccittini, who worked in a magnet manufacturing workshop. On his father's side, he is of Italian and Spanish descent, the great-grandson of immigrants from the northcentral Adriatic Marche region of Italy and Catalonia, and on his mother's side, he has primarily Italian ancestry. Growing up in a tight-knit, football-loving family, \"Leo\" developed a passion for the sport from an early age, playing constantly with his older brothers, Rodrigo and Mat\u00edas, and his cousins, Maximiliano and Emanuel Biancucchi, both of whom became professional footballers. At the age of four he joined local club Grandoli, where he was coached by his father, though his earliest influence as a player came from his maternal grandmother, Celia, who accompanied him to training and matches. He was greatly affected by her death, shortly before his eleventh birthday; since then, as a devout Catholic, he has celebrated his goals by looking up and pointing to the sky in tribute of his grandmother."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__13548_13529||1||To whom was Messi's goal in the first leg of the Copa del Rey compared?||w091163,w091170,w087801",
+    "question_id": "2hop__13548_13529",
+    "hop": 1,
+    "question": "To whom was Messi's goal in the first leg of the Copa del Rey compared?",
+    "passages": [
+      {
+        "title": "FC Barcelona",
+        "text": "Despite being the favourites and starting strongly, Barcelona finished the 2006\u201307 season without trophies. A pre-season US tour was later blamed for a string of injuries to key players, including leading scorer Eto'o and rising star Lionel Messi. There was open feuding as Eto'o publicly criticized coach Frank Rijkaard and Ronaldinho. Ronaldinho also admitted that a lack of fitness affected his form. In La Liga, Barcelona were in first place for much of the season, but inconsistency in the New Year saw Real Madrid overtake them to become champions. Barcelona advanced to the semi-finals of the Copa del Rey, winning the first leg against Getafe 5\u20132, with a goal from Messi bringing comparison to Diego Maradona's goal of the century, but then lost the second leg 4\u20130. They took part in the 2006 FIFA Club World Cup, but were beaten by a late goal in the final against Brazilian side Internacional. In the Champions League, Barcelona were knocked out of the competition in the last 16 by eventual runners-up Liverpool on away goals."
+      },
+      {
+        "title": "Lionel Messi",
+        "text": "Messi opened the 2015 -- 16 season by scoring twice from free kicks in Barcelona's 5 -- 4 victory (after extra time) over Sevilla in the UEFA Super Cup. A subsequent 5 -- 1 aggregate defeat against Athletic Bilbao in the Supercopa de Espa\u00f1a ended their expressed hopes of a second sextuple, with Messi scoring his side's only goal. On 16 September, he became the youngest player to make 100 appearances in the UEFA Champions League in a 1 -- 1 away draw to Roma. On 26 September, Messi sustained an injury in Barcelona's match against Las Palmas; tests later confirmed that he suffered a tear in the medial collateral ligament of his left knee, ruling him out for six to eight weeks. He finally returned to the pitch on 21 November, making a substitute appearance in Barcelona's 4 -- 0 away win over rivals Real Madrid in El Cl\u00e1sico. Messi capped off the year by winning the 2015 FIFA Club World Cup Final on 20 December, collecting his fifth club trophy of 2015 as Barcelona went on to defeat River Plate 3 -- 0 in Yokohama. Messi also won the tournament's Silver Ball, despite missing the semi-final. On 30 December, Messi scored on his 500th appearance for Barcelona, in a 4 -- 0 home win over Real Betis."
+      },
+      {
+        "title": "FC Barcelona",
+        "text": "Barcelona won the treble in the 2014\u20132015 season, winning La Liga, Copa del Rey and UEFA Champions League titles, and became the first European team to have won the treble twice. On 17 May, the club clinched their 23rd La Liga title after defeating Atl\u00e9tico Madrid. This was Barcelona's seventh La Liga title in the last ten years. On 30 May, the club defeated Athletic Bilbao in the Copa del Rey final at Camp Nou. On 6 June, Barcelona won the UEFA Champions League final with a 3\u20131 win against Juventus, which completed the treble, the club's second in 6 years. Barcelona's attacking trio of Messi, Su\u00e1rez and Neymar, dubbed MSN, scored 122 goals in all competitions, the most in a season for an attacking trio in Spanish football history."
+      }
+    ],
+    "reason": "p5_hop1_recovery"
+  },
+  {
+    "context_key": "2hop__159741_161674||1||Who's trust did Longchamp retain?||w067813,w086914,w017089",
+    "question_id": "2hop__159741_161674",
+    "hop": 1,
+    "question": "Who's trust did Longchamp retain?",
+    "passages": [
+      {
+        "title": "William de Longchamp",
+        "text": "Longchamp governed England while Richard was on the Third Crusade, but his authority was challenged by Richard's brother, John, who eventually succeeded in driving Longchamp from power and from England. Longchamp's relations with the other leading English nobles were also strained, which contributed to the demands for his exile. Soon after Longchamp's departure from England, Richard was captured on his journey back to England from the crusade and held for ransom by Henry VI, Holy Roman Emperor. Longchamp travelled to Germany to help negotiate Richard's release. Although Longchamp regained the office of Chancellor after Richard's return to England, he lost much of his former power. He aroused a great deal of hostility among his contemporaries during his career, but he retained Richard's trust and was employed by the king until the bishop's death in 1197. Longchamp wrote a treatise on the law, which remained well known throughout the later Middle Ages."
+      },
+      {
+        "title": "William de Longchamp",
+        "text": "William de Longchamp (died 1197) was a medieval Lord Chancellor, Chief Justiciar, and Bishop of Ely in England. Born to a humble family in Normandy, he owed his advancement to royal favour. Although contemporary writers accused Longchamp's father of being the son of a peasant, he held land as a knight. Longchamp first served Henry II's illegitimate son Geoffrey, but quickly transferred to the service of Richard I, Henry's heir. When Richard became king in 1189, Longchamp paid \u00a33,000 for the office of Chancellor, and was soon named to the see, or bishopric, of Ely and appointed legate by the pope."
+      },
+      {
+        "title": "John, King of England",
+        "text": "The political turmoil continued. John began to explore an alliance with the French king Philip II, freshly returned from the crusade. John hoped to acquire Normandy, Anjou and the other lands in France held by Richard in exchange for allying himself with Philip. John was persuaded not to pursue an alliance by his mother. Longchamp, who had left England after Walter's intervention, now returned, and argued that he had been wrongly removed as justiciar. John intervened, suppressing Longchamp's claims in return for promises of support from the royal administration, including a reaffirmation of his position as heir to the throne. When Richard still did not return from the crusade, John began to assert that his brother was dead or otherwise permanently lost. Richard had in fact been captured en route to England by the Duke of Austria and was handed over to Emperor Henry VI, who held him for ransom. John seized the opportunity and went to Paris, where he formed an alliance with Philip. He agreed to set aside his wife, Isabella of Gloucester, and marry Philip's sister, Alys, in exchange for Philip's support. Fighting broke out in England between forces loyal to Richard and those being gathered by John. John's military position was weak and he agreed to a truce; in early 1194 the king finally returned to England, and John's remaining forces surrendered. John retreated to Normandy, where Richard finally found him later that year. Richard declared that his younger brother \u2013 despite being 27 years old \u2013 was merely \"a child who has had evil counsellors\" and forgave him, but removed his lands with the exception of Ireland."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__159741_161674||2||What month did Richard's go away from the Holy Land?||w086909,w021657,w017088",
+    "question_id": "2hop__159741_161674",
+    "hop": 2,
+    "question": "What month did Richard's go away from the Holy Land?",
+    "passages": [
+      {
+        "title": "Third Crusade",
+        "text": "Richard had intended to return to England when he heard the news that Saladin and his army had captured Jaffa. Richard and a small force of little more than 2,000 men went to Jaffa by sea in a surprise attack. Richard's forces stormed Jaffa from their ships and the Ayyubids, who had been unprepared for a naval attack, were driven from the city. Richard freed those of the Crusader garrison who had been made prisoner, and these troops helped to reinforce the numbers of his army. Saladin's army still had numerical superiority, however, and they counter-attacked. Saladin intended a stealthy surprise attack at dawn, but his forces were discovered; he proceeded with his attack, but his men were lightly armoured and lost 700 men killed due to the missiles of the large numbers of Crusader crossbowmen. The battle to retake Jaffa ended in complete failure for Saladin, who was forced to retreat. This battle greatly strengthened the position of the coastal Crusader states.On 2 September 1192, following his defeat at Jaffa, Saladin was forced to finalize a treaty with Richard providing that Jerusalem would remain under Muslim control, while allowing unarmed Christian pilgrims and traders to visit the city. Ascalon was a contentious issue as it threatened communication between Saladin's dominions in Egypt and Syria; it was eventually agreed that Ascalon, with its defences demolished, be returned to Saladin's control. Richard departed the Holy Land on 9 October 1192."
+      },
+      {
+        "title": "People's Crusade",
+        "text": "The People's Crusade was a popular crusade. It lasted roughly six months from April to October 1096 and was a prelude to the First Crusade. It is also known as the Peasants' Crusade, Paupers' Crusade or the Popular Crusade as it was not part of the official Catholic Church-organised expeditions that came later. Led primarily by Peter the Hermit with forces of Walter Sans Avoir, the army was destroyed by the Seljuk forces of Kilij Arslan at Civetot, northwestern Anatolia. Historically, there has been much debate over whether Peter was the real initiator of the Crusade as opposed to Pope Urban II. The expedition's independence has been used by some historians such as Hagenmeyer to prove this."
+      },
+      {
+        "title": "Peasants' Revolt",
+        "text": "Inspired by the sermons of the radical cleric John Ball, and led by Wat Tyler, a contingent of Kentish rebels advanced on London. They were met at Blackheath by representatives of the royal government, who unsuccessfully attempted to persuade them to return home. King Richard II, then aged 14, retreated to the safety of the Tower of London, but most of the royal forces were abroad or in northern England. On 13 June, the rebels entered London and, joined by many local townsfolk, attacked the gaols, destroyed the Savoy Palace, set fire to law books and buildings in the Temple, and killed anyone associated with the royal government. The following day, Richard met the rebels at Mile End and acceded to most of their demands, including the abolition of serfdom. Meanwhile, rebels entered the Tower of London, killing the Lord Chancellor and the Lord High Treasurer, whom they found inside."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__635544_110949||1||For \"Ratata\", identify the following: has part.||w094083,w085846,w008195",
+    "question_id": "2hop__635544_110949",
+    "hop": 1,
+    "question": "For \"Ratata\", identify the following: has part.",
+    "passages": [
+      {
+        "title": "Ratata (band)",
+        "text": "Ratata was a Swedish pop group fronted by Swedish vocalist Mauro Scocco formed in 1980. It functioned as a 4-piece band until 1983, when it was disbanded. But Johan Ekelund having played with the band briefly continued to cooperate with Scocco continuing as a duo until 1989. The duo had a brief comeback in 2002."
+      },
+      {
+        "title": "Cassata",
+        "text": "Cassata or Cassata siciliana is a traditional sweet from Sicily, Italy. Cassata consists of round sponge cake moistened with fruit juices or liqueur and layered with ricotta cheese and candied fruit, a filling also used with cannoli. Cassata has a shell of marzipan, pink and green coloured icing, and decorative designs. Cassata may also refer to a Neapolitan ice cream containing candied or dried fruit and nuts."
+      },
+      {
+        "title": "Crassula muscosa",
+        "text": "Crassula muscosa, synonyms Crassula lycopodioides and Crassula pseudolycopodioides, is a succulent plant native to South Africa and Namibia, belonging to the family of \"Crassulaceae\" and to the genus \"Crassula\". It is a houseplant grown worldwide and commonly known as rattail crassula, watch chain, lizard's tail, zipper plant and princess pine."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__635544_110949||2||What is the date of birth for Ratata ?||w094083,w042272,w085262",
+    "question_id": "2hop__635544_110949",
+    "hop": 2,
+    "question": "What is the date of birth for Ratata ?",
+    "passages": [
+      {
+        "title": "Ratata (band)",
+        "text": "Ratata was a Swedish pop group fronted by Swedish vocalist Mauro Scocco formed in 1980. It functioned as a 4-piece band until 1983, when it was disbanded. But Johan Ekelund having played with the band briefly continued to cooperate with Scocco continuing as a duo until 1989. The duo had a brief comeback in 2002."
+      },
+      {
+        "title": "Clare of Rimini",
+        "text": "Clare of Rimini, born as Chiara Agolanti, was born at Rimini in 1282 and died there on February 10, 1346."
+      },
+      {
+        "title": "Bharat Ratna",
+        "text": "There is no formal provision that recipients of the Bharat Ratna should be Indian citizens. It has been awarded to a naturalised Indian citizen, Mother Teresa in 1980, and to two non-Indians, Khan Abdul Ghaffar Khan of Pakistan in 1987 and the former South African president Nelson Mandela in 1990. Sachin Tendulkar, at the age of 40, became the youngest person and first athlete to receive the honour. In a special ceremony on 18 April 1958, Dhondo Keshav Karve was awarded on his 100th birthday. As of 2015, the award has been conferred upon 45 people with 12 posthumous declarations."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__635544_110949||2||What is the date of birth for Ratata ?||w094083,w006465,w008338",
+    "question_id": "2hop__635544_110949",
+    "hop": 2,
+    "question": "What is the date of birth for Ratata ?",
+    "passages": [
+      {
+        "title": "Ratata (band)",
+        "text": "Ratata was a Swedish pop group fronted by Swedish vocalist Mauro Scocco formed in 1980. It functioned as a 4-piece band until 1983, when it was disbanded. But Johan Ekelund having played with the band briefly continued to cooperate with Scocco continuing as a duo until 1989. The duo had a brief comeback in 2002."
+      },
+      {
+        "title": "Mauro Scocco",
+        "text": "Mauro Scocco (born 11 September 1962) is a Swedish pop artist of Italian descent. He has been described as \"one of the sharpest songwriters in Sweden\". Scocco was the singer for the pop group Ratata (1980\u201383) transformed into a duo with Johan Ekelund (1983\u201389). After Ratata, Scocco has continued as a solo artist since. In 2014, he cooperated with Plura Jonsson releasing a joint album as \"Mauro & Plura\"."
+      },
+      {
+        "title": "List of Keeping Up with the Kardashians episodes",
+        "text": "No. overall No. in season Title Original air date U.S. viewers (millions) 215 ``A Storm Is Approaching ''June 17, 2018 (2018 - 06 - 17) TBD Kylie is close to giving birth to baby Stormi and while the family is getting ready for the baby's arrival, they receive emotional news from Kim about Chicago 216`` TBD'' June 24, 2018 (2018 - 06 - 24) TBD Khloe gets excited about the birth of her baby girl, as she enters the final trimester. News of Tristan Thompson are leaked."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__132472_120537||1||What company makes ALARM?||w094724,w094723,w051144",
+    "question_id": "2hop__132472_120537",
+    "hop": 1,
+    "question": "What company makes ALARM?",
+    "passages": [
+      {
+        "title": "The Alarm (film)",
+        "text": "The Alarm is a 1914 American short comedy film directed by and starring Fatty Arbuckle. This silent film was produced by Mack Sennett and The Keystone Film Company and distributed by Mutual Film Corporation. It was released on May 28, 1914."
+      },
+      {
+        "title": "Sound an Alarm",
+        "text": "Sound an Alarm is a 1962 documentary about the role of the Royal Observer Corps during the event of a nuclear attack on the United Kingdom. It was also made in 1971."
+      },
+      {
+        "title": "ALARM",
+        "text": "The Ministry of Defence received bids for a new anti-radiation missile in late 1982; British Aerospace Dynamics offered ALARM while Texas Instruments teamed with Lucas Aerospace offered its HARM missile. Defence Secretary Michael Heseltine announced the selection of ALARM on 29 July 1983. The initial order was 750 missiles for the RAF. The selection process was controversial; the battle between the contractors was bitter, the Ministry of Defence favoured ALARM to retain UK industrial capabilities while the Treasury favoured the cheaper and proven HARM."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__132472_120537||2||When was British Aerospace Dynamics abolished?||w046669,w041875,w053503",
+    "question_id": "2hop__132472_120537",
+    "hop": 2,
+    "question": "When was British Aerospace Dynamics abolished?",
+    "passages": [
+      {
+        "title": "Scottish Aviation",
+        "text": "In November 1958, redundancies affecting almost 800 of their 2,500 staff were announced. Scottish Aviation merged with the British Aircraft Corporation, Hawker Siddeley Aviation, and Hawker Siddeley Dynamics to form British Aerospace in 1977. Much of the former Scottish Aviation assets now belong to Spirit AeroSystems."
+      },
+      {
+        "title": "Ministry of Supply",
+        "text": "The Ministry of Supply was abolished in late 1959 and its responsibilities passed to the Ministry of Aviation, the War Office and the Air Ministry. The latter two ministries were subsequently merged with the Admiralty to form the Ministry of Defence."
+      },
+      {
+        "title": "British Aerospace",
+        "text": "The GEC merger to create a UK company compared to what would have been an Anglo-German firm, made the possibility of further penetration of the United States (US) defence market more likely. The company, initially called \"New British Aerospace\", was officially formed on 30 November 1999 and known as BAE Systems."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__132472_120537||2||When was British Aerospace Dynamics abolished?||w046669,w053503,w094814",
+    "question_id": "2hop__132472_120537",
+    "hop": 2,
+    "question": "When was British Aerospace Dynamics abolished?",
+    "passages": [
+      {
+        "title": "Scottish Aviation",
+        "text": "In November 1958, redundancies affecting almost 800 of their 2,500 staff were announced. Scottish Aviation merged with the British Aircraft Corporation, Hawker Siddeley Aviation, and Hawker Siddeley Dynamics to form British Aerospace in 1977. Much of the former Scottish Aviation assets now belong to Spirit AeroSystems."
+      },
+      {
+        "title": "British Aerospace",
+        "text": "The GEC merger to create a UK company compared to what would have been an Anglo-German firm, made the possibility of further penetration of the United States (US) defence market more likely. The company, initially called \"New British Aerospace\", was officially formed on 30 November 1999 and known as BAE Systems."
+      },
+      {
+        "title": "Sea Wolf (missile)",
+        "text": "Sea Wolf is a naval guided missile system designed and built by BAC, later to become British Aerospace (BAe) Dynamics (now MBDA). It is an automated point-defence weapon system designed as a final line of defence against both sea-skimming and high angle anti-ship missiles and aircraft. The Royal Navy has fielded two versions, the GWS-25 Conventionally Launched Sea Wolf (CLSW) and the GWS-26 Vertically Launched Sea Wolf (VLSW) forms. In Royal Navy service Sea Wolf is being replaced by Sea Ceptor."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__818692_113442||1||For \"Autumn Leaves\", identify the following: creator.||w091203,w035659,w076179",
+    "question_id": "2hop__818692_113442",
+    "hop": 1,
+    "question": "For \"Autumn Leaves\", identify the following: creator.",
+    "passages": [
+      {
+        "title": "Autumn Leaves (painting)",
+        "text": "Autumn Leaves (1856) is a painting by John Everett Millais exhibited at the Royal Academy in 1856. It was described by the critic John Ruskin as \"the first instance of a perfectly painted twilight.\" Millais' wife Effie wrote that he had intended to create a picture that was \"full of beauty and without a subject\"."
+      },
+      {
+        "title": "Black Leaf on Green Background",
+        "text": "Black Leaf on Green Background (1952) is a collage by Henri Matisse. The medium is gouache and cut paper on paper. It is in the Menil Collection, Houston, Texas. During the early-to-mid-1940s Matisse was in poor health, and by 1950 he stopped painting in favor of his paper cutouts. \"Black Leaf on Green Background\" is an example of Matisse's final body of works known as the \"cutouts\"."
+      },
+      {
+        "title": "House of Leaves",
+        "text": "House of Leaves is the debut novel by American author Mark Z. Danielewski, published in March 2000 by Pantheon Books. A bestseller, it has been translated into a number of languages, and is followed by a companion piece, \"The Whalestoe Letters\"."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__818692_113442||2||What date did John Everett Millais die?||w091140,w091207,w089026",
+    "question_id": "2hop__818692_113442",
+    "hop": 2,
+    "question": "What date did John Everett Millais die?",
+    "passages": [
+      {
+        "title": "John Everett Millais",
+        "text": "Sir John Everett Millais, 1st Baronet ( , ; 8 June 1829 \u2013 13 August 1896) was an English painter and illustrator who was one of the founders of the Pre-Raphaelite Brotherhood. He was a child prodigy who, aged eleven, became the youngest student to enter the Royal Academy Schools. The Pre-Raphaelite Brotherhood was founded at his family home in London, at 83 Gower Street (now number 7). Millais became the most famous exponent of the style, his painting \"Christ in the House of His Parents\" (1850) generating considerable controversy, and painting perhaps the embodiment of the school, \"Ophelia\", in 1850-51."
+      },
+      {
+        "title": "Peace Concluded",
+        "text": "Peace Concluded, 1856 (1856) is a painting by John Everett Millais which depicts a wounded British officer reading \"The Times\" newspaper's report of the end of the Crimean War. It was exhibited at the Royal Academy in 1856 to mixed reviews, but was strongly endorsed by the critic John Ruskin who proclaimed that in the future it would be recognised as \"among the world's best masterpieces\". The central figure in the painting is a portrait of Millais's wife Effie Gray, who had previously been married to Ruskin."
+      },
+      {
+        "title": "The Boyhood of Raleigh",
+        "text": "The Boyhood of Raleigh is a painting by John Everett Millais, which was exhibited at the Royal Academy in 1871. It came to epitomise the culture of heroic imperialism in late Victorian Britain and in British popular culture up to the mid-twentieth century ."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__198650_84856||1||For \"True Story: A Novel\", identify the following: author.||w096427,w054599,w038610",
+    "question_id": "2hop__198650_84856",
+    "hop": 1,
+    "question": "For \"True Story: A Novel\", identify the following: author.",
+    "passages": [
+      {
+        "title": "True Story: A Novel",
+        "text": "True Story: A Novel is a book by Bill Maher. It was Maher's first book, and his only novel. It was first published in 1994 by Random House and was published in 2000 by Simon & Schuster. The book is an episodic novel detailing the true accounts of Maher and other stand-up comics in the late 1970s and early 1980s."
+      },
+      {
+        "title": "A, A Novel",
+        "text": "a, A Novel is a 1968 book by the American artist Andy Warhol published by Grove Press. It is a nearly word-for-word transcription of tapes recorded by Warhol and Ondine over a two-year period in 1965\u20131967."
+      },
+      {
+        "title": "The Absolutely True Diary of a Part-Time Indian",
+        "text": "The Absolutely True Diary of a Part Time Indian is a 2007 novel for young adults written by Sherman Alexie and illustrated by Ellen Forney. The book won several awards, and was the first young adult fiction work by Alexie, a stand - up comedian, screenwriter, film producer, and songwriter who has previously written adult novels, short stories, poems, and screenplays. Alexie stated, ``I did (write the book) because so many librarians, teachers, and teenagers kept asking me to write one. ''"
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__198650_84856||2||when does the new season of Bill Maher start||w096412,w096374,w028920",
+    "question_id": "2hop__198650_84856",
+    "hop": 2,
+    "question": "when does the new season of Bill Maher start",
+    "passages": [
+      {
+        "title": "Real Time with Bill Maher",
+        "text": "Season Episodes Originally aired First aired Last aired 20 February 21, 2003 (2003 - 02 - 21) September 26, 2003 (2003 - 09 - 26) 23 January 16, 2004 (2004 - 01 - 16) November 5, 2004 (2004 - 11 - 05) 23 February 18, 2005 (2005 - 02 - 18) November 4, 2005 (2005 - 11 - 04) 24 February 17, 2006 (2006 - 02 - 17) November 17, 2006 (2006 - 11 - 17) 5 24 February 16, 2007 (2007 - 02 - 16) November 2, 2007 (2007 - 11 - 02) 6 27 January 11, 2008 (2008 - 01 - 11) November 14, 2008 (2008 - 11 - 14) 7 31 February 20, 2009 (2009 - 02 - 20) October 16, 2009 (2009 - 10 - 16) 8 25 February 19, 2010 (2010 - 02 - 19) November 12, 2010 (2010 - 11 - 12) 9 35 January 14, 2011 (2011 - 01 - 14) November 11, 2011 (2011 - 11 - 11) 10 35 January 13, 2012 (2012 - 01 - 13) November 16, 2012 (2012 - 11 - 16) 11 35 January 18, 2013 (2013 - 01 - 18) November 22, 2013 (2013 - 11 - 22) 12 35 January 17, 2014 (2014 - 01 - 17) November 21, 2014 (2014 - 11 - 21) 13 35 January 9, 2015 (2015 - 01 - 09) November 20, 2015 (2015 - 11 - 20) 14 38 January 15, 2016 (2016 - 01 - 15) November 11, 2016 (2016 - 11 - 11) 15 TBA January 20, 2017 (2017 - 01 - 20) TBA"
+      },
+      {
+        "title": "Real Time with Bill Maher",
+        "text": "Season Episodes Originally aired First aired Last aired 20 February 21, 2003 (2003 - 02 - 21) September 26, 2003 (2003 - 09 - 26) 23 January 16, 2004 (2004 - 01 - 16) November 5, 2004 (2004 - 11 - 05) 23 February 18, 2005 (2005 - 02 - 18) November 4, 2005 (2005 - 11 - 04) 24 February 17, 2006 (2006 - 02 - 17) November 17, 2006 (2006 - 11 - 17) 5 24 February 16, 2007 (2007 - 02 - 16) November 2, 2007 (2007 - 11 - 02) 6 27 January 11, 2008 (2008 - 01 - 11) November 14, 2008 (2008 - 11 - 14) 7 31 February 20, 2009 (2009 - 02 - 20) October 16, 2009 (2009 - 10 - 16) 8 25 February 19, 2010 (2010 - 02 - 19) November 12, 2010 (2010 - 11 - 12) 9 35 January 14, 2011 (2011 - 01 - 14) November 11, 2011 (2011 - 11 - 11) 10 35 January 13, 2012 (2012 - 01 - 13) November 16, 2012 (2012 - 11 - 16) 11 35 January 18, 2013 (2013 - 01 - 18) November 22, 2013 (2013 - 11 - 22) 12 35 January 17, 2014 (2014 - 01 - 17) November 21, 2014 (2014 - 11 - 21) 13 35 January 9, 2015 (2015 - 01 - 09) November 20, 2015 (2015 - 11 - 20) 14 38 January 15, 2016 (2016 - 01 - 15) November 11, 2016 (2016 - 11 - 11) 15 35 January 20, 2017 (2017 - 01 - 20) November 17, 2017 (2017 - 11 - 17) 16 TBA January 19, 2018 (2018 - 01 - 19) TBA"
+      },
+      {
+        "title": "The Walking Dead (season 8)",
+        "text": "The eighth season of The Walking Dead, an American post-apocalyptic horror television series on AMC, premiered on October 22, 2017, and concluded on April 15, 2018, consisting of 16 episodes. Developed for television by Frank Darabont, the series is based on the eponymous series of comic books by Robert Kirkman, Tony Moore, and Charlie Adlard. The executive producers are Kirkman, David Alpert, Scott M. Gimple, Greg Nicotero, Tom Luse, and Gale Anne Hurd, with Gimple as showrunner for his fifth and final season."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__198650_84856||2||when does the new season of Bill Maher start||w096374,w028920,w096412",
+    "question_id": "2hop__198650_84856",
+    "hop": 2,
+    "question": "when does the new season of Bill Maher start",
+    "passages": [
+      {
+        "title": "Real Time with Bill Maher",
+        "text": "Season Episodes Originally aired First aired Last aired 20 February 21, 2003 (2003 - 02 - 21) September 26, 2003 (2003 - 09 - 26) 23 January 16, 2004 (2004 - 01 - 16) November 5, 2004 (2004 - 11 - 05) 23 February 18, 2005 (2005 - 02 - 18) November 4, 2005 (2005 - 11 - 04) 24 February 17, 2006 (2006 - 02 - 17) November 17, 2006 (2006 - 11 - 17) 5 24 February 16, 2007 (2007 - 02 - 16) November 2, 2007 (2007 - 11 - 02) 6 27 January 11, 2008 (2008 - 01 - 11) November 14, 2008 (2008 - 11 - 14) 7 31 February 20, 2009 (2009 - 02 - 20) October 16, 2009 (2009 - 10 - 16) 8 25 February 19, 2010 (2010 - 02 - 19) November 12, 2010 (2010 - 11 - 12) 9 35 January 14, 2011 (2011 - 01 - 14) November 11, 2011 (2011 - 11 - 11) 10 35 January 13, 2012 (2012 - 01 - 13) November 16, 2012 (2012 - 11 - 16) 11 35 January 18, 2013 (2013 - 01 - 18) November 22, 2013 (2013 - 11 - 22) 12 35 January 17, 2014 (2014 - 01 - 17) November 21, 2014 (2014 - 11 - 21) 13 35 January 9, 2015 (2015 - 01 - 09) November 20, 2015 (2015 - 11 - 20) 14 38 January 15, 2016 (2016 - 01 - 15) November 11, 2016 (2016 - 11 - 11) 15 35 January 20, 2017 (2017 - 01 - 20) November 17, 2017 (2017 - 11 - 17) 16 TBA January 19, 2018 (2018 - 01 - 19) TBA"
+      },
+      {
+        "title": "The Walking Dead (season 8)",
+        "text": "The eighth season of The Walking Dead, an American post-apocalyptic horror television series on AMC, premiered on October 22, 2017, and concluded on April 15, 2018, consisting of 16 episodes. Developed for television by Frank Darabont, the series is based on the eponymous series of comic books by Robert Kirkman, Tony Moore, and Charlie Adlard. The executive producers are Kirkman, David Alpert, Scott M. Gimple, Greg Nicotero, Tom Luse, and Gale Anne Hurd, with Gimple as showrunner for his fifth and final season."
+      },
+      {
+        "title": "Real Time with Bill Maher",
+        "text": "Season Episodes Originally aired First aired Last aired 20 February 21, 2003 (2003 - 02 - 21) September 26, 2003 (2003 - 09 - 26) 23 January 16, 2004 (2004 - 01 - 16) November 5, 2004 (2004 - 11 - 05) 23 February 18, 2005 (2005 - 02 - 18) November 4, 2005 (2005 - 11 - 04) 24 February 17, 2006 (2006 - 02 - 17) November 17, 2006 (2006 - 11 - 17) 5 24 February 16, 2007 (2007 - 02 - 16) November 2, 2007 (2007 - 11 - 02) 6 27 January 11, 2008 (2008 - 01 - 11) November 14, 2008 (2008 - 11 - 14) 7 31 February 20, 2009 (2009 - 02 - 20) October 16, 2009 (2009 - 10 - 16) 8 25 February 19, 2010 (2010 - 02 - 19) November 12, 2010 (2010 - 11 - 12) 9 35 January 14, 2011 (2011 - 01 - 14) November 11, 2011 (2011 - 11 - 11) 10 35 January 13, 2012 (2012 - 01 - 13) November 16, 2012 (2012 - 11 - 16) 11 35 January 18, 2013 (2013 - 01 - 18) November 22, 2013 (2013 - 11 - 22) 12 35 January 17, 2014 (2014 - 01 - 17) November 21, 2014 (2014 - 11 - 21) 13 35 January 9, 2015 (2015 - 01 - 09) November 20, 2015 (2015 - 11 - 20) 14 38 January 15, 2016 (2016 - 01 - 15) November 11, 2016 (2016 - 11 - 11) 15 TBA January 20, 2017 (2017 - 01 - 20) TBA"
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__293131_110222||1||For \"Woman with a Parrot\", identify the following: creator.||w089811,w067874,w089808",
+    "question_id": "2hop__293131_110222",
+    "hop": 1,
+    "question": "For \"Woman with a Parrot\", identify the following: creator.",
+    "passages": [
+      {
+        "title": "Woman with a Parrot",
+        "text": "La Femme au perroquet (\"Woman with a Parrot\") is an oil painting on canvas by French artist Gustave Courbet. It was the first nude by the artist to be accepted by the Paris Salon in 1866 after a previous entry in 1864 was rejected as indecent. It is in the collection of the Metropolitan Museum of Art in New York city."
+      },
+      {
+        "title": "Sexing the Cherry",
+        "text": "Set in 17th century London, \"Sexing the Cherry\" is about the journeys of a mother, known as The Dog Woman, and her prot\u00e9g\u00e9, Jordan. They journey in a space-time flux: across the seas to find exotic fruits such as bananas and pineapples; and across time, with glimpses of \"the present\" and references to Charles I of England and Oliver Cromwell. The mother\u2019s physical appearance is somewhat \"grotesque\". She is a giant, wrapped in a skirt big enough to serve as a ship\u2019s sail and strong enough to fling an elephant. She is also hideous, with smallpox scars in which fleas live, a flat nose and foul teeth. Her son, however, is proud of her, as no other mother can hold a good dozen oranges in her mouth all at once. Ultimately, their journey is a journey in search of The Self."
+      },
+      {
+        "title": "Philippe Parrot",
+        "text": "Philippe Parrot (born 13 May 1831 in Excideuil, died 1894) was a French painter. A street in P\u00e9rigueux is named after him."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__293131_110222||2||The date of birth of Gustave Courbet is?||w007394,w056438,w089782",
+    "question_id": "2hop__293131_110222",
+    "hop": 2,
+    "question": "The date of birth of Gustave Courbet is?",
+    "passages": [
+      {
+        "title": "Gustave Courbet",
+        "text": "Jean D\u00e9sir\u00e9 Gustave Courbet (; 10 June 1819 \u2013 31 December 1877) was a French painter who led the Realism movement in 19th-century French painting. Committed to painting only what he could see, he rejected academic convention and the Romanticism of the previous generation of visual artists. His independence set an example that was important to later artists, such as the Impressionists and the Cubists. Courbet occupies an important place in 19th-century French painting as an innovator and as an artist willing to make bold social statements through his work."
+      },
+      {
+        "title": "A Burial At Ornans",
+        "text": "A Burial At Ornans (, also known as A Funeral At Ornans) is a painting of 1849\u201350 by Gustave Courbet, and one of the major turning points of 19th-century French art. The painting records the funeral in September 1848 of his great-uncle in the painter's birthplace, the small town of Ornans. It treats an ordinary provincial funeral with unflattering realism, and on the giant scale traditionally reserved for the heroic or religious scenes of history painting. Its exhibition at the 1850\u201351 Paris Salon created an \"explosive reaction\" and brought Courbet instant fame. It is currently displayed at the Mus\u00e9e d'Orsay in Paris, France."
+      },
+      {
+        "title": "The Painter's Studio",
+        "text": "The Painter's Studio: A real allegory summing up seven years of my artistic and moral life (\"L'Atelier du peintre\") is an 1855 oil on canvas painting by Gustave Courbet. It is located in the Mus\u00e9e d'Orsay in Paris, France."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__655505_110949||1||For \"Till dom ensamma\", identify the following: performer.||w094070,w020404,w006373",
+    "question_id": "2hop__655505_110949",
+    "hop": 1,
+    "question": "For \"Till dom ensamma\", identify the following: performer.",
+    "passages": [
+      {
+        "title": "Till dom ensamma",
+        "text": "Till dom ensamma is a song written by Mauro Scocco, and recorded by himself on the 1991 album Dr. Space dagbok, and released as a single the same year."
+      },
+      {
+        "title": "Nu tar vi dom",
+        "text": "\"Nu tar vi dom\" (alternate spelling: \"Nu tar vi dem\"), also known as \"VM, nu \u00e4r det hockeyfeber\", is a song used as a fight song for the Swedish national team during the 1989 IIHF World Ice Hockey Championship in Sweden. Lasse Holm wrote both lyrics and music, and the song was recorded by the players themselves, with H\u00e5kan S\u00f6dergren as lead singer. The single peaked at second position on the Swedish singles chart. The B-side was \"H\u00e4r kommer grabbarna\" by Lotta Engberg. The song became a Svensktoppen hit for seven weeks between 9 April-21 May 1989, and topped the chart between 16-30 April that year."
+      },
+      {
+        "title": "Sigbj\u00f8rn Bernhoft Osa",
+        "text": "Sigbj\u00f8rn Bernhoft Osa (3 May 1910 2 February 1990) was a Norwegian fiddler and traditional folk musician. He was one of the best known Norwegian performers of folk music in the 1900s."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__655505_110949||2||What is the date of birth for Mauro Scocco ?||w006465,w094074,w094085",
+    "question_id": "2hop__655505_110949",
+    "hop": 2,
+    "question": "What is the date of birth for Mauro Scocco ?",
+    "passages": [
+      {
+        "title": "Mauro Scocco",
+        "text": "Mauro Scocco (born 11 September 1962) is a Swedish pop artist of Italian descent. He has been described as \"one of the sharpest songwriters in Sweden\". Scocco was the singer for the pop group Ratata (1980\u201383) transformed into a duo with Johan Ekelund (1983\u201389). After Ratata, Scocco has continued as a solo artist since. In 2014, he cooperated with Plura Jonsson releasing a joint album as \"Mauro & Plura\"."
+      },
+      {
+        "title": "Hits (Mauro Scocco album)",
+        "text": "Hits is the first greatest hits album by Swedish pop music artist Mauro Scocco. It was released in 1997 on Scocco's own record label Diesel Music and Hollywood Records in the United States and Canada."
+      },
+      {
+        "title": "Sarah (Mauro Scocco song)",
+        "text": "\"Sarah\" is a song written and recorded by Mauro Scocco on the 1988 album \"Mauro Scocco\". The song charted at Svensktoppen for 14 veckor weeks between 7 October 1988-22 January 1989, topping the chart. The single was released in 1988, and topped the Swedish singles chart. Sarah also became the most popular Trackslistan song of 1988."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__9223_9237||1||Where was the Tobolar Copra plant located?||w079220,w091479,w061890",
+    "question_id": "2hop__9223_9237",
+    "hop": 1,
+    "question": "Where was the Tobolar Copra plant located?",
+    "passages": [
+      {
+        "title": "Moir Gardens",
+        "text": "The Moir Gardens (35 acres) are botanical gardens located within the Outrigger Kiahuna Plantation, 2253 Poipu Road, Poipu, Kauai, Hawaii. They are open daily without charge."
+      },
+      {
+        "title": "Marshall Islands",
+        "text": "On September 15, 2007, Witon Barry (of the Tobolar Copra processing plant in the Marshall Islands capital of Majuro) said power authorities, private companies, and entrepreneurs had been experimenting with coconut oil as alternative to diesel fuel for vehicles, power generators, and ships. Coconut trees abound in the Pacific's tropical islands. Copra, the meat of the coconut, yields coconut oil (1 liter for every 6 to 10 coconuts). In 2009, a 57 kW solar power plant was installed, the largest in the Pacific at the time, including New Zealand. It is estimated that 330 kW of solar and 450 kW of wind power would be required to make the College of the Marshall Islands energy self-sufficient. Marshalls Energy Company (MEC), a government entity, provides the islands with electricity. In 2008, 420 solar home systems of 200 Wp each were installed on Ailinglaplap Atoll, sufficient for limited electricity use."
+      },
+      {
+        "title": "Amazon rainforest",
+        "text": "The Amazon rainforest (Portuguese: Floresta Amaz\u00f4nica or Amaz\u00f4nia; Spanish: Selva Amaz\u00f3nica, Amazon\u00eda or usually Amazonia; French: For\u00eat amazonienne; Dutch: Amazoneregenwoud), also known in English as Amazonia or the Amazon Jungle, is a moist broadleaf forest that covers most of the Amazon basin of South America. This basin encompasses 7,000,000 square kilometres (2,700,000 sq mi), of which 5,500,000 square kilometres (2,100,000 sq mi) are covered by the rainforest. This region includes territory belonging to nine nations. The majority of the forest is contained within Brazil, with 60% of the rainforest, followed by Peru with 13%, Colombia with 10%, and with minor amounts in Venezuela, Ecuador, Bolivia, Guyana, Suriname and French Guiana. States or departments in four nations contain \"Amazonas\" in their names. The Amazon represents over half of the planet's remaining rainforests, and comprises the largest and most biodiverse tract of tropical rainforest in the world, with an estimated 390 billion individual trees divided into 16,000 species."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__9223_9237||2||When did the first mosque in Majuro open?||w091441,w082713,w044391",
+    "question_id": "2hop__9223_9237",
+    "hop": 2,
+    "question": "When did the first mosque in Majuro open?",
+    "passages": [
+      {
+        "title": "Islam in Australia",
+        "text": "The first mosque in Australia was built in 1861 at Marree, South Australia. The Great Mosque of Adelaide was built in 1888 by the descendants of the Afghan cameleers."
+      },
+      {
+        "title": "Istiqlal Mosque, Jakarta",
+        "text": "Istiqlal Mosque () in Jakarta, Indonesia is the largest mosque in Southeast Asia and the third largest Sunni mosque in term of capacity. This national mosque of Indonesia was built to commemorate Indonesian independence and named \"Istiqlal\", an Arabic word for \"independence\". The mosque was opened to the public 22 February 1978. Within Jakarta, the mosque is positioned next to Merdeka Square and the Jakarta Cathedral."
+      },
+      {
+        "title": "Sinan Pasha Mosque (Prizren)",
+        "text": "The Sinan Pasha Mosque (; ; ; ) is an Ottoman mosque in the city of Prizren, Kosovo. It was built in 1615 by Sofi Sinan Pasha, bey of Budim. The mosque overlooks the main street of Prizren and is a dominant feature in the town's skyline."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__9223_9237||2||When did the first mosque in Majuro open?||w020178,w091441,w082713",
+    "question_id": "2hop__9223_9237",
+    "hop": 2,
+    "question": "When did the first mosque in Majuro open?",
+    "passages": [
+      {
+        "title": "Islam in South Asia",
+        "text": "Islam first came to the western coast of India when Arab traders as early as the 7th century AD came to coastal Malabar and Konkan - Gujarat. Cheraman Juma Masjid in Kerala is thought to be the first mosque in India, built in 629 AD by Malik ibn Dinar. Following an expedition by the governor of Bahrain to Bharuch in the 7th century AD, immigrant Arab and Persian trading communities from South Arabia and the Persian Gulf began settling in coastal Gujarat. After the Islamic conquest of Persia was completed, the Muslim Arabs then began to move towards the lands east of Persia and in 652 captured Herat."
+      },
+      {
+        "title": "Islam in Australia",
+        "text": "The first mosque in Australia was built in 1861 at Marree, South Australia. The Great Mosque of Adelaide was built in 1888 by the descendants of the Afghan cameleers."
+      },
+      {
+        "title": "Istiqlal Mosque, Jakarta",
+        "text": "Istiqlal Mosque () in Jakarta, Indonesia is the largest mosque in Southeast Asia and the third largest Sunni mosque in term of capacity. This national mosque of Indonesia was built to commemorate Indonesian independence and named \"Istiqlal\", an Arabic word for \"independence\". The mosque was opened to the public 22 February 1978. Within Jakarta, the mosque is positioned next to Merdeka Square and the Jakarta Cathedral."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__24661_81961||1||What league do the Carolina Hurricanes belong to?||w087764,w010137,w070584",
+    "question_id": "2hop__24661_81961",
+    "hop": 1,
+    "question": "What league do the Carolina Hurricanes belong to?",
+    "passages": [
+      {
+        "title": "North Carolina",
+        "text": "North Carolina is home to three major league sports franchises: the Carolina Panthers of the National Football League and the Charlotte Hornets of the National Basketball Association are based in Charlotte, while the Raleigh-based Carolina Hurricanes play in the National Hockey League. The Panthers and Hurricanes are the only two major professional sports teams that have the same geographical designation while playing in different metropolitan areas. The Hurricanes are the only major professional team from North Carolina to have won a league championship, having captured the Stanley Cup in 2006. North Carolina is also home to Charlotte Hounds of the Major League Lacrosse."
+      },
+      {
+        "title": "Raleigh, North Carolina",
+        "text": "The National Hockey League's Carolina Hurricanes franchise moved to Raleigh in 1997 from Hartford, Connecticut (where it was known as the Hartford Whalers). The team played its first two seasons more than 60 miles away at Greensboro Coliseum while its home arena, Raleigh Entertainment and Sports Arena (later RBC Center and now PNC Arena), was under construction. The Hurricanes are the only major league (NFL, NHL, NBA, MLB) professional sports team in North Carolina to have won a championship, winning the Stanley Cup in 2006, over the Edmonton Oilers. The city played host to the 2011 NHL All-Star Game."
+      },
+      {
+        "title": "Raleigh, North Carolina",
+        "text": "Several other professional sports leagues have had former franchises (now defunct) in Raleigh, including the Raleigh IceCaps of the ECHL (1991\u20131998); Carolina Cobras of the Arena Football League (2000\u20132004); the Raleigh\u2013Durham Skyhawks of the World League of American Football (1991); the Raleigh Bullfrogs of the Global Basketball Association (1991\u20131992); the Raleigh Cougars of the United States Basketball League (1997\u20131999); and most recently, the Carolina Courage of the Women's United Soccer Association (2000\u20132001 in Chapel Hill, 2001\u20132003 in suburban Cary), which won that league's championship Founders Cup in 2002."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__24661_81961||2||when does the regular season for the National Hockey League begin||w088016,w088056,w083975",
+    "question_id": "2hop__24661_81961",
+    "hop": 2,
+    "question": "when does the regular season for the National Hockey League begin",
+    "passages": [
+      {
+        "title": "2018\u201319 NHL season",
+        "text": "The 2018 -- 19 NHL season will be the 102nd season of operation (101st season of play) of the National Hockey League. 31 teams will be competing in an 82 - game regular season. The regular season is scheduled to begin on October 3, 2018, and will end on April 6, 2019. The 2019 Stanley Cup playoffs will then begin a few days afterwards, with the Stanley Cup Finals held in early June."
+      },
+      {
+        "title": "2018\u201319 NHL season",
+        "text": "The 2018 -- 19 NHL season is the 102nd season of operation (101st season of play) of the National Hockey League. 31 teams are competing in an 82 - game regular season. The regular season began on October 3, 2018, and will end on April 6, 2019. The 2019 Stanley Cup playoffs will begin a few days afterwards, with the Stanley Cup Finals held in late May to early June."
+      },
+      {
+        "title": "2018\u201319 NHL season",
+        "text": "The regular season will begin on October 3, 2018, and will end on April 6, 2019. Each team will receive a five - day ``bye week '', all of which will take place in mid-January. The regular season schedule was released on June 21."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__503085_110222||1||For \"Femme nue couch\u00e9e\", identify the following: creator.||w089792,w089796,w099489",
+    "question_id": "2hop__503085_110222",
+    "hop": 1,
+    "question": "For \"Femme nue couch\u00e9e\", identify the following: creator.",
+    "passages": [
+      {
+        "title": "Femme nue couch\u00e9e",
+        "text": "Femme nue couch\u00e9e () is an 1862 painting by French Realist painter Gustave Courbet (1819\u20131877). It depicts a young dark-haired woman reclining on a couch, wearing only a pair of shoes and stockings. Behind her, partly drawn red curtains reveal an overcast sky seen through a closed window. The work is likely influenced by Goya's \"La maja desnuda\"."
+      },
+      {
+        "title": "On n'est pas couch\u00e9",
+        "text": "On n'est pas couch\u00e9 is a French talk show broadcast on France 2 every Saturday night, presented by Laurent Ruquier and co-produced by Ruquier and Catherine Barma. It first aired on 16 September 2006 and is currently in its thirteenth season. Ruquier is assisted by two columnists, currently Christine Angot and Charles Consigny. Notable personalities have starred on the show, including \u00c9ric Zemmour, \u00c9ric Naulleau and Natacha Polony. Secondary columnists are also sometimes present, including humourists Jonathan Lambert and Nicolas Bedos."
+      },
+      {
+        "title": "Jocelyne Fran\u00e7ois",
+        "text": "Jocelyne Fran\u00e7ois (born 1933 in Nancy, Meurthe-et-Moselle) is a French writer. She is the author of five lesbian novels, and winner of the Prix Femina."
+      }
+    ],
+    "reason": "r00_calibration"
+  }
+]

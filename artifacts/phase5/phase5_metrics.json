@@ -1,0 +1,796 @@
+{
+  "calibration": {
+    "excluded_ambiguous": {},
+    "hop1": {
+      "attempted": 400,
+      "excluded_ambiguous": 57,
+      "population": "All 400 held-out R00 hop-1 contexts.",
+      "raw": {
+        "auroc": 0.8888368983957219,
+        "average_precision_insufficient": 0.7616699490912464,
+        "brier": 0.1586388681489053,
+        "log_loss": 1.4684639137259765,
+        "mean_probability": 0.7862328201277836,
+        "n": 343,
+        "n_insufficient": 88,
+        "n_sufficient": 255,
+        "prevalence_sufficient": 0.7434402332361516,
+        "reference_brier": 0.20735211241581292,
+        "reference_log_loss": 0.629635326778084,
+        "reference_prevalence": 0.8723404255319149,
+        "reliability": [
+          {
+            "bin": 0,
+            "high": 0.2,
+            "low": 0.0,
+            "mean_probability": 0.009576877955707786,
+            "n": 68,
+            "observed": 0.27941176470588236
+          },
+          {
+            "bin": 1,
+            "high": 0.4,
+            "low": 0.2,
+            "mean_probability": 0.298374054594543,
+            "n": 6,
+            "observed": 0.5
+          },
+          {
+            "bin": 2,
+            "high": 0.6000000000000001,
+            "low": 0.4,
+            "mean_probability": 0.5,
+            "n": 2,
+            "observed": 0.5
+          },
+          {
+            "bin": 3,
+            "high": 0.8,
+            "low": 0.6000000000000001,
+            "mean_probability": 0.6224593382055109,
+            "n": 1,
+            "observed": 1.0
+          },
+          {
+            "bin": 4,
+            "high": 1.0,
+            "low": 0.8,
+            "mean_probability": 0.9985485937483792,
+            "n": 266,
+            "observed": 0.868421052631579
+          }
+        ]
+      },
+      "s1": {
+        "auroc": 0.8888368983957219,
+        "average_precision_insufficient": 0.7616699490912464,
+        "brier": 0.11880272111096564,
+        "log_loss": 0.38262944914155683,
+        "mean_probability": 0.8006429188148725,
+        "n": 343,
+        "n_insufficient": 88,
+        "n_sufficient": 255,
+        "prevalence_sufficient": 0.7434402332361516,
+        "reference_brier": 0.20735211241581292,
+        "reference_log_loss": 0.629635326778084,
+        "reference_prevalence": 0.8723404255319149,
+        "reliability": [
+          {
+            "bin": 0,
+            "high": 0.2,
+            "low": 0.0,
+            "mean_probability": 0.16918267347388574,
+            "n": 3,
+            "observed": 0.0
+          },
+          {
+            "bin": 1,
+            "high": 0.4,
+            "low": 0.2,
+            "mean_probability": 0.30841712320079445,
+            "n": 48,
+            "observed": 0.1875
+          },
+          {
+            "bin": 2,
+            "high": 0.6000000000000001,
+            "low": 0.4,
+            "mean_probability": 0.49204513360766533,
+            "n": 26,
+            "observed": 0.5769230769230769
+          },
+          {
+            "bin": 3,
+            "high": 0.8,
+            "low": 0.6000000000000001,
+            "mean_probability": 0.7130047936367627,
+            "n": 16,
+            "observed": 0.3125
+          },
+          {
+            "bin": 4,
+            "high": 1.0,
+            "low": 0.8,
+            "mean_probability": 0.940430804189816,
+            "n": 250,
+            "observed": 0.904
+          }
+        ]
+      },
+      "s1_brier_minus_raw": {
+        "ci95": [
+          -0.0591848346110008,
+          -0.02139682205684351
+        ],
+        "difference": -0.039836147037939654,
+        "draws": 5000,
+        "note": "Negative values mean the calibrated Brier score is lower than the raw score.",
+        "seed": 20261217
+      }
+    },
+    "hop2_r00": {
+      "adjusted_brier_minus_raw": {
+        "ci95": [
+          -0.0719166045785232,
+          -0.0213732106697681
+        ],
+        "difference": -0.04566555089062428,
+        "draws": 5000,
+        "note": "Negative values mean the calibrated Brier score is lower than the raw score.",
+        "seed": 20261217
+      },
+      "adjusted_brier_minus_unadjusted": {
+        "ci95": [
+          -0.04235131266368965,
+          -0.014104918877754743
+        ],
+        "difference": -0.02837065234596596,
+        "draws": 5000,
+        "note": "Negative values mean the calibrated Brier score is lower than the raw score.",
+        "seed": 20261217
+      },
+      "attempted": 317,
+      "excluded_ambiguous": 47,
+      "monotonic_note": "The hop-2 intercept adjustment is monotonic, so it does not change AUROC relative to unadjusted S1.",
+      "population": "R00 hop-2 contexts that reached hop 2. Results are conditional on reaching hop 2.",
+      "raw": {
+        "auroc": 0.9127903783843154,
+        "average_precision_insufficient": 0.9190206692473563,
+        "brier": 0.16810109297103368,
+        "log_loss": 1.8272684929715486,
+        "mean_probability": 0.6238944462311008,
+        "n": 270,
+        "n_insufficient": 131,
+        "n_sufficient": 139,
+        "prevalence_sufficient": 0.5148148148148148,
+        "reference_brier": 0.2556687018301777,
+        "reference_log_loss": 0.7047101338205144,
+        "reference_prevalence": 0.5915492957746479,
+        "reliability": [
+          {
+            "bin": 0,
+            "high": 0.2,
+            "low": 0.0,
+            "mean_probability": 0.0037278552864164734,
+            "n": 100,
+            "observed": 0.08
+          },
+          {
+            "bin": 1,
+            "high": 0.4,
+            "low": 0.2,
+            "mean_probability": 0.320821300824607,
+            "n": 1,
+            "observed": 0.0
+          },
+          {
+            "bin": 2,
+            "high": 0.6000000000000001,
+            "low": 0.4,
+            "mean_probability": 0.43782349911420193,
+            "n": 1,
+            "observed": 1.0
+          },
+          {
+            "bin": 3,
+            "high": 0.8,
+            "low": 0.6000000000000001,
+            "mean_probability": 0.6791786926816161,
+            "n": 1,
+            "observed": 0.0
+          },
+          {
+            "bin": 4,
+            "high": 1.0,
+            "low": 0.8,
+            "mean_probability": 0.9978496494678751,
+            "n": 167,
+            "observed": 0.7784431137724551
+          }
+        ]
+      },
+      "s1_adjusted": {
+        "auroc": 0.9127903783843154,
+        "average_precision_insufficient": 0.9190206692473563,
+        "brier": 0.1224355420804094,
+        "log_loss": 0.39394636710177283,
+        "mean_probability": 0.5529799718767165,
+        "n": 270,
+        "n_insufficient": 131,
+        "n_sufficient": 139,
+        "prevalence_sufficient": 0.5148148148148148,
+        "reference_brier": 0.2556687018301777,
+        "reference_log_loss": 0.7047101338205144,
+        "reference_prevalence": 0.5915492957746479,
+        "reliability": [
+          {
+            "bin": 0,
+            "high": 0.2,
+            "low": 0.0,
+            "mean_probability": 0.11864552924181966,
+            "n": 84,
+            "observed": 0.05952380952380952
+          },
+          {
+            "bin": 1,
+            "high": 0.4,
+            "low": 0.2,
+            "mean_probability": 0.2583952362816608,
+            "n": 19,
+            "observed": 0.21052631578947367
+          },
+          {
+            "bin": 2,
+            "high": 0.6000000000000001,
+            "low": 0.4,
+            "mean_probability": 0.49615059898411784,
+            "n": 16,
+            "observed": 0.5
+          },
+          {
+            "bin": 3,
+            "high": 0.8,
+            "low": 0.6000000000000001,
+            "mean_probability": 0.7031382524670823,
+            "n": 32,
+            "observed": 0.5625
+          },
+          {
+            "bin": 4,
+            "high": 1.0,
+            "low": 0.8,
+            "mean_probability": 0.8738657546080383,
+            "n": 119,
+            "observed": 0.8739495798319328
+          }
+        ]
+      },
+      "s1_unadjusted": {
+        "auroc": 0.9127903783843154,
+        "average_precision_insufficient": 0.9190206692473563,
+        "brier": 0.15080619442637536,
+        "log_loss": 0.48672338565237944,
+        "mean_probability": 0.6728320719335927,
+        "n": 270,
+        "n_insufficient": 131,
+        "n_sufficient": 139,
+        "prevalence_sufficient": 0.5148148148148148,
+        "reference_brier": 0.2556687018301777,
+        "reference_log_loss": 0.7047101338205144,
+        "reference_prevalence": 0.5915492957746479,
+        "reliability": [
+          {
+            "bin": 0,
+            "high": 0.2,
+            "low": 0.0,
+            "mean_probability": 0.17799600766192036,
+            "n": 13,
+            "observed": 0.0
+          },
+          {
+            "bin": 1,
+            "high": 0.4,
+            "low": 0.2,
+            "mean_probability": 0.26760754083574384,
+            "n": 71,
+            "observed": 0.07042253521126761
+          },
+          {
+            "bin": 2,
+            "high": 0.6000000000000001,
+            "low": 0.4,
+            "mean_probability": 0.46847876971309627,
+            "n": 19,
+            "observed": 0.21052631578947367
+          },
+          {
+            "bin": 3,
+            "high": 0.8,
+            "low": 0.6000000000000001,
+            "mean_probability": 0.7222270351863682,
+            "n": 18,
+            "observed": 0.5555555555555556
+          },
+          {
+            "bin": 4,
+            "high": 1.0,
+            "low": 0.8,
+            "mean_probability": 0.9291905548001596,
+            "n": 149,
+            "observed": 0.8053691275167785
+          }
+        ]
+      }
+    }
+  },
+  "calibration_diagnostic": {
+    "raw_cutoff": {
+      "abstention_rate": 0.4025,
+      "bm25_calls": 194,
+      "bm25_seconds_per_question": 0.2283881645124643,
+      "dense_calls": 729,
+      "dense_seconds_per_question": 0.35082295424247834,
+      "em_valid_final_only": 0.5739910313901345,
+      "final_em": 0.32,
+      "final_f1": 0.40398226825272865,
+      "interventions_per_question": 0.485,
+      "n_valid_final": 223,
+      "reader_calls": 729,
+      "reader_seconds_per_question": 1.7295071990174722,
+      "rerank_calls": 194,
+      "rerank_seconds_per_question": 2.4480627902100185,
+      "runtime_per_question": 6.5329937737474175,
+      "semantic_accuracy": 0.405,
+      "semantic_counts": {
+        "abstention": 170,
+        "correct": 162,
+        "incorrect": 56,
+        "malformed": 5,
+        "partial_ambiguous": 7
+      },
+      "sufficiency_calls": 729,
+      "sufficiency_seconds_per_question": 1.7762126657649844,
+      "valid_final_rate": 0.5575
+    },
+    "s1_adjusted": {
+      "abstention_rate": 0.4125,
+      "bm25_calls": 193,
+      "bm25_seconds_per_question": 0.22809326649745232,
+      "dense_calls": 728,
+      "dense_seconds_per_question": 0.3503418463574758,
+      "em_valid_final_only": 0.5753424657534246,
+      "final_em": 0.315,
+      "final_f1": 0.399815601586062,
+      "interventions_per_question": 0.4825,
+      "n_valid_final": 219,
+      "reader_calls": 728,
+      "reader_seconds_per_question": 1.7317975472524778,
+      "rerank_calls": 193,
+      "rerank_seconds_per_question": 2.455852777717514,
+      "runtime_per_question": 6.559902908989898,
+      "semantic_accuracy": 0.3975,
+      "semantic_counts": {
+        "abstention": 174,
+        "correct": 159,
+        "incorrect": 55,
+        "malformed": 5,
+        "partial_ambiguous": 7
+      },
+      "sufficiency_calls": 728,
+      "sufficiency_seconds_per_question": 1.7938174711649777,
+      "valid_final_rate": 0.5475
+    },
+    "s1_unadjusted": {
+      "abstention_rate": 0.4025,
+      "bm25_calls": 172,
+      "bm25_seconds_per_question": 0.20262839340496386,
+      "dense_calls": 728,
+      "dense_seconds_per_question": 0.3503418463574758,
+      "em_valid_final_only": 0.5644444444444444,
+      "final_em": 0.3175,
+      "final_f1": 0.4054108396813001,
+      "interventions_per_question": 0.43,
+      "n_valid_final": 225,
+      "reader_calls": 728,
+      "reader_seconds_per_question": 1.7167320617024608,
+      "rerank_calls": 172,
+      "rerank_seconds_per_question": 2.1657899956225073,
+      "runtime_per_question": 6.219139358754907,
+      "semantic_accuracy": 0.405,
+      "semantic_counts": {
+        "abstention": 168,
+        "correct": 162,
+        "incorrect": 58,
+        "malformed": 5,
+        "partial_ambiguous": 7
+      },
+      "sufficiency_calls": 728,
+      "sufficiency_seconds_per_question": 1.7836470616674989,
+      "valid_final_rate": 0.5625
+    }
+  },
+  "development_comparison": {
+    "note": "Development figures are the Phase 4 exact-match results. Semantic development figures after human validation were P0 0.35 and P5 0.39.",
+    "phase4_p0_em": 0.3,
+    "phase4_p1_em": 0.33,
+    "phase4_p2_em": 0.3097,
+    "phase4_p5_em": 0.35
+  },
+  "failure_analysis": {
+    "by_hop": {
+      "1": {
+        "extraction_type_failure": {
+          "n": 19,
+          "recovered": 3
+        },
+        "retrieval_failure": {
+          "n": 28,
+          "recovered": 11
+        },
+        "successful_recovery_and_correct_final": 4,
+        "transitions": {
+          "ambiguous": 4,
+          "insufficient_to_insufficient": 32,
+          "insufficient_to_sufficient": 14,
+          "sufficient_to_insufficient": 1,
+          "sufficient_to_sufficient": 16
+        }
+      },
+      "2": {
+        "extraction_type_failure": {
+          "n": 22,
+          "recovered": 0
+        },
+        "retrieval_failure": {
+          "n": 80,
+          "recovered": 16
+        },
+        "successful_recovery_and_correct_final": 8,
+        "transitions": {
+          "ambiguous": 15,
+          "insufficient_to_insufficient": 81,
+          "insufficient_to_sufficient": 16,
+          "sufficient_to_insufficient": 3,
+          "sufficient_to_sufficient": 11
+        }
+      }
+    },
+    "n": 193,
+    "transitions": {
+      "ambiguous": 19,
+      "insufficient_to_insufficient": 113,
+      "insufficient_to_sufficient": 30,
+      "sufficient_to_insufficient": 4,
+      "sufficient_to_sufficient": 27
+    }
+  },
+  "held_out_optimization": false,
+  "held_out_questions": 400,
+  "label_status": "provisional",
+  "model": {
+    "coefficients": [
+      1.4786597542999123
+    ],
+    "hop2_delta": -0.9392949771033211,
+    "intercept": 2.162251704101427,
+    "threshold": 0.5
+  },
+  "paired_comparisons": {
+    "P5_minus_P0_em": {
+      "ci95": [
+        0.02004887218045113,
+        0.07999999999999996
+      ],
+      "ci95_pp": [
+        2.0048872180451127,
+        7.9999999999999964
+      ],
+      "difference": 0.04749999999999999,
+      "difference_pp": 4.749999999999998,
+      "draws": 5000,
+      "seed": 20261217
+    },
+    "P5_minus_P0_em_counts": {
+      "gains": 22,
+      "losses": 3,
+      "unchanged": 375
+    },
+    "P5_minus_P0_f1": {
+      "ci95": [
+        0.01726734614920699,
+        0.08151141586264139
+      ],
+      "ci95_pp": [
+        1.726734614920699,
+        8.151141586264139
+      ],
+      "difference": 0.047192187986305645,
+      "difference_pp": 4.719218798630564,
+      "draws": 5000,
+      "seed": 20261217
+    },
+    "P5_minus_P0_semantic": {
+      "ci95": [
+        0.01932250742098833,
+        0.08457807118254879
+      ],
+      "ci95_pp": [
+        1.932250742098833,
+        8.457807118254879
+      ],
+      "difference": 0.050000000000000044,
+      "difference_pp": 5.000000000000004,
+      "draws": 5000,
+      "seed": 20261217
+    },
+    "P5_minus_P1_em": {
+      "ci95": [
+        -0.02153368835112256,
+        0.05540913713005855
+      ],
+      "ci95_pp": [
+        -2.153368835112256,
+        5.540913713005855
+      ],
+      "difference": 0.017500000000000016,
+      "difference_pp": 1.7500000000000016,
+      "draws": 5000,
+      "seed": 20261217
+    },
+    "P5_minus_P1_em_counts": {
+      "gains": 25,
+      "losses": 18,
+      "unchanged": 357
+    },
+    "P5_minus_P1_f1": {
+      "ci95": [
+        -0.016939011708543658,
+        0.04640702178094973
+      ],
+      "ci95_pp": [
+        -1.6939011708543659,
+        4.640702178094973
+      ],
+      "difference": 0.015033269266965021,
+      "difference_pp": 1.5033269266965021,
+      "draws": 5000,
+      "seed": 20261217
+    },
+    "P5_minus_P1_semantic": {
+      "ci95": [
+        -0.030953765227021042,
+        0.04450553792032538
+      ],
+      "ci95_pp": [
+        -3.095376522702104,
+        4.450553792032538
+      ],
+      "difference": 0.007500000000000007,
+      "difference_pp": 0.7500000000000007,
+      "draws": 5000,
+      "seed": 20261217
+    },
+    "P5_minus_P2_em": {
+      "ci95": [
+        0.009979502514820665,
+        0.05903417682172962
+      ],
+      "ci95_pp": [
+        0.9979502514820665,
+        5.903417682172963
+      ],
+      "conditional_on_fixed_random_probabilities": true,
+      "difference": 0.03315460670980713,
+      "difference_pp": 3.3154606709807135,
+      "draws": 5000,
+      "seed": 20261217
+    },
+    "P5_minus_P2_f1": {
+      "ci95": [
+        0.01041017077110806,
+        0.059422792362943275
+      ],
+      "ci95_pp": [
+        1.0410170771108058,
+        5.942279236294327
+      ],
+      "conditional_on_fixed_random_probabilities": true,
+      "difference": 0.033667462582582186,
+      "difference_pp": 3.3667462582582184,
+      "draws": 5000,
+      "seed": 20261217
+    },
+    "P5_minus_P2_semantic": {
+      "ci95": [
+        0.0072158778080090025,
+        0.060656232952139004
+      ],
+      "ci95_pp": [
+        0.7215877808009002,
+        6.0656232952139
+      ],
+      "conditional_on_fixed_random_probabilities": true,
+      "difference": 0.03267234796129931,
+      "difference_pp": 3.267234796129931,
+      "draws": 5000,
+      "seed": 20261217
+    },
+    "bootstrap_note": "P2 intervals use the exact per-question expected outcome. The random-policy probabilities were held fixed, so the intervals are conditional on those probabilities."
+  },
+  "policies": {
+    "P0": {
+      "abstention_rate": 0.4775,
+      "bm25_calls": 0,
+      "bm25_seconds_per_question": 0.0,
+      "dense_calls": 717,
+      "dense_seconds_per_question": 0.3451050739149798,
+      "em_valid_final_only": 0.5459183673469388,
+      "final_em": 0.2675,
+      "final_f1": 0.35262341359975635,
+      "interventions_per_question": 0.0,
+      "n_valid_final": 196,
+      "reader_calls": 717,
+      "reader_seconds_per_question": 1.6418592843875126,
+      "rerank_calls": 0,
+      "rerank_seconds_per_question": 0.0,
+      "runtime_per_question": 1.9869643583024925,
+      "semantic_accuracy": 0.3475,
+      "semantic_counts": {
+        "abstention": 197,
+        "correct": 139,
+        "incorrect": 51,
+        "malformed": 5,
+        "partial_ambiguous": 8
+      },
+      "sufficiency_calls": 0,
+      "sufficiency_seconds_per_question": 0.0,
+      "valid_final_rate": 0.49
+    },
+    "P1": {
+      "abstention_rate": 0.4325,
+      "bm25_calls": 725,
+      "bm25_seconds_per_question": 0.8534394015699127,
+      "dense_calls": 725,
+      "dense_seconds_per_question": 0.3488974030724921,
+      "em_valid_final_only": 0.5560747663551402,
+      "final_em": 0.2975,
+      "final_f1": 0.384782332319097,
+      "interventions_per_question": 1.8125,
+      "n_valid_final": 214,
+      "reader_calls": 725,
+      "reader_seconds_per_question": 1.810921909432492,
+      "rerank_calls": 725,
+      "rerank_seconds_per_question": 8.323331725569973,
+      "runtime_per_question": 11.33659043964487,
+      "semantic_accuracy": 0.39,
+      "semantic_counts": {
+        "abstention": 181,
+        "correct": 156,
+        "incorrect": 48,
+        "malformed": 3,
+        "partial_ambiguous": 12
+      },
+      "sufficiency_calls": 0,
+      "sufficiency_seconds_per_question": 0.0,
+      "valid_final_rate": 0.535
+    },
+    "P3": {
+      "abstention_rate": 0.46,
+      "bm25_calls": 67,
+      "bm25_seconds_per_question": 0.08120393532499179,
+      "dense_calls": 728,
+      "dense_seconds_per_question": 0.3503418463574758,
+      "em_valid_final_only": 0.541871921182266,
+      "final_em": 0.275,
+      "final_f1": 0.36439232116278153,
+      "interventions_per_question": 0.1675,
+      "n_valid_final": 203,
+      "reader_calls": 728,
+      "reader_seconds_per_question": 1.6727832409274663,
+      "rerank_calls": 67,
+      "rerank_seconds_per_question": 0.8467286837449933,
+      "runtime_per_question": 3.98683496378741,
+      "semantic_accuracy": 0.36,
+      "semantic_counts": {
+        "abstention": 191,
+        "correct": 144,
+        "incorrect": 52,
+        "malformed": 4,
+        "partial_ambiguous": 9
+      },
+      "sufficiency_calls": 400,
+      "sufficiency_seconds_per_question": 1.0357772574324826,
+      "valid_final_rate": 0.5075
+    },
+    "P4": {
+      "abstention_rate": 0.43,
+      "bm25_calls": 121,
+      "bm25_seconds_per_question": 0.14291767003996256,
+      "dense_calls": 717,
+      "dense_seconds_per_question": 0.3451050739149798,
+      "em_valid_final_only": 0.5754716981132075,
+      "final_em": 0.305,
+      "final_f1": 0.3857322682527286,
+      "interventions_per_question": 0.3025,
+      "n_valid_final": 212,
+      "reader_calls": 717,
+      "reader_seconds_per_question": 1.6985045723250118,
+      "rerank_calls": 121,
+      "rerank_seconds_per_question": 1.5474227735125134,
+      "runtime_per_question": 5.555527786722461,
+      "semantic_accuracy": 0.38,
+      "semantic_counts": {
+        "abstention": 180,
+        "correct": 152,
+        "incorrect": 56,
+        "malformed": 6,
+        "partial_ambiguous": 6
+      },
+      "sufficiency_calls": 717,
+      "sufficiency_seconds_per_question": 1.821577696929993,
+      "valid_final_rate": 0.53
+    },
+    "P5": {
+      "abstention_rate": 0.4125,
+      "bm25_calls": 193,
+      "bm25_seconds_per_question": 0.22809326649745232,
+      "dense_calls": 728,
+      "dense_seconds_per_question": 0.3503418463574758,
+      "em_valid_final_only": 0.5753424657534246,
+      "final_em": 0.315,
+      "final_f1": 0.399815601586062,
+      "interventions_per_question": 0.4825,
+      "n_valid_final": 219,
+      "reader_calls": 728,
+      "reader_seconds_per_question": 1.7317975472524778,
+      "rerank_calls": 193,
+      "rerank_seconds_per_question": 2.455852777717514,
+      "runtime_per_question": 6.559902908989898,
+      "semantic_accuracy": 0.3975,
+      "semantic_counts": {
+        "abstention": 174,
+        "correct": 159,
+        "incorrect": 55,
+        "malformed": 5,
+        "partial_ambiguous": 7
+      },
+      "sufficiency_calls": 728,
+      "sufficiency_seconds_per_question": 1.7938174711649777,
+      "valid_final_rate": 0.5475
+    }
+  },
+  "random_policy": {
+    "abstention_rate": 0.45778831634416034,
+    "budget": {
+      "expected_reach": 318.34000000000003,
+      "n": 400,
+      "q1": 0.1675,
+      "q2": 0.3958032292517434,
+      "q2_capped": false,
+      "uncapped_q2": 0.3958032292517434
+    },
+    "capping_mismatch": false,
+    "computation_matched": false,
+    "draw_em_ci95": [
+      0.265,
+      0.3
+    ],
+    "draw_em_mean": 0.28218499999999996,
+    "draw_f1_mean": 0.3662232367963895,
+    "draw_interventions_mean": 0.48229999999999995,
+    "draw_semantic_mean": 0.36512125,
+    "draws": 2000,
+    "expected_hop2_interventions": 126.0,
+    "final_em": 0.28184539329019287,
+    "final_f1": 0.3661481390034798,
+    "interventions_per_question": 0.4824999999999999,
+    "observed_p5_hop1_interventions": 67,
+    "observed_p5_hop2_interventions": 126,
+    "reach_ordinary_hop1": 317,
+    "reach_recovered_hop1": 325,
+    "runtime_per_question": 4.469549366938647,
+    "seed": 20261217,
+    "semantic_accuracy": 0.3648276520387007,
+    "uses_answers_or_labels_for_decisions": false
+  }
+}

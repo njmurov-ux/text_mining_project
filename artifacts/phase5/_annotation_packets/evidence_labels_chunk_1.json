@@ -1,0 +1,466 @@
+[
+  {
+    "context_key": "2hop__503085_110222||2||The date of birth of Gustave Courbet is?||w007394,w056438,w089782",
+    "question_id": "2hop__503085_110222",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Gustave Courbet passage states that he lived from 10 June 1819 to 31 December 1877, so the birth date is given.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__85463_66122||1||when did un troops approach the yalu river||w068346,w089433,w089389",
+    "question_id": "2hop__85463_66122",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The Yalu River passage says UN troops approaching the river precipitated Chinese intervention, but it gives no date. The Korean War passages date the Chinese crossing to October 1950, not the UN approach.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__85463_66122||2||when did 1950 became a stalemate||w068692,w048262,w004223",
+    "question_id": "2hop__85463_66122",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages say the Korean War ended with a stalemate and mention the 1953 armistice, but they do not state when the war became a stalemate or that 1950 became a stalemate.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__85463_66122||2||when did 1950 became a stalemate||w048262,w068692,w089433",
+    "question_id": "2hop__85463_66122",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages say the war eventually reached a stalemate and that the last two years were a war of attrition, but they do not state a date when the stalemate began.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__3739_13529||1||What football star backed out due to relay controversy?||w013967,w091371,w075074",
+    "question_id": "2hop__3739_13529",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The passages describe Eric Ramsey, Shawne Merriman, and Le'Veon Bell, and none of them mentions a football star backing out of a relay because of controversy.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__3739_13529||1||What football star backed out due to relay controversy?||w058314,w096135,w029971",
+    "question_id": "2hop__3739_13529",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The 2008 Summer Olympics torch relay passage states that footballer Diego Maradona pulled out of opening the Buenos Aires relay to avoid the Olympic controversy.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__780238_110949||1||For \"Till dom ensamma\", identify the following: composer.||w094070,w001903,w036250",
+    "question_id": "2hop__780238_110949",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Till dom ensamma passage states that the song was written by Mauro Scocco.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__780238_110949||2||What is the date of birth for Mauro Scocco ?||w006465,w094074,w094085",
+    "question_id": "2hop__780238_110949",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Mauro Scocco passage states that he was born on 11 September 1962.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__156044_57816||1||What is Bruce Nissen's place of employment?||w089241,w074963,w082927",
+    "question_id": "2hop__156044_57816",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Bruce Nissen passage states that he is a professor and research director at Florida International University.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__156044_57816||2||Florida International University (FIU) law school ranking us news||w089240,w018339,w089237",
+    "question_id": "2hop__156044_57816",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Florida International University College of Law passage states that the 2017 U.S. News ranking placed the FIU College of Law at 100.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__23459_35124||1||Who was most influential in Islamic philosophy?||w088041,w091613,w092939",
+    "question_id": "2hop__23459_35124",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The History of science passage states that Ibn Sina (Avicenna) is regarded as the most influential philosopher of Islam.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__23459_35124||2||How many books were said to have been written by Ibn Sina ?||w000117,w092924,w050216",
+    "question_id": "2hop__23459_35124",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Muslim world passage states that Ibn Sina had more than 450 books attributed to him.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__658472_5385||1||For \"Gene Ball\", identify the following: educated at.||w093932,w000269,w013859",
+    "question_id": "2hop__658472_5385",
+    "hop": 1,
+    "label": "ambiguous",
+    "justification": "The Gene Ball passage states that he earned a bachelor's degree from the University of Oklahoma and graduate degrees from the University of Rochester, so more than one school is supported.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__658472_5385||2||How many people work in University of Oklahoma, University of Rochester ?||w056721,w089311,w046941",
+    "question_id": "2hop__658472_5385",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages give Oklahoma City population figures and two different University of Oklahoma employment numbers, and they do not state how many people work at the University of Rochester.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__619265_45326||1||For \"The Bag or the Bat\", identify the following: part of the series.||w087437,w072394,w089575",
+    "question_id": "2hop__619265_45326",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Bag or the Bat passage states that it is the pilot episode of the Showtime series Ray Donovan.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__619265_45326||2||number of episodes in The Bag or the Bat season 5||w091205,w081279,w089307",
+    "question_id": "2hop__619265_45326",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages give season-five episode information for Orange Is the New Black, Arrow, and Arrested Development, and none of them is about The Bag or the Bat or Ray Donovan.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__13592_49388||1||What titles did Barcelona win in 1948 and 1949?||w087808,w091171,w091165",
+    "question_id": "2hop__13592_49388",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The FC Barcelona passage states that the club won back-to-back La Liga titles in 1948 and 1949.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__20268_42014||1||Which government enacted the Directory of Public Worship teachings into law?||w003856,w023221,w093059",
+    "question_id": "2hop__20268_42014",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Presbyterianism passage states that the Directory of Public Worship was enacted as law by the Scottish Parliament.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__20268_42014||2||How many members in the seats of Scottish Parliament are members of the Scottish Government?||w094826,w094832,w092140",
+    "question_id": "2hop__20268_42014",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The Scottish Parliament passage states that two Law Officers have seats and are members of the Scottish Government, but it does not state how many members of the Scottish Government occupy seats in the Parliament.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__494659_5385||1||For \"Julian P. Kanter Political Commercial Archive\", identify the following: part of.||w093909,w093906,w003884",
+    "question_id": "2hop__494659_5385",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Julian P. Kanter Political Commercial Archive passage states that the archive is at the University of Oklahoma.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__494659_5385||2||How many people work in University of Oklahoma ?||w056721,w056562,w024045",
+    "question_id": "2hop__494659_5385",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages give Oklahoma and Oklahoma City population and school-enrollment figures, and they do not state how many people work at the University of Oklahoma.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__494659_5385||2||How many people work in University of Oklahoma ?||w089311,w046941,w024045",
+    "question_id": "2hop__494659_5385",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Oklahoma City passage lists the University of Oklahoma as a large employer with 11,900 people. The Health Sciences Center figure is stated for that medical center.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__47712_25719||1||where were the celts said to have migrated from||w068459,w068460,w015059",
+    "question_id": "2hop__47712_25719",
+    "hop": 1,
+    "label": "ambiguous",
+    "justification": "The Celts passages present both the Urnfield culture and the Hallstatt culture as origin theories, and they say the later expansion may have been diffusion or migration, so no single origin is established.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__47712_25719||2||At the end of which year did Hallstatt culture in central Europe tribes invade the Roman Empire?||w021117,w015814,w012976",
+    "question_id": "2hop__47712_25719",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages describe the Holy Roman Empire and the Roman Empire, and they do not state that Hallstatt tribes invaded the Roman Empire or give a year for such an invasion.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__47712_25719||2||At the end of which year did Hallstatt culture in central Europe tribes invade the Roman Empire?||w068460,w068459,w021117",
+    "question_id": "2hop__47712_25719",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The Celts passages date the Hallstatt culture and later Celtic expansion, and they do not state that Hallstatt tribes invaded the Roman Empire or give a year for that event.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__754753_57816||1||For \"Carlos Alvarez\", identify the following: employer.||w089250,w082698,w083672",
+    "question_id": "2hop__754753_57816",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Carlos Alvarez passage states that he is an associate professor at Florida International University.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__754753_57816||2||Florida International University law school ranking us news||w089240,w089237,w021046",
+    "question_id": "2hop__754753_57816",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Florida International University College of Law passage states that the 2017 U.S. News ranking placed the FIU College of Law at 100.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__123509_5385||1||Which college or university is related with Mark F. Green?||w093849,w093855,w089251",
+    "question_id": "2hop__123509_5385",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Mark F. Green passage states that he graduated from the University of Oklahoma and from the OU College of Law.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__123509_5385||2||How many people work in University of Oklahoma ?||w056721,w056562,w024045",
+    "question_id": "2hop__123509_5385",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages give Oklahoma and Oklahoma City population and school-enrollment figures, and they do not state how many people work at the University of Oklahoma.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__123509_5385||2||How many people work in University of Oklahoma ?||w089311,w046941,w024045",
+    "question_id": "2hop__123509_5385",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Oklahoma City passage lists the University of Oklahoma as a large employer with 11,900 people. The Health Sciences Center figure is stated for that medical center.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__445963_6063||1||For \"Francis Watson\", identify the following: place of birth.||w095326,w095332,w013217",
+    "question_id": "2hop__445963_6063",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Francis Watson passage states that Watson was born on a ship in the bay at Saint Helena.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__315072_120259||1||For \"Merewalh\", identify the following: country of citizenship.||w002894,w091335,w054424",
+    "question_id": "2hop__315072_120259",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The passages are about Myanmar citizenship, Idries Shah, and Dikwal, and they do not mention Merewalh or a country of citizenship for him.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__315072_120259||1||For \"Merewalh\", identify the following: country of citizenship.||w090425,w090424,w090420",
+    "question_id": "2hop__315072_120259",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The passages identify Merewalh as king of Magonsaete or Mercia, and they do not state a country of citizenship.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__315072_120259||2||When was Mercia abolished?||w090403,w003493,w014432",
+    "question_id": "2hop__315072_120259",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages discuss Mercian supremacy, Spanish constitutional abolition, and other abolished monarchies, and they do not state when Mercia was abolished.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__315072_120259||2||When was Mercia abolished?||w090405,w090403,w035383",
+    "question_id": "2hop__315072_120259",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The Mercia passage says Edward deprived Aelfwynn of authority in Mercia in 918, and the other passages do not state that Mercia was abolished or give a date for abolition.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__510679_57816||1||For \"Abraham Lavender\", identify the following: employer.||w018320,w007789,w017853",
+    "question_id": "2hop__510679_57816",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Abraham Lavender passage states that he is a professor of Sociology at Florida International University.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__510679_57816||2||Florida International University law school ranking us news||w089240,w089237,w021046",
+    "question_id": "2hop__510679_57816",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Florida International University College of Law passage states that the 2017 U.S. News ranking placed the FIU College of Law at 100.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__669837_31270||1||For \"Felix Ives Batson\", identify the following: place of death.||w096465,w015030,w025128",
+    "question_id": "2hop__669837_31270",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The Felix Ives Batson passage gives his birthplace and career, and it does not state a place of death.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__669837_31270||1||For \"Felix Ives Batson\", identify the following: place of death.||w096465,w023605,w003919",
+    "question_id": "2hop__669837_31270",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The Felix Ives Batson passage gives his birthplace and career, and the other passages do not state his place of death.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__445963_6098||1||For \"Francis Watson\", identify the following: place of birth.||w095326,w095332,w013217",
+    "question_id": "2hop__445963_6098",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Francis Watson passage states that Watson was born on a ship in the bay at Saint Helena.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__813461_31270||1||For \"Mark Day\", identify the following: place of birth.||w047806,w096454,w000347",
+    "question_id": "2hop__813461_31270",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Mark Day passage states that he was born on September 21, 1961 in Clarksville, Tennessee.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__813461_31270||2||What distance in miles is Clarksville, Tennessee , TN from Nashville?||w059765,w009972,w096402",
+    "question_id": "2hop__813461_31270",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages describe Clarksville in Arkansas and Florida and give Nolensville's distance from Nashville, and they do not state the distance from Clarksville, Tennessee to Nashville.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__813461_31270||2||What distance in miles is Clarksville, Tennessee , TN from Nashville?||w096403,w096467,w089209",
+    "question_id": "2hop__813461_31270",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Tennessee passage states that Clarksville is some 45 miles (72 km) northwest of Nashville.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__35566_17873||1||Who did Martha Ann Ricks present the famed Liberian coffee tree to?||w101135,w071750,w091712",
+    "question_id": "2hop__35566_17873",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Liberia passage states that Martha Ann Ricks presented a quilt featuring the famed Liberian coffee tree to Queen Victoria in 1892.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__35566_17873||2||What happened to Buckingham after Queen Victoria left?||w009863,w101298,w101034",
+    "question_id": "2hop__35566_17873",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Buckingham Palace passage states that Queen Victoria left the palace and that it was seldom used, neglected, and remained shuttered for most of the year.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__35566_17873||2||What happened to Buckingham after Queen Victoria left?||w094758,w003422,w101298",
+    "question_id": "2hop__35566_17873",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The Queen Victoria passages say she remained secluded at other residences and mention a satirical notice on Buckingham Palace, but they do not state that she left Buckingham or what happened to the palace afterward.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__156700_63853||1||What is Kraai River a tributary of?||w095867,w023936,w070818",
+    "question_id": "2hop__156700_63853",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Kraai River passage states that the river joins the Orange River at Aliwal North.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__56806_7298||1||who was the one that got away written about||w029719,w029549,w080418",
+    "question_id": "2hop__56806_7298",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The One That Got Away passage states that in 2017 Katy Perry revealed the song was about Josh Groban.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__56806_7298||2||Along with Josh Groban , what notable pop artist started out his career on adult contemporary radio?||w096446,w000214,w088912",
+    "question_id": "2hop__56806_7298",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Adult contemporary music passage states that Michael Buble and Josh Groban started out as AC artists.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__75207_53316||1||where do fuser and alberto meet the indigenous couple who were traveling to look for work||w046547,w062129,w018058",
+    "question_id": "2hop__75207_53316",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The Motorcycle Diaries passage says Guevara and Granado met a couple in Chile, and the passages do not name Fuser or Alberto or state that the couple was traveling to look for work.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__75207_53316||1||where do fuser and alberto meet the indigenous couple who were traveling to look for work||w062129,w046547,w010304",
+    "question_id": "2hop__75207_53316",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The Motorcycle Diaries passage says Guevara and Granado met a couple in Chile, and the passages do not name Fuser or Alberto or state that the couple was traveling to look for work.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__76402_653666||1||who founded the mormon faith in new york||w088103,w088104,w100011",
+    "question_id": "2hop__76402_653666",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The church-history passage identifies Joseph Smith as founder of the Latter Day Saint movement in western New York, and the Joseph Smith passage calls him the founder of Mormonism.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__76402_653666||2||For \"Joseph Smith\", identify the following: mother.||w088093,w038973,w082135",
+    "question_id": "2hop__76402_653666",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The History of Joseph Smith by His Mother passage identifies his mother as Lucy Mack Smith.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__591435_51329||1||For \"Knock on Any Door\", identify the following: cast member.||w088532,w065564,w000757",
+    "question_id": "2hop__591435_51329",
+    "hop": 1,
+    "label": "ambiguous",
+    "justification": "The Knock on Any Door passage names Humphrey Bogart as the star and John Derek as an actor given a break by the film, so more than one cast member is stated.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__591435_51329||2||with what movie did John Derek win his only oscar||w087278,w033804,w096904",
+    "question_id": "2hop__591435_51329",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages mention John Derek in Prisoner of the Volga and list other Oscar winners, and they do not state that John Derek won an Oscar or name such a film.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__591435_51329||2||with what movie did John Derek win his only oscar||w087278,w086594,w012117",
+    "question_id": "2hop__591435_51329",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages mention John Derek films and Jerry Goldsmith's Oscar for The Omen, and they do not state that John Derek won an Oscar.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__73615_16848||1||who abolished the dual system of government in bengal||w005148,w089901,w034467",
+    "question_id": "2hop__73615_16848",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Nawabs of Bengal passage states that the British East India Company abolished the system of Dual Government.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__73615_16848||2||What happened to the assets of Warren Hastings after it was removed from power?||w020652,w095066,w058831",
+    "question_id": "2hop__73615_16848",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The Warren Hastings passages describe his impeachment and acquittal, and they do not state what happened to his assets after he was removed from power.",
+    "provenance": "coding_agent_provisional"
+  }
+]

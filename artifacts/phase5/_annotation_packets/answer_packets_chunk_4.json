@@ -1,0 +1,683 @@
+[
+  {
+    "answer_id": "2hop__95172_456836::La Goulette",
+    "question_id": "2hop__95172_456836",
+    "question": "Where was the person who acted in Signora Enrica born?",
+    "final_answer": "La Goulette",
+    "reference_answer": "La Goulette",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__57638_90991::insufficient evidence",
+    "question_id": "2hop__57638_90991",
+    "question": "Who was picked over the player with the highest point average in NBA history in the draft?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Greg Oden",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__6870_16335::insufficient evidence",
+    "question_id": "2hop__6870_16335",
+    "question": "What two factors might lead to genetic similarity between Ashkenazi Jews and the city's second largest ethnic group?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "inter-marriage and conversions in the time of the Roman Empire",
+    "answer_aliases": [
+      "Roman Empire"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__132909_33564::insufficient evidence",
+    "question_id": "2hop__132909_33564",
+    "question": "During which era was the company that makes Nirbhay founded?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "From the 1950s to the 1970s",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__458672_20057::Richard Stallman",
+    "question_id": "2hop__458672_20057",
+    "question": "Who started the foundation that developed the Free Software Directory?",
+    "final_answer": "Richard Stallman",
+    "reference_answer": "Richard Stallman",
+    "answer_aliases": [
+      "rms"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__458672_20057::insufficient evidence",
+    "question_id": "2hop__458672_20057",
+    "question": "Who started the foundation that developed the Free Software Directory?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Richard Stallman",
+    "answer_aliases": [
+      "rms"
+    ],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__64323_55840::Colin Firth",
+    "question_id": "2hop__64323_55840",
+    "question": "Who played the king that was king of england in 1951 in the king's speech?",
+    "final_answer": "Colin Firth",
+    "reference_answer": "Colin Firth",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__152700_141308::Apple Corps Ltd.",
+    "question_id": "2hop__152700_141308",
+    "question": "What company is the record label for Oh Woman, Oh Why a part of?",
+    "final_answer": "Apple Corps Ltd.",
+    "reference_answer": "Apple Corps",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__607517_161450::north-east of the country south of the Caspian Sea",
+    "question_id": "2hop__607517_161450",
+    "question": "Where is the province containing Bandar-e Gaz County located?",
+    "final_answer": "north-east of the country south of the Caspian Sea",
+    "reference_answer": "in the north-east of the country south of the Caspian Sea",
+    "answer_aliases": [
+      "Caspian Sea"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__63982_768138::insufficient evidence",
+    "question_id": "2hop__63982_768138",
+    "question": "Who is the sibling of the actor who played Joey on Gimme a Break?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Matthew Lawrence",
+    "answer_aliases": [],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__63982_768138::Ryder Scanlon",
+    "question_id": "2hop__63982_768138",
+    "question": "Who is the sibling of the actor who played Joey on Gimme a Break?",
+    "final_answer": "Ryder Scanlon",
+    "reference_answer": "Matthew Lawrence",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__63982_768138::Matthew Lawrence",
+    "question_id": "2hop__63982_768138",
+    "question": "Who is the sibling of the actor who played Joey on Gimme a Break?",
+    "final_answer": "Matthew Lawrence",
+    "reference_answer": "Matthew Lawrence",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__689472_52835::John D. Loudermilk",
+    "question_id": "2hop__689472_52835",
+    "question": "Who wrote the song turn me on that is performed by performer of Feelin' the Same Way?",
+    "final_answer": "John D. Loudermilk",
+    "reference_answer": "John D. Loudermilk",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__685045_19320::insufficient evidence",
+    "question_id": "2hop__685045_19320",
+    "question": "What worldwide ranking does the university where Manuel Isa\u00edas L\u00f3pez was educated hold?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "74th",
+    "answer_aliases": [],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__85455_158105::insufficient evidence",
+    "question_id": "2hop__85455_158105",
+    "question": "Which two features were played up the person who had the biggest net worth in 2017?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "ease of use and enhanced support for Plug and Play",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__6956_192417::instance of: professional football league",
+    "question_id": "2hop__6956_192417",
+    "question": "The league the New England Patriots belongs to is an example of what?",
+    "final_answer": "instance of: professional football league",
+    "reference_answer": "sports league",
+    "answer_aliases": [
+      "Sports league",
+      "league"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__24976_25002::insufficient evidence",
+    "question_id": "2hop__24976_25002",
+    "question": "how long lasting was the pact between Kravchuk and the person organizers wanted to arrest?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "10-year",
+    "answer_aliases": [],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__24976_25002::10-year",
+    "question_id": "2hop__24976_25002",
+    "question": "how long lasting was the pact between Kravchuk and the person organizers wanted to arrest?",
+    "final_answer": "10-year",
+    "reference_answer": "10-year",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__803903_78606::Gloria",
+    "question_id": "2hop__803903_78606",
+    "question": "Who plays the wife of Big Stan's director in Grown Ups?",
+    "final_answer": "Gloria",
+    "reference_answer": "Joyce Van Patten",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__686395_141338::City University of New York",
+    "question_id": "2hop__686395_141338",
+    "question": "What company is Frederic Ewen's employer part of?",
+    "final_answer": "City University of New York",
+    "reference_answer": "City University of New York",
+    "answer_aliases": [
+      "The City University of New York"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__370911_589237::Sheila Hancock",
+    "question_id": "2hop__370911_589237",
+    "question": "Who is the spouse of the Redcap cast member?",
+    "final_answer": "Sheila Hancock",
+    "reference_answer": "Sheila Hancock",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__155781_155922::insufficient evidence",
+    "question_id": "2hop__155781_155922",
+    "question": "What does the river that Darling Mills Creek turns into flow into?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Sydney Harbour",
+    "answer_aliases": [
+      "Port Jackson"
+    ],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__589264_150107::insufficient evidence",
+    "question_id": "2hop__589264_150107",
+    "question": "Who published the Communications of the group that Zhengyou Zhang is a member of?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Association for Computing Machinery",
+    "answer_aliases": [
+      "ACM"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__499577_617190::Johanne Luise Heiberg",
+    "question_id": "2hop__499577_617190",
+    "question": "Who is the spouse of the child of Peter Andreas Heiberg?",
+    "final_answer": "Johanne Luise Heiberg",
+    "reference_answer": "Johanne Luise Heiberg",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__66708_573255::insufficient evidence",
+    "question_id": "2hop__66708_573255",
+    "question": "Who was the spouse of the person the Bible says was the first king of Israel?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Ahinoam",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__66708_573255::Ahinoam",
+    "question_id": "2hop__66708_573255",
+    "question": "Who was the spouse of the person the Bible says was the first king of Israel?",
+    "final_answer": "Ahinoam",
+    "reference_answer": "Ahinoam",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__861157_135481::Federation Cup",
+    "question_id": "2hop__861157_135481",
+    "question": "What is the competition the 1972 Federation Cup is part of named after?",
+    "final_answer": "Federation Cup",
+    "reference_answer": "International Tennis Federation",
+    "answer_aliases": [
+      "ITF"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__861157_135481::insufficient evidence",
+    "question_id": "2hop__861157_135481",
+    "question": "What is the competition the 1972 Federation Cup is part of named after?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "International Tennis Federation",
+    "answer_aliases": [
+      "ITF"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__263638_69048::Rosaline Bozimo",
+    "question_id": "2hop__263638_69048",
+    "question": "Who is the Chief Judge of the Tebesa Nemine's birthplace?",
+    "final_answer": "Rosaline Bozimo",
+    "reference_answer": "Honorable Justice Abiodun Smith",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__631139_75487::insufficient evidence",
+    "question_id": "2hop__631139_75487",
+    "question": "Who is the federal leader of the party in which John Lynch-Staunton held a position?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Andrew Scheer",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__333020_69048::insufficient evidence",
+    "question_id": "2hop__333020_69048",
+    "question": "Who is the Chief Judge of the place where Orezi was born?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Honorable Justice Abiodun Smith",
+    "answer_aliases": [],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__696442_51329::insufficient evidence",
+    "question_id": "2hop__696442_51329",
+    "question": "What movie did Lauren Bacall's spouse win his only Oscar?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "The African Queen",
+    "answer_aliases": [],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__696442_51329::The Treasure of the Sierra Madre",
+    "question_id": "2hop__696442_51329",
+    "question": "What movie did Lauren Bacall's spouse win his only Oscar?",
+    "final_answer": "The Treasure of the Sierra Madre",
+    "reference_answer": "The African Queen",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__88906_55840::Colin Firth",
+    "question_id": "2hop__88906_55840",
+    "question": "In the King's Speech, who played the person who was the King of England in 1950?",
+    "final_answer": "Colin Firth",
+    "reference_answer": "Colin Firth",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__61318_362941::insufficient evidence",
+    "question_id": "2hop__61318_362941",
+    "question": "What is the place of birth of the person who submitted the first version of the equal rights amendment to congress in 1923?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Mount Laurel Township",
+    "answer_aliases": [],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__55966_162341::insufficient evidence",
+    "question_id": "2hop__55966_162341",
+    "question": "What kind of recognition did the actor who played the game maker in hunger games receive?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "nominated for an Academy Award for Best Supporting Actor",
+    "answer_aliases": [
+      "Academy Award for Best Supporting Actor"
+    ],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__96812_130869::insufficient evidence",
+    "question_id": "2hop__96812_130869",
+    "question": "The Small Cowper Madonna painting is displayed in what state?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Washington, D.C.",
+    "answer_aliases": [
+      "Washington",
+      "D.C."
+    ],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__96812_130869::Massachusetts",
+    "question_id": "2hop__96812_130869",
+    "question": "The Small Cowper Madonna painting is displayed in what state?",
+    "final_answer": "Massachusetts",
+    "reference_answer": "Washington, D.C.",
+    "answer_aliases": [
+      "Washington",
+      "D.C."
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__89632_40480::Charleston",
+    "question_id": "2hop__89632_40480",
+    "question": "Where did Huguenot nobility settle in the state where the Patriot was filmed?",
+    "final_answer": "Charleston",
+    "reference_answer": "Charleston Orange district",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__107238_64918::insufficient evidence",
+    "question_id": "2hop__107238_64918",
+    "question": "Who was president when congress declared war on the country where Glumpers was filmed?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "President McKinley",
+    "answer_aliases": [],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__329591_91104::insufficient evidence",
+    "question_id": "2hop__329591_91104",
+    "question": "What is the experimental satellite being forerunner to communication satellite of INSAT-4CR's manufacturer called?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "ATS - 6 (Applications Technology Satellite - 6)",
+    "answer_aliases": [
+      "ATS-6"
+    ],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__80860_510545::insufficient evidence",
+    "question_id": "2hop__80860_510545",
+    "question": "Who is the spouse of the person who voices Jarvis in the Avengers Age of Ultron?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Jennifer Connelly",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__51261_87295::Queen Clarisse Renaldi",
+    "question_id": "2hop__51261_87295",
+    "question": "Who does the actress that played mary poppins in the 1964 film play in princess diaries?",
+    "final_answer": "Queen Clarisse Renaldi",
+    "reference_answer": "Queen dowager Clarisse Renaldi",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__460091_405771::Archostemata",
+    "question_id": "2hop__460091_405771",
+    "question": "What taxa is Ommatidae part of?",
+    "final_answer": "Archostemata",
+    "reference_answer": "Coleoptera",
+    "answer_aliases": [
+      "beetles",
+      "beetle",
+      "Beetle"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__460091_405771::phylum",
+    "question_id": "2hop__460091_405771",
+    "question": "What taxa is Ommatidae part of?",
+    "final_answer": "phylum",
+    "reference_answer": "Coleoptera",
+    "answer_aliases": [
+      "beetles",
+      "beetle",
+      "Beetle"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__316374_82341::Northern Florida",
+    "question_id": "2hop__316374_82341",
+    "question": "In what part of Florida is Bob Steele's place of death located?",
+    "final_answer": "Northern Florida",
+    "reference_answer": "in Northern Florida",
+    "answer_aliases": [
+      "Northern Florida"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__504464_708278::insufficient evidence",
+    "question_id": "2hop__504464_708278",
+    "question": "Who was the company preceding Metalmark Capital named after?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Harold Stanley",
+    "answer_aliases": [],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__30032_46621::1543",
+    "question_id": "2hop__30032_46621",
+    "question": "When was the celestial body that transforms nuclear potential energy to other forms of energy discovered to be the center of the solar system?",
+    "final_answer": "1543",
+    "reference_answer": "as early as the 3rd century BC",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__30032_46621::insufficient evidence",
+    "question_id": "2hop__30032_46621",
+    "question": "When was the celestial body that transforms nuclear potential energy to other forms of energy discovered to be the center of the solar system?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "as early as the 3rd century BC",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__463884_807572::Rutland County, Vermont",
+    "question_id": "2hop__463884_807572",
+    "question": "What county is the Ira C. Allen Mansion located in?",
+    "final_answer": "Rutland County, Vermont",
+    "reference_answer": "Monmouth County",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__463884_807572::New England region of the northeastern United States",
+    "question_id": "2hop__463884_807572",
+    "question": "What county is the Ira C. Allen Mansion located in?",
+    "final_answer": "New England region of the northeastern United States",
+    "reference_answer": "Monmouth County",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__463884_807572::Vermont",
+    "question_id": "2hop__463884_807572",
+    "question": "What county is the Ira C. Allen Mansion located in?",
+    "final_answer": "Vermont",
+    "reference_answer": "Monmouth County",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__463884_807572::New Hampshire",
+    "question_id": "2hop__463884_807572",
+    "question": "What county is the Ira C. Allen Mansion located in?",
+    "final_answer": "New Hampshire",
+    "reference_answer": "Monmouth County",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__153573_109006::insufficient evidence",
+    "question_id": "2hop__153573_109006",
+    "question": "Who developed the eponymous character from the series that contains Mickey's Safari in Letterland?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Walt Disney",
+    "answer_aliases": [
+      "Ub Iwerks"
+    ],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__691455_64006::30% to 65%",
+    "question_id": "2hop__691455_64006",
+    "question": "By how much of the population of the region where Baton a feu originated reduced by the black death?",
+    "final_answer": "30% to 65%",
+    "reference_answer": "30% to 65%",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__691455_64006::insufficient evidence",
+    "question_id": "2hop__691455_64006",
+    "question": "By how much of the population of the region where Baton a feu originated reduced by the black death?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "30% to 65%",
+    "answer_aliases": [],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__567471_123283::John Houseman studied or worked in England at Clifton College, worked in the grain trade in London, and later emigrated to the United States in 1",
+    "question_id": "2hop__567471_123283",
+    "question": "Where did the producer of On Dangerous Ground study or work?",
+    "final_answer": "John Houseman studied or worked in England at Clifton College, worked in the grain trade in London, and later emigrated to the United States in 1",
+    "reference_answer": "Clifton College",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__567471_123283::England (at Clifton College) and London (in the grain trade)",
+    "question_id": "2hop__567471_123283",
+    "question": "Where did the producer of On Dangerous Ground study or work?",
+    "final_answer": "England (at Clifton College) and London (in the grain trade)",
+    "reference_answer": "Clifton College",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__754826_7292::David Benoit",
+    "question_id": "2hop__754826_7292",
+    "question": "Which artist was featured on smooth jazz stations, along with Kenny G and the performer of Saxophonic?",
+    "final_answer": "David Benoit",
+    "reference_answer": "George Benson",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__75714_148696::Governor-General of India",
+    "question_id": "2hop__75714_148696",
+    "question": "What is the position of the first governor general of India?",
+    "final_answer": "Governor-General of India",
+    "reference_answer": "Governor-General of India",
+    "answer_aliases": [
+      "Viceroy of India"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__599396_19320::74th",
+    "question_id": "2hop__599396_19320",
+    "question": "What worldwide ranking does Javier Barros Sierra's employer hold?",
+    "final_answer": "74th",
+    "reference_answer": "74th",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__599396_19320::insufficient evidence",
+    "question_id": "2hop__599396_19320",
+    "question": "What worldwide ranking does Javier Barros Sierra's employer hold?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "74th",
+    "answer_aliases": [],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__66167_88526::insufficient evidence",
+    "question_id": "2hop__66167_88526",
+    "question": "Who was picked before the player who has the most points in an NBA season in the NBA draft?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Greg Oden",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__315246_88622::ADM Michael S. Rogers",
+    "question_id": "2hop__315246_88622",
+    "question": "Who is the head of the developer of Simon?",
+    "final_answer": "ADM Michael S. Rogers",
+    "reference_answer": "ADM Michael S. Rogers",
+    "answer_aliases": [
+      "Michael S. Rogers"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__315246_88622::insufficient evidence",
+    "question_id": "2hop__315246_88622",
+    "question": "Who is the head of the developer of Simon?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "ADM Michael S. Rogers",
+    "answer_aliases": [
+      "Michael S. Rogers"
+    ],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__315246_88622::The head of the National Security Agency (NSA) is the Director of the National Security Agency. Based on the provided passage, the most recent director listed is",
+    "question_id": "2hop__315246_88622",
+    "question": "Who is the head of the developer of Simon?",
+    "final_answer": "The head of the National Security Agency (NSA) is the Director of the National Security Agency. Based on the provided passage, the most recent director listed is",
+    "reference_answer": "ADM Michael S. Rogers",
+    "answer_aliases": [
+      "Michael S. Rogers"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__6750_6733::insufficient evidence",
+    "question_id": "2hop__6750_6733",
+    "question": "To what division of languages does one with an innovative form belong?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Eastern block",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__6750_6733::invention belongs to intellectual property.",
+    "question_id": "2hop__6750_6733",
+    "question": "To what division of languages does one with an innovative form belong?",
+    "final_answer": "invention belongs to intellectual property.",
+    "reference_answer": "Eastern block",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__671664_646310::Stanly County",
+    "question_id": "2hop__671664_646310",
+    "question": "What city is in the county where the Red Cross is located?",
+    "final_answer": "Stanly County",
+    "reference_answer": "Albemarle",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__671664_646310::insufficient evidence",
+    "question_id": "2hop__671664_646310",
+    "question": "What city is in the county where the Red Cross is located?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Albemarle",
+    "answer_aliases": [],
+    "terminated": true
+  }
+]

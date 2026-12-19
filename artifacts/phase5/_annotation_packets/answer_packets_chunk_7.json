@@ -1,0 +1,635 @@
+[
+  {
+    "answer_id": "2hop__82270_177869::insufficient evidence",
+    "question_id": "2hop__82270_177869",
+    "question": "Who is the spouse of the first nominated African American presidential candidate?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Helen Pitts Douglass",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__126306_396277::insufficient evidence",
+    "question_id": "2hop__126306_396277",
+    "question": "What is another notable work by the illustrator of Sylvester and the Magic Pebble?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Doctor De Soto",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__126306_396277::Shrek!",
+    "question_id": "2hop__126306_396277",
+    "question": "What is another notable work by the illustrator of Sylvester and the Magic Pebble?",
+    "final_answer": "Shrek!",
+    "reference_answer": "Doctor De Soto",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__128945_47686::Toronto Coach Terminal",
+    "question_id": "2hop__128945_47686",
+    "question": "From where do buses leave the city CKIS-FM serves?",
+    "final_answer": "Toronto Coach Terminal",
+    "reference_answer": "Toronto Coach Terminal",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__199513_801817::insufficient evidence",
+    "question_id": "2hop__199513_801817",
+    "question": "What is the birthplace of the person after whom S\u00e3o Jos\u00e9 dos Campos was named?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Nazareth",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__55552_158105::ease of use and enhanced support for Plug and Play (PnP)",
+    "question_id": "2hop__55552_158105",
+    "question": "What two features of Windows 98 were highlighted by the man who announced Windows in 1983?",
+    "final_answer": "ease of use and enhanced support for Plug and Play (PnP)",
+    "reference_answer": "ease of use and enhanced support for Plug and Play",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__55552_158105::The passages do not specify which two features were played up by Bill Gates. Therefore, the answer cannot be established from the provided information.",
+    "question_id": "2hop__55552_158105",
+    "question": "What two features of Windows 98 were highlighted by the man who announced Windows in 1983?",
+    "final_answer": "The passages do not specify which two features were played up by Bill Gates. Therefore, the answer cannot be established from the provided information.",
+    "reference_answer": "ease of use and enhanced support for Plug and Play",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__265989_531490::Jane Greer",
+    "question_id": "2hop__265989_531490",
+    "question": "Who is the mother of the screenwriter of WarGames?",
+    "final_answer": "Jane Greer",
+    "reference_answer": "Jane Greer",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__481809_184805::insufficient evidence",
+    "question_id": "2hop__481809_184805",
+    "question": "Who is the child of the horse who also fathered Tompion?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Buckpasser",
+    "answer_aliases": [],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__481809_184805::Tompion",
+    "question_id": "2hop__481809_184805",
+    "question": "Who is the child of the horse who also fathered Tompion?",
+    "final_answer": "Tompion",
+    "reference_answer": "Buckpasser",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__142443_768138::Ryder Scanlon",
+    "question_id": "2hop__142443_768138",
+    "question": "Who is the brother of the artist who made Nothin' My Love Can't Fix's album?",
+    "final_answer": "Ryder Scanlon",
+    "reference_answer": "Matthew Lawrence",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__142443_768138::Matthew Lawrence",
+    "question_id": "2hop__142443_768138",
+    "question": "Who is the brother of the artist who made Nothin' My Love Can't Fix's album?",
+    "final_answer": "Matthew Lawrence",
+    "reference_answer": "Matthew Lawrence",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__28287_89399::Mr. Lawrence",
+    "question_id": "2hop__28287_89399",
+    "question": "Who is the voice of the character in Spongebob Squarepants with the same name as the creature that annelid larvae live like?",
+    "final_answer": "Mr. Lawrence",
+    "reference_answer": "Mr. Lawrence",
+    "answer_aliases": [
+      "Doug Lawrence"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__158010_58067::insufficient evidence",
+    "question_id": "2hop__158010_58067",
+    "question": "Who was honoured with the highest award a citizen without military experience in India before becoming a president?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "A.P.J. Abdul Kalam",
+    "answer_aliases": [
+      "A. P. J. Abdul Kalam",
+      "Abdul Kalam",
+      "Kalam",
+      "Avul Pakir Jainulabdeen Abdul Kalam"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__73717_653666::Emma Hale Smith",
+    "question_id": "2hop__73717_653666",
+    "question": "Who was the mother of the person who found the sacred writings that became the Book of Mormon?",
+    "final_answer": "Emma Hale Smith",
+    "reference_answer": "Lucy Mack Smith",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__73717_653666::Lucy Mack Smith",
+    "question_id": "2hop__73717_653666",
+    "question": "Who was the mother of the person who found the sacred writings that became the Book of Mormon?",
+    "final_answer": "Lucy Mack Smith",
+    "reference_answer": "Lucy Mack Smith",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__22885_36240::Luke 1:56",
+    "question_id": "2hop__22885_36240",
+    "question": "What specific part of the religious scripture that can be fit into a large, loose definition of legal literature does this document reference for Mary?",
+    "final_answer": "Luke 1:56",
+    "reference_answer": "Genesis 3:15",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__363214_590899::Santa Clara County, California",
+    "question_id": "2hop__363214_590899",
+    "question": "The city that Psycho Donuts is located in is in which county?",
+    "final_answer": "Santa Clara County, California",
+    "reference_answer": "Santa Clara County",
+    "answer_aliases": [
+      "Santa Clara County, California"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__363214_590899::Santa Clara County",
+    "question_id": "2hop__363214_590899",
+    "question": "The city that Psycho Donuts is located in is in which county?",
+    "final_answer": "Santa Clara County",
+    "reference_answer": "Santa Clara County",
+    "answer_aliases": [
+      "Santa Clara County, California"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__161915_78851::Brooklyn Nets",
+    "question_id": "2hop__161915_78851",
+    "question": "which professional sports team would you not see play a home game in the arena where the last place Cream performed?",
+    "final_answer": "Brooklyn Nets",
+    "reference_answer": "Brooklyn Nets NBA",
+    "answer_aliases": [
+      "Brooklyn"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__71034_343058::insufficient evidence",
+    "question_id": "2hop__71034_343058",
+    "question": "Who is the spouse of the person who sang holding out for a hero in shrek 2?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Adrian Edmondson",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__20685_712629::Philip, Duke of Edinburgh",
+    "question_id": "2hop__20685_712629",
+    "question": "Who was the spouse of the British queen?",
+    "final_answer": "Philip, Duke of Edinburgh",
+    "reference_answer": "Philip Mountbatten",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__829358_754719::insufficient evidence",
+    "question_id": "2hop__829358_754719",
+    "question": "What administrative territorial entity does Darley Ramon Torres's place of birth located?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Minas Gerais",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__829358_754719::State of Minas Gerais",
+    "question_id": "2hop__829358_754719",
+    "question": "What administrative territorial entity does Darley Ramon Torres's place of birth located?",
+    "final_answer": "State of Minas Gerais",
+    "reference_answer": "Minas Gerais",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__403580_37168::401-500",
+    "question_id": "2hop__403580_37168",
+    "question": "According to QS World University Rankings, what is the ranking of the place that employed Said Ashour?",
+    "final_answer": "401-500",
+    "reference_answer": "551-600",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__403580_37168::insufficient evidence",
+    "question_id": "2hop__403580_37168",
+    "question": "According to QS World University Rankings, what is the ranking of the place that employed Said Ashour?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "551-600",
+    "answer_aliases": [],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__159215_779396::insufficient evidence",
+    "question_id": "2hop__159215_779396",
+    "question": "Where was the person who wrote about the rioting being a dividing factor in Birmingham educated?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "University of Glasgow",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__807257_590611::insufficient evidence",
+    "question_id": "2hop__807257_590611",
+    "question": "Who is a cast member of the show that contains the character Michael Knight?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Deanna Russo",
+    "answer_aliases": [
+      "Bruce Davison"
+    ],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__144763_599630::insufficient evidence",
+    "question_id": "2hop__144763_599630",
+    "question": "In which county was Zhu Qinan born?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Yongjia County",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__144763_599630::Yongjia County",
+    "question_id": "2hop__144763_599630",
+    "question": "In which county was Zhu Qinan born?",
+    "final_answer": "Yongjia County",
+    "reference_answer": "Yongjia County",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__223823_29905::insufficient evidence",
+    "question_id": "2hop__223823_29905",
+    "question": "How many mandatory transmitters of the Canadian Broadcasting Centre's owner were updated before the deadline?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "only about half",
+    "answer_aliases": [],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__61752_54024::insufficient evidence",
+    "question_id": "2hop__61752_54024",
+    "question": "Who is the king that translated the Bible and was on the throne when MacBeth was written?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "King James I of England",
+    "answer_aliases": [
+      "England"
+    ],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__161151_42352::insufficient evidence",
+    "question_id": "2hop__161151_42352",
+    "question": "How many people were in the British colonies where bison antiquus could be found?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "2 million",
+    "answer_aliases": [],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__207597_63853::insufficient evidence",
+    "question_id": "2hop__207597_63853",
+    "question": "What is the source of the river that is the mouth of the Caledon River?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Thaba Putsoa",
+    "answer_aliases": [],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__434218_29905::insufficient evidence",
+    "question_id": "2hop__434218_29905",
+    "question": "How many mandatory transmitters of Don Newman's employer were updated before the deadline?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "only about half",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__122565_37168::401-500",
+    "question_id": "2hop__122565_37168",
+    "question": "Where does the university that Mohamed Abu Hamed attended rank according to the QS World University Rankings?",
+    "final_answer": "401-500",
+    "reference_answer": "551-600",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__124807_135019::insufficient evidence",
+    "question_id": "2hop__124807_135019",
+    "question": "Who is the mother of Nephalion's father?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Europa",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__124807_135019::Europa",
+    "question_id": "2hop__124807_135019",
+    "question": "Who is the mother of Nephalion's father?",
+    "final_answer": "Europa",
+    "reference_answer": "Europa",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__10122_18974::insufficient evidence",
+    "question_id": "2hop__10122_18974",
+    "question": "Who led the military expedition to where now Min dialects are spoken on border with Zhejiang?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Chen Zheng",
+    "answer_aliases": [],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__10122_18974::Chen Zheng and Chen Yuanguang",
+    "question_id": "2hop__10122_18974",
+    "question": "Who led the military expedition to where now Min dialects are spoken on border with Zhejiang?",
+    "final_answer": "Chen Zheng and Chen Yuanguang",
+    "reference_answer": "Chen Zheng",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__17827_54024::King James I",
+    "question_id": "2hop__17827_54024",
+    "question": "Which king sold part of the Crown Freehold and commissioned a bible translation?",
+    "final_answer": "King James I",
+    "reference_answer": "King James I of England",
+    "answer_aliases": [
+      "England"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__554145_88622::insufficient evidence",
+    "question_id": "2hop__554145_88622",
+    "question": "Who is the head of the main subject of NSA in popular culture?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "ADM Michael S. Rogers",
+    "answer_aliases": [
+      "Michael S. Rogers"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__84103_345851::Hollywood Records",
+    "question_id": "2hop__84103_345851",
+    "question": "The actor who plays the girl in Spiderman Homecoming is signed to which record label?",
+    "final_answer": "Hollywood Records",
+    "reference_answer": "Hollywood Records",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__711946_269414::insufficient evidence",
+    "question_id": "2hop__711946_269414",
+    "question": "What record label is the performer who released All Your Faded Things on?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Kill Rock Stars",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__711946_269414::Cold Crush Records",
+    "question_id": "2hop__711946_269414",
+    "question": "What record label is the performer who released All Your Faded Things on?",
+    "final_answer": "Cold Crush Records",
+    "reference_answer": "Kill Rock Stars",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__808562_72813::Bobby Brown is a Western District uniformed officer.",
+    "question_id": "2hop__808562_72813",
+    "question": "Who does the performer of Don't Be Cruel play in the wire?",
+    "final_answer": "Bobby Brown is a Western District uniformed officer.",
+    "reference_answer": "a Western District uniformed officer",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__808562_72813::Bobby Brown plays a Western District uniformed officer in The Wire.",
+    "question_id": "2hop__808562_72813",
+    "question": "Who does the performer of Don't Be Cruel play in the wire?",
+    "final_answer": "Bobby Brown plays a Western District uniformed officer in The Wire.",
+    "reference_answer": "a Western District uniformed officer",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__2299_1783::insufficient evidence",
+    "question_id": "2hop__2299_1783",
+    "question": "Who was New York's mayor during the book's historical period?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Fiorello La Guardia",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__14092_8311::insufficient evidence",
+    "question_id": "2hop__14092_8311",
+    "question": "When was John's eldest son crowned?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "1216",
+    "answer_aliases": [],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__14092_8311::1216",
+    "question_id": "2hop__14092_8311",
+    "question": "When was John's eldest son crowned?",
+    "final_answer": "1216",
+    "reference_answer": "1216",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__83405_158262::insufficient evidence",
+    "question_id": "2hop__83405_158262",
+    "question": "When did the president of the Confederate States of America end his fight in the Mexican-American war?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "1848",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__83405_158262::1848",
+    "question_id": "2hop__83405_158262",
+    "question": "When did the president of the Confederate States of America end his fight in the Mexican-American war?",
+    "final_answer": "1848",
+    "reference_answer": "1848",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__62020_158262::insufficient evidence",
+    "question_id": "2hop__62020_158262",
+    "question": "When did the president of the Confederacy end his fight in the Mexican-American war?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "1848",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__62020_158262::1848",
+    "question_id": "2hop__62020_158262",
+    "question": "When did the president of the Confederacy end his fight in the Mexican-American war?",
+    "final_answer": "1848",
+    "reference_answer": "1848",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__8347_8311::1216",
+    "question_id": "2hop__8347_8311",
+    "question": "When did the crowning of the person under whom the Chapter House was built happen?",
+    "final_answer": "1216",
+    "reference_answer": "1216",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__16632_110014::1517",
+    "question_id": "2hop__16632_110014",
+    "question": "What year was the person who described the use of bitumen and pitch to tar ships born?",
+    "final_answer": "1517",
+    "reference_answer": "1517",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__73615_42173::insufficient evidence",
+    "question_id": "2hop__73615_42173",
+    "question": "When was the company that abolished the dual system of government in Bengal established?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "1599",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__799936_20273::1778",
+    "question_id": "2hop__799936_20273",
+    "question": "What year did the author of The First Blast of the Trumpet Against the Monstruous Regiment of Women die?",
+    "final_answer": "1778",
+    "reference_answer": "1572",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__500379_126537::insufficient evidence",
+    "question_id": "2hop__500379_126537",
+    "question": "When did Burroughs Corporation merge to form a new corporation?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "1986",
+    "answer_aliases": [],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__500379_126537::1935",
+    "question_id": "2hop__500379_126537",
+    "question": "When did Burroughs Corporation merge to form a new corporation?",
+    "final_answer": "1935",
+    "reference_answer": "1986",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__39420_39345::July 1, 2005",
+    "question_id": "2hop__39420_39345",
+    "question": "When did the president of Notre Dame in 2012 begin his tenure?",
+    "final_answer": "July 1, 2005",
+    "reference_answer": "2005",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__539184_119915::1065",
+    "question_id": "2hop__539184_119915",
+    "question": "In what year did Taifa, of the birthplace of Ibn Abbad al-Rundi, cease to exist?",
+    "final_answer": "1065",
+    "reference_answer": "1065",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__103889_86452::insufficient evidence",
+    "question_id": "2hop__103889_86452",
+    "question": "When did Burma change its name to the country of origin of Zaw Win Thet, that he represented at the 2012 Olympics?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "1989",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__516918_126537::1986",
+    "question_id": "2hop__516918_126537",
+    "question": "In what year was the successor of Sperry Corporation established?",
+    "final_answer": "1986",
+    "reference_answer": "1986",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__73615_20510::insufficient evidence",
+    "question_id": "2hop__73615_20510",
+    "question": "When was the company who abolished the dual system of government in bengal founded?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "1600",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__622637_120171::insufficient evidence",
+    "question_id": "2hop__622637_120171",
+    "question": "What year did the company that published Starship Command end?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "1986",
+    "answer_aliases": [],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__34734_92852::insufficient evidence",
+    "question_id": "2hop__34734_92852",
+    "question": "When did the U.S. stop trading with the country that started hostilities?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "1940",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__144317_120065::insufficient evidence",
+    "question_id": "2hop__144317_120065",
+    "question": "What year did the city were Hans-Joachim Merker was born end?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "1738",
+    "answer_aliases": [],
+    "terminated": false
+  }
+]

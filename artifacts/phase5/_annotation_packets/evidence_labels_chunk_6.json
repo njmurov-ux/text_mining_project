@@ -1,0 +1,466 @@
+[
+  {
+    "context_key": "2hop__107185_64006||1||Which was the country for Bâton à feu?||w090461,w063317,w080194",
+    "question_id": "2hop__107185_64006",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The Bâton à feu passage says the weapon was developed in the 14th century in Western Europe, which is a region rather than a country. Paraguay and Togo are described as countries but are not linked to the weapon.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__124933_653666||1||What is the name of Julia Murdock Smith father?||w038973,w043265,w015137",
+    "question_id": "2hop__124933_653666",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Julia Murdock Smith passage states that she was the eldest surviving child and only daughter of Joseph Smith and Emma Hale Smith, so her father is named.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__124933_653666||2||For \"Joseph Smith\", identify the following: mother.||w088093,w038973,w082135",
+    "question_id": "2hop__124933_653666",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The History of Joseph Smith by His Mother passage identifies Joseph Smith as founder of the Latter Day Saint movement and names his mother as Lucy Mack Smith.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__593633_82341||1||For \"Newt Perry\", identify the following: place of death.||w096601,w002524,w100057",
+    "question_id": "2hop__593633_82341",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The Newt Perry passage gives his birthplace and later residences but does not mention his death or a place of death. The other passages concern a different Perry and a film plot.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__593633_82341||1||For \"Newt Perry\", identify the following: place of death.||w096601,w023605,w003919",
+    "question_id": "2hop__593633_82341",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The Newt Perry passage covers birth and youth in Georgia and Florida and does not state a place of death. Alexander Graham Bell's death in Nova Scotia is about a different person.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__44652_165532||1||who played zeb in how the west was won||w017382,w100939,w047583",
+    "question_id": "2hop__44652_165532",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The How the West Was Won cast list states \"George Peppard as Zeb Rawlings,\" which names the actor who played Zeb.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__44652_165532||2||For \"George Peppard\", identify the following: spouse.||w094014,w038329,w086013",
+    "question_id": "2hop__44652_165532",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "Five Days from Home lists George Peppard among the cast but does not name a spouse. The other passages concern unrelated people, including the fictional George Wickham.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__44652_165532||2||For \"George Peppard\", identify the following: spouse.||w000340,w086548,w050616",
+    "question_id": "2hop__44652_165532",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages identify George Peppard as Paul Varjak in Breakfast at Tiffany's and mention the film and song, but none names a spouse of George Peppard.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__502473_634689||1||For \"Mehmet Hayri Tarhan\", identify the following: place of birth.||w095497,w095495,w063563",
+    "question_id": "2hop__502473_634689",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Mehmet Hayri Tarhan biography opens with \"1884; Tirnovadjik (Malko Tarnovo) – December 11, 1934; Ankara,\" stating the birthplace beside the birth year.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__502473_634689||2||For \"Tirnovadjik (Malko Tarnovo)\", identify the following: capital of.||w095498,w024061,w095497",
+    "question_id": "2hop__502473_634689",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The Malko Tarnovo Municipality passage says the municipality includes the town of Malko Tarnovo, but it does not state that the town is the capital of any entity. The other passages do not supply that relation.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__684839_139312||1||For \"Real Life\", identify the following: cast member.||w096866,w084228,w087611",
+    "question_id": "2hop__684839_139312",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Real Life (1979 film) passage states that the film is starring Albert Brooks, which names a cast member. The other passages list casts of unrelated works.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__684839_139312||2||What was Albert Brooks nominated for?||w096879,w096877,w027213",
+    "question_id": "2hop__684839_139312",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "Both Albert Brooks passages state that he received an Academy Award nomination for Best Supporting Actor for Broadcast News.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__752214_639679||1||For \"Queen of the Elephants\", identify the following: author.||w092426,w089369,w031041",
+    "question_id": "2hop__752214_639679",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Queen of the Elephants passage states that the book was written by Mark Shand. The other passages are about different works.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__752214_639679||2||For \"Mark Shand\", identify the following: spouse.||w000467,w075207,w030771",
+    "question_id": "2hop__752214_639679",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "None of the passages is about Mark Shand. They describe the fictional Mark Sloan and The Shand Group, and they do not name a spouse of Mark Shand.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__752214_639679||2||For \"Mark Shand\", identify the following: spouse.||w092426,w030771,w001539",
+    "question_id": "2hop__752214_639679",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The Queen of the Elephants passage names Mark Shand as the book's author but does not mention a spouse. The other passages concern unrelated Marks and a TV family.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__761291_87295||1||For \"Home: A Memoir of My Early Years\", identify the following: author.||w096770,w069986,w090749",
+    "question_id": "2hop__761291_87295",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The matching memoir passage states that Home: A Memoir of My Early Years was written by Julie Andrews. The other Home titles have different authors.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__761291_87295||2||who does Julie Andrews play in princess diaries||w007239,w015884,w096645",
+    "question_id": "2hop__761291_87295",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Princess Diaries cast list states \"Julie Andrews as Queen Clarisse Renaldi,\" and the film summary likewise identifies her as Queen Clarisse Renaldi.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__449673_91104||1||For \"RESOURCESAT-2\", identify the following: operator.||w093703,w000120,w079093",
+    "question_id": "2hop__449673_91104",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The Resourcesat-2 passage says the satellite was built by ISRO, but it does not state an operator. The other passages are unrelated to the satellite.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__449673_91104||2||the experimental satellite which was forerunner to communication satellite of ISRO is called||w081511,w093667,w093676",
+    "question_id": "2hop__449673_91104",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "ATS-6 is described as a NASA experimental satellite used with ISRO in SITE, and GSAT-7 is an ISRO communications satellite, but no passage states which experimental satellite was the forerunner to ISRO communication satellites.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__6736_6733||1||Where are the most speakers found?||w092563,w092606,w015061",
+    "question_id": "2hop__6736_6733",
+    "hop": 1,
+    "label": "ambiguous",
+    "justification": "The hop question does not name a language, and the passages discuss Catalan, Somali, and French speakers in different places, so they do not identify a single target.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__6736_6733||2||To what division does Barcelona province belong?||w091171,w011713,w091165",
+    "question_id": "2hop__6736_6733",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "All three passages are about the football club FC Barcelona and its league competition. None states the administrative division of Barcelona province.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__6736_6733||2||To what division does Barcelona province belong?||w091171,w091165,w011713",
+    "question_id": "2hop__6736_6733",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The reordered passages are again about FC Barcelona's trophies and league history, and they do not say which division Barcelona province belongs to.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__88834_356793||1||who plays nim in return to nim's island||w091409,w088246,w008528",
+    "question_id": "2hop__88834_356793",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Return to Nim's Island cast list states \"Bindi Irwin as Nim Rusoe,\" naming the actor who plays Nim.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__88834_356793||2||For \"Bindi Irwin\", identify the following: father.||w091416,w091398,w084983",
+    "question_id": "2hop__88834_356793",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "My Daddy, the Crocodile Hunter names Bindi Irwin's father as Steve Irwin, and Bindi the Jungle Girl likewise calls her the daughter of Steve and Terri Irwin.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__123214_22402||1||Where did Daniel Thürer study or work?||w095540,w014866,w068284",
+    "question_id": "2hop__123214_22402",
+    "hop": 1,
+    "label": "ambiguous",
+    "justification": "The Daniel Thürer passage states that he is professor emeritus at the University of Zurich and currently a Fernand Braudel Senior Fellow at the European University Institute in Florence, so two work locations are equally stated.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__123214_22402||2||How many students attend University of Zurich ?||w045476,w021512,w082940",
+    "question_id": "2hop__123214_22402",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Switzerland passage states that the University of Zurich is the biggest university in Switzerland with nearly 25,000 students.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__32887_578772||1||What dynasty can the oldest wooden buildings in China be dated to?||w092541,w092575,w098876",
+    "question_id": "2hop__32887_578772",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Han dynasty passage states that the oldest surviving wooden halls in China date to the Tang dynasty. The other passages do not discuss wooden buildings.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__32887_578772||2||For \"Tang dynasty\", identify the following: instance of.||w041671,w096558,w092576",
+    "question_id": "2hop__32887_578772",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Tang dynasty passages repeatedly identify the subject as a dynasty, including that the Li family founded the dynasty and that the Tang dynasty was ended in 907.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__32887_578772||1||What dynasty can the oldest wooden buildings in China be dated to?||w092541,w053643,w092575",
+    "question_id": "2hop__32887_578772",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The same Han dynasty passage states that the oldest surviving wooden halls in China date to the Tang dynasty. The Wood and History of China passages do not give a different dynasty for those buildings.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__501624_181960||1||For \"The Mud Bath\", identify the following: creator.||w090249,w090243,w090254",
+    "question_id": "2hop__501624_181960",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Mud Bath passage states that the 1914 painting is by David Bomberg. The other passages concern a different painting and an engineer.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__501624_181960||2||For \"David Bomberg\", identify the following: educated at.||w090246,w009931,w018204",
+    "question_id": "2hop__501624_181960",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The David Bomberg passage states that he studied at the Slade School of Art and was later expelled from it. The other passages describe other people's schooling.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__157339_156796||1||What river does Thuli River turn into?||w015242,w054059,w099657",
+    "question_id": "2hop__157339_156796",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Thuli River passage states that the river is a major tributary of the Shashe River and flows into the Shashe River near Tuli village.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__157339_156796||2||What does Shashe River flow into?||w015240,w095877,w015242",
+    "question_id": "2hop__157339_156796",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Shashe River passage states that it is a tributary of the Limpopo River and flows into the Limpopo River where Botswana, Zimbabwe and South Africa meet.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__157339_156796||1||What river does Thuli River turn into?||w015242,w048866,w091108",
+    "question_id": "2hop__157339_156796",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Thuli River passage again states that the river flows into the Shashe River. The Brahmaputra and Pawnee passages concern unrelated rivers.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__30390_92972||1||When did Hayek start working on Abuse of Reason?||w018998,w074242,w087610",
+    "question_id": "2hop__30390_92972",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The first Friedrich Hayek passage states that during World War II Hayek began the Abuse of Reason project. The other Hayek passages cover education and earlier career dates, not this project.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__864201_80026||1||For \"Volcano Girls\", identify the following: performer.||w095880,w095879,w088553",
+    "question_id": "2hop__864201_80026",
+    "hop": 1,
+    "label": "ambiguous",
+    "justification": "The Volcano Girls passage says the single is by Veruca Salt, that Nina Gordon sang lead vocals, and that Louise Post performed backup vocals, so more than one performer is stated.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__864201_80026||2||who played Nina Gordon in willy wonka and the chocolate factory||w023513,w084953,w022130",
+    "question_id": "2hop__864201_80026",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages name Denise Nickerson as Violet Beauregarde and Peter Ostrum as Charlie Bucket, and none mentions a character named Nina Gordon in Willy Wonka.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__72118_83769||1||who is playing batman in the justice league movie||w090340,w078147,w090334",
+    "question_id": "2hop__72118_83769",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The second Justice League passage states that the team includes Batman (Affleck), identifying Ben Affleck as the actor playing Batman.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__72118_83769||2||who did Ben Affleck play in dazed and confused||w090323,w064460,w090319",
+    "question_id": "2hop__72118_83769",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Dazed and Confused plot passage names Fred O'Bannion (Ben Affleck), stating the character Affleck played.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__55463_19033||1||who has won the intercontinental championship the most||w078738,w090762,w019938",
+    "question_id": "2hop__55463_19033",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "Both List of WWE Intercontinental Champions passages state that Chris Jericho holds the record for the most reigns with nine.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__55463_19033||2||Where did Chris Jericho win in 2008?||w010973,w090701,w057990",
+    "question_id": "2hop__55463_19033",
+    "hop": 2,
+    "label": "ambiguous",
+    "justification": "The hop question does not say what Jericho won. The Professional wrestling passage only says he was declared the winner of a 2008 match against Shawn Michaels at the Great American Bash, which does not identify a single target.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__726717_610238||1||For \"National Cycle Route 57\", identify the following: part of.||w084931,w084933,w051397",
+    "question_id": "2hop__726717_610238",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The National Cycle Route 57 passage states that the route is part of the United Kingdom's National Cycle Network.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__726717_610238||2||For \"United Kingdom's National Cycle Network\", identify the following: instance of.||w084933,w084931,w013991",
+    "question_id": "2hop__726717_610238",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The National Cycle Network passage states that the NCN is the national cycling route network of the United Kingdom, which states what kind of thing it is.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__825727_584042||1||For \"Maycon Carvalho Inez\", identify the following: member of sports team.||w090192,w096828,w051675",
+    "question_id": "2hop__825727_584042",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Maycon Carvalho Inez passage states that he currently plays for Goyang Hi FC. The other passages concern different footballers and clubs.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__825727_584042||2||For \"Goyang Hi FC\", identify the following: league.||w004317,w021717,w056835",
+    "question_id": "2hop__825727_584042",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages mention Goyang Daekyo WFC and several Chinese clubs, but none names Goyang Hi FC or states the league that club plays in.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__825727_584042||2||For \"Goyang Hi FC\", identify the following: league.||w090192,w095678,w062439",
+    "question_id": "2hop__825727_584042",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The Maycon passage says he plays for Goyang Hi FC but does not name the club's league. The other passages discuss Chinese league football unrelated to Goyang Hi FC.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__2148_78851||1||The Amateur Boxing Golden Gloves are held at which location in NYC?||w024927,w081532,w014261",
+    "question_id": "2hop__2148_78851",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The New York City passage states that the Amateur Boxing Golden Gloves are held at Madison Square Garden each year.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__2148_78851||2||which professional sports team would you not see play a home game in Madison Square Garden||w082304,w025915,w003087",
+    "question_id": "2hop__2148_78851",
+    "hop": 2,
+    "label": "ambiguous",
+    "justification": "The passages say the Knicks and Liberty play at Madison Square Garden and that the Nets play at Barclays Center, but they never uniquely identify one professional team that would not play a home game at the Garden.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__21103_16334||1||What group of Jews represent the bulk of modern Jewry?||w073485,w022910,w093162",
+    "question_id": "2hop__21103_16334",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The first Jews passage states that Ashkenazi Jews represent the bulk of modern Jewry, with at least 70% of Jews worldwide.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__21103_16334||2||The 2010 study found that what modern population is most closely related to Ashkenazi Jews ?||w093043,w093045,w093035",
+    "question_id": "2hop__21103_16334",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The third Ashkenazi Jews passage reports a 2010 study finding that, among non-Jewish European groups, the population most closely related to Ashkenazi Jews are modern-day Italians.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__847433_11402||1||For \"census county division\", identify the following: creator.||w086762,w048456,w095403",
+    "question_id": "2hop__847433_11402",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The Census county division passage says CCDs are used by the Census Bureau and delineated cooperatively with state and local authorities, but it does not state a creator. The other passages are unrelated.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__847433_11402||2||According to United States Census Bureau , what is the total area in square miles?||w021959,w011663,w086698",
+    "question_id": "2hop__847433_11402",
+    "hop": 2,
+    "label": "ambiguous",
+    "justification": "The hop question does not name the place whose area is asked. The Census Bureau figures given are 620.34 square miles for Oklahoma City and 17.037 square miles for Atlantic City.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__847433_11402||1||For \"census county division\", identify the following: creator.||w086762,w090766,w060696",
+    "question_id": "2hop__847433_11402",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The Census county division passage again describes use and cooperative delineation without naming a creator. Campbell and County of Northern Lights do not supply that relation.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__810884_22402||1||For \"Edith Humphrey\", identify the following: educated at.||w095587,w095586,w020437",
+    "question_id": "2hop__810884_22402",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The Edith Humphrey passages say she carried out work at the University of Zurich and obtained a doctorate, but they do not state where she was educated. Lawrence Humphrey is a different person.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__365236_19320||1||For \"Mario Pani\", identify the following: educated at.||w037824,w036394,w047032",
+    "question_id": "2hop__365236_19320",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "None of the passages is about Mario Pani. They describe the education of Alberto Jori, Fausto Brizzi, and Mario Laserna Pinzón.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__365236_19320||1||For \"Mario Pani\", identify the following: educated at.||w087595,w036081,w031866",
+    "question_id": "2hop__365236_19320",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "Torre Insignia is described as designed by Mario Pani Darqui, but no passage states where Mario Pani was educated. The other passages concern other people.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__152027_141308||1||What was the record label of Cold Turkey?||w010497,w085544,w014153",
+    "question_id": "2hop__152027_141308",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Cold Turkey passage states that the 1969 single was released by the Plastic Ono Band on Apple Records.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__152027_141308||2||What company is Apple Records part of?||w005986,w013775,w090284",
+    "question_id": "2hop__152027_141308",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Apple Records passage states that the label was founded by the Beatles in 1968 as a division of Apple Corps Ltd.",
+    "provenance": "coding_agent_provisional"
+  }
+]

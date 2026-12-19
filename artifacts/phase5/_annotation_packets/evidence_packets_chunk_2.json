@@ -1,0 +1,1220 @@
+[
+  {
+    "context_key": "2hop__73615_16848||2||What happened to the assets of Warren Hastings after it was removed from power?||w020652,w095066,w055931",
+    "question_id": "2hop__73615_16848",
+    "hop": 2,
+    "question": "What happened to the assets of Warren Hastings after it was removed from power?",
+    "passages": [
+      {
+        "title": "Warren Hastings",
+        "text": "Warren Hastings (6 December 1732\u00a0\u2013 22 August 1818), an English statesman, was the first Governor of the Presidency of Fort William (Bengal), the head of the Supreme Council of Bengal, and thereby the first \"de facto\" Governor-General of India from 1774 to 1785. In 1787, he was accused of corruption and impeached, but after a long trial, he was acquitted in 1795. He was made a Privy Counsellor in 1814."
+      },
+      {
+        "title": "Impeachment of Warren Hastings",
+        "text": "The impeachment of Warren Hastings was a failed attempt between 1788 and 1795 to impeach the first Governor - General of India in the Parliament of Great Britain. Hastings was accused of misconduct during his time in Calcutta particularly relating to mismanagement and personal corruption. The prosecution was led by Edmund Burke and became a wider debate about the role of the East India Company and the expanding empire in India."
+      },
+      {
+        "title": "Governor-General of India",
+        "text": "Governors - General served at the pleasure of the sovereign, though the practice was to have them serve five - year terms. Governors - General could have their commission rescinded; and if one was removed, or left, a provisional governor - general was sometimes appointed until a new holder of the office could be chosen. The first Governor - General of British India was Warren Hastings, and the first Governor - General of independent India was Louis Mountbatten."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__269659_722575||1||For \"National Observer\", identify the following: owned by.||w096235,w096231,w000498",
+    "question_id": "2hop__269659_722575",
+    "hop": 1,
+    "question": "For \"National Observer\", identify the following: owned by.",
+    "passages": [
+      {
+        "title": "National Observer (United States)",
+        "text": "The National Observer was a weekly American general-interest national newspaper published by Dow Jones & Company from 1962 until July 11, 1977. Hunter S. Thompson wrote several articles for the \"National Observer\" as the correspondent for Latin America early in his career."
+      },
+      {
+        "title": "Test the Nation",
+        "text": "Test the Nation is a television programme, first broadcast in 2001 by BNN in the Netherlands where the concept is owned by Eyeworks Holding who license it to TV production companies around the world."
+      },
+      {
+        "title": "The New York Times",
+        "text": "The paper is owned by The New York Times Company, which is publicly traded but primarily controlled by the Ochs - Sulzberger family through a dual - class share structure. It has been owned by the family since 1896; A.G. Sulzberger the paper's publisher and, his father, Arthur Ochs Sulzberger Jr. the company's chairman, is the fourth and fifth generation of the family to helm the paper."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__269659_722575||2||For \"Dow Jones & Company\", identify the following: owned by.||w096233,w027855,w000498",
+    "question_id": "2hop__269659_722575",
+    "hop": 2,
+    "question": "For \"Dow Jones & Company\", identify the following: owned by.",
+    "passages": [
+      {
+        "title": "Dow Jones & Company",
+        "text": "Dow Jones & Company is an American publishing and financial information firm that has been owned by News Corp. since 2007."
+      },
+      {
+        "title": "Dow Jones Industrial Average",
+        "text": "The Dow Jones Industrial Average / \u02ccda\u028a \u02c8d\u0292o\u028anz /, also called DJIA, the Industrial Average, the Dow Jones, the Dow Jones Industrial, ^ DJI, the Dow 30 or simply the Dow, is a stock market index, and one of several indices created by Wall Street Journal editor and Dow Jones & Company co-founder Charles Dow. The industrial average was first calculated on May 26, 1896. Currently owned by S&P Dow Jones Indices, which is majority owned by S&P Global, it is the most notable of the Dow Averages, of which the first (non-industrial) was originally published on February 16, 1885. The averages are named after Dow and one of his business associates, statistician Edward Jones. It is an index that shows how 30 large publicly owned companies based in the United States have traded during a standard trading session in the stock market. It is the second - oldest U.S. market index after the Dow Jones Transportation Average, which was also created by Dow."
+      },
+      {
+        "title": "The New York Times",
+        "text": "The paper is owned by The New York Times Company, which is publicly traded but primarily controlled by the Ochs - Sulzberger family through a dual - class share structure. It has been owned by the family since 1896; A.G. Sulzberger the paper's publisher and, his father, Arthur Ochs Sulzberger Jr. the company's chairman, is the fourth and fifth generation of the family to helm the paper."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__418941_429437||1||For \"Bumping River\", identify the following: mouth of the watercourse.||w090469,w049368,w047204",
+    "question_id": "2hop__418941_429437",
+    "hop": 1,
+    "question": "For \"Bumping River\", identify the following: mouth of the watercourse.",
+    "passages": [
+      {
+        "title": "Bumping River",
+        "text": "The Bumping River is a tributary of the Naches River, in Washington in the United States. It flows down the east side of the Cascade Range, through Wenatchee National Forest and the William O. Douglas Wilderness. From its source at Fish Lake near Crag Mountain, it flows northeast to Bumping Lake, a natural lake enlarged and regulated by Bumping Lake Dam. Below the dam, the Bumping River continues flowing northeast. It is joined by the American River, its main tributary, a few miles above its mouth where it joins the Little Naches River to form the Naches River."
+      },
+      {
+        "title": "River Roding",
+        "text": "The River Roding is a river in England that rises at Molehill Green near Dunmow in Essex. It then flows south through Essex and London and forms Barking Creek as it reaches the River Thames."
+      },
+      {
+        "title": "Poplar River (Manitoba)",
+        "text": "The Poplar River is a river in Manitoba and Ontario, Canada. It is in the Hudson Bay drainage basin and flows to the eastern shore of Lake Winnipeg. The river passes through one of the last, large, and intact boreal forests in the world."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__418941_429437||2||For \"mouth of the watercourse: Little Naches River\", identify the following: mouth of the watercourse.||w090472,w049370,w087471",
+    "question_id": "2hop__418941_429437",
+    "hop": 2,
+    "question": "For \"mouth of the watercourse: Little Naches River\", identify the following: mouth of the watercourse.",
+    "passages": [
+      {
+        "title": "Naches River",
+        "text": "The Naches River is a tributary of the Yakima River in central Washington in the United States. Beginning as the Little Naches River, it is about 75 miles (121\u00a0km) long. After the confluence of the Little Naches and Bumping River the name becomes simply the Naches River. The Naches and its tributaries drain a portion of the eastern side of the Cascade Range, east of Mount Rainier and northeast of Mount Adams. In terms of discharge, the Naches River is the largest tributary of the Yakima River."
+      },
+      {
+        "title": "River Ravensbourne",
+        "text": "The River Ravensbourne is a tributary of the River Thames in south London, England. It flows into the tidal River Thames at Deptford, where its tidal reach is known as Deptford Creek."
+      },
+      {
+        "title": "Little River (Wingecarribee)",
+        "text": "The Little River, a watercourse that is part of the Hawkesbury-Nepean catchment, is located in the Southern Highlands region of New South Wales, Australia."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__128342_375952||1||What city is KABG located?||w075200,w001315,w100236",
+    "question_id": "2hop__128342_375952",
+    "hop": 1,
+    "question": "What city is KABG located?",
+    "passages": [
+      {
+        "title": "KABG",
+        "text": "KABG (98.5 MHz) is an American radio station licensed to Los Alamos, New Mexico serving the Santa Fe and Albuquerque radio markets. It is owned by American General Media and has a classic hits format playing top 40 hits mostly from the 1970s to the early 1990s. Its studios are located in Northeast Albuquerque and the transmitter tower is located west of Los Alamos, New Mexico."
+      },
+      {
+        "title": "Kalv\u00e5g",
+        "text": "Kalv\u00e5g is a village in Bremanger Municipality in Sogn og Fjordane county, Norway. It is located on the southeast side of the island of Fr\u00f8ya on the coast along the Fr\u00f8ysj\u00f8en strait, the southern entrance to the Nordfjorden. The village of Kalv\u00e5g was the administrative centre of the old municipality of Bremanger that existed from 1838 until 1964 when the municipality was enlarged and the administration center was moved east to the mainland village of Svelgen. There is a series of bridges that connect Kalv\u00e5g to the nearby island of Bremangerlandet. The village has a population (2013) of 453, giving the village a population density of ."
+      },
+      {
+        "title": "Kharg, Iran",
+        "text": "Kharg (; also Romanized as Kh\u0101rk) is a city in and capital of Kharg District, in Bushehr County, Bushehr Province, Iran. At the 2006 census, its population was 8,196, in 1,963 families. Kharg is located on Kharg Island in the Persian Gulf."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__128342_375952||2||For \"Los Alamos\", identify the following: located in the administrative territorial entity.||w091816,w064163,w095406",
+    "question_id": "2hop__128342_375952",
+    "hop": 2,
+    "question": "For \"Los Alamos\", identify the following: located in the administrative territorial entity.",
+    "passages": [
+      {
+        "title": "Los Alamos, California",
+        "text": "Los Alamos (Spanish for \"The Cottonwoods\") is a census-designated place (CDP) in Santa Barbara County, California, United States. Although located in the Los Alamos Valley, the town of Los Alamos is usually considered to be a part of the Santa Ynez Valley community. Los Alamos is also connected to other cities Vandenberg AFB, Lompoc, Buellton, Solvang, and other Santa Barbara County cities. It is northwest of Los Angeles and south of San Francisco. The population was 1,890 at the 2010 census, up from 1,372 at the 2000 census."
+      },
+      {
+        "title": "Alamo, Georgia",
+        "text": "Alamo is a city in Wheeler County, Georgia, United States. As of the 2010 census, the city had a population of 2,797. The city is the county seat of Wheeler County."
+      },
+      {
+        "title": "Alamo, Tennessee",
+        "text": "Alamo is a town in Crockett County, Tennessee. Its population was 2,461 at the time of the 2010 U.S. Census. Alamo, for historical reasons, is the county seat of Crockett County (see Davy Crockett and the Alamo). Alamo is located in the central part of West Tennessee, about 30 miles from the Mississippi River."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__15258_54866||1||Who did England propose to affiliate with Wales to quell Welsh nationalism?||w012225,w056330,w084347",
+    "question_id": "2hop__15258_54866",
+    "hop": 1,
+    "question": "Who did England propose to affiliate with Wales to quell Welsh nationalism?",
+    "passages": [
+      {
+        "title": "Elizabeth II",
+        "text": "During the war, plans were drawn up to quell Welsh nationalism by affiliating Elizabeth more closely with Wales. Proposals, such as appointing her Constable of Caernarfon Castle or a patron of Urdd Gobaith Cymru (the Welsh League of Youth), were abandoned for various reasons, which included a fear of associating Elizabeth with conscientious objectors in the Urdd, at a time when Britain was at war. Welsh politicians suggested that she be made Princess of Wales on her 18th birthday. Home Secretary, Herbert Morrison supported the idea, but the King rejected it because he felt such a title belonged solely to the wife of a Prince of Wales and the Prince of Wales had always been the heir apparent. In 1946, she was inducted into the Welsh Gorsedd of Bards at the National Eisteddfod of Wales."
+      },
+      {
+        "title": "John, King of England",
+        "text": "Royal power in Wales was unevenly applied, with the country divided between the marcher lords along the borders, royal territories in Pembrokeshire and the more independent native Welsh lords of North Wales. John took a close interest in Wales and knew the country well, visiting every year between 1204 and 1211 and marrying his illegitimate daughter, Joan, to the Welsh prince Llywelyn the Great. The king used the marcher lords and the native Welsh to increase his own territory and power, striking a sequence of increasingly precise deals backed by royal military power with the Welsh rulers. A major royal expedition to enforce these agreements occurred in 1211, after Llywelyn attempted to exploit the instability caused by the removal of William de Braose, through the Welsh uprising of 1211. John's invasion, striking into the Welsh heartlands, was a military success. Llywelyn came to terms that included an expansion of John's power across much of Wales, albeit only temporarily."
+      },
+      {
+        "title": "Elizabeth II",
+        "text": "At the end of the war in Europe, on Victory in Europe Day, Princesses Elizabeth and Margaret mingled anonymously with the celebratory crowds in the streets of London. Elizabeth later said in a rare interview, \"We asked my parents if we could go out and see for ourselves. I remember we were terrified of being recognised ... I remember lines of unknown people linking arms and walking down Whitehall, all of us just swept along on a tide of happiness and relief.\"During the war, plans were drawn up to quell Welsh nationalism by affiliating Elizabeth more closely with Wales. Proposals, such as appointing her Constable of Caernarfon Castle or a patron of Urdd Gobaith Cymru (the Welsh League of Youth), were abandoned for several reasons, including fear of associating Elizabeth with conscientious objectors in the Urdd at a time when Britain was at war. Welsh politicians suggested she be made Princess of Wales on her 18th birthday. Home Secretary, Herbert Morrison supported the idea, but the King rejected it because he felt such a title belonged solely to the wife of a Prince of Wales and the Prince of Wales had always been the heir apparent. In 1946, she was inducted into the Welsh Gorsedd of Bards at the National Eisteddfod of Wales.Princess Elizabeth went in 1947 on her first overseas tour, accompanying her parents through southern Africa. During the tour, in a broadcast to the British Commonwealth on her 21st birthday, she made the following pledge: \"I declare before you all that my whole life, whether it be long or short, shall be devoted to your service and the service of our great imperial family to which we all belong.\""
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__15258_54866||2||who plays princess England proposed to affiliate Princess Elizabeth with Wales to quell Welsh nationalism. in the white princess||w094728,w012225,w084347",
+    "question_id": "2hop__15258_54866",
+    "hop": 2,
+    "question": "who plays princess England proposed to affiliate Princess Elizabeth with Wales to quell Welsh nationalism. in the white princess",
+    "passages": [
+      {
+        "title": "The White Princess (miniseries)",
+        "text": "Jodie Comer as Elizabeth ``Lizzie ''of York, the Queen of England Rebecca Benson as Margaret`` Maggie'' Plantagenet, the Queen's paternal cousin, sister of Teddy Jacob Collins - Levy as Henry VII, the King of England, Elizabeth's husband Kenneth Cranham as Bishop (later Cardinal) John Morton, a confidant of the King's mother Essie Davis as Dowager Queen Elizabeth Woodville, the Queen's mother Rossy de Palma as Isabella I of Castile, the Queen of Castile Richard Dillane as Thomas Stanley, Margaret Beaufort's husband Anthony Flanagan as Francis Lovell, a Yorkist supporter Patrick Gibson as Perkin Warbeck, a pretender to the English crown and husband of Cathy Gordon Caroline Goodall as Cecily Neville, Duchess of York, the Queen's paternal grandmother. Goodall is the only actor appearing in both The White Queen and The White Princess. Amy Manson as Catherine ``Cathy ''Gordon, wife of Perkin Warbeck Adrian Rawlins as John de la Pole, Duke of Suffolk, husband of Eliza de la Pole Vincent Regan as Jasper Tudor, the King's uncle Suki Waterhouse as Cecily of York, the Queen's sister Joanne Whalley as Margaret, Duchess of Burgundy, the Queen's paternal aunt Andrew Whipp as Sir Richard Pole, husband of Maggie Plantagenet Michelle Fairley as Margaret Beaufort, the King's mother"
+      },
+      {
+        "title": "Elizabeth II",
+        "text": "During the war, plans were drawn up to quell Welsh nationalism by affiliating Elizabeth more closely with Wales. Proposals, such as appointing her Constable of Caernarfon Castle or a patron of Urdd Gobaith Cymru (the Welsh League of Youth), were abandoned for various reasons, which included a fear of associating Elizabeth with conscientious objectors in the Urdd, at a time when Britain was at war. Welsh politicians suggested that she be made Princess of Wales on her 18th birthday. Home Secretary, Herbert Morrison supported the idea, but the King rejected it because he felt such a title belonged solely to the wife of a Prince of Wales and the Prince of Wales had always been the heir apparent. In 1946, she was inducted into the Welsh Gorsedd of Bards at the National Eisteddfod of Wales."
+      },
+      {
+        "title": "Elizabeth II",
+        "text": "At the end of the war in Europe, on Victory in Europe Day, Princesses Elizabeth and Margaret mingled anonymously with the celebratory crowds in the streets of London. Elizabeth later said in a rare interview, \"We asked my parents if we could go out and see for ourselves. I remember we were terrified of being recognised ... I remember lines of unknown people linking arms and walking down Whitehall, all of us just swept along on a tide of happiness and relief.\"During the war, plans were drawn up to quell Welsh nationalism by affiliating Elizabeth more closely with Wales. Proposals, such as appointing her Constable of Caernarfon Castle or a patron of Urdd Gobaith Cymru (the Welsh League of Youth), were abandoned for several reasons, including fear of associating Elizabeth with conscientious objectors in the Urdd at a time when Britain was at war. Welsh politicians suggested she be made Princess of Wales on her 18th birthday. Home Secretary, Herbert Morrison supported the idea, but the King rejected it because he felt such a title belonged solely to the wife of a Prince of Wales and the Prince of Wales had always been the heir apparent. In 1946, she was inducted into the Welsh Gorsedd of Bards at the National Eisteddfod of Wales.Princess Elizabeth went in 1947 on her first overseas tour, accompanying her parents through southern Africa. During the tour, in a broadcast to the British Commonwealth on her 21st birthday, she made the following pledge: \"I declare before you all that my whole life, whether it be long or short, shall be devoted to your service and the service of our great imperial family to which we all belong.\""
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__15258_54866||1||Who did England propose to affiliate with Wales to quell Welsh nationalism?||w084347,w012225,w046952",
+    "question_id": "2hop__15258_54866",
+    "hop": 1,
+    "question": "Who did England propose to affiliate with Wales to quell Welsh nationalism?",
+    "passages": [
+      {
+        "title": "Elizabeth II",
+        "text": "At the end of the war in Europe, on Victory in Europe Day, Princesses Elizabeth and Margaret mingled anonymously with the celebratory crowds in the streets of London. Elizabeth later said in a rare interview, \"We asked my parents if we could go out and see for ourselves. I remember we were terrified of being recognised ... I remember lines of unknown people linking arms and walking down Whitehall, all of us just swept along on a tide of happiness and relief.\"During the war, plans were drawn up to quell Welsh nationalism by affiliating Elizabeth more closely with Wales. Proposals, such as appointing her Constable of Caernarfon Castle or a patron of Urdd Gobaith Cymru (the Welsh League of Youth), were abandoned for several reasons, including fear of associating Elizabeth with conscientious objectors in the Urdd at a time when Britain was at war. Welsh politicians suggested she be made Princess of Wales on her 18th birthday. Home Secretary, Herbert Morrison supported the idea, but the King rejected it because he felt such a title belonged solely to the wife of a Prince of Wales and the Prince of Wales had always been the heir apparent. In 1946, she was inducted into the Welsh Gorsedd of Bards at the National Eisteddfod of Wales.Princess Elizabeth went in 1947 on her first overseas tour, accompanying her parents through southern Africa. During the tour, in a broadcast to the British Commonwealth on her 21st birthday, she made the following pledge: \"I declare before you all that my whole life, whether it be long or short, shall be devoted to your service and the service of our great imperial family to which we all belong.\""
+      },
+      {
+        "title": "Elizabeth II",
+        "text": "During the war, plans were drawn up to quell Welsh nationalism by affiliating Elizabeth more closely with Wales. Proposals, such as appointing her Constable of Caernarfon Castle or a patron of Urdd Gobaith Cymru (the Welsh League of Youth), were abandoned for various reasons, which included a fear of associating Elizabeth with conscientious objectors in the Urdd, at a time when Britain was at war. Welsh politicians suggested that she be made Princess of Wales on her 18th birthday. Home Secretary, Herbert Morrison supported the idea, but the King rejected it because he felt such a title belonged solely to the wife of a Prince of Wales and the Prince of Wales had always been the heir apparent. In 1946, she was inducted into the Welsh Gorsedd of Bards at the National Eisteddfod of Wales."
+      },
+      {
+        "title": "Normans",
+        "text": "Even before the Norman Conquest of England, the Normans had come into contact with Wales. Edward the Confessor had set up the aforementioned Ralph as earl of Hereford and charged him with defending the Marches and warring with the Welsh. In these original ventures, the Normans failed to make any headway into Wales."
+      }
+    ],
+    "reason": "p5_hop1_recovery"
+  },
+  {
+    "context_key": "2hop__15258_54866||2||who plays princess England proposed to affiliate Princess Elizabeth with Wales to quell Welsh nationalism. in the white princess||w094728,w084347,w001840",
+    "question_id": "2hop__15258_54866",
+    "hop": 2,
+    "question": "who plays princess England proposed to affiliate Princess Elizabeth with Wales to quell Welsh nationalism. in the white princess",
+    "passages": [
+      {
+        "title": "The White Princess (miniseries)",
+        "text": "Jodie Comer as Elizabeth ``Lizzie ''of York, the Queen of England Rebecca Benson as Margaret`` Maggie'' Plantagenet, the Queen's paternal cousin, sister of Teddy Jacob Collins - Levy as Henry VII, the King of England, Elizabeth's husband Kenneth Cranham as Bishop (later Cardinal) John Morton, a confidant of the King's mother Essie Davis as Dowager Queen Elizabeth Woodville, the Queen's mother Rossy de Palma as Isabella I of Castile, the Queen of Castile Richard Dillane as Thomas Stanley, Margaret Beaufort's husband Anthony Flanagan as Francis Lovell, a Yorkist supporter Patrick Gibson as Perkin Warbeck, a pretender to the English crown and husband of Cathy Gordon Caroline Goodall as Cecily Neville, Duchess of York, the Queen's paternal grandmother. Goodall is the only actor appearing in both The White Queen and The White Princess. Amy Manson as Catherine ``Cathy ''Gordon, wife of Perkin Warbeck Adrian Rawlins as John de la Pole, Duke of Suffolk, husband of Eliza de la Pole Vincent Regan as Jasper Tudor, the King's uncle Suki Waterhouse as Cecily of York, the Queen's sister Joanne Whalley as Margaret, Duchess of Burgundy, the Queen's paternal aunt Andrew Whipp as Sir Richard Pole, husband of Maggie Plantagenet Michelle Fairley as Margaret Beaufort, the King's mother"
+      },
+      {
+        "title": "Elizabeth II",
+        "text": "At the end of the war in Europe, on Victory in Europe Day, Princesses Elizabeth and Margaret mingled anonymously with the celebratory crowds in the streets of London. Elizabeth later said in a rare interview, \"We asked my parents if we could go out and see for ourselves. I remember we were terrified of being recognised ... I remember lines of unknown people linking arms and walking down Whitehall, all of us just swept along on a tide of happiness and relief.\"During the war, plans were drawn up to quell Welsh nationalism by affiliating Elizabeth more closely with Wales. Proposals, such as appointing her Constable of Caernarfon Castle or a patron of Urdd Gobaith Cymru (the Welsh League of Youth), were abandoned for several reasons, including fear of associating Elizabeth with conscientious objectors in the Urdd at a time when Britain was at war. Welsh politicians suggested she be made Princess of Wales on her 18th birthday. Home Secretary, Herbert Morrison supported the idea, but the King rejected it because he felt such a title belonged solely to the wife of a Prince of Wales and the Prince of Wales had always been the heir apparent. In 1946, she was inducted into the Welsh Gorsedd of Bards at the National Eisteddfod of Wales.Princess Elizabeth went in 1947 on her first overseas tour, accompanying her parents through southern Africa. During the tour, in a broadcast to the British Commonwealth on her 21st birthday, she made the following pledge: \"I declare before you all that my whole life, whether it be long or short, shall be devoted to your service and the service of our great imperial family to which we all belong.\""
+      },
+      {
+        "title": "The Crown (TV series)",
+        "text": "Claire Foy as Princess Elizabeth and later Queen Elizabeth II. Matt Smith as Philip, Duke of Edinburgh and later Prince Philip, Duke of Edinburgh, Elizabeth's husband Vanessa Kirby as Princess Margaret, Elizabeth's younger sister. Eileen Atkins as Queen Mary, Elizabeth's grandmother (season 1) Jeremy Northam as Anthony Eden, Churchill's Foreign Secretary, who succeeds him as Prime Minister Victoria Hamilton as Queen Elizabeth, George VI's wife and Elizabeth's mother, known as Queen Elizabeth The Queen Mother during her daughter's reign Ben Miles as Group Captain Peter Townsend, George VI's equerry, who hopes to marry Princess Margaret Greg Wise as Louis Mountbatten, 1st Earl Mountbatten of Burma, Philip's ambitious uncle and great - grandson of Queen Victoria Jared Harris as King George VI, Elizabeth's father, known to his family as Bertie John Lithgow as Winston Churchill, the Queen's first Prime Minister Alex Jennings as the Duke of Windsor, formerly King Edward VIII, who abdicated in favour of his younger brother Bertie to marry Wallis Simpson; known to his family as David Lia Williams as Wallis, Duchess of Windsor, Edward's American wife Anton Lesser as Harold Macmillan, who follows Anthony Eden as Prime Minister (season 2) Matthew Goode as Antony Armstrong - Jones, known as Tony, a society photographer who marries Princess Margaret (season 2)"
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__77601_814677||1||who was the god of the underworld in ancient egypt||w004027,w085589,w015337",
+    "question_id": "2hop__77601_814677",
+    "hop": 1,
+    "question": "who was the god of the underworld in ancient egypt",
+    "passages": [
+      {
+        "title": "Apollo",
+        "text": "The Late Bronze Age (from 1700 to 1200 BCE) Hittite and Hurrian Aplu was a god of plague, invoked during plague years. Here we have an apotropaic situation, where a god originally bringing the plague was invoked to end it. Aplu, meaning the son of, was a title given to the god Nergal, who was linked to the Babylonian god of the sun Shamash. Homer interprets Apollo as a terrible god (\u03b4\u03b5\u03b9\u03bd\u1f78\u03c2 \u03b8\u03b5\u03cc\u03c2) who brings death and disease with his arrows, but who can also heal, possessing a magic art that separates him from the other Greek gods. In Iliad, his priest prays to Apollo Smintheus, the mouse god who retains an older agricultural function as the protector from field rats. All these functions, including the function of the healer-god Paean, who seems to have Mycenean origin, are fused in the cult of Apollo."
+      },
+      {
+        "title": "Greek underworld",
+        "text": "In mythology, the Greek underworld is an otherworld where souls go after death. The original Greek idea of afterlife is that, at the moment of death, the soul is separated from the corpse, taking on the shape of the former person, and is transported to the entrance of the Underworld. The Underworld itself -- sometimes known as the realm of Hades -- is described as being either at the outer bounds of the ocean or beneath the depths or ends of the earth. It is considered the dark counterpart to the brightness of Mount Olympus with the kingdom of the dead corresponding to the kingdom of the gods. Hades is a realm invisible to the living, made solely for the dead."
+      },
+      {
+        "title": "Osiris",
+        "text": "Osiris (/ o\u028a \u02c8sa\u026ar\u026as /, from Egyptian wsjr, Coptic \u2c9f\u2ca9\u2ca5\u2c93\u2ca3\u2c89) is an Egyptian god, identified as the god of the afterlife, the underworld, and the dead, but more appropriately as the god of transition, resurrection, and regeneration. He was classically depicted as a green - skinned deity with a pharaoh's beard, partially mummy - wrapped at the legs, wearing a distinctive crown with two large ostrich feathers at either side, and holding a symbolic crook and flail. Osiris was at times considered the oldest son of the god Geb, though other sources state his father is the sun - god Ra, and the sky goddess Nut, as well as being brother and husband of Isis, with Horus being considered his posthumously begotten son. He was also associated with the epithet Khenti - Amentiu, meaning ``Foremost of the Westerners '', a reference to his kingship in the land of the dead. As ruler of the dead, Osiris was also sometimes called`` king of the living'': ancient Egyptians considered the blessed dead ``the living ones ''. Through syncretism with Iah, he is also the god of the Moon."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__77601_814677||2||For \"Osiris\", identify the following: part of.||w015337,w072546,w093156",
+    "question_id": "2hop__77601_814677",
+    "hop": 2,
+    "question": "For \"Osiris\", identify the following: part of.",
+    "passages": [
+      {
+        "title": "Osiris",
+        "text": "Osiris (/ o\u028a \u02c8sa\u026ar\u026as /, from Egyptian wsjr, Coptic \u2c9f\u2ca9\u2ca5\u2c93\u2ca3\u2c89) is an Egyptian god, identified as the god of the afterlife, the underworld, and the dead, but more appropriately as the god of transition, resurrection, and regeneration. He was classically depicted as a green - skinned deity with a pharaoh's beard, partially mummy - wrapped at the legs, wearing a distinctive crown with two large ostrich feathers at either side, and holding a symbolic crook and flail. Osiris was at times considered the oldest son of the god Geb, though other sources state his father is the sun - god Ra, and the sky goddess Nut, as well as being brother and husband of Isis, with Horus being considered his posthumously begotten son. He was also associated with the epithet Khenti - Amentiu, meaning ``Foremost of the Westerners '', a reference to his kingship in the land of the dead. As ruler of the dead, Osiris was also sometimes called`` king of the living'': ancient Egyptians considered the blessed dead ``the living ones ''. Through syncretism with Iah, he is also the god of the Moon."
+      },
+      {
+        "title": "Halo 5: Guardians",
+        "text": "On Genesis, Osiris encounters the planet's caretaker, the artificial intelligence 031 Exuberant Witness, who allies with them to stop Cortana. Osiris catches up to Blue Team, who reveal Cortana is planning on using the Guardians to achieve galactic peace through forcible disarmament. Master Chief, aware of the massive devastation Cortana's plan will cause, attempts to convince Cortana to stand down. She refuses and confines Blue Team in a Forerunner prison, to prevent them from interfering with her plan. Osiris manages to transfer control of Genesis back to Exuberant, who wrests the prison from Cortana as she leaves the planet via a Guardian."
+      },
+      {
+        "title": "Khenti-Amentiu",
+        "text": "Khenti-Amentiu, also Khentiamentiu, Khenti-Amenti, Kenti-Amentiu and many other spellings, is an ancient Egyptian deity whose name was also used as a title for Osiris and Anubis. The name means \"Foremost of the Westerners\" or \"Chief of the Westerners\", where \"Westerners\" refers to the dead."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__36747_18974||1||Where did the fight between Ming loyalists and Manchus occur?||w024743,w048911,w087716",
+    "question_id": "2hop__36747_18974",
+    "hop": 1,
+    "question": "Where did the fight between Ming loyalists and Manchus occur?",
+    "passages": [
+      {
+        "title": "Qing dynasty",
+        "text": "The Manchus sent Han Bannermen to fight against Koxinga's Ming loyalists in Fujian. The Qing carried out a massive depopulation policy and seaban forcing people to evacuated the coast in order to deprive Koxinga's Ming loyalists of resources, this has led to a myth that it was because Manchus were \"afraid of water\". In Fujian, it was Han Bannermen who were the ones carrying out the fighting and killing for the Qing and this disproved the entirely irrelevant claim that alleged fear of the water on part of the Manchus had to do with the coastal evacuation and seaban. Even though a poem refers to the soldiers carrying out massacres in Fujian as \"barbarian\", both Han Green Standard Army and Han Bannermen were involved in the fighting for the Qing side and carried out the worst slaughter. 400,000 Green Standard Army soldiers were used against the Three Feudatories besides 200,000 Bannermen."
+      },
+      {
+        "title": "Qing dynasty",
+        "text": "The dynasty was founded by the Jurchen Aisin Gioro clan in Manchuria. In the late sixteenth century, Nurhaci, originally a Ming vassal, began organizing Jurchen clans into \"Banners\", military-social units. Nurhaci formed these clans into a unified entity, the subjects of which became known collectively as the Manchu people. By 1636, his son Hong Taiji began driving Ming forces out of Liaodong and declared a new dynasty, the Qing. In 1644, peasant rebels led by Li Zicheng conquered the Ming capital Beijing. Rather than serve them, Ming general Wu Sangui made an alliance with the Manchus and opened the Shanhai Pass to the Banner Armies led by Prince Dorgon, who defeated the rebels and seized Beijing. The conquest of China proper was not completed until 1683 under the Kangxi Emperor (r. 1661\u20131722). The Ten Great Campaigns of the Qianlong Emperor from the 1750s to the 1790s extended Qing control into Central Asia. While the early rulers maintained their Manchu ways, and while their official title was Emperor they were known as khans to the Mongols and patronized Tibetan Buddhism, they governed using Confucian styles and institutions of bureaucratic government. They retained the imperial examinations to recruit Han Chinese to work under or in parallel with Manchus. They also adapted the ideals of the tributary system in international relations, and in places such as Taiwan, the Qing so-called internal foreign policy closely resembled colonial policy and control."
+      },
+      {
+        "title": "Sino-Tibetan relations during the Ming dynasty",
+        "text": "Meanwhile, the Chinese Ming dynasty fell to the rebellion of Li Zicheng (1606\u20131645) in 1644, yet his short-lived Shun dynasty was crushed by the Manchu invasion and the Han Chinese general Wu Sangui (1612\u20131678). China Daily states that when the following Qing dynasty replaced the Ming dynasty, it merely \"strengthened administration of Tibet.\" However, Kolma\u0161 states that the Dalai Lama was very observant of what was going on in China and accepted a Manchu invitation in 1640 to send envoys to their capital at Mukden in 1642, before the Ming collapsed. Dawa Norbu, William Rockhill, and George N. Patterson write that when the Shunzhi Emperor (r. 1644\u20131661) of the subsequent Qing dynasty invited the fifth Dalai Lama Lozang Gyatso to Beijing in 1652, Shunzhi treated the Dalai Lama as an independent sovereign of Tibet. Patterson writes that this was an effort of Shunzhi to secure an alliance with Tibet that would ultimately lead to the establishment of Manchu rule over Mongolia. In this meeting with the Qing emperor, Goldstein asserts that the Dalai Lama was not someone to be trifled with due to his alliance with Mongol tribes, some of which were declared enemies of the Qing. Van Praag states that Tibet and the Dalai Lama's power was recognized by the \"Manchu Emperor, the Mongolian Khans and Princes, and the rulers of Ladakh, Nepal, India, Bhutan, and Sikkim.\""
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__36747_18974||2||Who led the military expedition in Fujian ?||w087721,w053889,w024743",
+    "question_id": "2hop__36747_18974",
+    "hop": 2,
+    "question": "Who led the military expedition in Fujian ?",
+    "passages": [
+      {
+        "title": "Nanjing",
+        "text": "Zhu Yousong, however, fared a lot worse than his ancestor Zhu Yuanzhang three centuries earlier. Beset by factional conflicts, his regime could not offer effective resistance to Qing forces, when the Qing army, led by the Manchu prince Dodo approached Jiangnan the next spring. Days after Yangzhou fell to the Manchus in late May 1645, the Hongguang Emperor fled Nanjing, and the imperial Ming Palace was looted by local residents. On June 6, Dodo's troops approached Nanjing, and the commander of the city's garrison, Zhao the Earl of Xincheng, promptly surrendered the city to them. The Manchus soon ordered all male residents of the city to shave their heads in the Manchu queue way. They requisitioned a large section of the city for the bannermen's cantonment, and destroyed the former imperial Ming Palace, but otherwise the city was spared the mass murders and destruction that befell Yangzhou."
+      },
+      {
+        "title": "Hokkien",
+        "text": "In 677 (during the reign of Emperor Gaozong), Chen Zheng (\u9673\u653f), together with his son Chen Yuanguang (\u9673\u5143\u5149), led a military expedition to pacify the rebellion in Fujian. They settled in Zhangzhou and brought the Middle Chinese phonology of northern China during the 7th century into Zhangzhou; In 885, (during the reign of Emperor Xizong of Tang), the two brothers Wang Chao (\u738b\u6f6e) and Wang Shenzhi (\u738b\u5be9\u77e5), led a military expedition force to pacify the Huang Chao rebellion. They brought the Middle Chinese phonology commonly spoken in Northern China into Zhangzhou. These two waves of migrations from the north generally brought the language of northern Middle Chinese into the Fujian region. This then gradually evolved into the Zhangzhou dialect."
+      },
+      {
+        "title": "Qing dynasty",
+        "text": "The Manchus sent Han Bannermen to fight against Koxinga's Ming loyalists in Fujian. The Qing carried out a massive depopulation policy and seaban forcing people to evacuated the coast in order to deprive Koxinga's Ming loyalists of resources, this has led to a myth that it was because Manchus were \"afraid of water\". In Fujian, it was Han Bannermen who were the ones carrying out the fighting and killing for the Qing and this disproved the entirely irrelevant claim that alleged fear of the water on part of the Manchus had to do with the coastal evacuation and seaban. Even though a poem refers to the soldiers carrying out massacres in Fujian as \"barbarian\", both Han Green Standard Army and Han Bannermen were involved in the fighting for the Qing side and carried out the worst slaughter. 400,000 Green Standard Army soldiers were used against the Three Feudatories besides 200,000 Bannermen."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__216959_204037||1||For \"Cherchez le gar\u00e7on\", identify the following: performer.||w092791,w092781,w015644",
+    "question_id": "2hop__216959_204037",
+    "hop": 1,
+    "question": "For \"Cherchez le gar\u00e7on\", identify the following: performer.",
+    "passages": [
+      {
+        "title": "Cherchez le gar\u00e7on",
+        "text": "Cherchez le gar\u00e7on is the 1980 debut album by French new wave band Taxi Girl. \"Mannequin,\" \"Jardin Chinois\" and the title track were released as singles. The title track is one of the band's best known songs."
+      },
+      {
+        "title": "S\u00e9bastien Roch (singer)",
+        "text": "S\u00e9bastien Roch (born 3 December 1972, in Toulouse) is a French actor, singer and television host. He achieved notability with his role of Christian in the TV series \"H\u00e9l\u00e8ne et les Gar\u00e7ons\" and \"Les Vacances de l'amour\". He had also a success with his 1993 single, \"Au Bar de Jess\", which peaked at number 17 in France."
+      },
+      {
+        "title": "Magdi R\u00fazsa",
+        "text": "Magdolna \"Magdi\" R\u00fazsa (; ; born 28 November 1985) is a Hungarian singer who won the 2006 title of \"Megaszt\u00e1r\" (\"\"Megastar\"\"), Hungary's nationwide talent search, that resembles, but is not based on, \"Pop Idol\". As the winner of the category \"Newcomer of the Year\" at the Fonogram Hungarian Music Awards in 2007, she represented Hungary at the Eurovision Song Contest in Helsinki, Finland with the song \"Unsubstantial Blues\". She finished ninth and won a Marcel Bezen\u00e7on Award in the Best Composer category. She often performs songs by her favorite singer, Janis Joplin."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__216959_204037||2||For \"Taxi Girl\", identify the following: has part.||w048605,w047339,w099070",
+    "question_id": "2hop__216959_204037",
+    "hop": 2,
+    "question": "For \"Taxi Girl\", identify the following: has part.",
+    "passages": [
+      {
+        "title": "Taxi Driver",
+        "text": "Some critics showed concern over 12-year-old Foster's presence during the climactic shoot-out. Foster said that she was present during the setup and staging of the special effects used during the scene; the entire process was explained and demonstrated for her, step by step. Moreover, Foster said, she was fascinated and entertained by the behind-the-scenes preparation that went into the scene. In addition, before being given the part, Foster was subjected to psychological testing, attending sessions with a UCLA psychiatrist, to ensure that she would not be emotionally scarred by her role, in accordance with California Labor Board requirements monitoring children's welfare on film sets.Copies of the film distributed for TV broadcast had an unexplained disclaimer added during the closing credits:"
+      },
+      {
+        "title": "Taxi (2015 film)",
+        "text": "Taxi (full title Jafar Panahi's Taxi; ), also known as Taxi Tehran, is a 2015 Iranian docufiction starring and directed by Jafar Panahi. The film premiered in competition at the 65th Berlin International Film Festival where it won the Golden Bear and the FIPRESCI Prize. In 2010, Panahi was banned from making films and travelling for 20 years, so his niece Hana Saeidi, who also appears in the film, collected the award on his behalf."
+      },
+      {
+        "title": "Speed Angels",
+        "text": "Taxi driver Xiaoyi (Tang Wei) is discovered by a race car coach and becomes a member of the racing team Speed Angels."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__216959_204037||2||For \"Taxi Girl\", identify the following: has part.||w092791,w048605,w099070",
+    "question_id": "2hop__216959_204037",
+    "hop": 2,
+    "question": "For \"Taxi Girl\", identify the following: has part.",
+    "passages": [
+      {
+        "title": "Cherchez le gar\u00e7on",
+        "text": "Cherchez le gar\u00e7on is the 1980 debut album by French new wave band Taxi Girl. \"Mannequin,\" \"Jardin Chinois\" and the title track were released as singles. The title track is one of the band's best known songs."
+      },
+      {
+        "title": "Taxi Driver",
+        "text": "Some critics showed concern over 12-year-old Foster's presence during the climactic shoot-out. Foster said that she was present during the setup and staging of the special effects used during the scene; the entire process was explained and demonstrated for her, step by step. Moreover, Foster said, she was fascinated and entertained by the behind-the-scenes preparation that went into the scene. In addition, before being given the part, Foster was subjected to psychological testing, attending sessions with a UCLA psychiatrist, to ensure that she would not be emotionally scarred by her role, in accordance with California Labor Board requirements monitoring children's welfare on film sets.Copies of the film distributed for TV broadcast had an unexplained disclaimer added during the closing credits:"
+      },
+      {
+        "title": "Speed Angels",
+        "text": "Taxi driver Xiaoyi (Tang Wei) is discovered by a race car coach and becomes a member of the racing team Speed Angels."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__64372_83289||1||who sings new version of somewhere over the rainbow||w056797,w090498,w064682",
+    "question_id": "2hop__64372_83289",
+    "hop": 1,
+    "question": "who sings new version of somewhere over the rainbow",
+    "passages": [
+      {
+        "title": "Over the Rainbow",
+        "text": "``Somewhere Over the Rainbow ''Single by Ariana Grande Released June 6, 2017 (2017 - 06 - 06) Format Digital download Genre Pop Length 4: 32 Label Republic Producer (s) E.Y. Harburg Harold Arlen Ariana Grande singles chronology`` Heatstroke'' (2017) ``Somewhere Over the Rainbow ''(2017)`` No Tears Left to Cry'' (2018)"
+      },
+      {
+        "title": "Since You Been Gone",
+        "text": "Rainbow's cover version, released in 1979 with Graham Bonnet on lead vocals, was a Top 10 single in the United Kingdom and was named the 82nd best hard rock song of all time by VH1. Rainbow's version was used in a 2009 T - Mobile advertisement filmed at Liverpool Street station in London, England."
+      },
+      {
+        "title": "Over the Rainbow",
+        "text": "``Over the Rainbow ''is a ballad, with music by Harold Arlen and lyrics by Yip Harburg. It was written for the movie The Wizard of Oz and was sung by actress Judy Garland, in her starring role as Dorothy Gale. It won the Academy Award for Best Original Song and became Garland's signature song, as well as one of the most enduring standards of the 20th century."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__64372_83289||2||Rainbow one last time guy in video||w013157,w090498,w013006",
+    "question_id": "2hop__64372_83289",
+    "hop": 2,
+    "question": "Rainbow one last time guy in video",
+    "passages": [
+      {
+        "title": "Closing Time (Semisonic song)",
+        "text": "The music video was directed by Chris Applebaum. It features two continuous shots, running side by side on the screen. One side shows the band playing the song in a rehearsal space. The other side features a woman (played by Denise Franco) as the singer Dan Wilson's girlfriend. As the video progresses, Dan and his girlfriend switch sides of screen, as they attempt to meet up. At the end of the video, they both wind up at the same nightclub. However, they still end up missing each other by mere seconds and never meet. The ``trick ''of the video is that each shot was done as one long, continuous shot, with no cuts or editing, and therefore relies on proper timing to get the two sides of the video lined up properly."
+      },
+      {
+        "title": "Since You Been Gone",
+        "text": "Rainbow's cover version, released in 1979 with Graham Bonnet on lead vocals, was a Top 10 single in the United Kingdom and was named the 82nd best hard rock song of all time by VH1. Rainbow's version was used in a 2009 T - Mobile advertisement filmed at Liverpool Street station in London, England."
+      },
+      {
+        "title": "One Last Time (Ariana Grande song)",
+        "text": "The music video was filmed in early January 2015 and it also stars Matt Bennett, who was also Grande's co-star from the Nickelodeon sitcom Victorious. Max Landis also confirmed that one of the voices of the news reporters in the beginning of the video was actress Elizabeth Gillies, who also co-starred in Victorious with Grande and Bennett. Gillies previously appeared Grande's music video for her single ``Right There ''(2013). Around that time, Max Landis revealed`` One Last Time'' as Grande's next single after tweeting, ``Earth will pass catastrophically through the tail of the comet Eurydice in one week. Gather family and lovers close, one... last... time ''. The lyric video for`` One Last Time'' was released on Grande's official Vevo on February 6, 2015, at the same time it was announced that the music video was finished. On February 12, 2015, three days before the release of the music video, Grande released a teaser of the music video via Instagram. The music video was visually presented as a found footage, similar to Landis' previous work Chronicle. The ``One Last Time ''music video was released on February 15, 2015 on Vevo. It surpassed 100 million views on June 8, making it Grande's sixth Vevo - certified music video after`` Love Me Harder''."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__64372_83289||2||Rainbow one last time guy in video||w013006,w006575,w090502",
+    "question_id": "2hop__64372_83289",
+    "hop": 2,
+    "question": "Rainbow one last time guy in video",
+    "passages": [
+      {
+        "title": "One Last Time (Ariana Grande song)",
+        "text": "The music video was filmed in early January 2015 and it also stars Matt Bennett, who was also Grande's co-star from the Nickelodeon sitcom Victorious. Max Landis also confirmed that one of the voices of the news reporters in the beginning of the video was actress Elizabeth Gillies, who also co-starred in Victorious with Grande and Bennett. Gillies previously appeared Grande's music video for her single ``Right There ''(2013). Around that time, Max Landis revealed`` One Last Time'' as Grande's next single after tweeting, ``Earth will pass catastrophically through the tail of the comet Eurydice in one week. Gather family and lovers close, one... last... time ''. The lyric video for`` One Last Time'' was released on Grande's official Vevo on February 6, 2015, at the same time it was announced that the music video was finished. On February 12, 2015, three days before the release of the music video, Grande released a teaser of the music video via Instagram. The music video was visually presented as a found footage, similar to Landis' previous work Chronicle. The ``One Last Time ''music video was released on February 15, 2015 on Vevo. It surpassed 100 million views on June 8, making it Grande's sixth Vevo - certified music video after`` Love Me Harder''."
+      },
+      {
+        "title": "It's a Beautiful Day (Michael Bubl\u00e9 song)",
+        "text": "The video shows Bubl\u00e9 arriving at a home to find his on - screen girlfriend, played by Jaime Pressly, enjoying a kiss with Jesse Heiman. As he enters the house and sees them kissing, he asks: ``What's going on? ''. His girlfriend quickly responds,`` have you met my yoga instructor?'', while Jesse, puts his hands together and says ``Namaste ''. Looking bemused, Bubl\u00e9 shakes his head saying`` It's awesome, it's all good, it's all good'' before walking out the house. He walks out into the street where he passes a number of women doing various things, some of whom stop and look back at him. As the chorus kicks in he's joined by women in ring master costumes who do a routine with him, while confetti falls around them. The video also features an animated bird which lands on his hand, a rainbow and a unicorn shaped cloud. The video continues with Bubl\u00e9 sitting in kissing booth, with a long line of women waiting to share a kiss with him before he passes a woman who is paddling her feet in a large martini glass, as a paper Chinese Dragon weaves around him. Finally he finds himself back at his house where his girlfriend is leaning out the window. As he sings to her she falls out but an unconcerned Bubl\u00e9 just shrugs and walks on. As he hits the road once again, walking toward the viewer, the video ends rather dramatically with explosions and fire erupting behind him."
+      },
+      {
+        "title": "Rainbow Six (novel)",
+        "text": "Rainbow Six is a techno-thriller novel, written by Tom Clancy and released on August 3, 1998. It is the second book to primarily focus on John Clark, one of the recurring characters in the Jack Ryan universe, after \"Without Remorse\" (1993). \"Rainbow Six\" also features his son-in-law Domingo \"Ding\" Chavez, and explores the adventures of a multinational counter-terrorism unit that they formed, codenamed as \"Rainbow\". The title refers to Clark's title as commander of Rainbow. The book debuted at number one on the \"New York Times\" bestseller list, and has since been adapted into a series of video games."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__68590_27619||1||who controls the monetary policy of the eu||w069804,w087968,w087922",
+    "question_id": "2hop__68590_27619",
+    "hop": 1,
+    "question": "who controls the monetary policy of the eu",
+    "passages": [
+      {
+        "title": "Euro",
+        "text": "The euro is managed and administered by the Frankfurt-based European Central Bank (ECB) and the Eurosystem (composed of the central banks of the eurozone countries). As an independent central bank, the ECB has sole authority to set monetary policy. The Eurosystem participates in the printing, minting and distribution of notes and coins in all member states, and the operation of the eurozone payment systems."
+      },
+      {
+        "title": "European Central Bank",
+        "text": "The Executive Board is responsible for the implementation of monetary policy (defined by the Governing Council) and the day-to-day running of the bank. It can issue decisions to national central banks and may also exercise powers delegated to it by the Governing Council. It is composed of the President of the Bank (currently Mario Draghi), the Vice-President (currently Vitor Const\u00e2ncio) and four other members. They are all appointed for non-renewable terms of eight years. They are appointed \"from among persons of recognised standing and professional experience in monetary or banking matters by common accord of the governments of the Member States at the level of Heads of State or Government, on a recommendation from the Council, after it has consulted the European Parliament and the Governing Council of the ECB\". The Executive Board normally meets every Tuesday."
+      },
+      {
+        "title": "European Central Bank",
+        "text": "The European Central Bank (ECB; German: Europ\u00e4ische Zentralbank (EZB), French: Banque centrale europ\u00e9enne (BCE)) is the central bank for the euro and administers monetary policy of the eurozone, which consists of 19 EU member states and is one of the largest currency areas in the world. It is one of the world's most important central banks and is one of the seven institutions of the European Union (EU) listed in the Treaty on European Union (TEU). The capital stock of the bank is owned by the central banks of all 28 EU member states. The Treaty of Amsterdam established the bank in 1998, and it is headquartered in Frankfurt, Germany. As of 2015 the President of the ECB is Mario Draghi, former governor of the Bank of Italy, former member of the World Bank, and former managing director of the Goldman Sachs international division (2002 -- 2005). The bank primarily occupied the Eurotower prior to, and during, the construction of the new headquarters."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__68590_27619||2||Where is the mission for The ECB controls the monetary policy of the EU. found?||w087922,w048145,w069804",
+    "question_id": "2hop__68590_27619",
+    "hop": 2,
+    "question": "Where is the mission for The ECB controls the monetary policy of the EU. found?",
+    "passages": [
+      {
+        "title": "European Central Bank",
+        "text": "The European Central Bank (ECB; German: Europ\u00e4ische Zentralbank (EZB), French: Banque centrale europ\u00e9enne (BCE)) is the central bank for the euro and administers monetary policy of the eurozone, which consists of 19 EU member states and is one of the largest currency areas in the world. It is one of the world's most important central banks and is one of the seven institutions of the European Union (EU) listed in the Treaty on European Union (TEU). The capital stock of the bank is owned by the central banks of all 28 EU member states. The Treaty of Amsterdam established the bank in 1998, and it is headquartered in Frankfurt, Germany. As of 2015 the President of the ECB is Mario Draghi, former governor of the Bank of Italy, former member of the World Bank, and former managing director of the Goldman Sachs international division (2002 -- 2005). The bank primarily occupied the Eurotower prior to, and during, the construction of the new headquarters."
+      },
+      {
+        "title": "European Central Bank",
+        "text": "The European Central Bank (ECB) is the central bank for the euro and administers monetary policy of the Eurozone, which consists of 19 EU member states and is one of the largest currency areas in the world. It is one of the world's most important central banks and is one of the seven institutions of the European Union (EU) listed in the Treaty on European Union (TEU). The capital stock of the bank is owned by the central banks of all 28 EU member states.[dated info] The Treaty of Amsterdam established the bank in 1998, and it is headquartered in Frankfurt, Germany. As of 2015[update] the President of the ECB is Mario Draghi, former governor of the Bank of Italy, former member of the World Bank, and former managing director of the Goldman Sachs international division (2002\u20132005). The bank primarily occupied the Eurotower prior to, and during, the construction of the new headquarters."
+      },
+      {
+        "title": "Euro",
+        "text": "The euro is managed and administered by the Frankfurt-based European Central Bank (ECB) and the Eurosystem (composed of the central banks of the eurozone countries). As an independent central bank, the ECB has sole authority to set monetary policy. The Eurosystem participates in the printing, minting and distribution of notes and coins in all member states, and the operation of the eurozone payment systems."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__166824_185403||1||For \"Stadio Ciro Vigorito\", identify the following: occupant.||w084613,w075625,w077733",
+    "question_id": "2hop__166824_185403",
+    "hop": 1,
+    "question": "For \"Stadio Ciro Vigorito\", identify the following: occupant.",
+    "passages": [
+      {
+        "title": "Stadio Ciro Vigorito",
+        "text": "Stadio Ciro Vigorito (formerly Stadio Santa Colomba) is a multi-use stadium in Benevento, Italy. It is currently used mostly for football matches and is the home stadium of Benevento Calcio. The stadium is able to hold 25,000 people and was opened in 1979."
+      },
+      {
+        "title": "Ciro Annunchiarico",
+        "text": "Ciro Annunchiarico (in Italian: Ciro Annicchiarico) (also known as: Papa Ciro) (16 December 1775 in Grottaglie \u2013 8 February 1817 in Francavilla Fontana) was an Italian cult leader."
+      },
+      {
+        "title": "Occhio, malocchio, prezzemolo e finocchio",
+        "text": "Occhio, malocchio, prezzemolo e finocchio (Italian for \"Eye, evil eye, parsley and fennel\", also known as \"Evil Eye\") is a 1983 Italian comedy film directed by Sergio Martino. The film consists in two episodes spoofing superstition and magic, respectively starring Lino Banfi and Johnny Dorelli."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__166824_185403||2||For \"Benevento Calcio\", identify the following: league.||w076686,w053577,w091171",
+    "question_id": "2hop__166824_185403",
+    "hop": 2,
+    "question": "For \"Benevento Calcio\", identify the following: league.",
+    "passages": [
+      {
+        "title": "Carmelo Imbriani",
+        "text": "Carmelo Imbriani (10 February 1976 \u2013 15 February 2013) was an Italian footballer and former coach of Benevento in Lega Pro Prima Divisione."
+      },
+      {
+        "title": "A.C. Milan",
+        "text": "A.C. Milan honours Type Competition Titles Seasons / Years Domestic Serie A 18 1901, 1906, 1907, 1950 -- 51, 1954 -- 55, 1956 -- 57, 1958 -- 59, 1961 -- 62, 1967 -- 68, 1978 -- 79, 1987 -- 88, 1991 -- 92, 1992 -- 93, 1993 -- 94, 1995 -- 96, 1998 -- 99, 2003 -- 04, 2010 -- 11 Serie B 1980 -- 81, 1982 -- 83 Coppa Italia 5 1966 -- 67, 1971 -- 72, 1972 -- 73, 1976 -- 77, 2002 -- 03 Supercoppa Italiana 7 1988, 1992, 1993, 1994, 2004, 2011, 2016 Continent European Cup / UEFA Champions League 7 1962 -- 63, 1968 -- 69, 1988 -- 89, 1989 -- 90, 1993 -- 94, 2002 -- 03, 2006 -- 07 UEFA Cup Winners' Cup 1967 -- 68, 1972 -- 73 UEFA Super Cup 5 1989, 1990, 1994, 2003, 2007 Worldwide Intercontinental Cup 1969, 1989, 1990 FIFA Club World Cup 2007"
+      },
+      {
+        "title": "FC Barcelona",
+        "text": "Barcelona is one of three founding members of the Primera Divisi\u00f3n that have never been relegated from the top division, along with Athletic Bilbao and Real Madrid. In 2009, Barcelona became the first Spanish club to win the continental treble consisting of La Liga, Copa del Rey, and the UEFA Champions League, and also became the first football club to win six out of six competitions in a single year, completing the sextuple in also winning the Spanish Super Cup, UEFA Super Cup and FIFA Club World Cup. In 2011, the club became European champions again and won five trophies. This Barcelona team, which reached a record six consecutive Champions League semi-finals and won 14 trophies in just four years under Pep Guardiola, is considered by some in the sport to be the greatest team of all time. In June 2015, Barcelona became the first European club in history to achieve the continental treble twice."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__42027_42004||1||If a matter is not specifically reserved, who is it devolved to?||w087929,w085525,w070195",
+    "question_id": "2hop__42027_42004",
+    "hop": 1,
+    "question": "If a matter is not specifically reserved, who is it devolved to?",
+    "passages": [
+      {
+        "title": "Scottish Parliament",
+        "text": "Reserved matters are subjects that are outside the legislative competence of the Scotland Parliament. The Scottish Parliament is unable to legislate on such issues that are reserved to, and dealt with at, Westminster (and where Ministerial functions usually lie with UK Government ministers). These include abortion, broadcasting policy, civil service, common markets for UK goods and services, constitution, electricity, coal, oil, gas, nuclear energy, defence and national security, drug policy, employment, foreign policy and relations with Europe, most aspects of transport safety and regulation, National Lottery, protection of borders, social security and stability of UK's fiscal, economic and monetary system."
+      },
+      {
+        "title": "Scottish Parliament",
+        "text": "The specific devolved matters are all subjects which are not explicitly stated in Schedule 5 to the Scotland Act as reserved matters. All matters that are not specifically reserved are automatically devolved to the Scottish Parliament. Most importantly, this includes agriculture, fisheries and forestry, economic development, education, environment, food standards, health, home affairs, Scots law \u2013 courts, police and fire services, local government, sport and the arts, transport, training, tourism, research and statistics and social work. The Scottish Parliament has the ability to alter income tax in Scotland by up to 3 pence in the pound. The 2012 Act conferred further fiscal devolution including borrowing powers and some other unconnected matters such as setting speed limits and control of air guns."
+      },
+      {
+        "title": "Separation of church and state in the United States",
+        "text": "The court noted that it \"is a matter of history that this very practice of establishing governmentally composed prayers for religious services was one of the reasons which caused many of our early colonists to leave England and seek religious freedom in America.\" The lone dissenter, Justice Potter Stewart, objected to the court's embrace of the \"wall of separation\" metaphor: \"I think that the Court's task, in this as in all areas of constitutional adjudication, is not responsibly aided by the uncritical invocation of metaphors like the \"wall of separation,\" a phrase nowhere to be found in the Constitution.\""
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__42027_42004||2||Where has the official home of The Scottish Parliament been since 2004?||w085498,w071500,w085522",
+    "question_id": "2hop__42027_42004",
+    "hop": 2,
+    "question": "Where has the official home of The Scottish Parliament been since 2004?",
+    "passages": [
+      {
+        "title": "Scottish Parliament",
+        "text": "Since September 2004, the official home of the Scottish Parliament has been a new Scottish Parliament Building, in the Holyrood area of Edinburgh. The Scottish Parliament building was designed by Spanish architect Enric Miralles in partnership with local Edinburgh Architecture firm RMJM which was led by Design Principal Tony Kettle. Some of the principal features of the complex include leaf-shaped buildings, a grass-roofed branch merging into adjacent parkland and gabion walls formed from the stones of previous buildings. Throughout the building there are many repeated motifs, such as shapes based on Raeburn's Skating Minister. Crow-stepped gables and the upturned boat skylights of the Garden Lobby, complete the unique architecture. Queen Elizabeth II opened the new building on 9 October 2004."
+      },
+      {
+        "title": "Scottish Parliament",
+        "text": "The Scotland Act 1998, which was passed by the Parliament of the United Kingdom and given royal assent by Queen Elizabeth II on 19 November 1998, governs the functions and role of the Scottish Parliament and delimits its legislative competence. The Scotland Act 2012 extends the devolved competencies. For the purposes of parliamentary sovereignty, the Parliament of the United Kingdom at Westminster continues to constitute the supreme legislature of Scotland. However, under the terms of the Scotland Act, Westminster agreed to devolve some of its responsibilities over Scottish domestic policy to the Scottish Parliament. Such \"devolved matters\" include education, health, agriculture and justice. The Scotland Act enabled the Scottish Parliament to pass primary legislation on these issues. A degree of domestic authority, and all foreign policy, remain with the UK Parliament in Westminster. The Scottish Parliament has the power to pass laws and has limited tax-varying capability. Another of the roles of the Parliament is to hold the Scottish Government to account."
+      },
+      {
+        "title": "Scottish Parliament",
+        "text": "Following a referendum in 1997, in which the Scottish electorate voted for devolution, the current Parliament was convened by the Scotland Act 1998, which sets out its powers as a devolved legislature. The Act delineates the legislative competence of the Parliament \u2013 the areas in which it can make laws \u2013 by explicitly specifying powers that are \"reserved\" to the Parliament of the United Kingdom. The Scottish Parliament has the power to legislate in all areas that are not explicitly reserved to Westminster. The British Parliament retains the ability to amend the terms of reference of the Scottish Parliament, and can extend or reduce the areas in which it can make laws. The first meeting of the new Parliament took place on 12 May 1999."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__574496_123283||1||For \"The Acting Company\", identify the following: founded by.||w026110,w010087,w098053",
+    "question_id": "2hop__574496_123283",
+    "hop": 1,
+    "question": "For \"The Acting Company\", identify the following: founded by.",
+    "passages": [
+      {
+        "title": "Shakespeare & Company (Massachusetts)",
+        "text": "Shakespeare & Company is an American theatre company located in Lenox, Massachusetts in the Berkshire region of western Massachusetts. It was founded in 1978 by artistic director Tina Packer, who stepped down in 2009. Allyn Burrows is the current artistic director. A co-founder was Kristin Linklater, who developed the Linklater vocal technique and left the company in the mid-1990s. The company performs Shakespeare and new plays of \"social and political significance\", reaching over 75,000 patrons annually, and it conducts training programs for professional classical actors as well as education programs for elementary through high school students, the latter reaching over 50,000 students annually."
+      },
+      {
+        "title": "Shakespeare Theatre Company production history",
+        "text": "The Shakespeare Theatre Company is a regional theatre company located in Washington, United States. The theatre company focuses primarily on plays from the Shakespeare canon, but its seasons include works by other classic playwrights such as Euripides, Henrik Ibsen and Oscar Wilde."
+      },
+      {
+        "title": "Ford Motor Company",
+        "text": "Ford Motor Company is an American multinational automaker headquartered in Dearborn, Michigan, a suburb of Detroit. It was founded by Henry Ford and incorporated on June 16, 1903. The company sells automobiles and commercial vehicles under the Ford brand and most luxury cars under the Lincoln brand. Ford also owns Brazilian SUV manufacturer Troller, an 8% stake in Aston Martin of the United Kingdom, and a 49% stake in Jiangling Motors of China. It also has joint - ventures in China (Changan Ford), Taiwan (Ford Lio Ho), Thailand (AutoAlliance Thailand), Turkey (Ford Otosan), and Russia (Ford Sollers). The company is listed on the New York Stock Exchange and is controlled by the Ford family; they have minority ownership but the majority of the voting power."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__574496_123283||1||For \"The Acting Company\", identify the following: founded by.||w036561,w098053,w015107",
+    "question_id": "2hop__574496_123283",
+    "hop": 1,
+    "question": "For \"The Acting Company\", identify the following: founded by.",
+    "passages": [
+      {
+        "title": "Universal Pictures",
+        "text": "Universal Studios Inc. (also known as Universal Pictures) is an American film studio, owned by Comcast through its wholly owned subsidiary NBCUniversal, and is one of Hollywood's \"Big Six\" film studios. Its production studios are at 100 Universal City Plaza Drive in Universal City, California. Distribution and other corporate offices are in New York City. Universal Studios is a member of the Motion Picture Association of America (MPAA). Universal was founded in 1912 by the German Carl Laemmle (pronounced \"LEM-lee\"), Mark Dintenfass, Charles O. Baumann, Adam Kessel, Pat Powers, William Swanson, David Horsley, Robert H. Cochrane, and Jules Brulatour."
+      },
+      {
+        "title": "Ford Motor Company",
+        "text": "Ford Motor Company is an American multinational automaker headquartered in Dearborn, Michigan, a suburb of Detroit. It was founded by Henry Ford and incorporated on June 16, 1903. The company sells automobiles and commercial vehicles under the Ford brand and most luxury cars under the Lincoln brand. Ford also owns Brazilian SUV manufacturer Troller, an 8% stake in Aston Martin of the United Kingdom, and a 49% stake in Jiangling Motors of China. It also has joint - ventures in China (Changan Ford), Taiwan (Ford Lio Ho), Thailand (AutoAlliance Thailand), Turkey (Ford Otosan), and Russia (Ford Sollers). The company is listed on the New York Stock Exchange and is controlled by the Ford family; they have minority ownership but the majority of the voting power."
+      },
+      {
+        "title": "Lucasfilm",
+        "text": "Lucasfilm Ltd. LLC is an American film and television production company based in the Letterman Digital Arts Center in San Francisco, California. The studio is best known for creating and producing the Star Wars and Indiana Jones franchises, as well as its leadership in developing special effects, sound and computer animation for film. Lucasfilm was founded by filmmaker George Lucas in 1971 in San Rafael, California; most of the company's operations were moved to San Francisco in 2005. The Walt Disney Company acquired Lucasfilm in 2012 at a valuation of $4.06 billion."
+      }
+    ],
+    "reason": "p5_hop1_recovery"
+  },
+  {
+    "context_key": "2hop__53175_548781||1||the republican ascendancy of the 1920's began with whose election||w001876,w013145,w017078",
+    "question_id": "2hop__53175_548781",
+    "hop": 1,
+    "question": "the republican ascendancy of the 1920's began with whose election",
+    "passages": [
+      {
+        "title": "Republican Party (United States)",
+        "text": "Founded in the Northern states in 1854 by anti-slavery activists, modernizers, ex Whigs and ex Free Soilers, the Republican Party quickly became the principal opposition to the dominant Democratic Party and the briefly popular Know Nothing Party. The main cause was opposition to the Kansas -- Nebraska Act, which repealed the Missouri Compromise by which slavery was kept out of Kansas. The Northern Republicans saw the expansion of slavery as a great evil. The first public meeting of the general ``anti-Nebraska ''movement where the name`` Republican'' was suggested for a new anti-slavery party was held on March 20, 1854, in a schoolhouse in Ripon, Wisconsin. The name was partly chosen to pay homage to Thomas Jefferson's Republican Party."
+      },
+      {
+        "title": "Democratic-Republican Party",
+        "text": "The party selected its presidential candidates in a caucus of members of Congress. They included Thomas Jefferson (nominated 1796; elected 1800 -- 01, 1804), James Madison (1808, 1812), and James Monroe (1816, 1820). By 1824, the caucus system had practically collapsed. After 1800, the party dominated Congress and most state governments outside New England. By 1824, the party was split four ways and lacked a center, as the First Party System collapsed. The emergence of the Second Party System in the 1830s realigned the old factions. One remnant followed Andrew Jackson and Martin Van Buren into the new Democratic Party by 1828. Another remnant led by John Quincy Adams and Henry Clay formed the National Republicans in 1828; it developed into the Whig Party by 1835."
+      },
+      {
+        "title": "Political party",
+        "text": "Although the Founding Fathers of the United States did not originally intend for American politics to be partisan, early political controversies in the 1790s over the extent of federal government powers saw the emergence of two proto-political parties- the Federalist Party and the Democratic-Republican Party, which were championed by Framers Alexander Hamilton and James Madison, respectively. However, a consensus reached on these issues ended party politics in 1816 for a decade, a period commonly known as the Era of Good Feelings."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__53175_548781||1||the republican ascendancy of the 1920's began with whose election||w013145,w073446,w001865",
+    "question_id": "2hop__53175_548781",
+    "hop": 1,
+    "question": "the republican ascendancy of the 1920's began with whose election",
+    "passages": [
+      {
+        "title": "Democratic-Republican Party",
+        "text": "The party selected its presidential candidates in a caucus of members of Congress. They included Thomas Jefferson (nominated 1796; elected 1800 -- 01, 1804), James Madison (1808, 1812), and James Monroe (1816, 1820). By 1824, the caucus system had practically collapsed. After 1800, the party dominated Congress and most state governments outside New England. By 1824, the party was split four ways and lacked a center, as the First Party System collapsed. The emergence of the Second Party System in the 1830s realigned the old factions. One remnant followed Andrew Jackson and Martin Van Buren into the new Democratic Party by 1828. Another remnant led by John Quincy Adams and Henry Clay formed the National Republicans in 1828; it developed into the Whig Party by 1835."
+      },
+      {
+        "title": "History of the United States Congress",
+        "text": "Following the end of the war, the Wilson administration was plagued with numerous problems such as: 1) the large support against President Wilson's support for US membership into the League of Nations (which was regarded by the American public as an organization that could have introduced a German - American relationship) -; 2) the massive Steel Strike of 1919 3) race riots, and 4) the growing support among the American public, who now feared Communists would infiltrate the country, to reduce immigration. As a result, the Republican party would obtain a firmer majority control of both Congressional houses, in the 1920 congressional election, and score a heavy win the 1920 US Presidential Election as well; Republican Presidential candidate Warren Harding, a pro-laissez faire conservative, would also receive a record - breaking percent of the popular vote as well. However, the Harding administration could not bring the economy back to normal. Although the Republicans were able to retain control of both houses of Congress, the conservative Republicans (whom Harding backed) would suffer major losses."
+      },
+      {
+        "title": "Democratic-Republican Party",
+        "text": "The party was strongest in the South and weakest in the Northeast. It demanded states' rights as expressed by the ``Principles of 1798 ''articulated in the Kentucky and Virginia Resolutions that would allow states to nullify a federal law. Above all, the party stood for the primacy of the yeoman farmers. Republicans were deeply committed to the principles of republicanism, which they feared were threatened by the supposed monarchical tendencies of the Hamiltonian Federalists. The party came to power in 1801 with the election of Jefferson in the 1800 presidential election. The Federalists -- too elitist to appeal to most people -- faded away and totally collapsed after 1815. Despite internal divisions, the Republicans dominated the First Party System until partisanship itself withered away during the Era of Good Feelings after 1816."
+      }
+    ],
+    "reason": "p5_hop1_recovery"
+  },
+  {
+    "context_key": "2hop__53175_548781||2||For \"Warren Harding\", identify the following: place of birth.||w010608,w053833,w086060",
+    "question_id": "2hop__53175_548781",
+    "hop": 2,
+    "question": "For \"Warren Harding\", identify the following: place of birth.",
+    "passages": [
+      {
+        "title": "Gore Vidal",
+        "text": "Eugene Louis Vidal was born in the cadet hospital of the U.S. Military Academy at West Point, New York, the only child of Eugene Luther Vidal (1895\u20131969) and Nina S. Gore (1903\u20131978). Vidal was born there because his first lieutenant father was the first aeronautics instructor of the military academy. The middle name, Louis, was a mistake on the part of his father, \"who could not remember, for certain, whether his own name was Eugene Louis or Eugene Luther\". In the memoir \"Palimpsest\" (1995), Vidal said, \"My birth certificate says 'Eugene Louis Vidal': this was changed to Eugene Luther Vidal Jr.; then Gore was added at my christening [in 1939]; then, at fourteen, I got rid of the first two names.\""
+      },
+      {
+        "title": "Samantha Bee",
+        "text": "Bee was born in Toronto, Ontario, the daughter of Debra and Ronald Bee. She has said of her family: \"Dating from well before the turn of the 20th century, if there has ever been a successful, happy marriage in my family lineage, I've yet to hear about it.\" Bee's parents split up soon after her birth, and she was initially raised by her grandmother, who worked as a secretary at the Catholic school Bee attended, on Roncesvalles Avenue during her childhood. She attended Humberside Collegiate Institute and York Memorial Collegiate Institute."
+      },
+      {
+        "title": "Austin Warren",
+        "text": "Edward Austin Warren Jr. was born in Waltham, Massachusetts on July 4, 1899 as the elder of two sons by Edward Austin Warren, city alderman of Waltham and expert butcher, and Nellie Myra Anderson Warren. He attended public grammar school in Ashburnham, Massachusetts and briefly attended Waltham High School, where he received instruction in Latin and studied Esperanto independently. At the age of thirteen, Warren and his family relocated to a lonely farm in Stow, Massachusetts. He attended Hale High School and received additional training in Latin; he would later consider this instruction responsible for his classical major at college."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__53175_548781||2||For \"Warren Harding\", identify the following: place of birth.||w073446,w024894,w088884",
+    "question_id": "2hop__53175_548781",
+    "hop": 2,
+    "question": "For \"Warren Harding\", identify the following: place of birth.",
+    "passages": [
+      {
+        "title": "History of the United States Congress",
+        "text": "Following the end of the war, the Wilson administration was plagued with numerous problems such as: 1) the large support against President Wilson's support for US membership into the League of Nations (which was regarded by the American public as an organization that could have introduced a German - American relationship) -; 2) the massive Steel Strike of 1919 3) race riots, and 4) the growing support among the American public, who now feared Communists would infiltrate the country, to reduce immigration. As a result, the Republican party would obtain a firmer majority control of both Congressional houses, in the 1920 congressional election, and score a heavy win the 1920 US Presidential Election as well; Republican Presidential candidate Warren Harding, a pro-laissez faire conservative, would also receive a record - breaking percent of the popular vote as well. However, the Harding administration could not bring the economy back to normal. Although the Republicans were able to retain control of both houses of Congress, the conservative Republicans (whom Harding backed) would suffer major losses."
+      },
+      {
+        "title": "William Howard Taft",
+        "text": "William Howard Taft (September 15, 1857 -- March 8, 1930) was the 27th President of the United States (1909 -- 1913) and the tenth Chief Justice of the United States (1921 -- 1930), the only person to have held both offices. Taft was elected president in 1908, the chosen successor of Theodore Roosevelt, but was defeated for re-election by Woodrow Wilson in 1912 after Roosevelt split the Republican vote by running as a third - party candidate. In 1921, President Warren G. Harding appointed Taft to be chief justice, a position in which he served until a month before his death."
+      },
+      {
+        "title": "Grover Cleveland",
+        "text": "Stephen Grover Cleveland was born on March 18, 1837, in Caldwell, New Jersey, to Ann (n\u00e9e Neal) and Richard Falley Cleveland. Cleveland's father was a Congregational and Presbyterian minister who was originally from Connecticut. His mother was from Baltimore and was the daughter of a bookseller. On his father's side, Cleveland was descended from English ancestors, the first of the family having emigrated to Massachusetts from Cleveland, England in 1635. His father's maternal grandfather, Richard Falley Jr., fought at the Battle of Bunker Hill, and was the son of an immigrant from Guernsey. On his mother's side, Cleveland was descended from Anglo-Irish Protestants and German Quakers from Philadelphia. Cleveland was distantly related to General Moses Cleaveland, after whom the city of Cleveland, Ohio, was named."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__48784_70131||1||the democratic government set up in germany in 1919 was called the||w080816,w088836,w069386",
+    "question_id": "2hop__48784_70131",
+    "hop": 1,
+    "question": "the democratic government set up in germany in 1919 was called the",
+    "passages": [
+      {
+        "title": "Weimar Republic",
+        "text": "Weimar Republic (German: Weimarer Republik (\u02c8va\u026ama\u0281\u0250 \u0281epu\u02c8bli\u02d0k) (listen)) was an unofficial, historical designation for the German state between 1919 and 1933. The name derives from the city of Weimar, where its constitutional assembly first took place. The official name of the state was Deutsches Reich; it had remained unchanged since 1871. In English the country was usually known simply as Germany. A national assembly was convened in Weimar, where a new constitution for the Deutsches Reich was written, and adopted on 11 August 1919. In its fourteen years, the Weimar Republic faced numerous problems, including hyperinflation, political extremism (with paramilitaries -- both left - and right - wing), as well as contentious relationships with the victors of the First World War. The people of Germany blamed the Weimar Republic rather than their wartime leaders for the country's defeat and for the humiliating terms of the Treaty of Versailles. Weimar Germany fulfilled most of the requirements of the Treaty of Versailles although it never completely met its disarmament requirements, and eventually paid only a small portion of the war reparations (by twice restructuring its debt through the Dawes Plan and the Young Plan). Under the Locarno Treaties, Germany accepted the western borders of the republic, but continued to dispute the Eastern border."
+      },
+      {
+        "title": "Weimar Republic",
+        "text": "The Weimar Republic is so called because the assembly that adopted its constitution met at Weimar, Germany from 6 February 1919 to 11 August 1919, but this name only became mainstream after 1933. Between 1919 and 1933 there was no single name for the new state that gained widespread acceptance, which is precisely why the old name ``Deutsches Reich ''continued in existence even though hardly anyone used it during the Weimar period. To the right of the spectrum the politically engaged rejected the new democratic model and cringed to see the honour of the traditional word`` Reich'' associated with it. The Catholic Centre party, Zentrum favoured the term ``Deutscher Volksstaat ''(`` German People's State'') while on the moderate left the Chancellor's SPD preferred ``Deutsche Republik ''(`` German Republic''). By 1925 ``Deutsche Republik ''was used by most Germans, but for the anti-democratic right the word`` Republik'' was, along with the relocation of the seat of power to Weimar, a painful reminder of a government structure that had been imposed by foreign statesmen, along with the expulsion of Kaiser Wilhelm in the wake of massive national humiliation. The first recorded mention of the term ``Republik von Weimar ''(`` Republic of Weimar'') came during a speech delivered by Adolf Hitler at a National Socialist German Worker's Party rally in Munich on 24 February 1929; it was a few weeks later that the term ``Weimar Republik ''was first used (again by Hitler) in a newspaper article. Only during the 1930s did the term become mainstream, both within and outside Germany."
+      },
+      {
+        "title": "Council of the People's Deputies",
+        "text": "The Council of the People's Deputies () was the name given to the government of the November Revolution in Germany from November 1918 until February 1919. The Council de facto took over the function of head of state (Kaiser) and head of government (Chancellor), and issued decretes replacing the legislation of parliament (Reichstag) and Federal Council. The state secretaries (the heads of the governmental departments, similar to ministers in other countries) stayed in office or were replaced by the Council."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__48784_70131||2||who constituted the free crops in Deutsche Republik||w047861,w021360,w076965",
+    "question_id": "2hop__48784_70131",
+    "hop": 2,
+    "question": "who constituted the free crops in Deutsche Republik",
+    "passages": [
+      {
+        "title": "Hesse-Homburg",
+        "text": "In 1866, Hesse-Homburg was inherited by the grand-duke of Hesse-Darmstadt, while Meisenheim fell to Prussia. Later that same year, these territories were taken from Hesse-Darmstadt again, and the former landgraviate was combined with the Electorate of Hesse-Kassel, duchy of Nassau, and the free city of Frankfurt to form the Prussian province of Hesse-Nassau."
+      },
+      {
+        "title": "Diet of Worms",
+        "text": "The Diet of Worms 1521 (German: Reichstag zu Worms, (\u02c8\u0281a\u026a\u00e7sta\u02d0k tsu\u02d0 \u02c8v\u0254\u0250ms)) was an imperial diet (assembly) of the Holy Roman Empire held at the Heylshof Garden in Worms, then an Imperial Free City of the Empire. An imperial diet was a formal deliberative assembly of the whole Empire. This one is most memorable for the Edict of Worms (Wormser Edikt), which addressed Martin Luther and the effects of the Protestant Reformation. It was conducted from 28 January to 26 May 1521, with the Emperor Charles V presiding."
+      },
+      {
+        "title": "Kingdom of Saxony",
+        "text": "The Kingdom of Saxony (), lasting between 1806 and 1918, was an independent member of a number of historical confederacies in Napoleonic through post-Napoleonic Germany. The kingdom was formed from the Electorate of Saxony. From 1871 it was part of the German Empire. It became a free state in the era of Weimar Republic in 1918 after the end of World War I and the abdication of King Frederick Augustus III of Saxony. Its capital was the city of Dresden, and its modern successor state is the Free State of Saxony."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__48784_70131||2||who constituted the free crops in Deutsche Republik||w016222,w069205,w088836",
+    "question_id": "2hop__48784_70131",
+    "hop": 2,
+    "question": "who constituted the free crops in Deutsche Republik",
+    "passages": [
+      {
+        "title": "East Prussia",
+        "text": "Through publicly funded emergency relief programs concentrating on agricultural land-improvement projects and road construction, the \"Erich Koch Plan\" for East Prussia allegedly made the province free of unemployment; on August 16, 1933 Koch reported to Hitler that unemployment had been banished entirely from East Prussia, a feat that gained admiration throughout the Reich. Koch's industrialization plans led him into conflict with R. Walther Darr\u00e9, who held the office of the Reich Peasant Leader (Reichsbauernf\u00fchrer) and Minister of Agriculture. Darr\u00e9, a neopaganist rural romantic, wanted to enforce his vision of an agricultural East Prussia. When his \"Land\" representatives challenged Koch's plans, Koch had them arrested."
+      },
+      {
+        "title": "Economic history of Germany",
+        "text": "From the 1830s and 1840s, Prussia, Saxony, and other states reorganized agriculture, introducing sugar beets, turnips, and potatoes, yielding a higher level of food production that enabled a surplus rural population to move to industrial areas. The beginning of the industrial revolution in Germany came in the textile industry, and was facilitated by eliminating tariff barriers through the Zollverein, starting in 1834. The takeoff stage of economic development came with the railroad revolution in the 1840s, which opened up new markets for local products, created a pool of middle managers, increased the demand for engineers, architects and skilled machinists, and stimulated investments in coal and iron. The political decisions about the economy of Prussia (and after 1871, all of Germany) were largely controlled by a coalition of ``rye and iron '', that is the Junker landowners of the east and the heavy industry of the west."
+      },
+      {
+        "title": "Weimar Republic",
+        "text": "The Weimar Republic is so called because the assembly that adopted its constitution met at Weimar, Germany from 6 February 1919 to 11 August 1919, but this name only became mainstream after 1933. Between 1919 and 1933 there was no single name for the new state that gained widespread acceptance, which is precisely why the old name ``Deutsches Reich ''continued in existence even though hardly anyone used it during the Weimar period. To the right of the spectrum the politically engaged rejected the new democratic model and cringed to see the honour of the traditional word`` Reich'' associated with it. The Catholic Centre party, Zentrum favoured the term ``Deutscher Volksstaat ''(`` German People's State'') while on the moderate left the Chancellor's SPD preferred ``Deutsche Republik ''(`` German Republic''). By 1925 ``Deutsche Republik ''was used by most Germans, but for the anti-democratic right the word`` Republik'' was, along with the relocation of the seat of power to Weimar, a painful reminder of a government structure that had been imposed by foreign statesmen, along with the expulsion of Kaiser Wilhelm in the wake of massive national humiliation. The first recorded mention of the term ``Republik von Weimar ''(`` Republic of Weimar'') came during a speech delivered by Adolf Hitler at a National Socialist German Worker's Party rally in Munich on 24 February 1929; it was a few weeks later that the term ``Weimar Republik ''was first used (again by Hitler) in a newspaper article. Only during the 1930s did the term become mainstream, both within and outside Germany."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__605207_135019||1||For \"Androgeus\", identify the following: father.||w020937,w010241,w046398",
+    "question_id": "2hop__605207_135019",
+    "hop": 1,
+    "question": "For \"Androgeus\", identify the following: father.",
+    "passages": [
+      {
+        "title": "Ignatius",
+        "text": "Ignatius is a male given name of presumed Latin or Etruscan origin, believed to mean \"fiery one\" (compare the word \"ignite\")."
+      },
+      {
+        "title": "Andrade",
+        "text": "Andrade is a surname of Galician origin, which emerged in the 12th century as the family name of the knights and lords of the small parish of San Marti\u00f1o de Andrade (St. Martin of Andrade, into the council of Pontedeume). The first mention of this small territory, is to be found in the documentation of the monastery of Caaveiro (located just 18km away), and belong chronologically to the 9th century. It was part of the region of Pruzos, which was created as an administrative and ecclesiastical territory of Kingdom of Galicia in the sixth century by the King: Teodomiro (559 - 570), through a document written in Latin called: Parrochiale suevum, Parochiale suevorum or Theodomiri Divisio. From the 12th century Pruzos, and therefore Andrade, were integrated into the county of Trast\u00e1mara that belonged to the lineage Traba, the most powerful Galician family. By this same time the family group: Fort\u00fanez, begins to unite their names Andrade as surname, since in this parish their family home was located. The knights of Andrade were faithful vassals of their lords the Counts of Trast\u00e1mara throughout the middle centuries of the Middle Ages."
+      },
+      {
+        "title": "Cassivellaunus",
+        "text": "Cassivellaunus appears in Geoffrey of Monmouth's 12th century work \"Historia Regum Britanniae\" (\"History of the Kings of Britain\"), usually spelled Cassibelanus or Cassibelaunus. The younger son of the former king Heli, he becomes king of Britain upon the death of his elder brother Lud, whose own sons Androgeus and Tenvantius are not yet of age. In recompense, Androgeus is made Duke of Kent and Trinovantum (London), and Tenvantius is made Duke of Cornwall."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__605207_135019||2||Who is Heli 's mother?||w043459,w036025,w046246",
+    "question_id": "2hop__605207_135019",
+    "hop": 2,
+    "question": "Who is Heli 's mother?",
+    "passages": [
+      {
+        "title": "Despina Khatun",
+        "text": "Theodora Megale Komnene (), also known as Despina Khatun (; from the Greek title \"Despoina\" and Mongol title \"Khatun\", both meaning \"Lady, princess, queen\"), was the daughter of John IV of Trebizond, who married the Aq Qoyunlu ruler Uzun Hasan in 1458. She became the mother of Martha (Halima) who became the mother of first Safavid king, Shah Ismail I."
+      },
+      {
+        "title": "Ibrahim H\u00e9lou",
+        "text": "Ibrahim H\u00e9lou (born on 27 March 1925 in Jezzine, Lebanon - died on 3 February 1996) was a Lebanese eparch of the Maronite Catholic Eparchy of Sidon."
+      },
+      {
+        "title": "Sheleph",
+        "text": "Sheleph was a son of Joktan, of the family of Shem. (Gen. 10:26). Sheleph means \"drawing out\" or \"who draws out\" (Hitchcock's Bible Dictionary)."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__605207_135019||2||Who is Heli 's mother?||w046398,w073489,w046144",
+    "question_id": "2hop__605207_135019",
+    "hop": 2,
+    "question": "Who is Heli 's mother?",
+    "passages": [
+      {
+        "title": "Cassivellaunus",
+        "text": "Cassivellaunus appears in Geoffrey of Monmouth's 12th century work \"Historia Regum Britanniae\" (\"History of the Kings of Britain\"), usually spelled Cassibelanus or Cassibelaunus. The younger son of the former king Heli, he becomes king of Britain upon the death of his elder brother Lud, whose own sons Androgeus and Tenvantius are not yet of age. In recompense, Androgeus is made Duke of Kent and Trinovantum (London), and Tenvantius is made Duke of Cornwall."
+      },
+      {
+        "title": "Heli Rolando de Tella y Cantos",
+        "text": "Heli Rolando de Tella y Cantos (September 14, 1888 \u2013 October 10, 1967) was a decorated Spanish soldier and military officer who served in the Moroccan War and the Spanish Civil War, siding with Franco's Nationalists."
+      },
+      {
+        "title": "Mary, mother of Jesus",
+        "text": "According to the writer of Luke, Mary was a relative of Elizabeth, wife of the priest Zechariah of the priestly division of Abijah, who was herself part of the lineage of Aaron and so of the tribe of Levi.[Luke 1:5;1:36] Some of those who consider that the relationship with Elizabeth was on the maternal side, consider that Mary, like Joseph, to whom she was betrothed, was of the House of David and so of the Tribe of Judah, and that the genealogy of Jesus presented in Luke 3 from Nathan, third son of David and Bathsheba, is in fact the genealogy of Mary,[need quotation to verify] while the genealogy from Solomon given in Matthew 1 is that of Joseph. (Aaron's wife Elisheba was of the tribe of Judah, so all their descendants are from both Levi and Judah.)[Num.1:7 & Ex.6:23]"
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__259267_22402||1||For \"Rudolf Wolf\", identify the following: educated at.||w095601,w021627,w030380",
+    "question_id": "2hop__259267_22402",
+    "hop": 1,
+    "question": "For \"Rudolf Wolf\", identify the following: educated at.",
+    "passages": [
+      {
+        "title": "Rudolf Wolf",
+        "text": "Wolf was born in F\u00e4llanden, near Zurich. He studied at the universities of Zurich, Vienna, and Berlin. Encke was one of his teachers. Wolf became professor of astronomy at the University of Bern in 1844 and director of the Bern Observatory in 1847. In 1855 he accepted a chair of astronomy at both the University of Zurich and the Federal Institute of Technology in Zurich."
+      },
+      {
+        "title": "Caroline Rudolphi",
+        "text": "Rudolphi moved her institute to Heidelberg in 1803 (in the newly formed Electorate of Baden), where she became socially involved with the circle of Romanticist intellectuals there (Achim von Arnim, Clemens Brentano, Sophie Mereau, Friedrich Creuzer Ludwig Tieck) and a close friend of the family of classicist Johann Heinrich Vo\u00df."
+      },
+      {
+        "title": "Edward Arthur Thompson",
+        "text": "Edward Arthur Thompson (22 May 1914 \u2013 1 January 1994) was an Irish-born British classicist, medievalist and professor at the University of Nottingham from 1948 to 1979. He wrote from a Marxist perspective, and argued that the Visigoths were settled in Aquitaine to counter the internal threat of the peasant bagaudae."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__259267_22402||2||How many students attend Zurich, Vienna, and Berlin ?||w045476,w007475,w014100",
+    "question_id": "2hop__259267_22402",
+    "hop": 2,
+    "question": "How many students attend Zurich, Vienna, and Berlin ?",
+    "passages": [
+      {
+        "title": "Switzerland",
+        "text": "There are 12 universities in Switzerland, ten of which are maintained at cantonal level and usually offer a range of non-technical subjects. The first university in Switzerland was founded in 1460 in Basel (with a faculty of medicine) and has a tradition of chemical and medical research in Switzerland. The biggest university in Switzerland is the University of Zurich with nearly 25,000 students. The two institutes sponsored by the federal government are the ETHZ in Z\u00fcrich (founded 1855) and the EPFL in Lausanne (founded 1969 as such, formerly an institute associated with the University of Lausanne) which both have an excellent international reputation.[note 10]"
+      },
+      {
+        "title": "Bern",
+        "text": "As of 2000[update], there were 9,045 pupils in Bern who came from another municipality, while 1,185 residents attended schools outside the municipality."
+      },
+      {
+        "title": "Johannes Gutenberg University Mainz",
+        "text": "The Johannes Gutenberg University Mainz () is a public research university in Mainz, Rhineland Palatinate, Germany, named after the printer Johannes Gutenberg. With approximately 36,500 students (2014) in about 150 schools and clinics, it is among the ten largest universities in Germany. Starting on 1 January 2005 the university was reorganized into 11 faculties of study."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__259267_22402||2||How many students attend Zurich, Vienna, and Berlin ?||w045476,w048230,w007475",
+    "question_id": "2hop__259267_22402",
+    "hop": 2,
+    "question": "How many students attend Zurich, Vienna, and Berlin ?",
+    "passages": [
+      {
+        "title": "Switzerland",
+        "text": "There are 12 universities in Switzerland, ten of which are maintained at cantonal level and usually offer a range of non-technical subjects. The first university in Switzerland was founded in 1460 in Basel (with a faculty of medicine) and has a tradition of chemical and medical research in Switzerland. The biggest university in Switzerland is the University of Zurich with nearly 25,000 students. The two institutes sponsored by the federal government are the ETHZ in Z\u00fcrich (founded 1855) and the EPFL in Lausanne (founded 1969 as such, formerly an institute associated with the University of Lausanne) which both have an excellent international reputation.[note 10]"
+      },
+      {
+        "title": "Austria",
+        "text": "Vienna is by far the country's largest city. Graz is second in size, with 265,778 inhabitants, followed by Linz (191,501), Salzburg (145,871), and Innsbruck (122,458). All other cities have fewer than 100,000 inhabitants."
+      },
+      {
+        "title": "Bern",
+        "text": "As of 2000[update], there were 9,045 pupils in Bern who came from another municipality, while 1,185 residents attended schools outside the municipality."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__66167_615257||1||who has the most points in a nba season||w023489,w087134,w095282",
+    "question_id": "2hop__66167_615257",
+    "hop": 1,
+    "question": "who has the most points in a nba season",
+    "passages": [
+      {
+        "title": "List of National Basketball Association annual scoring leaders",
+        "text": "Wilt Chamberlain holds the all - time records for total points scored (4,029) and points per game (50.4) in a season; both records were achieved in the 1961 -- 62 season. He also holds the rookie records for points per game when he averaged 37.6 points in the 1959 -- 60 season. Among active players, Kevin Durant has the highest point total (2,593) and the highest scoring average (32.0) in a season; both were achieved in the 2013 -- 14 season."
+      },
+      {
+        "title": "List of National Basketball Association annual scoring leaders",
+        "text": "At 21 years and 197 days, Durant is the youngest scoring leader in NBA history, averaging 30.1 points in the 2009 -- 10 season. Russell Westbrook led the league with an average of 31.6 points in the 2016 -- 17 season, when he also became the second NBA player to average a triple - double in a season. The most recent champion is James Harden."
+      },
+      {
+        "title": "List of highest-scoring NBA games",
+        "text": "The highest - scoring regular season game is the triple - overtime game between the Detroit Pistons and the Denver Nuggets on December 13, 1983. The two teams combined to score 370 points, with the Pistons defeating the Nuggets 186 -- 184. An NBA - record four players scored over 40 points in the game, including the Nuggets' Kiki Vandeweghe with a game - high 51. The two teams also set several other NBA records, including the most points scored by one team (186 points), the most points scored by a losing team (184), the most field goals by two teams (142), most field goals by one team (74) and most assists by two teams (93)."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__66167_615257||2||For \"Wilt Chamberlain\", identify the following: member of sports team.||w023298,w087120,w026231",
+    "question_id": "2hop__66167_615257",
+    "hop": 2,
+    "question": "For \"Wilt Chamberlain\", identify the following: member of sports team.",
+    "passages": [
+      {
+        "title": "Michael Jordan",
+        "text": "Jordan's individual accolades and accomplishments include six NBA Finals Most Valuable Player (MVP) Awards, ten scoring titles (both all - time records), five MVP Awards, ten All - NBA First Team designations, nine All - Defensive First Team honors, fourteen NBA All - Star Game selections, three All - Star Game MVP Awards, three steals titles, and the 1988 NBA Defensive Player of the Year Award. He holds the NBA records for highest career regular season scoring average (30.12 points per game) and highest career playoff scoring average (33.45 points per game). In 1999, he was named the greatest North American athlete of the 20th century by ESPN, and was second to Babe Ruth on the Associated Press' list of athletes of the century. Jordan is a two - time inductee into the Naismith Memorial Basketball Hall of Fame, having been enshrined in 2009 for his individual career, and again in 2010 as part of the group induction of the 1992 United States men's Olympic basketball team (``The Dream Team ''). He became a member of the FIBA Hall of Fame in 2015."
+      },
+      {
+        "title": "LeBron James",
+        "text": "LeBron Raymone James Sr. (/ l\u0259\u02c8br\u0252n /; born December 30, 1984) is an American professional basketball player for the Los Angeles Lakers of the National Basketball Association (NBA). Often considered the best basketball player in the world and regarded by some as the greatest player of all time, James' NBA accomplishments are extensive and include four NBA Most Valuable Player Awards, three NBA Finals MVP Awards, two Olympic gold medals, three All - Star Game MVP awards, and an NBA scoring title. He is the all - time NBA playoffs scoring leader and has amassed fourteen NBA All - Star Game appearances, twelve All - NBA First Team designations, and five All - Defensive First Team honors."
+      },
+      {
+        "title": "LeBron James",
+        "text": "Many basketball analysts, coaches, fans, and current and former players consider James to be one of the greatest players of all - time, often ranking him as the best small forward and in the top five overall. He has earned All - NBA honors every season since his sophomore year, All - Defensive honors every season from 2009 to 2014, and was named Rookie of the Year in his debut season. With four MVP awards, he is part of a select group of players who have won the award four times, including Kareem Abdul - Jabbar, Jordan, Wilt Chamberlain, and Bill Russell; James and Russell are the only two players who have won four MVP awards in a five - year span. While James has never won the Defensive Player of the Year Award, he has finished second in the voting twice and lists it as one of his main goals. James has appeared in the Finals eight times and won three championships. Some analysts have criticized him for not having a better Finals record, while others have defended him, arguing that his supporting casts were usually poor and, despite the fact that James had played well, his team was defeated by superior competition."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__66167_615257||2||For \"Wilt Chamberlain\", identify the following: member of sports team.||w026232,w087120,w000549",
+    "question_id": "2hop__66167_615257",
+    "hop": 2,
+    "question": "For \"Wilt Chamberlain\", identify the following: member of sports team.",
+    "passages": [
+      {
+        "title": "Michael Jordan",
+        "text": "Michael Jeffrey Jordan (born February 17, 1963), also known by his initials, MJ, is an American retired professional basketball player, businessman, and principal owner and chairman of the Charlotte Hornets. Jordan played 15 seasons in the National Basketball Association (NBA) for the Chicago Bulls and Washington Wizards. His biography on the NBA website states: ``By acclamation, Michael Jordan is the greatest basketball player of all time. ''Jordan was one of the most effectively marketed athletes of his generation and was considered instrumental in popularizing the NBA around the world in the 1980s and 1990s."
+      },
+      {
+        "title": "LeBron James",
+        "text": "LeBron Raymone James Sr. (/ l\u0259\u02c8br\u0252n /; born December 30, 1984) is an American professional basketball player for the Los Angeles Lakers of the National Basketball Association (NBA). Often considered the best basketball player in the world and regarded by some as the greatest player of all time, James' NBA accomplishments are extensive and include four NBA Most Valuable Player Awards, three NBA Finals MVP Awards, two Olympic gold medals, three All - Star Game MVP awards, and an NBA scoring title. He is the all - time NBA playoffs scoring leader and has amassed fourteen NBA All - Star Game appearances, twelve All - NBA First Team designations, and five All - Defensive First Team honors."
+      },
+      {
+        "title": "Philadelphia 76ers",
+        "text": "The 76ers have had a rich history, with many of the greatest players in NBA history having played for the organization, including Wilt Chamberlain, Hal Greer, Billy Cunningham, Julius Erving, Moses Malone, Charles Barkley, and Allen Iverson. They have won three NBA championships, with their first coming as the Syracuse Nationals in 1955. The second title came in the 1966 -- 67 season, a team which was led by Chamberlain. The third title came in the 1982 -- 83 season, won by a team led by Erving and Malone. The 76ers have only been back to the NBA Finals once since then: in 2001, when they lost to the Los Angeles Lakers 4 games to 1."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__423874_128023||1||For \"Ilsinho\", identify the following: member of sports team.||w090313,w067093,w038047",
+    "question_id": "2hop__423874_128023",
+    "hop": 1,
+    "question": "For \"Ilsinho\", identify the following: member of sports team.",
+    "passages": [
+      {
+        "title": "Ilsinho",
+        "text": "Ilson Pereira Dias J\u00fanior (born 12 October 1985 in S\u00e3o Bernardo do Campo), commonly known as Ilsinho, is a Brazilian right midfielder who currently plays for the Philadelphia Union. Ilsinho originally started his career as a right back, but during his time at Shakhtar Donetsk he was used as a winger, where he showed off his skill and speed."
+      },
+      {
+        "title": "Femi Babatunde",
+        "text": "Femi Babatunde Ijanikin (born December 13, 1986 in Ilorin) is a Nigerian football player currently playing with the Kwara United F.C. of Ilorin."
+      },
+      {
+        "title": "Wilfried Gr\u00f6bner",
+        "text": "Wilfried Gr\u00f6bner (born 18 December 1949) is a German former footballer and coach who was part of East Germany's gold medal-winning team at the 1976 Olympics."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__423874_128023||2||What league was Philadelphia Union ?||w024519,w003539,w019041",
+    "question_id": "2hop__423874_128023",
+    "hop": 2,
+    "question": "What league was Philadelphia Union ?",
+    "passages": [
+      {
+        "title": "Philadelphia Union",
+        "text": "The Philadelphia Union is an American professional soccer team based in Chester, Pennsylvania. The Union competes in Major League Soccer (MLS) as a member club of the league's Eastern Conference. The club began play in 2010 as an expansion team of the league. The club plays their home matches at Talen Energy Stadium, a soccer-specific stadium located in Chester on the banks of the Delaware River. Jim Curtin is the Union's head coach."
+      },
+      {
+        "title": "Union Association",
+        "text": "The Union Association was a league in Major League Baseball which lasted for only one season in 1884. St. Louis won the pennant and joined the National League the following season. Chicago moved to Pittsburgh in late August, and four teams folded during the season and were replaced."
+      },
+      {
+        "title": "Philadelphia Eagles",
+        "text": "The Philadelphia Eagles are a professional American football franchise based in Philadelphia, Pennsylvania. The Eagles compete in the National Football League (NFL) as a member club of the league's National Football Conference (NFC) East division. They are Super Bowl champions, having won Super Bowl LII, their fourth NFL title, after winning in 1948, 1949, and 1960."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__56270_68396||1||where is the area code 951 coming from||w066619,w080902,w037291",
+    "question_id": "2hop__56270_68396",
+    "hop": 1,
+    "question": "where is the area code 951 coming from",
+    "passages": [
+      {
+        "title": "Area code 951",
+        "text": "Area code 951 is a California telephone area code that was split from area code 909 on July 17, 2004. It covers western Riverside County, including, Beaumont, Corona, Canyon Lake, Riverside, Temescal Canyon, Woodcrest, Arlington, Mira Loma, Moreno Valley, Perris, Sun City, Lake Elsinore, Wildomar, Murrieta, Temecula, San Jacinto, Hemet, Lakeview, Nuevo, Norco, Banning, Eastvale, Quail Valley, and Idyllwild."
+      },
+      {
+        "title": "Area code 931",
+        "text": "North American area code 931 is the telephone area code serving a horseshoe - shaped region of 28 counties in Middle Tennessee. It covers almost all of Middle Tennessee except for the Nashville metropolitan area."
+      },
+      {
+        "title": "Area code 956",
+        "text": "North American area code 956 is a state of Texas telephone area code for numbers in the Brownsville, McAllen, Laredo and South Padre Island areas. It was created May 25, 1997, in a split from area code 210."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__115515_779396||1||Who developed Lap Engine?||w050411,w008485,w085750",
+    "question_id": "2hop__115515_779396",
+    "hop": 1,
+    "question": "Who developed Lap Engine?",
+    "passages": [
+      {
+        "title": "Lap Engine",
+        "text": "The Lap Engine is a beam engine designed by James Watt, built by Boulton and Watt in 1788. It is now preserved at the Science Museum, London."
+      },
+      {
+        "title": "Analytical Engine",
+        "text": "The Analytical Engine was a proposed mechanical general - purpose computer designed by English mathematician and computer pioneer Charles Babbage. It was first described in 1837 as the successor to Babbage's difference engine, a design for a mechanical computer. The Analytical Engine incorporated an arithmetic logic unit, control flow in the form of conditional branching and loops, and integrated memory, making it the first design for a general - purpose computer that could be described in modern terms as Turing - complete. In other words, the logical structure of the Analytical Engine was essentially the same as that which has dominated computer design in the electronic era."
+      },
+      {
+        "title": "History of the internal combustion engine",
+        "text": "Various scientists and engineers contributed to the development of internal combustion engines. In 1791 2, John Barber developed a turbine. In 1794 Thomas Mead patented a gas engine. Also in 1794 Robert Street patented an internal combustion engine, which was also the first to use liquid fuel (gasoline), and built an engine around that time. In 1798, John Stevens designed the first American internal combustion engine. In 1807, French engineers Nic\u00e9phore (who went on to invent photography) and Claude Ni\u00e9pce ran a prototype internal combustion engine, using controlled dust explosions, the Pyr\u00e9olophore. This engine powered a boat on the Sa\u00f4ne river, France. The same year, the Swiss engineer Fran\u00e7ois Isaac de Rivaz built an internal combustion engine ignited by electric spark. In 1823, Samuel Brown patented the first internal combustion engine to be applied industrially."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__115515_779396||2||For \"James Watt\", identify the following: educated at.||w085722,w053814,w041254",
+    "question_id": "2hop__115515_779396",
+    "hop": 2,
+    "question": "For \"James Watt\", identify the following: educated at.",
+    "passages": [
+      {
+        "title": "James Watt",
+        "text": "While working as an instrument maker at the University of Glasgow, Watt became interested in the technology of steam engines. He realised that contemporary engine designs wasted a great deal of energy by repeatedly cooling and reheating the cylinder. Watt introduced a design enhancement, the separate condenser, which avoided this waste of energy and radically improved the power, efficiency, and cost-effectiveness of steam engines. Eventually he adapted his engine to produce rotary motion, greatly broadening its use beyond pumping water."
+      },
+      {
+        "title": "Watt steam engine",
+        "text": "The Watt steam engine (alternatively known as the Boulton and Watt steam engine) was the first type of steam engine to make use of a separate condenser. It was a vacuum or ``atmospheric ''engine using steam at a pressure just above atmospheric to create a partial vacuum beneath the piston. The difference between atmospheric pressure above the piston and the partial vacuum below drove the piston down the cylinder. James Watt avoided the use of high pressure steam because of safety concerns. Watt's design became synonymous with steam engines, due in no small part to his business partner, Matthew Boulton."
+      },
+      {
+        "title": "Newcomen atmospheric engine",
+        "text": "James Watt's later engine design was an improved version of the Newcomen engine that roughly doubled fuel efficiency. Many atmospheric engines were converted to the Watt design, for a price based on a fraction of the savings in fuel. As a result, Watt is today better known than Newcomen in relation to the origin of the steam engine."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__115515_779396||2||For \"James Watt\", identify the following: educated at.||w085722,w018455,w053818",
+    "question_id": "2hop__115515_779396",
+    "hop": 2,
+    "question": "For \"James Watt\", identify the following: educated at.",
+    "passages": [
+      {
+        "title": "James Watt",
+        "text": "While working as an instrument maker at the University of Glasgow, Watt became interested in the technology of steam engines. He realised that contemporary engine designs wasted a great deal of energy by repeatedly cooling and reheating the cylinder. Watt introduced a design enhancement, the separate condenser, which avoided this waste of energy and radically improved the power, efficiency, and cost-effectiveness of steam engines. Eventually he adapted his engine to produce rotary motion, greatly broadening its use beyond pumping water."
+      },
+      {
+        "title": "James Jupp",
+        "text": "James Jupp was born in Croydon, England, and was educated at the London School of Economics between 1951 and 1956. He held teaching posts in Political Science at the University of Melbourne, the University of York (England), the University of Waterloo (Canada) and the University of Canberra."
+      },
+      {
+        "title": "Steam engine",
+        "text": "In 1781 Scottish engineer James Watt patented a steam engine that produced continuous rotary motion. Watt's ten - horsepower engines enabled a wide range of manufacturing machinery to be powered. The engines could be sited anywhere that water and coal or wood fuel could be obtained. By 1883, engines that could provide 10,000 hp had become feasible. The stationary steam engine was a key component of the Industrial Revolution, allowing factories to locate where water power was unavailable. The atmospheric engines of Newcomen and Watt were large compared to the amount of power they produced, but high - pressure steam engines were light enough to be applied to vehicles such as traction engines and the railway locomotives."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__58168_38663||1||when did the us have the highest unemployment rate||w092220,w092217,w085988",
+    "question_id": "2hop__58168_38663",
+    "hop": 1,
+    "question": "when did the us have the highest unemployment rate",
+    "passages": [
+      {
+        "title": "Unemployment in the United States",
+        "text": "During the 1940s, the U.S Department of Labor, specifically the Bureau of Labor Statistics (BLS), began collecting employment information via monthly household surveys. Other data series are available back to 1912. The unemployment rate has varied from as low as 1% during World War I to as high as 25% during the Great Depression. More recently, it reached peaks of 10.8% in November 1982 and 10.0% in October 2009. Unemployment tends to rise during recessions and fall during expansions. From 1948 to 2015, unemployment averaged about 5.8%. There is always some unemployment, with persons changing jobs and new entrants to the labor force searching for jobs. This is referred to as frictional unemployment. For this reason, the Federal Reserve targets the natural rate of unemployment or NAIRU, which was around 5% in 2015. A rate of unemployment below this level would be consistent with rising inflation in theory, as a shortage of workers would bid wages (and thus prices) upward."
+      },
+      {
+        "title": "Atlantic City, New Jersey",
+        "text": "As of September 2014, the greater Atlantic City area has one of the highest unemployment rates in the country at 13.8%, out of labor force of around 141,000."
+      },
+      {
+        "title": "Full employment",
+        "text": "The 20th century British economist William Beveridge stated that an unemployment rate of 3% was full employment. For the United States, economist William T. Dickens found that full - employment unemployment rate varied a lot over time but equaled about 5.5 percent of the civilian labor force during the 2000s. Recently, economists have emphasized the idea that full employment represents a ``range ''of possible unemployment rates. For example, in 1999, in the United States, the Organisation for Economic Co-operation and Development (OECD) gives an estimate of the`` full - employment unemployment rate'' of 4 to 6.4%. This is the estimated unemployment rate at full employment, plus & minus the standard error of the estimate."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__58168_38663||2||What was the percentage the Dow Jones fell in November 1982 ?||w081350,w000494,w027855",
+    "question_id": "2hop__58168_38663",
+    "hop": 2,
+    "question": "What was the percentage the Dow Jones fell in November 1982 ?",
+    "passages": [
+      {
+        "title": "Tanzania",
+        "text": "Market strategist Phil Dow believes distinctions exist \"between the current market malaise\" and the Great Depression. He says the Dow Jones average's fall of more than 50% over a period of 17 months is similar to a 54.7% fall in the Great Depression, followed by a total drop of 89% over the following 16 months. \"It's very troubling if you have a mirror image,\" said Dow. Floyd Norris, the chief financial correspondent of The New York Times, wrote in a blog entry in March 2009 that the decline has not been a mirror image of the Great Depression, explaining that although the decline amounts were nearly the same at the time, the rates of decline had started much faster in 2007, and that the past year had only ranked eighth among the worst recorded years of percentage drops in the Dow. The past two years ranked third, however."
+      },
+      {
+        "title": "Dow Jones Industrial Average",
+        "text": "The Dow Jones Industrial Average (DJIA), or simply the Dow (/ \u02c8da\u028a /), is a stock market index that shows how 30 large, publicly owned companies based in the United States have traded during a standard trading session in the stock market. The value of the Dow is not a weighted arithmetic mean and does not represent its component companies' market capitalization, but rather the sum of the price of one share of stock for each component company. The sum is corrected by a factor which changes whenever one of the component stocks has a stock split or stock dividend, so as to generate a consistent value for the index."
+      },
+      {
+        "title": "Dow Jones Industrial Average",
+        "text": "The Dow Jones Industrial Average / \u02ccda\u028a \u02c8d\u0292o\u028anz /, also called DJIA, the Industrial Average, the Dow Jones, the Dow Jones Industrial, ^ DJI, the Dow 30 or simply the Dow, is a stock market index, and one of several indices created by Wall Street Journal editor and Dow Jones & Company co-founder Charles Dow. The industrial average was first calculated on May 26, 1896. Currently owned by S&P Dow Jones Indices, which is majority owned by S&P Global, it is the most notable of the Dow Averages, of which the first (non-industrial) was originally published on February 16, 1885. The averages are named after Dow and one of his business associates, statistician Edward Jones. It is an index that shows how 30 large publicly owned companies based in the United States have traded during a standard trading session in the stock market. It is the second - oldest U.S. market index after the Dow Jones Transportation Average, which was also created by Dow."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__67956_463572||1||who sang the song you belong to me||w010206,w022928,w021187",
+    "question_id": "2hop__67956_463572",
+    "hop": 1,
+    "question": "who sang the song you belong to me",
+    "passages": [
+      {
+        "title": "You Belong to Me (Carly Simon song)",
+        "text": "\"You Belong to Me\" is a song written by American singer-songwriters Carly Simon and Michael McDonald. Originally recorded by McDonald's rock group The Doobie Brothers for their seventh studio album, \"Livin' on the Fault Line\" (1977), the song was made famous by Simon herself when she recorded it for her seventh studio album, \"Boys in the Trees\" (1978). Released as the album's lead single, her version reached the top ten of the \"Billboard\" Pop Singles chart, peaking at #6, and remained on the chart for 18 weeks. Simon received a Grammy Award nomination for Best Pop Female Vocalist in 1979. A live version of the song from The Doobie Brothers' 1983 album \"Farewell Tour\" would later chart on the Pop Singles chart at #79 in August 1983."
+      },
+      {
+        "title": "You Belong to Me (1952 song)",
+        "text": "A cover version by Jo Stafford became the most popular version. Issued by Columbia Records as catalog number 39811, it was Stafford's biggest hit, topping the charts in both the United States and the United Kingdom (the first song by a female singer to top the UK Singles Chart). It first entered the US chart on August 1, 1952 and remained there for 24 weeks. In the UK, it appeared in the first ever UK chart of 14 November 1952 (then a top 12) and reached number 1 on 16 January 1953, being only the second record to top such chart, remaining in the chart for a total of 19 weeks. Another cover version, by Dean Martin, released by Capitol Records as catalog number 2165, was also in play at that time. This version first entered the chart on August 29, 1952, and remained on the chart for 10 weeks, reaching No. 12. All the versions were combined in the rankings on the Cash Box charts, and the song reached No. 1 on those charts as well, lasting on the chart for more than half a year."
+      },
+      {
+        "title": "You Belong with Me",
+        "text": "\"You Belong with Me\" is a song recorded by American singer-songwriter Taylor Swift. The song was written by Swift and Liz Rose and produced by Nathan Chapman and Swift. It was released on April 18, 2009, by Big Machine Records as the third single from Swift's second studio album, \"Fearless\" (2008). Swift was inspired to write \"You Belong with Me\" after overhearing a male friend of hers arguing with his girlfriend through a phone call; she continued to develop a story line afterward. The song contains many pop music elements and its lyrics have Swift desiring an out-of-reach love interest."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__67956_463572||2||For \"Carly Simon\", identify the following: record label.||w010212,w010204,w085539",
+    "question_id": "2hop__67956_463572",
+    "hop": 2,
+    "question": "For \"Carly Simon\", identify the following: record label.",
+    "passages": [
+      {
+        "title": "This Kind of Love",
+        "text": "This Kind of Love is an album by American singer-songwriter Carly Simon, released in April 2008 by Hear Music. It is Simon's 31st album, her 24th studio album, her first album of original material since \"The Bedroom Tapes\" in 2000 and her most recent album to date consisting of brand new songs."
+      },
+      {
+        "title": "Carly Simon",
+        "text": "After a brief stint with her sister Lucy Simon as duo group the Simon Sisters, she found great success as a solo artist with her 1971 self-titled debut album \"Carly Simon\", which won her the Grammy Award for Best New Artist, and spawned her first Top 10 single \"That's the Way I've Always Heard It Should Be\". She achieved international fame with her third album \"No Secrets\" which sat firmly at No. 1 on the \"Billboard\" 200 for five weeks and spawned the worldwide hit \"You're So Vain\", for which she received three Grammy nominations, including Record of the Year and Song of the Year. With her 1988 hit \"Let the River Run\", from the film \"Working Girl\", she became the first artist to win a Grammy Award, an Academy Award, and a Golden Globe Award for a song composed and written, as well as performed, entirely by a single artist."
+      },
+      {
+        "title": "Necessary Records",
+        "text": "Necessary Records is a record label based in the UK, founded by Warren Clarke, a former A&R executive at London Records and Edel, in 2003. Clarke describes that the label was born out of a creative necessity. \"It's an outlet for records that should and must be heard. An outlet for artists that deserve to and will, touch the widest possible audience.\""
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__289517_139339||1||For \"After Hours\", identify the following: cast member.||w089411,w053630,w035335",
+    "question_id": "2hop__289517_139339",
+    "hop": 1,
+    "question": "For \"After Hours\", identify the following: cast member.",
+    "passages": [
+      {
+        "title": "After Hours (film)",
+        "text": "After Hours is a 1985 American black comedy film directed by Martin Scorsese, written by Joseph Minion, and starring Griffin Dunne with an ensemble cast. The film follows Paul Hackett, portrayed by Dunne, as he experiences a series of misadventures while making his way home from New York City's SoHo district during the night."
+      },
+      {
+        "title": "After Office Hours (1932 film)",
+        "text": "After Office Hours is a 1932 British romantic drama film directed by Thomas Bentley and starring Frank Lawton, Viola Lyel and Garry Marsh."
+      },
+      {
+        "title": "After Hours (The Velvet Underground song)",
+        "text": "\"After Hours\" is a 1969 song written by Lou Reed and originally performed by The Velvet Underground. It is the tenth and final track on their self-titled third album. It is one of few songs with lead vocals by drummer Maureen Tucker, as Lou Reed stated the song was \"so innocent and pure\" that he could not possibly sing it himself. Tucker's vocals are accompanied by acoustic and bass guitar. The style of the lyrics and the music is somewhat reminiscent of Tin Pan Alley songs of the 1930s."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__289517_139339||2||What was Griffin Dunne nominated for?||w089413,w007603,w089444",
+    "question_id": "2hop__289517_139339",
+    "hop": 2,
+    "question": "What was Griffin Dunne nominated for?",
+    "passages": [
+      {
+        "title": "Griffin Dunne",
+        "text": "In 1995, Griffin Dunne was nominated for an Academy Award for Best Live Action Short Film for \"Duke of Groove\", which he directed and co-wrote. He shared the nomination with producer Thom Colwell. Along with his producing partner, actress/producer Amy Robinson, he has produced several films including \"Baby It's You\", \"After Hours\", \"Running on Empty\" and \"Game 6\" through their company, Double Play Productions."
+      },
+      {
+        "title": "Griffin Dunne",
+        "text": "Dunne was born Thomas Griffin Dunne in New York City, the son of Ellen Beatriz (n\u00e9e Griffin) and Dominick Dunne. He is the older brother of Alexander and Dominique Dunne. His mother founded the victims' rights organization \"Justice for Homicide Victims\" after Dominique's murder in 1982. His father was a producer, writer, and actor. He is also the nephew of writers John Gregory Dunne and Joan Didion. Raised in Los Angeles, Dunne attended the Fay School in Southborough, Massachusetts and then went to high school in Colorado Springs, Colorado where he developed an interest in acting, appearing in many school plays. He was scheduled to perform in a school production of \"Othello\" when on the eve of a performance, Dunne was found smoking marijuana by a teacher. He was immediately expelled and soon after, he moved back to New York to pursue his acting interests. He studied acting at HB Studio in New York City."
+      },
+      {
+        "title": "The Accidental Husband",
+        "text": "The Accidental Husband is a 2008 American romantic comedy film directed by Griffin Dunne, and starring Uma Thurman, Jeffrey Dean Morgan, Colin Firth, Isabella Rossellini, and Sam Shepard. The film was written by Mimi Hare, Clare Naylor and Bonnie Sikowitz, and is produced by Jennifer Todd, Jason Blum, and Uma Thurman. It was theatrically released in the UK in 2008, but was released direct-to-DVD in the United States."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__50068_494136||1||who played father in i can only imagine||w043326,w022558,w020065",
+    "question_id": "2hop__50068_494136",
+    "hop": 1,
+    "question": "who played father in i can only imagine",
+    "passages": [
+      {
+        "title": "I Can Only Imagine (film)",
+        "text": "I Can Only Imagine is a 2018 American Christian drama film directed by the Erwin Brothers and written by Alex Cramer, Jon Erwin and Brent McCorkle, based on the story behind the MercyMe song of the same name, the best - selling Christian single of all time. The film stars J. Michael Finley as Bart Millard, the lead singer who wrote the song about his relationship with his father (Dennis Quaid). Madeline Carroll, Priscilla Shirer, Cloris Leachman, and Trace Adkins also star."
+      },
+      {
+        "title": "I Can Only Imagine (film)",
+        "text": "J. Michael Finley as Bart Millard Brody Rose as Young Bart Dennis Quaid as Arthur Millard, Bart's father Cloris Leachman as Meemaw, Bart's grandmother Madeline Carroll as Shannon, Bart's girlfriend Taegen Burns as Young Shannon Trace Adkins as Scott Brickell, MercyMe's manager Priscilla Shirer as Mrs. Fincher, Bart's teacher Nicole DuPort as Amy Grant Jake B. Miller as Michael W. Smith Mark Furze as Nathan"
+      },
+      {
+        "title": "I Can Only Imagine (film)",
+        "text": "J. Michael Finley as Bart Millard Brody Rose as Young Bart Dennis Quaid as Arthur Millard, Bart's father Tanya Clarke as Adele Cloris Leachman as Meemaw, Bart's grandmother Madeline Carroll as Shannon, Bart's girlfriend Taegen Burns as Young Shannon Trace Adkins as Scott Brickell, MercyMe's manager Priscilla Shirer as Mrs. Fincher, Bart's teacher Nicole DuPort as Amy Grant Jake B. Miller as Michael W. Smith Mark Furze as Nathan"
+      }
+    ],
+    "reason": "r00_calibration"
+  }
+]

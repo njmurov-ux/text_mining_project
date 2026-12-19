@@ -1,0 +1,705 @@
+[
+  {
+    "answer_id": "2hop__124933_653666::Lucy Mack Smith",
+    "question_id": "2hop__124933_653666",
+    "question": "Who is the mother of the father of Julia Murdock Smith?",
+    "final_answer": "Lucy Mack Smith",
+    "reference_answer": "Lucy Mack Smith",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__593633_82341::insufficient evidence",
+    "question_id": "2hop__593633_82341",
+    "question": "Where is New Perry's place of death found in Florida?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "in Northern Florida",
+    "answer_aliases": [
+      "Northern Florida"
+    ],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__44652_165532::insufficient evidence",
+    "question_id": "2hop__44652_165532",
+    "question": "Who is the spouse of the actor who played Zeb in How the West was Won?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Sherry Boucher",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__502473_634689::insufficient evidence",
+    "question_id": "2hop__502473_634689",
+    "question": "Mehmet Hayri Tarhan's birthplace is the capital of what municipality?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Malko Tarnovo Municipality",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__684839_139312::Academy Award nomination for Best Supporting Actor",
+    "question_id": "2hop__684839_139312",
+    "question": "What was the cast member from Real Life nominated for?",
+    "final_answer": "Academy Award nomination for Best Supporting Actor",
+    "reference_answer": "Academy Award for Best Supporting Actor",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__752214_639679::insufficient evidence",
+    "question_id": "2hop__752214_639679",
+    "question": "Who is the spouse of the author of Queen of the Elephants?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Clio Goldsmith",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__761291_87295::Queen Clarisse Renaldi",
+    "question_id": "2hop__761291_87295",
+    "question": "Who does the author of Home: A Memoir of My Early Years play in Princess Diaries?",
+    "final_answer": "Queen Clarisse Renaldi",
+    "reference_answer": "Queen dowager Clarisse Renaldi",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__449673_91104::ATS-6",
+    "question_id": "2hop__449673_91104",
+    "question": "What is the experimental satellite which was the forerunner to the communication satellite of the operator of the RESOURCESAT-2 called?",
+    "final_answer": "ATS-6",
+    "reference_answer": "ATS - 6 (Applications Technology Satellite - 6)",
+    "answer_aliases": [
+      "ATS-6"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__6736_6733::insufficient evidence",
+    "question_id": "2hop__6736_6733",
+    "question": "To what division does the place where the most speakers are found belong?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Eastern block",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__88834_356793::Steve Irwin",
+    "question_id": "2hop__88834_356793",
+    "question": "Who is the father of Nim's actress in Return to Nim's Island?",
+    "final_answer": "Steve Irwin",
+    "reference_answer": "Steve Irwin",
+    "answer_aliases": [
+      "The Crocodile Hunter"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__123214_22402::25,000",
+    "question_id": "2hop__123214_22402",
+    "question": "How many students attend Daniel Th\u00fcrer's university?",
+    "final_answer": "25,000",
+    "reference_answer": "nearly 25,000",
+    "answer_aliases": [
+      "University of Zurich"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__32887_578772::instance of: Tang dynasty",
+    "question_id": "2hop__32887_578772",
+    "question": "What is the dynasty the oldest wooden buildings in China be dated to an example of?",
+    "final_answer": "instance of: Tang dynasty",
+    "reference_answer": "Chinese surname",
+    "answer_aliases": [
+      "surname"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__32887_578772::insufficient evidence",
+    "question_id": "2hop__32887_578772",
+    "question": "What is the dynasty the oldest wooden buildings in China be dated to an example of?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Chinese surname",
+    "answer_aliases": [
+      "surname"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__501624_181960::Slade School of Art",
+    "question_id": "2hop__501624_181960",
+    "question": "Where did the painter of The Mud Bath study?",
+    "final_answer": "Slade School of Art",
+    "reference_answer": "Slade School of Art",
+    "answer_aliases": [
+      "The Slade"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__157339_156796::Limpopo River",
+    "question_id": "2hop__157339_156796",
+    "question": "Into what river does the river that Thuli River turns into flow?",
+    "final_answer": "Limpopo River",
+    "reference_answer": "Limpopo River",
+    "answer_aliases": [
+      "Limpopo"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__30390_92972::insufficient evidence",
+    "question_id": "2hop__30390_92972",
+    "question": "What was an economic effect of the war during which Hayek started working on Abuse of Reason?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "much of the European industrial infrastructure had been destroyed",
+    "answer_aliases": [],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__864201_80026::insufficient evidence",
+    "question_id": "2hop__864201_80026",
+    "question": "Who played the character with the same name as the Volcano Girls performer in Willy Wonka and the Chocolate Factory?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Julie Dawn Cole",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__72118_83769::Fred O'Bannion",
+    "question_id": "2hop__72118_83769",
+    "question": "Who did the person portraying Batman in the Justice League movie play in Dazed and Confused?",
+    "final_answer": "Fred O'Bannion",
+    "reference_answer": "Fred O'Bannion",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__55463_19033::Great American Bash",
+    "question_id": "2hop__55463_19033",
+    "question": "Where did the wrestler who has won the most intercontinental championships win in 2008?",
+    "final_answer": "Great American Bash",
+    "reference_answer": "Great American Bash",
+    "answer_aliases": [
+      "The Great American Bash"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__726717_610238::instance of: National Cycle Network",
+    "question_id": "2hop__726717_610238",
+    "question": "What is the network which National Cycle Route 57 is part of an example of?",
+    "final_answer": "instance of: National Cycle Network",
+    "reference_answer": "national cycling route network",
+    "answer_aliases": [
+      "National cycling route network"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__825727_584042::insufficient evidence",
+    "question_id": "2hop__825727_584042",
+    "question": "What league includes the sports team that has Maycon Carvalho Inez?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "K-League",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__2148_78851::Brooklyn Nets",
+    "question_id": "2hop__2148_78851",
+    "question": "Which professional sports team does not play their home games at the same location where the Amateur Boxing Golden Gloves event is held?",
+    "final_answer": "Brooklyn Nets",
+    "reference_answer": "Brooklyn Nets NBA",
+    "answer_aliases": [
+      "Brooklyn"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__21103_16334::modern-day Italians",
+    "question_id": "2hop__21103_16334",
+    "question": "In a 2010 study, what modern population is most closely related to the group that represents the majority of modern Jewry?",
+    "final_answer": "modern-day Italians",
+    "reference_answer": "modern-day Italians",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__21103_16334::Italians",
+    "question_id": "2hop__21103_16334",
+    "question": "In a 2010 study, what modern population is most closely related to the group that represents the majority of modern Jewry?",
+    "final_answer": "Italians",
+    "reference_answer": "modern-day Italians",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__847433_11402::The question asks for the total area in square miles according to the United States Census Bureau.",
+    "question_id": "2hop__847433_11402",
+    "question": "According to the organization that creates census county division, what is the total area in square miles?",
+    "final_answer": "The question asks for the total area in square miles according to the United States Census Bureau.",
+    "reference_answer": "17.037 square miles",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__847433_11402::insufficient evidence",
+    "question_id": "2hop__847433_11402",
+    "question": "According to the organization that creates census county division, what is the total area in square miles?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "17.037 square miles",
+    "answer_aliases": [],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__847433_11402::The question asks for the total area in square miles according to the United States Census Bureau. However, the question does not specify which city's total area is being",
+    "question_id": "2hop__847433_11402",
+    "question": "According to the organization that creates census county division, what is the total area in square miles?",
+    "final_answer": "The question asks for the total area in square miles according to the United States Census Bureau. However, the question does not specify which city's total area is being",
+    "reference_answer": "17.037 square miles",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__810884_22402::insufficient evidence",
+    "question_id": "2hop__810884_22402",
+    "question": "How many students attend the university that Edith Humphrey was educated?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "nearly 25,000",
+    "answer_aliases": [
+      "University of Zurich"
+    ],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__365236_19320::insufficient evidence",
+    "question_id": "2hop__365236_19320",
+    "question": "What worldwide ranking is held by Mario Pani's alma mater?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "74th",
+    "answer_aliases": [],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__152027_141308::Apple Corps Ltd.",
+    "question_id": "2hop__152027_141308",
+    "question": "What is the parent company of the record label releasing Cold Turkey?",
+    "final_answer": "Apple Corps Ltd.",
+    "reference_answer": "Apple Corps",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__65576_80026::insufficient evidence",
+    "question_id": "2hop__65576_80026",
+    "question": "Who played the spoilt character in Charlie and the Chocolate Factory?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Julie Dawn Cole",
+    "answer_aliases": [],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__778212_22458::International Football Association Board",
+    "question_id": "2hop__778212_22458",
+    "question": "What does the abbreviated name of the organization that includes the Scottish Football Association as a member, stand for?",
+    "final_answer": "International Football Association Board",
+    "reference_answer": "International Federation of Association Football",
+    "answer_aliases": [
+      "FIFA"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__778212_22458::insufficient evidence",
+    "question_id": "2hop__778212_22458",
+    "question": "What does the abbreviated name of the organization that includes the Scottish Football Association as a member, stand for?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "International Federation of Association Football",
+    "answer_aliases": [
+      "FIFA"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__37765_85990::insufficient evidence",
+    "question_id": "2hop__37765_85990",
+    "question": "Who were the leaders of the opposition of the political group that has a large number of Protestants?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "anti-slavery activists, modernizers, ex Whigs and ex Free Soilers",
+    "answer_aliases": [],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__82858_654855::Socialist Party of America",
+    "question_id": "2hop__82858_654855",
+    "question": "What political party was the socialist candidate part of who ran for president in 1912?",
+    "final_answer": "Socialist Party of America",
+    "reference_answer": "Socialist Party of America",
+    "answer_aliases": [
+      "Democrat",
+      "Democratic Party"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__506035_325512::Pearl River County",
+    "question_id": "2hop__506035_325512",
+    "question": "In which county was Larkin I. Smith born?",
+    "final_answer": "Pearl River County",
+    "reference_answer": "Pearl River County",
+    "answer_aliases": [
+      "Pearl River County, Mississippi"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__827940_277334::insufficient evidence",
+    "question_id": "2hop__827940_277334",
+    "question": "Which child of the author of One More Time helped adapt it into a play?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Carrie Hamilton",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__623501_297043::insufficient evidence",
+    "question_id": "2hop__623501_297043",
+    "question": "What watercourse is the river on which the Lostock Dam is located the mouth of?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Hunter River",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__463353_80420::insufficient evidence",
+    "question_id": "2hop__463353_80420",
+    "question": "Who was the first African American student to attend the school that owns Swayze Field?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "James Howard Meredith",
+    "answer_aliases": [
+      "James Meredith"
+    ],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__821368_14251::George Robey's line \"Archibald, certainly not!\"",
+    "question_id": "2hop__821368_14251",
+    "question": "What line by a cast member of Doing His Bit is believed to have started the archie nickname?",
+    "final_answer": "George Robey's line \"Archibald, certainly not!\"",
+    "reference_answer": "\"Archibald, certainly not!\"",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__821368_14251::George Robey's line \"Archibald, certainly not!\" is believed to have started the archie nickname.",
+    "question_id": "2hop__821368_14251",
+    "question": "What line by a cast member of Doing His Bit is believed to have started the archie nickname?",
+    "final_answer": "George Robey's line \"Archibald, certainly not!\" is believed to have started the archie nickname.",
+    "reference_answer": "\"Archibald, certainly not!\"",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__151750_141308::Apple Corps Ltd.",
+    "question_id": "2hop__151750_141308",
+    "question": "What company is the record label of Magic Christian Music part of?",
+    "final_answer": "Apple Corps Ltd.",
+    "reference_answer": "Apple Corps",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__35137_22896::insufficient evidence",
+    "question_id": "2hop__35137_22896",
+    "question": "What is the name of one library that the author of The Canon of Medicine had access to?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Hamadan",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__145220_58439::Left Bank",
+    "question_id": "2hop__145220_58439",
+    "question": "Notre Dame is located is what section of Camille Cottin's birthplace?",
+    "final_answer": "Left Bank",
+    "reference_answer": "The \u00cele de la Cit\u00e9",
+    "answer_aliases": [
+      "\u00eele de la Cit\u00e9",
+      "\u00cele de la Cit\u00e9"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__145220_58439::\u00cele de la Cit\u00e9",
+    "question_id": "2hop__145220_58439",
+    "question": "Notre Dame is located is what section of Camille Cottin's birthplace?",
+    "final_answer": "\u00cele de la Cit\u00e9",
+    "reference_answer": "The \u00cele de la Cit\u00e9",
+    "answer_aliases": [
+      "\u00eele de la Cit\u00e9",
+      "\u00cele de la Cit\u00e9"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__149710_108549::Alfred Gough and Miles Millar",
+    "question_id": "2hop__149710_108549",
+    "question": "Who is the show Hawkgirl is from by?",
+    "final_answer": "Alfred Gough and Miles Millar",
+    "reference_answer": "Alfred Gough",
+    "answer_aliases": [
+      "Miles Millar"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__108158_83769::insufficient evidence",
+    "question_id": "2hop__108158_83769",
+    "question": "Who was played by the creator of Push, Nevada in Dazed and Confused?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Fred O'Bannion",
+    "answer_aliases": [],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__693157_131890::Deptford Creek",
+    "question_id": "2hop__693157_131890",
+    "question": "What is the body of water by the area where Athlete was formed?",
+    "final_answer": "Deptford Creek",
+    "reference_answer": "River Thames",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__130984_55721::2,000 to 4,000 feet (610 to 1,220 m) above sea level in these coastal",
+    "question_id": "2hop__130984_55721",
+    "question": "What place gets the most rain where Sandy High School is?",
+    "final_answer": "2,000 to 4,000 feet (610 to 1,220 m) above sea level in these coastal",
+    "reference_answer": "the Coast Range",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__846921_160249::280 BC and 279 BC",
+    "question_id": "2hop__846921_160249",
+    "question": "What years was Aeacides of Epirus's child at war?",
+    "final_answer": "280 BC and 279 BC",
+    "reference_answer": "323\u2013272 BC",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__846921_160249::280\u2013272 BC",
+    "question_id": "2hop__846921_160249",
+    "question": "What years was Aeacides of Epirus's child at war?",
+    "final_answer": "280\u2013272 BC",
+    "reference_answer": "323\u2013272 BC",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__286_574195::insufficient evidence",
+    "question_id": "2hop__286_574195",
+    "question": "From where did the man who said Beyonc\u00e9 is the heir-apparent diva of the United States graduate?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "National Institute of Dramatic Art",
+    "answer_aliases": [
+      "NIDA"
+    ],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__17192_77606::insufficient evidence",
+    "question_id": "2hop__17192_77606",
+    "question": "In ancient times, why was the geographical location of the country that secured southern Lebanon in 1978 strategic?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "its elevation makes it Israel's primary strategic early warning system",
+    "answer_aliases": [
+      "il",
+      "Israel",
+      "ISR"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__80834_148696::Governor-General of India",
+    "question_id": "2hop__80834_148696",
+    "question": "What is the position of the first Viceroy of the British Empire in India?",
+    "final_answer": "Governor-General of India",
+    "reference_answer": "Governor-General of India",
+    "answer_aliases": [
+      "Viceroy of India"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__80834_148696::insufficient evidence",
+    "question_id": "2hop__80834_148696",
+    "question": "What is the position of the first Viceroy of the British Empire in India?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Governor-General of India",
+    "answer_aliases": [
+      "Viceroy of India"
+    ],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__89764_827343::Richard Gregson",
+    "question_id": "2hop__89764_827343",
+    "question": "Who is the sibling of the actress that played the little girl in Miracle on 34th street 1947?",
+    "final_answer": "Richard Gregson",
+    "reference_answer": "Lana Wood",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__89764_827343::insufficient evidence",
+    "question_id": "2hop__89764_827343",
+    "question": "Who is the sibling of the actress that played the little girl in Miracle on 34th street 1947?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Lana Wood",
+    "answer_aliases": [],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__89764_827343::Lana Wood",
+    "question_id": "2hop__89764_827343",
+    "question": "Who is the sibling of the actress that played the little girl in Miracle on 34th street 1947?",
+    "final_answer": "Lana Wood",
+    "reference_answer": "Lana Wood",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__81379_84616::The 1954 Tony Award for Best Performance by a Leading Actress in a Play in Ondine",
+    "question_id": "2hop__81379_84616",
+    "question": "For what did the singer of the original version of Moon River win a Tony award?",
+    "final_answer": "The 1954 Tony Award for Best Performance by a Leading Actress in a Play in Ondine",
+    "reference_answer": "for Best Performance by a Leading Actress in a Play in Ondine",
+    "answer_aliases": [
+      "leading role",
+      "star",
+      "leading actress",
+      "lead"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__81379_84616::Audrey Hepburn won a Tony Award for Best Performance by a Leading Actress in a Play for her performance in Ondine.",
+    "question_id": "2hop__81379_84616",
+    "question": "For what did the singer of the original version of Moon River win a Tony award?",
+    "final_answer": "Audrey Hepburn won a Tony Award for Best Performance by a Leading Actress in a Play for her performance in Ondine.",
+    "reference_answer": "for Best Performance by a Leading Actress in a Play in Ondine",
+    "answer_aliases": [
+      "leading role",
+      "star",
+      "leading actress",
+      "lead"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__412633_15781::David Hume",
+    "question_id": "2hop__412633_15781",
+    "question": "Who, along with the author of An Essay on the History of Civil Society, criticized the idea of social contract theorists?",
+    "final_answer": "David Hume",
+    "reference_answer": "David Hume",
+    "answer_aliases": [
+      "Hume"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__89403_602275::Hans Albert Einstein",
+    "question_id": "2hop__89403_602275",
+    "question": "Who is the child of the physicist who who developed an explanation for the photoelectric effect?",
+    "final_answer": "Hans Albert Einstein",
+    "reference_answer": "Hans Albert Einstein",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__89403_602275::Evelyn Einstein",
+    "question_id": "2hop__89403_602275",
+    "question": "Who is the child of the physicist who who developed an explanation for the photoelectric effect?",
+    "final_answer": "Evelyn Einstein",
+    "reference_answer": "Hans Albert Einstein",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__754682_730690::insufficient evidence",
+    "question_id": "2hop__754682_730690",
+    "question": "What movement was Vibullia Alcia Agrippina's child a proponent for?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Second Sophistic",
+    "answer_aliases": [],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__497191_129669::insufficient evidence",
+    "question_id": "2hop__497191_129669",
+    "question": "In which district was Alhandra born?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Lisbon District",
+    "answer_aliases": [
+      "Lisbon",
+      "AML"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__497191_129669::Portugal",
+    "question_id": "2hop__497191_129669",
+    "question": "In which district was Alhandra born?",
+    "final_answer": "Portugal",
+    "reference_answer": "Lisbon District",
+    "answer_aliases": [
+      "Lisbon",
+      "AML"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__13353_17738::Zeelandic Flanders",
+    "question_id": "2hop__13353_17738",
+    "question": "What area that abuts the country where the Prunus spinosa leaf much sooner still has some older people who speak West Flemish?",
+    "final_answer": "Zeelandic Flanders",
+    "reference_answer": "French Flanders",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__13353_17738::French Flanders",
+    "question_id": "2hop__13353_17738",
+    "question": "What area that abuts the country where the Prunus spinosa leaf much sooner still has some older people who speak West Flemish?",
+    "final_answer": "French Flanders",
+    "reference_answer": "French Flanders",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__247353_55227::insufficient evidence",
+    "question_id": "2hop__247353_55227",
+    "question": "Who plays the wife of Here Comes the Boom's screenwriter in Grown Ups?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Maria Bello",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__91021_19033::Great American Bash",
+    "question_id": "2hop__91021_19033",
+    "question": "Where did the wrestler who has held the intercontinental championship the most times win in 2008?",
+    "final_answer": "Great American Bash",
+    "reference_answer": "Great American Bash",
+    "answer_aliases": [
+      "The Great American Bash"
+    ],
+    "terminated": false
+  }
+]

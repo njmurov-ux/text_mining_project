@@ -1,0 +1,21 @@
+{
+  "completed_questions": 400,
+  "records": 1600,
+  "split": "held_out",
+  "stats": {
+    "bm25_seconds": 338.39806032696515,
+    "dense_seconds": 128.41090480700313,
+    "interruptions": 0,
+    "query_encode_seconds": 8.739931974992487,
+    "reader_calls": 1402,
+    "reader_reused": 682,
+    "reader_seconds": 1333.1188410719947,
+    "rerank_calls": 1042,
+    "rerank_seconds": 4752.1143600439955,
+    "search_calls": 713,
+    "search_reused": 329,
+    "sufficiency_calls": 1402,
+    "sufficiency_reused": 682,
+    "sufficiency_seconds": 1606.450836626036
+  }
+}

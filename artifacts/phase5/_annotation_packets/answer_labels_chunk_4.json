@@ -1,0 +1,492 @@
+[
+  {
+    "answer_id": "2hop__95172_456836::La Goulette",
+    "question_id": "2hop__95172_456836",
+    "semantic_label": "correct",
+    "justification": "The answer names La Goulette, matching the reference birthplace.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__57638_90991::insufficient evidence",
+    "question_id": "2hop__57638_90991",
+    "semantic_label": "abstention",
+    "justification": "The answer refuses with insufficient evidence instead of naming Greg Oden.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__6870_16335::insufficient evidence",
+    "question_id": "2hop__6870_16335",
+    "semantic_label": "abstention",
+    "justification": "The answer refuses with insufficient evidence instead of giving the reference factors.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__132909_33564::insufficient evidence",
+    "question_id": "2hop__132909_33564",
+    "semantic_label": "abstention",
+    "justification": "The answer refuses with insufficient evidence instead of the 1950s to 1970s era.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__458672_20057::Richard Stallman",
+    "question_id": "2hop__458672_20057",
+    "semantic_label": "correct",
+    "justification": "The answer names Richard Stallman, matching the reference founder.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__458672_20057::insufficient evidence",
+    "question_id": "2hop__458672_20057",
+    "semantic_label": "abstention",
+    "justification": "The answer refuses with insufficient evidence instead of naming Richard Stallman.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__64323_55840::Colin Firth",
+    "question_id": "2hop__64323_55840",
+    "semantic_label": "correct",
+    "justification": "The answer names Colin Firth, matching the reference actor.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__152700_141308::Apple Corps Ltd.",
+    "question_id": "2hop__152700_141308",
+    "semantic_label": "correct",
+    "justification": "Apple Corps Ltd. is a more precise legal form of the same company as the reference Apple Corps.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__607517_161450::north-east of the country south of the Caspian Sea",
+    "question_id": "2hop__607517_161450",
+    "semantic_label": "correct",
+    "justification": "The answer gives the same location description as the reference, omitting only the leading 'in the'.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__63982_768138::insufficient evidence",
+    "question_id": "2hop__63982_768138",
+    "semantic_label": "abstention",
+    "justification": "The answer refuses with insufficient evidence instead of naming Matthew Lawrence.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__63982_768138::Ryder Scanlon",
+    "question_id": "2hop__63982_768138",
+    "semantic_label": "incorrect",
+    "justification": "Ryder Scanlon is a usable person name but is not the reference sibling Matthew Lawrence.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__63982_768138::Matthew Lawrence",
+    "question_id": "2hop__63982_768138",
+    "semantic_label": "correct",
+    "justification": "The answer names Matthew Lawrence, matching the reference sibling.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__689472_52835::John D. Loudermilk",
+    "question_id": "2hop__689472_52835",
+    "semantic_label": "correct",
+    "justification": "The answer names John D. Loudermilk, matching the reference songwriter.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__685045_19320::insufficient evidence",
+    "question_id": "2hop__685045_19320",
+    "semantic_label": "abstention",
+    "justification": "The answer refuses with insufficient evidence instead of the 74th ranking.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__85455_158105::insufficient evidence",
+    "question_id": "2hop__85455_158105",
+    "semantic_label": "abstention",
+    "justification": "The answer refuses with insufficient evidence instead of the two reference features.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__6956_192417::instance of: professional football league",
+    "question_id": "2hop__6956_192417",
+    "semantic_label": "incorrect",
+    "justification": "The answer names a professional football league rather than the reference type sports league or its official aliases.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__24976_25002::insufficient evidence",
+    "question_id": "2hop__24976_25002",
+    "semantic_label": "abstention",
+    "justification": "The answer refuses with insufficient evidence instead of the 10-year duration.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__24976_25002::10-year",
+    "question_id": "2hop__24976_25002",
+    "semantic_label": "correct",
+    "justification": "The answer gives 10-year, matching the reference duration.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__803903_78606::Gloria",
+    "question_id": "2hop__803903_78606",
+    "semantic_label": "incorrect",
+    "justification": "Gloria is a usable name but does not identify the reference actress Joyce Van Patten.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__686395_141338::City University of New York",
+    "question_id": "2hop__686395_141338",
+    "semantic_label": "correct",
+    "justification": "The answer names City University of New York, matching the reference institution.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__370911_589237::Sheila Hancock",
+    "question_id": "2hop__370911_589237",
+    "semantic_label": "correct",
+    "justification": "The answer names Sheila Hancock, matching the reference spouse.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__155781_155922::insufficient evidence",
+    "question_id": "2hop__155781_155922",
+    "semantic_label": "abstention",
+    "justification": "The answer refuses with insufficient evidence instead of Sydney Harbour or Port Jackson.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__589264_150107::insufficient evidence",
+    "question_id": "2hop__589264_150107",
+    "semantic_label": "abstention",
+    "justification": "The answer refuses with insufficient evidence instead of the Association for Computing Machinery or ACM.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__499577_617190::Johanne Luise Heiberg",
+    "question_id": "2hop__499577_617190",
+    "semantic_label": "correct",
+    "justification": "The answer names Johanne Luise Heiberg, matching the reference spouse.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__66708_573255::insufficient evidence",
+    "question_id": "2hop__66708_573255",
+    "semantic_label": "abstention",
+    "justification": "The answer refuses with insufficient evidence instead of naming Ahinoam.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__66708_573255::Ahinoam",
+    "question_id": "2hop__66708_573255",
+    "semantic_label": "correct",
+    "justification": "The answer names Ahinoam, matching the reference spouse.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__861157_135481::Federation Cup",
+    "question_id": "2hop__861157_135481",
+    "semantic_label": "incorrect",
+    "justification": "Federation Cup names the competition itself rather than the International Tennis Federation or ITF.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__861157_135481::insufficient evidence",
+    "question_id": "2hop__861157_135481",
+    "semantic_label": "abstention",
+    "justification": "The answer refuses with insufficient evidence instead of the International Tennis Federation or ITF.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__263638_69048::Rosaline Bozimo",
+    "question_id": "2hop__263638_69048",
+    "semantic_label": "incorrect",
+    "justification": "Rosaline Bozimo is a usable person name but is not Honorable Justice Abiodun Smith.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__631139_75487::insufficient evidence",
+    "question_id": "2hop__631139_75487",
+    "semantic_label": "abstention",
+    "justification": "The answer refuses with insufficient evidence instead of naming Andrew Scheer.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__333020_69048::insufficient evidence",
+    "question_id": "2hop__333020_69048",
+    "semantic_label": "abstention",
+    "justification": "The answer refuses with insufficient evidence instead of Honorable Justice Abiodun Smith.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__696442_51329::insufficient evidence",
+    "question_id": "2hop__696442_51329",
+    "semantic_label": "abstention",
+    "justification": "The answer refuses with insufficient evidence instead of The African Queen.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__696442_51329::The Treasure of the Sierra Madre",
+    "question_id": "2hop__696442_51329",
+    "semantic_label": "incorrect",
+    "justification": "The Treasure of the Sierra Madre is a usable film title but is not the reference Oscar film The African Queen.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__88906_55840::Colin Firth",
+    "question_id": "2hop__88906_55840",
+    "semantic_label": "correct",
+    "justification": "The answer names Colin Firth, matching the reference actor.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__61318_362941::insufficient evidence",
+    "question_id": "2hop__61318_362941",
+    "semantic_label": "abstention",
+    "justification": "The answer refuses with insufficient evidence instead of Mount Laurel Township.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__55966_162341::insufficient evidence",
+    "question_id": "2hop__55966_162341",
+    "semantic_label": "abstention",
+    "justification": "The answer refuses with insufficient evidence instead of the Academy Award nomination.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__96812_130869::insufficient evidence",
+    "question_id": "2hop__96812_130869",
+    "semantic_label": "abstention",
+    "justification": "The answer refuses with insufficient evidence instead of Washington, D.C. or its listed aliases.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__96812_130869::Massachusetts",
+    "question_id": "2hop__96812_130869",
+    "semantic_label": "incorrect",
+    "justification": "Massachusetts is a usable state name but is not Washington, D.C. or a listed alias.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__89632_40480::Charleston",
+    "question_id": "2hop__89632_40480",
+    "semantic_label": "partial_ambiguous",
+    "justification": "Charleston is underspecified relative to the reference Charleston Orange district.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__107238_64918::insufficient evidence",
+    "question_id": "2hop__107238_64918",
+    "semantic_label": "abstention",
+    "justification": "The answer refuses with insufficient evidence instead of President McKinley.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__329591_91104::insufficient evidence",
+    "question_id": "2hop__329591_91104",
+    "semantic_label": "abstention",
+    "justification": "The answer refuses with insufficient evidence instead of ATS-6.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__80860_510545::insufficient evidence",
+    "question_id": "2hop__80860_510545",
+    "semantic_label": "abstention",
+    "justification": "The answer refuses with insufficient evidence instead of naming Jennifer Connelly.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__51261_87295::Queen Clarisse Renaldi",
+    "question_id": "2hop__51261_87295",
+    "semantic_label": "correct",
+    "justification": "Queen Clarisse Renaldi identifies the same character as the reference Queen dowager Clarisse Renaldi.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__460091_405771::Archostemata",
+    "question_id": "2hop__460091_405771",
+    "semantic_label": "incorrect",
+    "justification": "Archostemata is a usable taxon name but is not Coleoptera or a listed beetle alias.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__460091_405771::phylum",
+    "question_id": "2hop__460091_405771",
+    "semantic_label": "incorrect",
+    "justification": "The answer names the rank phylum rather than the reference taxon Coleoptera.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__316374_82341::Northern Florida",
+    "question_id": "2hop__316374_82341",
+    "semantic_label": "correct",
+    "justification": "Northern Florida matches the official alias of the reference location.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__504464_708278::insufficient evidence",
+    "question_id": "2hop__504464_708278",
+    "semantic_label": "abstention",
+    "justification": "The answer refuses with insufficient evidence instead of naming Harold Stanley.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__30032_46621::1543",
+    "question_id": "2hop__30032_46621",
+    "semantic_label": "incorrect",
+    "justification": "1543 is a usable date but does not match the reference period as early as the 3rd century BC.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__30032_46621::insufficient evidence",
+    "question_id": "2hop__30032_46621",
+    "semantic_label": "abstention",
+    "justification": "The answer refuses with insufficient evidence instead of the 3rd century BC date.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__463884_807572::Rutland County, Vermont",
+    "question_id": "2hop__463884_807572",
+    "semantic_label": "incorrect",
+    "justification": "Rutland County, Vermont is a usable county but is not the reference Monmouth County.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__463884_807572::New England region of the northeastern United States",
+    "question_id": "2hop__463884_807572",
+    "semantic_label": "incorrect",
+    "justification": "The New England region is a usable location but is not the reference county Monmouth County.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__463884_807572::Vermont",
+    "question_id": "2hop__463884_807572",
+    "semantic_label": "incorrect",
+    "justification": "Vermont is a usable state name but is not the reference county Monmouth County.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__463884_807572::New Hampshire",
+    "question_id": "2hop__463884_807572",
+    "semantic_label": "incorrect",
+    "justification": "New Hampshire is a usable state name but is not the reference county Monmouth County.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__153573_109006::insufficient evidence",
+    "question_id": "2hop__153573_109006",
+    "semantic_label": "abstention",
+    "justification": "The answer refuses with insufficient evidence instead of Walt Disney or Ub Iwerks.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__691455_64006::30% to 65%",
+    "question_id": "2hop__691455_64006",
+    "semantic_label": "correct",
+    "justification": "The answer gives 30% to 65%, matching the reference population reduction.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__691455_64006::insufficient evidence",
+    "question_id": "2hop__691455_64006",
+    "semantic_label": "abstention",
+    "justification": "The answer refuses with insufficient evidence instead of the 30% to 65% range.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__567471_123283::John Houseman studied or worked in England at Clifton College, worked in the grain trade in London, and later emigrated to the United States in 1",
+    "question_id": "2hop__567471_123283",
+    "semantic_label": "malformed",
+    "justification": "The answer is a truncated narrative that cuts off at 'in 1' and is not a usable short answer.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__567471_123283::England (at Clifton College) and London (in the grain trade)",
+    "question_id": "2hop__567471_123283",
+    "semantic_label": "partial_ambiguous",
+    "justification": "The answer includes the reference Clifton College but also adds London and the grain trade, mixing the right value with extra locations.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__754826_7292::David Benoit",
+    "question_id": "2hop__754826_7292",
+    "semantic_label": "incorrect",
+    "justification": "David Benoit is a usable artist name but is not the reference George Benson.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__75714_148696::Governor-General of India",
+    "question_id": "2hop__75714_148696",
+    "semantic_label": "correct",
+    "justification": "The answer names Governor-General of India, matching the reference position.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__599396_19320::74th",
+    "question_id": "2hop__599396_19320",
+    "semantic_label": "correct",
+    "justification": "The answer gives 74th, matching the reference ranking.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__599396_19320::insufficient evidence",
+    "question_id": "2hop__599396_19320",
+    "semantic_label": "abstention",
+    "justification": "The answer refuses with insufficient evidence instead of the 74th ranking.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__66167_88526::insufficient evidence",
+    "question_id": "2hop__66167_88526",
+    "semantic_label": "abstention",
+    "justification": "The answer refuses with insufficient evidence instead of naming Greg Oden.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__315246_88622::ADM Michael S. Rogers",
+    "question_id": "2hop__315246_88622",
+    "semantic_label": "correct",
+    "justification": "The answer names ADM Michael S. Rogers, matching the reference head.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__315246_88622::insufficient evidence",
+    "question_id": "2hop__315246_88622",
+    "semantic_label": "abstention",
+    "justification": "The answer refuses with insufficient evidence instead of ADM Michael S. Rogers.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__315246_88622::The head of the National Security Agency (NSA) is the Director of the National Security Agency. Based on the provided passage, the most recent director listed is",
+    "question_id": "2hop__315246_88622",
+    "semantic_label": "malformed",
+    "justification": "The answer is truncated mid-sentence and never names a usable person.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__6750_6733::insufficient evidence",
+    "question_id": "2hop__6750_6733",
+    "semantic_label": "abstention",
+    "justification": "The answer refuses with insufficient evidence instead of the Eastern block.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__6750_6733::invention belongs to intellectual property.",
+    "question_id": "2hop__6750_6733",
+    "semantic_label": "incorrect",
+    "justification": "The answer is a usable statement about inventions but does not identify the reference language division Eastern block.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__671664_646310::Stanly County",
+    "question_id": "2hop__671664_646310",
+    "semantic_label": "incorrect",
+    "justification": "Stanly County is a usable place name but is a county rather than the reference city Albemarle.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__671664_646310::insufficient evidence",
+    "question_id": "2hop__671664_646310",
+    "semantic_label": "abstention",
+    "justification": "The answer refuses with insufficient evidence instead of naming Albemarle.",
+    "provenance": "coding_agent_provisional"
+  }
+]

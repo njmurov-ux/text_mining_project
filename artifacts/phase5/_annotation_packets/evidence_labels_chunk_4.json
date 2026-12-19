@@ -1,0 +1,466 @@
+[
+  {
+    "context_key": "2hop__499003_853511||1||For \"Pythons\", identify the following: performer.||w086182,w010319,w011010",
+    "question_id": "2hop__499003_853511",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Pythons (album) passage states that Pythons is the second studio album by indie rock band Surfer Blood, which identifies the performer.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__499003_853511||2||For \"Surfer Blood\", identify the following: record label.||w090293,w002708,w003871",
+    "question_id": "2hop__499003_853511",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages describe Flip Records, Sire Records, and VHF Records, but none of them mention Surfer Blood or state that band's record label.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__499003_853511||1||For \"Pythons\", identify the following: performer.||w040744,w088509,w040781",
+    "question_id": "2hop__499003_853511",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The passages cover Harry Styles, the 70th Academy Awards, and Olly Murs, and none of them mention the album Pythons or its performer.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__763840_144857||1||For \"Neighbors\", identify the following: author.||w089332,w071295,w056810",
+    "question_id": "2hop__763840_144857",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Neighbors (short story) passage states that \"Neighbors\" is a short story written by Raymond Carver in 1971.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__763840_144857||2||What is the name of the city Raymond Carver was born in?||w089336,w089357,w089369",
+    "question_id": "2hop__763840_144857",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Raymond Carver passage states that Carver was born in Clatskanie, Oregon.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__85713_84469||1||who played thelma in thelma and louise movie||w087039,w032845,w087042",
+    "question_id": "2hop__85713_84469",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "Both Thelma & Louise passages state that the film stars Geena Davis as Thelma.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__85713_84469||2||Geena Davis husband in league of their own||w080494,w009762,w087032",
+    "question_id": "2hop__85713_84469",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The A League of Their Own passages identify Geena Davis as Dottie Hinson and state that Dottie is waiting for her husband Bob (Bill Pullman) to come back from the war.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__391873_88622||1||For \"MYSTIC (surveillance program)\", identify the following: creator.||w088974,w067639,w093877",
+    "question_id": "2hop__391873_88622",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The MYSTIC passage says the program was used by the NSA, but it does not state who created it.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__56307_604644||1||who sang hey now you're a rockstar||w095571,w032161,w013247",
+    "question_id": "2hop__56307_604644",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The passages mention Sprung Monkey's song \"So Cal Loco (Party Like a Rockstar)\" and other songs titled Hey Joe and Hey Ya!, but none quote or attribute the lyric \"hey now you're a rockstar\".",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__56307_604644||1||who sang hey now you're a rockstar||w009168,w020575,w095571",
+    "question_id": "2hop__56307_604644",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The passages name Will Smith, Elton John, and Sprung Monkey for other songs, and none of them state who sang the lyric \"hey now you're a rockstar\".",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__171254_383727||1||For \"Alice Clere\", identify the following: father.||w043797,w043592,w010291",
+    "question_id": "2hop__171254_383727",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Alice Clere passage states that she was the daughter of Sir William Boleyn.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__171254_383727||2||For \"Sir William Boleyn\", identify the following: father.||w056511,w010295,w036389",
+    "question_id": "2hop__171254_383727",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The William Boleyn passage states that Sir William Boleyn was the son of Sir Geoffrey Boleyn.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__439614_349102||1||For \"Xiao Liwu\", identify the following: mother.||w086526,w097004,w041673",
+    "question_id": "2hop__439614_349102",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Xiao Liwu passage states that he is the sixth cub born to his mother Bai Yun.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__439614_349102||2||For \"Bai Yun\", identify the following: instance of.||w086529,w006019,w031162",
+    "question_id": "2hop__439614_349102",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Bai Yun passage states that Bai Yun is a female giant panda sheltered at the San Diego Zoo.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__487706_40501||1||For \"Battle of the Kentish Knock\", identify the following: participant.||w096257,w093445,w035072",
+    "question_id": "2hop__487706_40501",
+    "hop": 1,
+    "label": "ambiguous",
+    "justification": "The Battle of the Kentish Knock passage states that the battle was between the fleets of the Dutch Republic and England, so two participants are equally supported.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__487706_40501||2||How many refugees emigrated to Dutch Republic and England ?||w082175,w096177,w063551",
+    "question_id": "2hop__487706_40501",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The Huguenots passage gives 75,000 to 100,000 refugees to the Dutch Republic, but no passage states how many emigrated to England or a combined total.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__487706_40501||2||How many refugees emigrated to Dutch Republic and England ?||w082175,w013164,w099454",
+    "question_id": "2hop__487706_40501",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The Huguenots passage again gives only a Dutch Republic range of 75,000 to 100,000, and the Dutch Republic passages do not state refugee numbers for England or a combined total.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__683835_709167||1||For \"The Red Tree\", identify the following: author.||w021584,w075232,w084627",
+    "question_id": "2hop__683835_709167",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Red Tree (Shaun Tan) passage states that The Red Tree was written and illustrated by Shaun Tan.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__683835_709167||2||For \"Shaun Tan\", identify the following: award received.||w021584,w002990,w073467",
+    "question_id": "2hop__683835_709167",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The Red Tree passage names Shaun Tan as author and illustrator but lists no award, and the other passages concern unrelated people.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__683835_709167||2||For \"Shaun Tan\", identify the following: award received.||w084664,w021584,w079723",
+    "question_id": "2hop__683835_709167",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The Passion Pictures passage says the film The Lost Thing, directed by Shaun Tan, won an Academy Award, but it does not state that Shaun Tan himself received that award.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__17854_17873||1||Who was the first monarch to reside there?||w004430,w081518,w084980",
+    "question_id": "2hop__17854_17873",
+    "hop": 1,
+    "label": "ambiguous",
+    "justification": "The hop question asks who first resided \"there\" without identifying the place, and the passages name several royal residences, including Buckingham Palace, Windsor Castle, and Holyroodhouse, without naming a first resident monarch.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__43579_289940||1||who had the most sacks in the nfl this season||w091373,w091377,w018460",
+    "question_id": "2hop__43579_289940",
+    "hop": 1,
+    "label": "ambiguous",
+    "justification": "The question's \"this season\" is not identified, and the annual sacks leaders list names a different leader for each listed year rather than one current-season leader.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__43579_289940||1||who had the most sacks in the nfl this season||w018460,w029995,w091373",
+    "question_id": "2hop__43579_289940",
+    "hop": 1,
+    "label": "ambiguous",
+    "justification": "The same underspecified \"this season\" appears here, and the sacks-leaders passage again lists yearly leaders through 2017 without identifying which season the question refers to.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__472486_97805||1||For \"Fabian Wrede-class training ship\", identify the following: operator.||w090712,w045991,w090662",
+    "question_id": "2hop__472486_97805",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Fabian Wrede-class training ship passage states that the class consists of three training ships used by the Finnish Navy.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__472486_97805||2||Which war did Finnish Navy serve in?||w083796,w090681,w049834",
+    "question_id": "2hop__472486_97805",
+    "hop": 2,
+    "label": "ambiguous",
+    "justification": "The Finnish Navy passage describes operations when the Winter War broke out, and the Uusimaa passage states that the gunboat served in the Finnish Navy during World War II, so more than one war is supported.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__780652_93362||1||For \"Anil Devgan\", identify the following: sibling.||w086145,w004327,w004331",
+    "question_id": "2hop__780652_93362",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Anil Devgan passage states that he is the brother of actor Ajay Devgan.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__780652_93362||2||Ajay Devgan preity zinta and madhuri dixit movie||w086142,w086158,w054358",
+    "question_id": "2hop__780652_93362",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages mention Madhuri Dixit in Mrityudand and Ajay Devgan as producer of Parched, but none names a film starring Ajay Devgan, Preity Zinta, and Madhuri Dixit together.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__780652_93362||2||Ajay Devgan preity zinta and madhuri dixit movie||w086151,w086153,w086146",
+    "question_id": "2hop__780652_93362",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Yeh Raaste Hain Pyaar Ke passage lists Madhuri Dixit, Ajay Devgn, and Preity Zinta as the starring cast.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__475070_532404||1||For \"Frances Tupper\", identify the following: spouse.||w085055,w068314,w062140",
+    "question_id": "2hop__475070_532404",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Frances Tupper passage states that she was the wife of Sir Charles Tupper.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__475070_532404||2||For \"Sir Charles Tupper\", identify the following: place of birth.||w085055,w068314,w062140",
+    "question_id": "2hop__475070_532404",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages mention Sir Charles Tupper as Frances Tupper's husband and describe Benjamin and Anselm Tupper, but none state Sir Charles Tupper's place of birth.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__475070_532404||2||For \"Sir Charles Tupper\", identify the following: place of birth.||w085055,w085062,w085060",
+    "question_id": "2hop__475070_532404",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "Birthplaces are given for Arthur Rupert Dickey and Anselm Tupper, but no passage states where Sir Charles Tupper was born.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__424294_19033||1||For \"A Lion's Tale: Around the World in Spandex\", identify the following: author.||w090752,w018660,w018675",
+    "question_id": "2hop__424294_19033",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The A Lion's Tale passage states that A Lion's Tale: Around the World in Spandex is an autobiography of professional wrestler Chris Jericho.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__424294_19033||2||Where did Chris Jericho win in 2008?||w010973,w090701,w057990",
+    "question_id": "2hop__424294_19033",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Professional wrestling passage states that at the Great American Bash in 2008, Chris Jericho was declared the winner of a match against Shawn Michaels.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__1667_40501||1||What nation founded New Amsterdam?||w081910,w081908,w078171",
+    "question_id": "2hop__1667_40501",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The New Amsterdam passages describe it as a 17th-century Dutch settlement that in 1624 became a provincial extension of the Dutch Republic.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__1667_40501||2||How many refugees emigrated to Dutch ?||w082175,w096218,w063551",
+    "question_id": "2hop__1667_40501",
+    "hop": 2,
+    "label": "ambiguous",
+    "justification": "The hop question asks how many refugees emigrated \"to Dutch\" without identifying a destination, and the passages mix a Huguenot count for the Dutch Republic with unrelated Dutch figures in Belgium.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__10620_79092||1||What legendary figure was featured in the Historia Regum Britanniae?||w092137,w092136,w081110",
+    "question_id": "2hop__10620_79092",
+    "hop": 1,
+    "label": "ambiguous",
+    "justification": "The Eldol, Peredurus, and Catellus passages each identify a legendary figure featured in Geoffrey of Monmouth's Historia Regum Britanniae, so more than one equally supported answer is stated.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__10620_79092||2||when was the last time Eldol 's seat erupted||w054181,w012776,w051803",
+    "question_id": "2hop__10620_79092",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The Mayon passage dates an eruption to January 25, 2018, but no passage identifies Eldol's seat or links that volcano to Eldol.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__10620_79092||2||when was the last time Eldol 's seat erupted||w070804,w061423,w054181",
+    "question_id": "2hop__10620_79092",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages date eruptions of Eyjafjallajökull in 2010 and Mayon in 2018, but none identify Eldol's seat or state when it last erupted.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__684287_78303||1||For \"Forest Warrior\", identify the following: producer.||w030864,w030935,w088301",
+    "question_id": "2hop__684287_78303",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The Forest Warrior passage names Chuck Norris as star and Aaron Norris as director, but it does not name a producer.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__574419_270105||1||For \"Van Hook Township\", identify the following: located in the administrative territorial entity.||w084859,w060651,w033053",
+    "question_id": "2hop__574419_270105",
+    "hop": 1,
+    "label": "ambiguous",
+    "justification": "The Van Hook Township passage states that it is a township in Mountrail County in the U.S. state of North Dakota, so both the county and the state are stated as containing entities.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__574419_270105||2||For \"Mountrail County\", identify the following: capital.||w084855,w072583,w070095",
+    "question_id": "2hop__574419_270105",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The courthouse passage places the Mountrail County Courthouse in Stanley, North Dakota, but it does not state that Stanley is the county capital.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__574419_270105||2||For \"Mountrail County\", identify the following: capital.||w063071,w084855,w084859",
+    "question_id": "2hop__574419_270105",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages mention Stanley, New Town, and Van Hook Township in Mountrail County, but none state the county capital.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__95773_51329||1||Who has acted in the comedy film Crime School?||w088500,w032321,w064460",
+    "question_id": "2hop__95773_51329",
+    "hop": 1,
+    "label": "ambiguous",
+    "justification": "The Crime School passage states that the film starred the Dead End Kids and Humphrey Bogart, so more than one actor is equally supported.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__95773_51329||2||with what movie did The Dead End Kids and Humphrey Bogart win his only oscar||w088500,w019087,w081820",
+    "question_id": "2hop__95773_51329",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The Crime School passage names the Dead End Kids and Humphrey Bogart as stars, but none of the passages state that they won an Oscar or name Bogart's Oscar-winning film.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__95773_51329||2||with what movie did The Dead End Kids and Humphrey Bogart win his only oscar||w088505,w088500,w086594",
+    "question_id": "2hop__95773_51329",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The Humphrey Bogart passage says he won one Academy Award for The African Queen, but no passage states that the Dead End Kids won an Oscar with him or that they appeared in The African Queen.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__739909_807845||1||For \"The Daily News\", identify the following: owned by.||w096233,w070539,w000498",
+    "question_id": "2hop__739909_807845",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The passages describe ownership of Dow Jones, Newsmill, and The New York Times, and none of them mention The Daily News or its owner.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__491195_265959||1||For \"Jag tror på sommaren\", identify the following: composer.||w092987,w059124,w036250",
+    "question_id": "2hop__491195_265959",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Jag tror på sommaren passage states that the song was written by Stig Olin.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__491195_265959||2||For \"Stig Olin\", identify the following: child.||w092995,w076329,w054440",
+    "question_id": "2hop__491195_265959",
+    "hop": 2,
+    "label": "ambiguous",
+    "justification": "The Stig Olin passage states that he was the father of actress Lena Olin and singer Mats Olin, so two children are equally supported.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__6827_86319||1||Who bought FleetBoston Financial?||w094133,w086093,w050332",
+    "question_id": "2hop__6827_86319",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Bank of America passage states that in 2004 Bank of America announced it would purchase FleetBoston Financial.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__6827_86319||2||who's the ceo of Bank of America||w094136,w094194,w067992",
+    "question_id": "2hop__6827_86319",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "Both Brian Moynihan passages state that he is the chairman and CEO of Bank of America.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__189094_612080||1||For \"Rabat Ajax Football Ground\", identify the following: occupant.||w085127,w085119,w052366",
+    "question_id": "2hop__189094_612080",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Rabat Ajax Football Ground passage states that it is the training ground of Maltese football team Rabat Ajax F.C.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__189094_612080||2||For \"Rabat Ajax F.C.\", identify the following: league.||w085127,w085116,w085119",
+    "question_id": "2hop__189094_612080",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages identify Rabat Ajax F.C. as a Maltese football team and mention players, but none state the league in which the club plays.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__189094_612080||2||For \"Rabat Ajax F.C.\", identify the following: league.||w085127,w085120,w085119",
+    "question_id": "2hop__189094_612080",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Malcolm Licari passage states that he played for Rabat Ajax in the Maltese Premier League.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__635185_141338||1||For \"Marie Rutkoski\", identify the following: employer.||w093117,w093898,w100317",
+    "question_id": "2hop__635185_141338",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Marie Rutkoski passage states that she is a professor at Brooklyn College.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__635185_141338||2||What company is Brooklyn College part of?||w013187,w001949,w025346",
+    "question_id": "2hop__635185_141338",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Brooklyn College passage states that it is part of the City University of New York.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__81682_707195||1||where did they film ninja warrior in australia||w090001,w090003,w072014",
+    "question_id": "2hop__81682_707195",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Australian Ninja Warrior passage states that filming took place between November and December 2016 on Cockatoo Island.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__81682_707195||2||For \"Cockatoo Island\", identify the following: located in or next to body of water.||w090004,w056244,w061789",
+    "question_id": "2hop__81682_707195",
+    "hop": 2,
+    "label": "ambiguous",
+    "justification": "The Cockatoo Island passage states that the island is at the junction of the Parramatta and Lane Cove rivers, in Sydney Harbour, so more than one body of water is equally supported.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__132969_417697||1||What company makes Datsun Sports?||w091445,w084506,w091463",
+    "question_id": "2hop__132969_417697",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Datsun Sports passage states that the series was produced by Nissan, and the Datsun passage identifies Datsun as a brand owned by Nissan.",
+    "provenance": "coding_agent_provisional"
+  }
+]

@@ -1,0 +1,1220 @@
+[
+  {
+    "context_key": "2hop__265989_531490||2||For \"Lawrence Lasker\", identify the following: mother.||w092487,w021938,w018895",
+    "question_id": "2hop__265989_531490",
+    "hop": 2,
+    "question": "For \"Lawrence Lasker\", identify the following: mother.",
+    "passages": [
+      {
+        "title": "Lawrence Lasker",
+        "text": "Lasker was born in Los Angeles County, California. He is the son of actress Jane Greer and producer Edward Lasker. His paternal grandfather was businessman Albert Lasker and his paternal step-grandmothers were actress Doris Kenyon and Mary Woodard Lasker. He graduated from the Phillips Exeter Academy in 1967 and attended Yale University, as did his father."
+      },
+      {
+        "title": "Lasker-Bloomberg Public Service Award",
+        "text": "The Lasker-Bloomberg Public Service Award, known until 2009 as the Mary Woodard Lasker Public Service Award, is awarded by the Lasker Foundation to honor an individual or organization whose public service has profoundly enlarged the possibilities for medical research and the health sciences and their impact on the health of the public. The award, worth $250,000, is presented in odd-numbered years to a winner selected from among policy makers, journalists, philanthropists, advocates, scientists, and public health professionals. It is named after the philanthropists Albert Lasker and Michael R. Bloomberg."
+      },
+      {
+        "title": "Winnifred Sprague Mason Huck",
+        "text": "Winnifred Mason Huck (September 14, 1882 \u2013 August 24, 1936) was an American journalist and politician from the state of Illinois who became the third woman to serve in the United States Congress, after Jeannette Rankin and Alice Mary Robertson, the first woman to represent Illinois in Congress, the first woman to win a special election for the United States Congress, and the first mother. She was elected to fill the at-large seat of her father, Representative William Ernest Mason, after his death."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__265989_531490||2||For \"Lawrence Lasker\", identify the following: mother.||w092487,w045809,w026815",
+    "question_id": "2hop__265989_531490",
+    "hop": 2,
+    "question": "For \"Lawrence Lasker\", identify the following: mother.",
+    "passages": [
+      {
+        "title": "Lawrence Lasker",
+        "text": "Lasker was born in Los Angeles County, California. He is the son of actress Jane Greer and producer Edward Lasker. His paternal grandfather was businessman Albert Lasker and his paternal step-grandmothers were actress Doris Kenyon and Mary Woodard Lasker. He graduated from the Phillips Exeter Academy in 1967 and attended Yale University, as did his father."
+      },
+      {
+        "title": "Respect the Power of Love",
+        "text": "\"Respect the Power of Love\" is Namie Amuro's 12th single on the Avex Trax label. Her second single to be released after her hiatus. The single was released on the same day that Amuro's mother was murdered. Amuro cancelled promotion for this single and flew to Okinawa to identify her mother's body."
+      },
+      {
+        "title": "Catherine Scorsese",
+        "text": "Catherine Scorsese (n\u00e9e Cappa; April 16, 1912\u00a0\u2013 January 6, 1997) was an American actress, and the mother of director Martin Scorsese. Of Italian descent, she began acting when her son Martin Scorsese cast her in his film \"It's Not Just You, Murray!\". She frequently played the role of an Italian mother, and is perhaps most well known for her appearance in her son's film \"Goodfellas\". She acted in films other than her son's. She was married to Charles Scorsese. Her father, Martin Cappa, was a stage co-ordinator and her mother, Domenica, was a shop owner. She published a recipe book, \"Italianamerican: The Scorsese Family Cookbook\"."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__481809_184805||1||For \"Tompion\", identify the following: father.||w020937,w072881,w096977",
+    "question_id": "2hop__481809_184805",
+    "hop": 1,
+    "question": "For \"Tompion\", identify the following: father.",
+    "passages": [
+      {
+        "title": "Ignatius",
+        "text": "Ignatius is a male given name of presumed Latin or Etruscan origin, believed to mean \"fiery one\" (compare the word \"ignite\")."
+      },
+      {
+        "title": "Kampioen",
+        "text": "Kampioen (meaning \"Champion\" in English) is a Dutch general interest and family magazine published in The Hague, Netherlands. The magazine is one of the oldest and most read publications in the country."
+      },
+      {
+        "title": "Tompion",
+        "text": "Immaculately bred, Tompion was the son of the Hall of Fame horse Tom Fool. His damsire was Count Fleet, the 1943 U.S. Triple Crown champion. During his racing career he was owned by Cornelius Vanderbilt Whitney and trained by Robert L. Wheeler."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__142443_768138||1||What is the name of the performer that released the album Nothin' My Love Can't Fix?||w004107,w030100,w034062",
+    "question_id": "2hop__142443_768138",
+    "hop": 1,
+    "question": "What is the name of the performer that released the album Nothin' My Love Can't Fix?",
+    "passages": [
+      {
+        "title": "Nothin' My Love Can't Fix",
+        "text": "\"Nothin' My Love Can't Fix\" is an R&B/new jack swing-styled pop single from American actor and singer Joey Lawrence, and is the first single from his self-titled debut album, released on February 9, 1993."
+      },
+      {
+        "title": "Can't Be Tamed (song)",
+        "text": "\"Can't Be Tamed\" is a song by American recording artist Miley Cyrus for her third studio album of the same name (2010). It was released on May 18, 2010 by Hollywood Records as the lead single from the record. The song was written by Cyrus, Antonina Armato, and Tim James. A Rockangeles remix version featuring rapper Lil Jon was included as a bonus track on digital editions of the album. According to Cyrus, \"Can't Be Tamed\" describes a desire to break out and experience freedom. The song's lyrics deal with the themes of freedom and self-expression."
+      },
+      {
+        "title": "Anastacia",
+        "text": "Anastacia Lyn Newkirk (; born September 17, 1968) is an American singer-songwriter, producer and former dancer. Her first two albums Not That Kind (2000) and Freak of Nature (2001) were released in quick succession to major success. Spurred on by the multi-platinum, global smash \"I'm Outta Love\", Anastacia was awarded as the 'World's Best-Selling New Female Pop Artist' in 2001. Her commercial success continued with international hits such as \"Paid My Dues\", \"One Day In Your Life\" and the official song of the 2002 FIFA World Cup, \"Boom\". After recovering from cancer, she returned with 2004's Anastacia which deviated from previous albums into pop-rock. Peaking at number one in 11 countries, it became Europe's second biggest selling album of the year. Its lead single \"Left Outside Alone\" remained at number one on the European Billboard chart for 15 weeks and helped Anastacia launch the most successful European tour by a solo artist that same year. The album also spawned another three singles: \"Sick and Tired\", \"Welcome to My Truth\", and \"Heavy on My Heart\"."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__142443_768138||2||For \"Joey Lawrence\", identify the following: sibling.||w088597,w007649,w088585",
+    "question_id": "2hop__142443_768138",
+    "hop": 2,
+    "question": "For \"Joey Lawrence\", identify the following: sibling.",
+    "passages": [
+      {
+        "title": "Joey Potter",
+        "text": "``Joey Potter is a headstrong, vibrant, wily, sultry, and determined go - getter. And yet, in a gloriously contradictory manner, in spite of her tough - as - nails exterior demeanor, Joey's also a frail, sometimes uncertain, emotionally sensitive, in - need - of - love person '', said the show's official book. Joey, named for Jo in Little Women, for years had been climbing in Dawson's bedroom window and platonically sharing his bed. Joey's mother had died from cancer when Joey was thirteen and her father, Mike (Gareth Williams), was in prison for`` conspiracy to traffic in marijuana in excess of 10,000 pounds.'' Her harried, unmarried, and very pregnant sister, Bessie (Nina Repeta), about ten years older than Joey, was raising her while running the Ice House restaurant, where Joey worked as a waitress. GQ described Joey as ``kind of an uptight fussbudget -- one who's always twisted up over doing the right thing and bungling - up ways to hook up with her crush and across the creek neighbor, Dawson. ''"
+      },
+      {
+        "title": "Sibling Rivalry (Family Guy)",
+        "text": "``Sibling Rivalry ''is the 22nd episode of the fourth season of the animated comedy series Family Guy. It originally aired on Fox in the United States on March 26, 2006. The episode follows Stewie as he battles with his half - brother, Bertram (voiced by Wallace Shawn), who is born to two lesbians after Peter donates sperm. Meanwhile, Lois begins excessive eating after Peter undergoes a vasectomy and loses his interest in sex."
+      },
+      {
+        "title": "Melissa & Joey",
+        "text": "Melissa & Joey is an American sitcom television series starring Melissa Joan Hart and Joey Lawrence that aired for four seasons between 2010 and 2015 on ABC Family (now Freeform). The series follows local politician Mel Burke (Hart) and Joe Longo (Lawrence), whom Mel hires to look after her niece Lennox Scanlon (Taylor Spreitler) and nephew Ryder Scanlon (Nick Robinson) after a Ponzi scheme leaves Joe broke."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__142443_768138||2||For \"Joey Lawrence\", identify the following: sibling.||w088591,w088585,w093094",
+    "question_id": "2hop__142443_768138",
+    "hop": 2,
+    "question": "For \"Joey Lawrence\", identify the following: sibling.",
+    "passages": [
+      {
+        "title": "Gimme a Break!",
+        "text": "The sitcom takes place in Glenlawn, a fictional California suburb (certain episodes differ as to of what California city suburb was Glenlawn). Nellie Ruth ``Nell ''Harper (Nell Carter) agrees to look after the Kanisky household as a special favor to her dying friend Margaret Huffman Kanisky (played in flashback by Sharon Spelman), who was the wife of police chief Carl Kanisky (Dolph Sweet), serving as a parental figure to the Chief's three teenage daughters, Katie (Kari Michaelsen), Julie (Lauri Hendler), and Samantha (Lara Jill Miller). A foster son, Joey (Joey Lawrence), was added to the Kanisky household in Season 3."
+      },
+      {
+        "title": "Melissa & Joey",
+        "text": "Melissa & Joey is an American sitcom television series starring Melissa Joan Hart and Joey Lawrence that aired for four seasons between 2010 and 2015 on ABC Family (now Freeform). The series follows local politician Mel Burke (Hart) and Joe Longo (Lawrence), whom Mel hires to look after her niece Lennox Scanlon (Taylor Spreitler) and nephew Ryder Scanlon (Nick Robinson) after a Ponzi scheme leaves Joe broke."
+      },
+      {
+        "title": "Jumping Ship",
+        "text": "Jumping Ship (also known as Horse Sense 2) is the 2001 sequel to the Disney Channel Original Movie, \"Horse Sense\". It stars brothers Joey Lawrence, Matthew Lawrence, and Andy Lawrence. Directed by Michael Lange."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__28287_89399||1||What do annelids' larvae live like?||w016545,w081312,w013644",
+    "question_id": "2hop__28287_89399",
+    "hop": 1,
+    "question": "What do annelids' larvae live like?",
+    "passages": [
+      {
+        "title": "Annelid",
+        "text": "It is thought that annelids were originally animals with two separate sexes, which released ova and sperm into the water via their nephridia. The fertilized eggs develop into trochophore larvae, which live as plankton. Later they sink to the sea-floor and metamorphose into miniature adults: the part of the trochophore between the apical tuft and the prototroch becomes the prostomium (head); a small area round the trochophore's anus becomes the pygidium (tail-piece); a narrow band immediately in front of that becomes the growth zone that produces new segments; and the rest of the trochophore becomes the peristomium (the segment that contains the mouth)."
+      },
+      {
+        "title": "Annelid",
+        "text": "Earthworms are Oligochaetes that support terrestrial food chains both as prey and in some regions are important in aeration and enriching of soil. The burrowing of marine polychaetes, which may constitute up to a third of all species in near-shore environments, encourages the development of ecosystems by enabling water and oxygen to penetrate the sea floor. In addition to improving soil fertility, annelids serve humans as food and as bait. Scientists observe annelids to monitor the quality of marine and fresh water. Although blood-letting is no longer in favor with doctors, some leech species are regarded as endangered species because they have been over-harvested for this purpose in the last few centuries. Ragworms' jaws are now being studied by engineers as they offer an exceptional combination of lightness and strength."
+      },
+      {
+        "title": "Annelid",
+        "text": "However, the lifecycles of most living polychaetes, which are almost all marine animals, are unknown, and only about 25% of the 300+ species whose lifecycles are known follow this pattern. About 14% use a similar external fertilization but produce yolk-rich eggs, which reduce the time the larva needs to spend among the plankton, or eggs from which miniature adults emerge rather than larvae. The rest care for the fertilized eggs until they hatch \u2013 some by producing jelly-covered masses of eggs which they tend, some by attaching the eggs to their bodies and a few species by keeping the eggs within their bodies until they hatch. These species use a variety of methods for sperm transfer; for example, in some the females collect sperm released into the water, while in others the males have a penis that inject sperm into the female. There is no guarantee that this is a representative sample of polychaetes' reproductive patterns, and it simply reflects scientists' current knowledge."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__28287_89399||2||who does plankton 's voice in spongebob squarepants||w087082,w087072,w087084",
+    "question_id": "2hop__28287_89399",
+    "hop": 2,
+    "question": "who does plankton 's voice in spongebob squarepants",
+    "passages": [
+      {
+        "title": "The SpongeBob Movie: Sponge Out of Water",
+        "text": "Tom Kenny as the voice of SpongeBob SquarePants / The Invincibubble and Gary the Snail Clancy Brown as the voice of Mr. Krabs / Sir Pinch - a-Lot, SpongeBob and Squidward's boss Rodger Bumpass as the voice of Squidward Tentacles / Sour Note, SpongeBob's coworker Bill Fagerbakke as the voice of Patrick Star / Mr. Superawesomeness, SpongeBob's neighbor and best friend Mr. Lawrence as the voice of Plankton / Plank - Ton, Mr. Krabs' arch - rival and Karen's husband Jill Talley as the voice of Karen, Plankton's sentient computer sidekick and wife Carolyn Lawrence as the voice of Sandy Cheeks / The Rodent, a squirrel from Texas Mary Jo Catlett as the voice of Mrs. Puff, SpongeBob's boating school teacher Lori Alan as the voice of Pearl Krabs, a teenage whale who is Mr. Krabs' daughter Antonio Banderas as Burger Beard, the pirate who stole the Krabby Patty formula Matt Berry as the voice of Bubbles, a time - traveling dolphin Riki Lindhome and Kate Micucci as the voices of Popsicles Dee Bradley Baker as the voice of Perch Perkins and other fish characters Nolan North as the voice of Pigeon Cabbie Paul Tibbitt (US), Joe Sugg (UK) and Robert Irwin (Australia) as the voice of Kyle the Seagull Peter Shukoff as Painty the Pirate"
+      },
+      {
+        "title": "The SpongeBob Movie: Sponge Out of Water",
+        "text": "Tom Kenny as the voice of SpongeBob SquarePants / The Invincibubble and Gary the Snail Antonio Banderas as Burger Beard the Pirate Clancy Brown as the voice of Mr. Krabs / Sir Pinch - a-Lot, SpongeBob and Squidward's boss Rodger Bumpass as the voice of Squidward Tentacles / Sour Note, SpongeBob's coworker Bill Fagerbakke as the voice of Patrick Star / Mr. Superawesomeness, SpongeBob's neighbor and best friend Mr. Lawrence as the voice of Plankton / Plank - Ton, Mr. Krabs' arch - rival and Karen's husband Jill Talley as the voice of Karen, Plankton's sentient computer sidekick and wife Carolyn Lawrence as the voice of Sandy Cheeks / The Rodent, a squirrel from Texas Mary Jo Catlett as the voice of Mrs. Puff, SpongeBob's boating school teacher Lori Alan as the voice of Pearl Krabs, a teenage whale who is Mr. Krabs' daughter Matt Berry as the voice of Bubbles, a time - traveling dolphin Riki Lindhome and Kate Micucci as the voices of Popsicles Dee Bradley Baker as the voice of Perch Perkins and other fish characters Nolan North as the voice of Pigeon Cabbie Paul Tibbitt (US), Joe Sugg (UK) and Robert Irwin (Australia) as the voice of Kyle the Seagull Peter Shukoff as Painty the Pirate"
+      },
+      {
+        "title": "SpongeBob SquarePants (season 1)",
+        "text": "The first season of the American animated television sitcom SpongeBob SquarePants, created by former marine biologist and animator Stephen Hillenburg, aired from May 1, 1999 to April 8, 2000, and consists of 20 episodes. The series chronicles the exploits and adventures of the title character and his various friends in the fictional underwater city of Bikini Bottom. The show features the voices of Tom Kenny, Bill Fagerbakke, Rodger Bumpass, Clancy Brown, Mr. Lawrence, Jill Talley, Carolyn Lawrence, Mary Jo Catlett, and Lori Alan. Among the first guest stars to appear on the show were Ernest Borgnine and Tim Conway voicing the superhero characters of Mermaid Man and Barnacle Boy, respectively."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__158010_58067||1||What is the highest award a citizen without military experiencecan achieve in India?||w086501,w086491,w094328",
+    "question_id": "2hop__158010_58067",
+    "hop": 1,
+    "question": "What is the highest award a citizen without military experiencecan achieve in India?",
+    "passages": [
+      {
+        "title": "Orders, decorations, and medals of India",
+        "text": "The Bharat Ratna, the highest civilian award of the country, was instituted in the year 1954. Any person without distinction of race, occupation, position, or gender is eligible for this award. It is awarded in recognition of exceptional service / performance of the highest order in any field of human endeavour. On conferment of the award, the recipient receives a Sanad (certificate) signed by the President and a medallion."
+      },
+      {
+        "title": "Bharat Ratna",
+        "text": "The Bharat Ratna (Hindi pronunciation: (bha\u02d0r\u0259t\u032a r\u0259t\u032an\u0259); Jewel of India) is the highest civilian award of the Republic of India. Instituted in 1954, the award is conferred ``in recognition of exceptional service / performance of the highest order '', without distinction of race, occupation, position, or sex. The award was originally limited to achievements in the arts, literature, science, and public services, but the government expanded the criteria to include`` any field of human endeavour'' in December 2011. The recommendations for the Bharat Ratna are made by the Prime Minister to the President, with a maximum of three nominees being awarded per year. Recipients receive a Sanad (certificate) signed by the President and a peepal - leaf -- shaped medallion; there is no monetary grant associated with the award. Bharat Ratna recipients rank seventh in the Indian order of precedence."
+      },
+      {
+        "title": "Ashoka Chakra (military decoration)",
+        "text": "List of award recipients, showing the year Year Recipient Refs. 2018 Jyoti Prakash Nirala # 2016 Hangpan Dada # 2015 Mohan Goswami # 2014 Mukund Varadarajan # 2014 Neeraj Kumar Singh # 2013 K. Prasad Babu # 2012 Navdeep Singh # 2011 Laishram Jyotin Singh # Rajesh Kumar # D. Sreeram Kumar 2009 Mohit Sharma # 2009 Bahadur Singh Bohra # 2009 Hemant Karkare # 2009 Vijay Salaskar # 2009 Ashok Kamte # 2009 Tukaram Omble # 2009 Gajender Singh Bisht # 2009 Sandeep Unnikrishnan # 2009 Mohan Chand Sharma # 2009 Jojan Thomas # 2009 R.P. Diengdoh # 2009 Pramod Kumar Satapathy # 2008 Dinesh Raghu Raman # 2007 Radhakrishnan Nair Harshan # 2007 Chuni Lal # 2007 Vasanth Venugopal # Triveni Singh # Sanjog Chhetri # 2002 Surinder Singh # 2002 Rambeer Singh Tomar # Kamlesh Kumari # 2000 Sudhir Kumar Walia # 1997 Puneet Nath Datt # 1997 Shanti Swarup Rana # Arun Singh Jasrotia # 1995 Rajiv Kumar Joon # 1995 Sujjan Singh # 1995 Harsh Uday Singh Gaur Neelakantan Jayachandran Nair Rakesh Singh Sandeep Sankhla 1991 Randhir Prasad Verma Neerja Bhanot # 1985 Chhering Mutup 1985 Nirbhay Singh # 1985 Bhawani Datt Joshi 1985 Ram Prakash Roperia 1985 Jasbir Singh Raina 1985 Bhukant Misra 1985 Rakesh Sharma 1984 Gennadi Strekalov 1984 Yury Malyshev 1981 Cyrus Addie Pithawalla Gurunam Singh 1972 Ummed Singh Mahra # 1969 Jas Ram Singh 1965 Jia Lal Gupta 1962 Kharka Bahadur Linibu 1962 Man Bahadur Rai 1958 Eric James Tucker # 1958 Jem Bajirao Sakpal 1957 J.R. Chitnis # 1957 P.M. Raman # 1957 Joginder Singh # 1956 Sundar Singh 1952 Suhas Biswas 1952 Bachittar Singh # 1952 Narbahadur Thapa"
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__158010_58067||2||who was honoured with Bharat Ratna before he became president of india||w086500,w086491,w086501",
+    "question_id": "2hop__158010_58067",
+    "hop": 2,
+    "question": "who was honoured with Bharat Ratna before he became president of india",
+    "passages": [
+      {
+        "title": "Bharat Ratna",
+        "text": "The first recipients of the Bharat Ratna were politician C. Rajagopalachari, philosopher Sarvepalli Radhakrishnan, and scientist C.V. Raman, who were honoured in 1954. Since then, the award has been bestowed upon 45 individuals, including 12 who were awarded posthumously. The original statutes did not provide for posthumous awards but were amended in January 1955 to permit them. Former Prime Minister Lal Bahadur Shastri became the first individual to be honoured posthumously. In 2014, cricketer Sachin Tendulkar, then aged 40, became the youngest recipient; while social reformer Dhondo Keshav Karve was awarded on his 100th birthday. Though usually conferred on India - born citizens, the Bharat Ratna has been awarded to one naturalised citizen, Mother Teresa, and to two non-Indians, Pakistan national Khan Abdul Ghaffar Khan and former South African President Nelson Mandela. On 24 December 2014, the Indian government announced the award to independence activist Madan Mohan Malaviya (posthumously) and former Prime Minister Atal Bihari Vajpayee."
+      },
+      {
+        "title": "Bharat Ratna",
+        "text": "The Bharat Ratna (Hindi pronunciation: (bha\u02d0r\u0259t\u032a r\u0259t\u032an\u0259); Jewel of India) is the highest civilian award of the Republic of India. Instituted in 1954, the award is conferred ``in recognition of exceptional service / performance of the highest order '', without distinction of race, occupation, position, or sex. The award was originally limited to achievements in the arts, literature, science, and public services, but the government expanded the criteria to include`` any field of human endeavour'' in December 2011. The recommendations for the Bharat Ratna are made by the Prime Minister to the President, with a maximum of three nominees being awarded per year. Recipients receive a Sanad (certificate) signed by the President and a peepal - leaf -- shaped medallion; there is no monetary grant associated with the award. Bharat Ratna recipients rank seventh in the Indian order of precedence."
+      },
+      {
+        "title": "Orders, decorations, and medals of India",
+        "text": "The Bharat Ratna, the highest civilian award of the country, was instituted in the year 1954. Any person without distinction of race, occupation, position, or gender is eligible for this award. It is awarded in recognition of exceptional service / performance of the highest order in any field of human endeavour. On conferment of the award, the recipient receives a Sanad (certificate) signed by the President and a medallion."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__158010_58067||2||who was honoured with Bharat Ratna before he became president of india||w085262,w086500,w018884",
+    "question_id": "2hop__158010_58067",
+    "hop": 2,
+    "question": "who was honoured with Bharat Ratna before he became president of india",
+    "passages": [
+      {
+        "title": "Bharat Ratna",
+        "text": "There is no formal provision that recipients of the Bharat Ratna should be Indian citizens. It has been awarded to a naturalised Indian citizen, Mother Teresa in 1980, and to two non-Indians, Khan Abdul Ghaffar Khan of Pakistan in 1987 and the former South African president Nelson Mandela in 1990. Sachin Tendulkar, at the age of 40, became the youngest person and first athlete to receive the honour. In a special ceremony on 18 April 1958, Dhondo Keshav Karve was awarded on his 100th birthday. As of 2015, the award has been conferred upon 45 people with 12 posthumous declarations."
+      },
+      {
+        "title": "Bharat Ratna",
+        "text": "The first recipients of the Bharat Ratna were politician C. Rajagopalachari, philosopher Sarvepalli Radhakrishnan, and scientist C.V. Raman, who were honoured in 1954. Since then, the award has been bestowed upon 45 individuals, including 12 who were awarded posthumously. The original statutes did not provide for posthumous awards but were amended in January 1955 to permit them. Former Prime Minister Lal Bahadur Shastri became the first individual to be honoured posthumously. In 2014, cricketer Sachin Tendulkar, then aged 40, became the youngest recipient; while social reformer Dhondo Keshav Karve was awarded on his 100th birthday. Though usually conferred on India - born citizens, the Bharat Ratna has been awarded to one naturalised citizen, Mother Teresa, and to two non-Indians, Pakistan national Khan Abdul Ghaffar Khan and former South African President Nelson Mandela. On 24 December 2014, the Indian government announced the award to independence activist Madan Mohan Malaviya (posthumously) and former Prime Minister Atal Bihari Vajpayee."
+      },
+      {
+        "title": "Jawaharlal Nehru",
+        "text": "Jawaharlal Nehru (; ; 14 November 1889 \u2013 27 May 1964) was an Indian independence activist, and subsequently, the first Prime Minister of India and a central figure in Indian politics before and after independence. He emerged as an eminent leader of the Indian independence movement under the tutelage of Mahatma Gandhi and served India as Prime Minister from its establishment as an independent nation in 1947 until his death in 1964. He has been described by the Amar Chitra Katha as the architect of India. He was also known as Pandit Nehru due to his roots with the Kashmiri Pandit community while Indian children knew him as \"Chacha Nehru\" (Hindi, lit., \"Uncle Nehru\")."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__73717_653666||1||found gold plates engraved with sacred writings that became the book of mormon||w088111,w028572,w014897",
+    "question_id": "2hop__73717_653666",
+    "hop": 1,
+    "question": "found gold plates engraved with sacred writings that became the book of mormon",
+    "passages": [
+      {
+        "title": "Golden plates",
+        "text": "According to Latter Day Saint belief, the golden plates (also called the gold plates or in some 19th - century literature, the golden bible) are the source from which Joseph Smith said he translated the Book of Mormon, a sacred text of the faith. Some witnesses described the plates as weighing from 30 to 60 pounds (14 to 27 kg), being golden in color, and being composed of thin metallic pages engraved on both sides and bound with three D - shaped rings."
+      },
+      {
+        "title": "Golden plates",
+        "text": "Smith said he found the plates on September 22, 1823, at a Hill, near his home in Manchester, New York, after the angel Moroni directed him to a buried stone box. Smith said the angel at first prevented him from taking the plates but instructed him to return to the same location in a year. In September 1827, on his fourth annual attempt to retrieve the plates, Smith returned home with a heavy object wrapped in a frock, which he then put in a box. Though he allowed others to heft the box, he said that the angel had forbidden him to show the plates to anyone until they had been translated from their original ``reformed Egyptian ''language. Smith dictated the text of the Book of Mormon over the next several years, claiming that it was a translation of the plates. He did so by using a seer stone, which he placed in the bottom of a hat and then placed the hat over his face to view the words written within the stone. Smith published the translation in 1830 as the Book of Mormon."
+      },
+      {
+        "title": "Book of Mormon",
+        "text": "The Book of Mormon is a sacred text of the Latter Day Saint movement, which adherents believe contains writings of ancient prophets who lived on the American continent from approximately 2200 BC to AD 421. It was first published in March 1830 by Joseph Smith as The Book of Mormon: An Account Written by the Hand of Mormon upon Plates Taken from the Plates of Nephi."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__73717_653666||2||For \"Joseph Smith\", identify the following: mother.||w088093,w038973,w082135",
+    "question_id": "2hop__73717_653666",
+    "hop": 2,
+    "question": "For \"Joseph Smith\", identify the following: mother.",
+    "passages": [
+      {
+        "title": "History of Joseph Smith by His Mother",
+        "text": "History of Joseph Smith by His Mother is a biography of Joseph Smith, founder of the Latter Day Saint movement, according to his mother, Lucy Mack Smith. It was originally titled Biographical Sketches of Joseph Smith, the Prophet, and His Progenitors for Many Generations and was published by Orson Pratt in Liverpool in 1853."
+      },
+      {
+        "title": "Julia Murdock Smith",
+        "text": "Julia Murdock Smith Dixon Middleton (May 1, 1831 \u2013 September 12, 1880) was an early member of the Latter Day Saint movement and the eldest surviving child and only daughter of Joseph Smith and Emma Hale Smith. She was adopted by the Smiths."
+      },
+      {
+        "title": "Saint Joseph",
+        "text": "Joseph (Hebrew: \u05d9\u05d5\u05b9\u05e1\u05b5\u05e3 \u200e, translit. Yosef; Greek: \u1f38\u03c9\u03c3\u03ae\u03c6, translit. Ios\u00e9ph) is a figure in the Gospels who was married to Mary, Jesus' mother, and, in the Christian tradition, was Jesus's legal father. Joseph is venerated as Saint Joseph in the Catholic Church, Orthodox Church, Oriental Orthodox Church, Anglican Communion, Lutheranism, and Methodism. Some differing views are due to theological interpretations versus historical views."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__22885_36240||1||What religious scripture can be fit into a large, loose definition of legal literature?||w092360,w092377,w010732",
+    "question_id": "2hop__22885_36240",
+    "hop": 1,
+    "question": "What religious scripture can be fit into a large, loose definition of legal literature?",
+    "passages": [
+      {
+        "title": "Literature",
+        "text": "Law offers more ambiguity. Some writings of Plato and Aristotle, the law tables of Hammurabi of Babylon, or even the early parts of the Bible could be seen as legal literature. Roman civil law as codified in the Corpus Juris Civilis during the reign of Justinian I of the Byzantine Empire has a reputation as significant literature. The founding documents of many countries, including Constitutions and Law Codes, can count as literature; however, most legal writings rarely exhibit much literary merit, as they tend to be rather Written by Samuel Dean."
+      },
+      {
+        "title": "Separation of church and state in the United States",
+        "text": "Some scholars and organizations disagree with the notion of \"separation of church and state\", or the way the Supreme Court has interpreted the constitutional limitation on religious establishment. Such critics generally argue that the phrase misrepresents the textual requirements of the Constitution, while noting that many aspects of church and state were intermingled at the time the Constitution was ratified. These critics argue that the prevalent degree of separation of church and state could not have been intended by the constitutional framers. Some of the intermingling between church and state include religious references in official contexts, and such other founding documents as the United States Declaration of Independence, which references the idea of a \"Creator\" and \"Nature's God\", though these references did not ultimately appear in the Constitution nor do they mention any particular religious view of a \"Creator\" or \"Nature's God.\""
+      },
+      {
+        "title": "Separation of church and state in the United States",
+        "text": "The first amendment to the US Constitution states \"Congress shall make no law respecting an establishment of religion, or prohibiting the free exercise thereof\" The two parts, known as the \"establishment clause\" and the \"free exercise clause\" respectively, form the textual basis for the Supreme Court's interpretations of the \"separation of church and state\" doctrine. Three central concepts were derived from the 1st Amendment which became America's doctrine for church-state separation: no coercion in religious matters, no expectation to support a religion against one's will, and religious liberty encompasses all religions. In sum, citizens are free to embrace or reject a faith, any support for religion - financial or physical - must be voluntary, and all religions are equal in the eyes of the law with no special preference or favoritism."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__22885_36240||2||What specific part the Bible does this document reference for Mary ?||w046144,w085661,w085639",
+    "question_id": "2hop__22885_36240",
+    "hop": 2,
+    "question": "What specific part the Bible does this document reference for Mary ?",
+    "passages": [
+      {
+        "title": "Mary, mother of Jesus",
+        "text": "According to the writer of Luke, Mary was a relative of Elizabeth, wife of the priest Zechariah of the priestly division of Abijah, who was herself part of the lineage of Aaron and so of the tribe of Levi.[Luke 1:5;1:36] Some of those who consider that the relationship with Elizabeth was on the maternal side, consider that Mary, like Joseph, to whom she was betrothed, was of the House of David and so of the Tribe of Judah, and that the genealogy of Jesus presented in Luke 3 from Nathan, third son of David and Bathsheba, is in fact the genealogy of Mary,[need quotation to verify] while the genealogy from Solomon given in Matthew 1 is that of Joseph. (Aaron's wife Elisheba was of the tribe of Judah, so all their descendants are from both Levi and Judah.)[Num.1:7 & Ex.6:23]"
+      },
+      {
+        "title": "Mary, mother of Jesus",
+        "text": "Mary resided in \"her own house\"[Lk.1:56] in Nazareth in Galilee, possibly with her parents, and during her betrothal \u2014 the first stage of a Jewish marriage \u2014 the angel Gabriel announced to her that she was to be the mother of the promised Messiah by conceiving him through the Holy Spirit, and she responded, \"I am the handmaid of the Lord. Let it be done unto me according to your word.\" After a number of months, when Joseph was told of her conception in a dream by \"an angel of the Lord\", he planned to divorce her; but the angel told him to not hesitate to take her as his wife, which Joseph did, thereby formally completing the wedding rites.[Mt 1:18-25]"
+      },
+      {
+        "title": "Mary, mother of Jesus",
+        "text": "The Protoevangelium of James, an extra-canonical book, has been the source of many Orthodox beliefs on Mary. The account of Mary's life presented includes her consecration as a virgin at the temple at age three. The High Priest Zachariah blessed Mary and informed her that God had magnified her name among many generations. Zachariah placed Mary on the third step of the altar, whereby God gave her grace. While in the temple, Mary was miraculously fed by an angel, until she was twelve years old. At that point an angel told Zachariah to betroth Mary to a widower in Israel, who would be indicated. This story provides the theme of many hymns for the Feast of Presentation of Mary, and icons of the feast depict the story. The Orthodox believe that Mary was instrumental in the growth of Christianity during the life of Jesus, and after his Crucifixion, and Orthodox Theologian Sergei Bulgakov wrote: \"The Virgin Mary is the center, invisible, but real, of the Apostolic Church.\""
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__22885_36240||2||What specific part the Bible does this document reference for Mary ?||w085661,w046144,w046492",
+    "question_id": "2hop__22885_36240",
+    "hop": 2,
+    "question": "What specific part the Bible does this document reference for Mary ?",
+    "passages": [
+      {
+        "title": "Mary, mother of Jesus",
+        "text": "Mary resided in \"her own house\"[Lk.1:56] in Nazareth in Galilee, possibly with her parents, and during her betrothal \u2014 the first stage of a Jewish marriage \u2014 the angel Gabriel announced to her that she was to be the mother of the promised Messiah by conceiving him through the Holy Spirit, and she responded, \"I am the handmaid of the Lord. Let it be done unto me according to your word.\" After a number of months, when Joseph was told of her conception in a dream by \"an angel of the Lord\", he planned to divorce her; but the angel told him to not hesitate to take her as his wife, which Joseph did, thereby formally completing the wedding rites.[Mt 1:18-25]"
+      },
+      {
+        "title": "Mary, mother of Jesus",
+        "text": "According to the writer of Luke, Mary was a relative of Elizabeth, wife of the priest Zechariah of the priestly division of Abijah, who was herself part of the lineage of Aaron and so of the tribe of Levi.[Luke 1:5;1:36] Some of those who consider that the relationship with Elizabeth was on the maternal side, consider that Mary, like Joseph, to whom she was betrothed, was of the House of David and so of the Tribe of Judah, and that the genealogy of Jesus presented in Luke 3 from Nathan, third son of David and Bathsheba, is in fact the genealogy of Mary,[need quotation to verify] while the genealogy from Solomon given in Matthew 1 is that of Joseph. (Aaron's wife Elisheba was of the tribe of Judah, so all their descendants are from both Levi and Judah.)[Num.1:7 & Ex.6:23]"
+      },
+      {
+        "title": "Mary, mother of Jesus",
+        "text": "The Virgin birth of Jesus was an almost universally held belief among Christians from the 2nd until the 19th century. It is included in the two most widely used Christian creeds, which state that Jesus \"was incarnate of the Holy Spirit and the Virgin Mary\" (the Nicene Creed in what is now its familiar form) and the Apostles' Creed. The Gospel of Matthew describes Mary as a virgin who fulfilled the prophecy of Isaiah 7:14, mistranslating the Hebrew word alma (\"young woman\") in Isaiah 7:14 as \"virgin\", though.[citation needed] The authors of the Gospels of Matthew and Luke consider Jesus' conception not the result of intercourse and assert that Mary had \"no relations with man\" before Jesus' birth.[Mt 1:18] [Mt 1:25] [Lk 1:34] This alludes to the belief that Mary conceived Jesus through the action of God the Holy Spirit, and not through intercourse with Joseph or anyone else."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__363214_590899||1||For \"Psycho Donuts\", identify the following: located in the administrative territorial entity.||w090765,w031195,w008138",
+    "question_id": "2hop__363214_590899",
+    "hop": 1,
+    "question": "For \"Psycho Donuts\", identify the following: located in the administrative territorial entity.",
+    "passages": [
+      {
+        "title": "Psycho Donuts",
+        "text": "Psycho Donuts is a donut shop in Campbell, California opened in March 2009. The theme of the shop is \"craziness\": it specializes in unusual donut flavors and many donuts' names are puns on mental illnesses or other mental health conditions, and the store's decorations include a straitjacket and padded cell."
+      },
+      {
+        "title": "Baker, Nevada",
+        "text": "Baker is an unincorporated community and census-designated place in White Pine County, Nevada, United States. It is located east of the main entrance of Great Basin National Park at the junction of State Routes 487 and 488. The town is named after an early settler, George W. Baker. Its population at the 2010 census was 68."
+      },
+      {
+        "title": "Warsaw",
+        "text": "The basic unit of territorial division in Poland is a commune (gmina). A city is also a commune \u2013 but with the city charter. Both cities and communes are governed by a mayor \u2013 but in the communes the mayor is vogt (w\u00f3jt in Polish), however in the cities \u2013 burmistrz. Some bigger cities obtain the entitlements, i.e. tasks and privileges, which are possessed by the units of the second level of the territorial division \u2013 counties or powiats. An example of such entitlement is a car registration: a gmina cannot register cars, this is a powiat's task (i.e. a registration number depends on what powiat a car had been registered, not gmina). In this case we say about city county or powiat grodzki. Such cities are for example Lublin, Krak\u00f3w, Gda\u0144sk, Pozna\u0144. In Warsaw, its districts additionally have some of powiat's entitlements \u2013 like already mentioned car registration. For example, the district Wola has its own evidence and the district Ursyn\u00f3w \u2013 its own (and the cars from Wola have another type of registration number than these from Ursyn\u00f3w). But for instance the districts in Krak\u00f3w do not have entitlements of powiat, so the registration numbers in Krak\u00f3w are of the same type for all districts."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__363214_590899||2||For \"Campbell, California\", identify the following: located in the administrative territorial entity.||w090766,w052874,w045062",
+    "question_id": "2hop__363214_590899",
+    "hop": 2,
+    "question": "For \"Campbell, California\", identify the following: located in the administrative territorial entity.",
+    "passages": [
+      {
+        "title": "Campbell, California",
+        "text": "Campbell is a city in Santa Clara County, California, and part of Silicon Valley, in the San Francisco Bay Area. As of the 2016 U.S. Census, Campbell's population is 42,584. Although not a major high-tech city like many of its neighbors, Campbell is the original home of eBay and of its creator, Pierre Omidyar."
+      },
+      {
+        "title": "Land, California",
+        "text": "Land is a former settlement in Butte County, California, United States. It was located west-southwest of Bidwell's Bar on the Western Pacific Railroad, at an elevation of 902 feet (275 m). Land is now covered by Lake Oroville. The place was named for A.H. Land, a lumber company president."
+      },
+      {
+        "title": "Department of California",
+        "text": "The Department of California was one of two Army Departments created September 13, 1858, replacing the original Department of the Pacific and was composed of the territory of the United States lying west of the Rocky Mountains and south of Oregon and Washington territories, except the Rogue River and Umpqua Districts of southwestern Oregon Territory, which were assigned to the Department of California and excluding the Utah Territory east of the 117th meridian west and New Mexico Territory east of the 110th meridian west. Its creation was authorized by General Orders, No. 10, of the War Department, Adjutant-General's Office, September 13, 1858. Headquarters as before remained at San Francisco."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__161915_78851||1||Where was the last place Cream performed?||w000895,w060577,w069297",
+    "question_id": "2hop__161915_78851",
+    "hop": 1,
+    "question": "Where was the last place Cream performed?",
+    "passages": [
+      {
+        "title": "Eric Clapton",
+        "text": "On 22 January 2005, Clapton performed in the Tsunami Relief Concert held at the Millennium Stadium in Cardiff, in aid of the victims of the 2004 Indian Ocean earthquake. In May 2005, Clapton, Jack Bruce, and Ginger Baker reunited as Cream for a series of concerts at the Royal Albert Hall in London. Concert recordings were released on CD and DVD. Later, Cream performed in New York at Madison Square Garden. Clapton's first album of new original material in nearly five years, Back Home, was released on Reprise Records on 30 August."
+      },
+      {
+        "title": "Cream, Wisconsin",
+        "text": "Cream is an unincorporated community located in the town of Lincoln, in Buffalo County, Wisconsin. Cream is located on Wisconsin Highway 88 northeast of Cochrane."
+      },
+      {
+        "title": "Where Am I Going?",
+        "text": "Where Am I Going? is the third studio album by singer Dusty Springfield, released on Philips Records in the UK in 1967. By now, firmly established as one of the most popular singers in Britain, with several hits in America as well, Springfield ventured into more varying styles than before and recorded a wide variety of material for this album. Rather than the straightforward pop of \"A Girl Called Dusty\" or the mix of pop and soul of \"Ev'rything's Coming Up Dusty\", Springfield recorded a variety of styles from jazz to soul, to pop and even show tunes (the standout title track, from the musical \"Sweet Charity\"). While not the success that her previous two albums were, \"Where Am I Going?\" was praised by fans and critics alike for showing a mature and sophisticated sensibility, despite the many different styles of music."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__161915_78851||2||which professional sports team would you not see play a home game in Madison Square Garden||w082304,w025915,w003087",
+    "question_id": "2hop__161915_78851",
+    "hop": 2,
+    "question": "which professional sports team would you not see play a home game in Madison Square Garden",
+    "passages": [
+      {
+        "title": "New York City",
+        "text": "New York City is home to the headquarters of the National Football League, Major League Baseball, the National Basketball Association, the National Hockey League, and Major League Soccer. The New York metropolitan area hosts the most sports teams in these five professional leagues. Participation in professional sports in the city predates all professional leagues, and the city has been continuously hosting professional sports since the birth of the Brooklyn Dodgers in 1882. The city has played host to over forty major professional teams in the five sports and their respective competing leagues, both current and historic. Four of the ten most expensive stadiums ever built worldwide (MetLife Stadium, the new Yankee Stadium, Madison Square Garden, and Citi Field) are located in the New York metropolitan area. Madison Square Garden, its predecessor, as well as the original Yankee Stadium and Ebbets Field, are some of the most famous sporting venues in the world, the latter two having been commemorated on U.S. postage stamps."
+      },
+      {
+        "title": "Sports in the New York metropolitan area",
+        "text": "At Madison Square Garden, New Yorkers can watch the New York Knicks play NBA basketball, while the New York Liberty play in the WNBA. The Barclays Center in Brooklyn is home to the Brooklyn Nets NBA basketball team. The Nets began playing in Brooklyn in 2012, the first major professional sports team to play in the historic borough in half a century. Before the merger of the defunct American Basketball Association with the NBA during the 1976 -- 1977 season, the New York Nets, who shared the same home stadium (Nassau Veterans Memorial Coliseum) on Long Island with the NHL's New York Islanders, were a two - time champion in the ABA and starred the famous Hall of Fame forward Julius Erving. During the first season of the merger (1976 -- 77), the Nets continued to play on Long Island, although Erving's contract had by then been sold to the Philadelphia 76ers. The Nets transferred to New Jersey then next season and became known as the New Jersey Nets, and later moved to Brooklyn prior to the 2012 -- 2013 NBA season."
+      },
+      {
+        "title": "New York Knicks",
+        "text": "The New York Knickerbockers, commonly referred to as the Knicks, are an American professional basketball team based in the New York City borough of Manhattan. The Knicks compete in the National Basketball Association (NBA) as a member of the Atlantic Division of the Eastern Conference. The team plays its home games at Madison Square Garden, located in the borough of Manhattan. They are one of two NBA teams located in New York City; the other is the Brooklyn Nets. The team, established by Ned Irish in 1946, was one of the founding members of the Basketball Association of America (BAA), which became the NBA after merging with the rival National Basketball League (NBL) in 1949. Along with the Boston Celtics, the Knicks are one of only two original NBA teams still located in its original city."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__71034_343058||1||who sang holding out for a hero in shrek 2||w082203,w016729,w011421",
+    "question_id": "2hop__71034_343058",
+    "hop": 1,
+    "question": "who sang holding out for a hero in shrek 2",
+    "passages": [
+      {
+        "title": "Holding Out for a Hero",
+        "text": "Japanese singer Miki Asakura recorded the song in Japanese as \u30d2\u30fc\u30ed\u30fc HOLDING OUT FOR A HERO in 1984. Elizabeth Daily recorded the song as the series theme song to the TV series Cover Up. Jennifer Saunders recorded the song for the 2004 film Shrek 2. It was also featured on the associated soundtrack. Frou Frou also recorded an alternatively tuned version of the song for Shrek 2 which appears during the film credits and in the soundtrack. American Post-Hardcore band Emery also did a cover for the 2005 Fearless Records compilation Punk Goes 80's. Ella Mae Bowen recorded a country version of the song which appeared on the soundtrack to the 2011 remake of Footloose."
+      },
+      {
+        "title": "Shrek 2",
+        "text": "Shrek 2 is a 2004 American computer - animated fantasy film produced by DreamWorks Animation and directed by Andrew Adamson, Kelly Asbury and Conrad Vernon. It is the sequel to 2001's Shrek, with Mike Myers, Eddie Murphy and Cameron Diaz reprising their respective voice roles of Shrek, Donkey, and Fiona from the first film, joined by Antonio Banderas, Julie Andrews, John Cleese, Rupert Everett, and Jennifer Saunders. Sometime after the first film, Shrek, Donkey and Fiona go to visit Fiona's parents (voiced by Andrews and Cleese), while Shrek and Donkey discover that a greedy Fairy God Mother (voiced by Saunders) is plotting to destroy Shrek and Fiona's marriage so Fiona can marry her son, Prince Charming (voiced by Everett). Shrek and Donkey team up with a swashbuckling cat named Puss in Boots (voiced by Banderas) to stop her."
+      },
+      {
+        "title": "List of Shrek characters",
+        "text": "Prince Charming (voiced by Rupert Everett in the second and third movie, Sean Bishop in Scared Shrekless) is the son of the Fairy Godmother. He is very handsome, and was supposed to rescue Princess Fiona from her dragon - guarded tower."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__71034_343058||2||For \"Jennifer Saunders\", identify the following: spouse.||w085249,w086840,w007633",
+    "question_id": "2hop__71034_343058",
+    "hop": 2,
+    "question": "For \"Jennifer Saunders\", identify the following: spouse.",
+    "passages": [
+      {
+        "title": "Jennifer Saunders",
+        "text": "Jennifer Jane Saunders (born 6 July 1958) is an English comedian, screenwriter, and actress. She has won three BAFTAs (including the BAFTA Fellowship), an International Emmy Award, a British Comedy Award, a Rose d'Or Light Entertainment Festival Award, two Writers' Guild of Great Britain Awards, and a People's Choice Award."
+      },
+      {
+        "title": "Absolutely Fabulous",
+        "text": "Absolutely Fabulous, also known as Ab Fab, is a former British television sitcom created by, written by and starring Jennifer Saunders. It is based on the 1990 \"French & Saunders\" sketch \"Modern Mother and Daughter\", created by Saunders and Dawn French."
+      },
+      {
+        "title": "List of This Is Us characters",
+        "text": "Rebecca Pearson n\u00e9e Malone (born 1950 or 1951), portrayed by Mandy Moore, is Jack's widow, Miguel Rivas' second wife (after Jack died), and the mother of Kevin, Kate, and Randall."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__71034_343058||2||For \"Jennifer Saunders\", identify the following: spouse.||w085249,w034916,w086840",
+    "question_id": "2hop__71034_343058",
+    "hop": 2,
+    "question": "For \"Jennifer Saunders\", identify the following: spouse.",
+    "passages": [
+      {
+        "title": "Jennifer Saunders",
+        "text": "Jennifer Jane Saunders (born 6 July 1958) is an English comedian, screenwriter, and actress. She has won three BAFTAs (including the BAFTA Fellowship), an International Emmy Award, a British Comedy Award, a Rose d'Or Light Entertainment Festival Award, two Writers' Guild of Great Britain Awards, and a People's Choice Award."
+      },
+      {
+        "title": "Jam & Jerusalem",
+        "text": "Jam & Jerusalem is a British sitcom that aired on BBC One from 2006 to 2009. Written by Jennifer Saunders and Abigail Wilson, it starred Sue Johnston, Jennifer Saunders, Pauline McLynn, Dawn French, Maggie Steed, David Mitchell, and Sally Phillips. Earlier episodes also starred Joanna Lumley and Doreen Mantle. On BBC America the first series was aired as Clatterford."
+      },
+      {
+        "title": "Absolutely Fabulous",
+        "text": "Absolutely Fabulous, also known as Ab Fab, is a former British television sitcom created by, written by and starring Jennifer Saunders. It is based on the 1990 \"French & Saunders\" sketch \"Modern Mother and Daughter\", created by Saunders and Dawn French."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__20685_712629||1||Who is the British Queen?||w050729,w004755,w004759",
+    "question_id": "2hop__20685_712629",
+    "hop": 1,
+    "question": "Who is the British Queen?",
+    "passages": [
+      {
+        "title": "Elizabeth II",
+        "text": "Elizabeth II (Elizabeth Alexandra Mary; born 21 April 1926) has been Queen of the United Kingdom, Canada, Australia, and New Zealand since 6 February 1952. Additionally, she is Head of the Commonwealth and Queen of 12 countries that have become independent since her accession: Jamaica, Barbados, the Bahamas, Grenada, Papua New Guinea, Solomon Islands, Tuvalu, Saint Lucia, Saint Vincent and the Grenadines, Belize, Antigua and Barbuda, and Saint Kitts and Nevis."
+      },
+      {
+        "title": "Queen Elizabeth The Queen Mother",
+        "text": "Elizabeth Angela Marguerite Bowes - Lyon (4 August 1900 -- 30 March 2002) was the wife of King George VI and the mother of Queen Elizabeth II and Princess Margaret, Countess of Snowdon. She was Queen consort of the United Kingdom and the Dominions from her husband's accession in 1936 until his death in 1952, after which she was known as Queen Elizabeth The Queen Mother, to avoid confusion with her daughter. She was the last Empress of India."
+      },
+      {
+        "title": "Queen Elizabeth The Queen Mother",
+        "text": "Elizabeth Angela Marguerite Bowes - Lyon (4 August 1900 -- 30 March 2002) was the wife of King George VI and the mother of Queen Elizabeth II and Princess Margaret, Countess of Snowdon. She was Queen of the United Kingdom and the Dominions from her husband's accession in 1936 until his death in 1952, after which she was known as Queen Elizabeth The Queen Mother, to avoid confusion with her daughter. She was the last Empress of India."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__20685_712629||2||For \"Elizabeth II\", identify the following: spouse.||w004760,w004757,w094770",
+    "question_id": "2hop__20685_712629",
+    "hop": 2,
+    "question": "For \"Elizabeth II\", identify the following: spouse.",
+    "passages": [
+      {
+        "title": "Elizabeth II",
+        "text": "Elizabeth II Elizabeth II in 2015 Queen of the United Kingdom and the other Commonwealth realms (show) Canada 1952 -- present Australia 1952 -- present New Zealand 1952 -- present Jamaica 1962 -- present Barbados 1966 -- present The Bahamas 1973 -- present Grenada 1974 -- present Papua New Guinea 1975 -- present Solomon Islands 1978 -- present Tuvalu 1978 -- present St. Lucia 1979 -- present St. Vincent and the Grenadines 1979 -- present Belize 1981 -- present Antigua and Barbuda 1981 -- present St. Kitts and Nevis 1983 -- present Pakistan 1952 -- 1956 South Africa 1952 -- 1961 Ceylon 1952 -- 1972 Ghana 1957 -- 1960 Nigeria 1960 -- 1963 Sierra Leone 1961 -- 1971 Tanganyika 1961 -- 1962 Trinidad and Tobago 1962 -- 1976 Uganda 1962 -- 1963 Kenya 1963 -- 1964 Malawi 1964 -- 1966 Malta 1964 -- 1974 The Gambia 1965 -- 1970 Guyana 1966 -- 1970 Mauritius 1968 -- 1992 Fiji 1970 -- 1987 Reign 6 February 1952 -- present Coronation 2 June 1953 Predecessor George VI Heir apparent Charles, Prince of Wales Prime Ministers See list (1926 - 04 - 21) 21 April 1926 (age 92) 17 Bruton Street, Mayfair, London, United Kingdom Spouse Philip, Duke of Edinburgh (m. 1947) Issue Detail Charles, Prince of Wales Anne, Princess Royal Prince Andrew, Duke of York Prince Edward, Earl of Wessex Full name Elizabeth Alexandra Mary House Windsor Father George VI Mother Elizabeth Bowes - Lyon Signature"
+      },
+      {
+        "title": "Elizabeth II",
+        "text": "Elizabeth II Elizabeth in 2015 Queen of the United Kingdom and the other Commonwealth realms (show) Canada 1952 -- present Australia 1952 -- present New Zealand 1952 -- present Jamaica 1962 -- present Barbados 1966 -- present The Bahamas 1973 -- present Grenada 1974 -- present Papua New Guinea 1975 -- present Solomon Islands 1978 -- present Tuvalu 1978 -- present St. Lucia 1979 -- present St. Vincent and the Grenadines 1979 -- present Belize 1981 -- present Antigua and Barbuda 1981 -- present St. Kitts and Nevis 1983 -- present Pakistan 1952 -- 1956 South Africa 1952 -- 1961 Ceylon 1952 -- 1972 Ghana 1957 -- 1960 Nigeria 1960 -- 1963 Sierra Leone 1961 -- 1971 Tanganyika 1961 -- 1962 Trinidad and Tobago 1962 -- 1976 Uganda 1962 -- 1963 Kenya 1963 -- 1964 Malawi 1964 -- 1966 Malta 1964 -- 1974 The Gambia 1965 -- 1970 Guyana 1966 -- 1970 Mauritius 1968 -- 1992 Fiji 1970 -- 1987 Reign 6 February 1952 -- present Coronation 2 June 1953 Predecessor George VI Heir apparent Charles, Prince of Wales Prime Ministers See list (1926 - 04 - 21) 21 April 1926 (age 92) 17 Bruton Street, Mayfair, London, United Kingdom Spouse Philip, Duke of Edinburgh (m. 1947) Issue Detail Charles, Prince of Wales Anne, Princess Royal Prince Andrew, Duke of York Prince Edward, Earl of Wessex Full name Elizabeth Alexandra Mary Windsor House Windsor Father George VI Mother Elizabeth Bowes - Lyon Signature"
+      },
+      {
+        "title": "Elizabeth II",
+        "text": "Name Birth Marriage Their children Their grandchildren Date Spouse Charles, Prince of Wales 14 November 1948 29 July 1981 Divorced 28 August 1996 Lady Diana Spencer Prince William, Duke of Cambridge Prince George of Cambridge Princess Charlotte of Cambridge Prince Henry of Wales None 9 April 2005 Camilla Parker Bowles None Anne, Princess Royal 15 August 1950 14 November 1973 Divorced 28 April 1992 Mark Phillips Peter Phillips Savannah Phillips Isla Phillips Zara Tindall Mia Tindall 12 December 1992 Timothy Laurence None Prince Andrew, Duke of York 19 February 1960 23 July 1986 Divorced 30 May 1996 Sarah Ferguson Princess Beatrice of York None Princess Eugenie of York None Prince Edward, Earl of Wessex 10 March 1964 19 June 1999 Sophie Rhys - Jones Lady Louise Windsor None James, Viscount Severn None"
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__829358_754719||1||For \"Darley Ramon Torres\", identify the following: place of birth.||w092385,w062235,w018765",
+    "question_id": "2hop__829358_754719",
+    "hop": 1,
+    "question": "For \"Darley Ramon Torres\", identify the following: place of birth.",
+    "passages": [
+      {
+        "title": "Darley Ramon Torres",
+        "text": "Darley Ramon Torres (born 15 December 1989 in Pedro Leopoldo), commonly known as Darley, is a Brazilian footballer. He currently plays as a goalkeeper for Botafogo-SP, on loan from Tombense."
+      },
+      {
+        "title": "Diego Torres",
+        "text": "Diego Torres was born in Buenos Aires, Argentina. He's the son of popular argentine singer and actress Lolita Torres. In 1989, Torres' music career began with a band called \"\"La Marca.\"\" Later, he began his first steps on TV starring in the successful TV series \"\"La Banda del Golden Rocket\"\" which stayed on air for three years. He loves soccer. Torres has won 3 awards along with 17 nominations for the Latin Grammys."
+      },
+      {
+        "title": "Ambrosio Guillen",
+        "text": "Ambrosio Guillen was born on December 7, 1929 in La Junta, Colorado. He came from a Mexican American family and grew up in El Paso, Texas where he attended Bowie High School."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__829358_754719||2||For \"Pedro Leopoldo\", identify the following: located in the administrative territorial entity.||w070671,w028471,w062102",
+    "question_id": "2hop__829358_754719",
+    "hop": 2,
+    "question": "For \"Pedro Leopoldo\", identify the following: located in the administrative territorial entity.",
+    "passages": [
+      {
+        "title": "Granados, Baja Verapaz",
+        "text": "Granados is a municipality in the Baja Verapaz department of Guatemala. It was named Granados in honor of former president Miguel Garc\u00eda Granados in 1893."
+      },
+      {
+        "title": "Chalatenango, Chalatenango",
+        "text": "Chalatenango (known as \"Chalate\" by locals) is a town and municipality in the Chalatenango department of El Salvador. It is the capital of the department."
+      },
+      {
+        "title": "Aguachica",
+        "text": "Aguachica (), is a small city and municipality in the southern region of the Cesar Department, Colombia. It was officially founded on August 16, 1748, by Jos\u00e9 L\u00e1zaro de Rivera."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__829358_754719||2||For \"Pedro Leopoldo\", identify the following: located in the administrative territorial entity.||w000740,w092384,w084476",
+    "question_id": "2hop__829358_754719",
+    "hop": 2,
+    "question": "For \"Pedro Leopoldo\", identify the following: located in the administrative territorial entity.",
+    "passages": [
+      {
+        "title": "Bogot\u00e1",
+        "text": "Bogot\u00e1 (/ \u02c8bo\u028a\u0261\u0259t\u0251\u02d0 /, / \u02ccb\u0252\u0261\u0259\u02c8t\u0251\u02d0 /, / \u02ccbo\u028a - /; Spanish pronunciation: (bo\u0263o\u02c8ta) (listen)), officially Bogot\u00e1, Distrito Capital, abbreviated Bogot\u00e1, D.C., and formerly known as Santaf\u00e9 de Bogot\u00e1 between 1991 and 2000, is the capital and largest city of Colombia, administered as the Capital District, although often thought of as part of Cundinamarca. Bogot\u00e1 is a territorial entity of the first order, with the same administrative status as the departments of Colombia. It is the political, economic, administrative, industrial, artistic, cultural, and sports center of the country."
+      },
+      {
+        "title": "Chico Xavier",
+        "text": "Xavier was born in the city of Pedro Leopoldo, State of Minas Gerais and is popularly known as \"Chico Xavier\" (\"Chico\" is the Portuguese nickname for \"Francisco\"). Xavier called his spiritual guide Emmanuel, who according to Xavier, lived in ancient Rome as Senator Publius Lentulus, was reincarnated in Spain as Father Damien, and later as a professor at the Sorbonne."
+      },
+      {
+        "title": "Minsk Region",
+        "text": "Minsk Region or Minsk Voblas\u0107 or Minsk Oblast (, \"Minskaja vob\u0142as\u0107\" ; , \"Minskaja oblastj\") is one of the regions of Belarus. Its administrative center is Minsk, although it is a separate administrative territorial entity of Belarus. As of 2011, the region's population is 1,411,500."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__403580_37168||1||For \"Said Ashour\", identify the following: employer.||w092917,w027742,w093898",
+    "question_id": "2hop__403580_37168",
+    "hop": 1,
+    "question": "For \"Said Ashour\", identify the following: employer.",
+    "passages": [
+      {
+        "title": "Said Ashour",
+        "text": "Said A. Ashour (\u0633\u0639\u064a\u062f \u0639\u0628\u062f \u0627\u0644\u0641\u062a\u0627\u062d \u0639\u0627\u0634\u0648\u0631; 1922\u20132009) was a professor of History in Cairo University, he authored some 22 books Partial listing of Ashour books and published numerous papers and articles over his long career. Dr. Ashour was Chair of the Middle Ages section for many decades at the History Departments of Cairo University, Beirut Arab University [Beirut Arab University] in Lebanon and Kuwait University. Dr. Ashour taught at Alexandria University and was a visiting Professor in several universities throughout the Middle East."
+      },
+      {
+        "title": "Ashish",
+        "text": "Ashish is a male given name. This name is most common in India and Nepal. It literally means blessing from the elderly or Aashirwaad (blessing)."
+      },
+      {
+        "title": "Identity (social science)",
+        "text": "The implications are multiple as various research traditions are now[when?] heavily utilizing the lens of identity to examine phenomena.[citation needed] One implication of identity and of identity construction can be seen in occupational settings. This becomes increasing challenging in stigmatized jobs or \"dirty work\" (Hughes, 1951). Tracy and Trethewey (2005) state that \"individuals gravitate toward and turn away from particular jobs depending in part, on the extent to which they validate a \"preferred organizational self\" (Tracy & Tretheway 2005, p. 169). Some jobs carry different stigmas or acclaims. In her analysis Tracy uses the example of correctional officers trying to shake the stigma of \"glorified maids\" (Tracy & Tretheway 2005). \"The process by which people arrive at justifications of and values for various occupational choices.\" Among these are workplace satisfaction and overall quality of life (Tracy & Scott 2006, p. 33). People in these types of jobs are forced to find ways in order to create an identity they can live with. \"Crafting a positive sense of self at work is more challenging when one's work is considered \"dirty\" by societal standards\" (Tracy & Scott 2006, p. 7). \"In other words, doing taint management is not just about allowing the employee to feel good in that job. \"If employees must navigate discourses that question the viability of their work, and/ or experience obstacles in managing taint through transforming dirty work into a badge of honor, it is likely they will find blaming the client to be an efficacious route in affirming their identity\" (Tracy & Scott 2006, p. 33)."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__403580_37168||2||According to QS World University Rankings where does Cairo University rank?||w092869,w019293,w007538",
+    "question_id": "2hop__403580_37168",
+    "hop": 2,
+    "question": "According to QS World University Rankings where does Cairo University rank?",
+    "passages": [
+      {
+        "title": "Egypt",
+        "text": "Cairo University is ranked as 401-500 according to the Academic Ranking of World Universities (Shanghai Ranking) and 551-600 according to QS World University Rankings. American University in Cairo is ranked as 360 according to QS World University Rankings and Al-Azhar University, Alexandria University and Ain Shams University fall in the 701+ range. Egypt is currently opening new research institutes for the aim of modernising research in the nation, the most recent example of which is Zewail City of Science and Technology."
+      },
+      {
+        "title": "London",
+        "text": "A number of world-leading education institutions are based in London. In the 2014/15 QS World University Rankings, Imperial College London is ranked joint 2nd in the world (alongside The University of Cambridge), University College London (UCL) is ranked 5th, and King's College London (KCL) is ranked 16th. The London School of Economics has been described as the world's leading social science institution for both teaching and research. The London Business School is considered one of the world's leading business schools and in 2015 its MBA programme was ranked second best in the world by the Financial Times."
+      },
+      {
+        "title": "University of al-Qarawiyyin",
+        "text": "The University of al - Qarawiyyin, also written Al Quaraouiyine or Al - Karaouine (Arabic: \u062c\u0627\u0645\u0639\u0629 \u0627\u0644\u0642\u0631\u0648\u064a\u064a\u0646 \u200e; Berber: \u2d5c\u2d49\u2d4e\u2d63\u2d33\u2d49\u2d37\u2d30 \u2d4f \u2d4d\u2d47\u2d30\u2d55\u2d30\u2d61\u2d49\u2d62\u2d62\u2d49\u2d4f; French: Universit\u00e9 Al Quaraouiyine), is a university located in Fez, Morocco. It is the oldest existing, continually operating and the first degree - awarding educational institution in the world according to UNESCO and Guinness World Records and is sometimes referred to as the oldest university. It was founded by Fatima al - Fihri in 859 with an associated madrasa, which subsequently became one of the leading spiritual and educational centers of the historic Muslim world. It was incorporated into Morocco's modern state university system in 1963."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__159215_779396||1||Who wrote about the rioting being a dividing factor within Birmingham?||w085716,w045796,w085715",
+    "question_id": "2hop__159215_779396",
+    "hop": 1,
+    "question": "Who wrote about the rioting being a dividing factor within Birmingham?",
+    "passages": [
+      {
+        "title": "Priestley Riots",
+        "text": "While the riots were not initiated by Prime Minister William Pitt's administration, the national government was slow to respond to the Dissenters' pleas for help. Local Birmingham officials seem to have been involved in the planning of the riots, and they were later reluctant to prosecute any ringleaders. Industrialist James Watt wrote that the riots \"divided [Birmingham] into two parties who hate one another mortally\". Those who had been attacked gradually left, leaving Birmingham a more conservative city than it had been throughout the eighteenth century."
+      },
+      {
+        "title": "1985 Brixton riot",
+        "text": "The Brixton riot of 1985 started on 28 September in Lambeth in South London. It was the second major riot that the area had witnessed in the space of four years, the last in 1981. It was sparked by the shooting of Dorothy \"Cherry\" Groce by the Metropolitan Police, while they sought her 21-year-old son Michael Groce in relation to a suspected firearms offence; they believed Michael Groce was hiding in his mother's home."
+      },
+      {
+        "title": "Out of the Ashes (book)",
+        "text": "Out of the Ashes: Britain After the Riots is a 2011 book by the British Labour Party politician David Lammy about the 2011 England riots."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__159215_779396||2||For \"James Watt\", identify the following: educated at.||w085722,w053814,w041254",
+    "question_id": "2hop__159215_779396",
+    "hop": 2,
+    "question": "For \"James Watt\", identify the following: educated at.",
+    "passages": [
+      {
+        "title": "James Watt",
+        "text": "While working as an instrument maker at the University of Glasgow, Watt became interested in the technology of steam engines. He realised that contemporary engine designs wasted a great deal of energy by repeatedly cooling and reheating the cylinder. Watt introduced a design enhancement, the separate condenser, which avoided this waste of energy and radically improved the power, efficiency, and cost-effectiveness of steam engines. Eventually he adapted his engine to produce rotary motion, greatly broadening its use beyond pumping water."
+      },
+      {
+        "title": "Watt steam engine",
+        "text": "The Watt steam engine (alternatively known as the Boulton and Watt steam engine) was the first type of steam engine to make use of a separate condenser. It was a vacuum or ``atmospheric ''engine using steam at a pressure just above atmospheric to create a partial vacuum beneath the piston. The difference between atmospheric pressure above the piston and the partial vacuum below drove the piston down the cylinder. James Watt avoided the use of high pressure steam because of safety concerns. Watt's design became synonymous with steam engines, due in no small part to his business partner, Matthew Boulton."
+      },
+      {
+        "title": "Newcomen atmospheric engine",
+        "text": "James Watt's later engine design was an improved version of the Newcomen engine that roughly doubled fuel efficiency. Many atmospheric engines were converted to the Watt design, for a price based on a fraction of the savings in fuel. As a result, Watt is today better known than Newcomen in relation to the origin of the steam engine."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__159215_779396||2||For \"James Watt\", identify the following: educated at.||w085722,w018455,w053818",
+    "question_id": "2hop__159215_779396",
+    "hop": 2,
+    "question": "For \"James Watt\", identify the following: educated at.",
+    "passages": [
+      {
+        "title": "James Watt",
+        "text": "While working as an instrument maker at the University of Glasgow, Watt became interested in the technology of steam engines. He realised that contemporary engine designs wasted a great deal of energy by repeatedly cooling and reheating the cylinder. Watt introduced a design enhancement, the separate condenser, which avoided this waste of energy and radically improved the power, efficiency, and cost-effectiveness of steam engines. Eventually he adapted his engine to produce rotary motion, greatly broadening its use beyond pumping water."
+      },
+      {
+        "title": "James Jupp",
+        "text": "James Jupp was born in Croydon, England, and was educated at the London School of Economics between 1951 and 1956. He held teaching posts in Political Science at the University of Melbourne, the University of York (England), the University of Waterloo (Canada) and the University of Canberra."
+      },
+      {
+        "title": "Steam engine",
+        "text": "In 1781 Scottish engineer James Watt patented a steam engine that produced continuous rotary motion. Watt's ten - horsepower engines enabled a wide range of manufacturing machinery to be powered. The engines could be sited anywhere that water and coal or wood fuel could be obtained. By 1883, engines that could provide 10,000 hp had become feasible. The stationary steam engine was a key component of the Industrial Revolution, allowing factories to locate where water power was unavailable. The atmospheric engines of Newcomen and Watt were large compared to the amount of power they produced, but high - pressure steam engines were light enough to be applied to vehicles such as traction engines and the railway locomotives."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__807257_590611||1||For \"Michael Knight\", identify the following: present in work.||w088250,w020377,w002040",
+    "question_id": "2hop__807257_590611",
+    "hop": 1,
+    "question": "For \"Michael Knight\", identify the following: present in work.",
+    "passages": [
+      {
+        "title": "Michael Knight (Knight Rider)",
+        "text": "Michael Knight is a fictional character and the protagonist of the 1980s television series \"Knight Rider\", played by David Hasselhoff. The character first appeared in the opening scenes as Michael Long, played by Larry Anderson in the beginning of the pilot."
+      },
+      {
+        "title": "Christopher Knight (actor)",
+        "text": "Christopher Anton Knight (born November 7, 1957) is an American actor, comedian and businessman. He is known for playing Peter Brady on the 1970s series \"The Brady Bunch\". He has since gone on to become a successful businessman and enjoyed a semi-resurgence in the public eye with television appearances in the 2000s. His father, Edward Knight, was also an actor."
+      },
+      {
+        "title": "The British at Work",
+        "text": "The British at Work is a four-part BBC Two documentary series, broadcast in 2011. It is presented by Kirsty Young."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__144763_599630||1||What is the city of birth of Zhu Qinan?||w012954,w077933,w012951",
+    "question_id": "2hop__144763_599630",
+    "hop": 1,
+    "question": "What is the city of birth of Zhu Qinan?",
+    "passages": [
+      {
+        "title": "Zhu Qinan",
+        "text": "Zhu Qinan (; born November 15, 1984 in Wenzhou, Zhejiang) is a male Chinese sport shooter. He won the gold medal at the 2004 Athens Olympics in the Men's 10 m Air Rifle event and a silver medal at the 2008 Beijing Olympics in the Men's 10 m Air Rifle event. Zhu currently is studying at Zhejiang University."
+      },
+      {
+        "title": "Qin Shi Huang",
+        "text": "Qin Shi Huang (Chinese: \u79e6\u59cb\u7687; literally: ``First Emperor of Qin '', pronunciation (help info); 18 February 259 BC -- 10 September 210 BC) was the founder of the Qin dynasty and was the first emperor of a unified China. He was born Ying Zheng (\u5b34\u653f) or Zhao Zheng (\u8d99\u653f), a prince of the state of Qin. He became Zheng, the King of Qin (\u79e6\u738b\u653f) when he was thirteen, then China's first emperor when he was 38 after the Qin had conquered all of the other Warring States and unified all of China in 221 BC. Rather than maintain the title of`` king'' (\u738b w\u00e1ng) borne by the previous Shang and Zhou rulers, he ruled as the First Emperor (\u59cb\u7687\u5e1d) of the Qin dynasty from 220 to 210 BC. His self - invented title ``emperor ''(\u7687\u5e1d hu\u00e1ngd\u00ec), as indicated by his use of the word`` First'', would continue to be borne by Chinese rulers for the next two millennia."
+      },
+      {
+        "title": "Zhu De",
+        "text": "Zhu De (Chu Teh; Chinese: \u6731\u5fb7; pinyin: Zh\u016b D\u00e9; pronounced (\u0288\u0282\u00fa t\u0264\u030c); 1 December 1886 -- 6 July 1976) was a Chinese general, warlord, politician, revolutionary and one of the pioneers of the Communist Party of China. Born poor in 1886 in Sichuan, he was adopted by a wealthy uncle at age nine; this prosperity provided him a superior early education that led to his admission into a military academy. After his time at the academy, he joined a rebel army and soon became a warlord. It was after this period that he adopted communism. He ascended through the ranks of the Chinese Red Army as it closed in on securing the nation. By the time China was under Mao's control, Zhu was a high - ranking official within the Communist Party of China. He served as Commander - in - Chief of the Eighth Route Army during the Second Sino - Japanese War. In 1955 he became one of the Ten Marshals of the People's Liberation Army, of which he is regarded as the principal founder. Zhu remained a prominent political figure until his death in 1976. As the chairman of the Standing Committee of the National People's Congress from 1975 - 76, Zhu was the head of state of the People's Republic of China."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__144763_599630||2||For \"Wenzhou\", identify the following: contains administrative territorial entity.||w053137,w087723,w012145",
+    "question_id": "2hop__144763_599630",
+    "hop": 2,
+    "question": "For \"Wenzhou\", identify the following: contains administrative territorial entity.",
+    "passages": [
+      {
+        "title": "List of administrative divisions of Fujian",
+        "text": "Fujian is a province of China, with the vast majority administered by the People's Republic of China (PRC), and the offshore islands of Kinmen (Jinmen/Quemoy) and Matsu (Mazu) administered by the Republic of China (ROC) on Taiwan."
+      },
+      {
+        "title": "Zhejiang",
+        "text": "Zhejiang (help\u00b7info), formerly romanized as Chekiang, is an eastern coastal province of China. Zhejiang is bordered by Jiangsu province and Shanghai municipality to the north, Anhui province to the northwest, Jiangxi province to the west, and Fujian province to the south; to the east is the East China Sea, beyond which lie the Ryukyu Islands of Japan."
+      },
+      {
+        "title": "Nanjing",
+        "text": "Nanjing ( listen; Chinese: \u5357\u4eac, \"Southern Capital\") is the city situated in the heartland of lower Yangtze River region in China, which has long been a major centre of culture, education, research, politics, economy, transport networks and tourism. It is the capital city of Jiangsu province of People's Republic of China and the second largest city in East China, with a total population of 8,216,100, and legally the capital of Republic of China which lost the mainland during the civil war. The city whose name means \"Southern Capital\" has a prominent place in Chinese history and culture, having served as the capitals of various Chinese dynasties, kingdoms and republican governments dating from the 3rd century AD to 1949. Prior to the advent of pinyin romanization, Nanjing's city name was spelled as Nanking or Nankin. Nanjing has a number of other names, and some historical names are now used as names of districts of the city, and among them there is the name Jiangning (\u6c5f\u5be7), whose former character Jiang (\u6c5f, River) is the former part of the name Jiangsu and latter character Ning (\u5be7, simplified form \u5b81, Peace) is the short name of Nanjing. When being the capital of a state, for instance, ROC, Jing (\u4eac) is adopted as the abbreviation of Nanjing. Although as a city located in southern part of China becoming Chinese national capital as early as in Jin dynasty, the name Nanjing was designated to the city in Ming dynasty, about a thousand years later. Nanjing is particularly known as Jinling (\u91d1\u9675, literally meaning Gold Mountain) and the old name has been used since the Warring States Period in Zhou Dynasty."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__144763_599630||2||For \"Wenzhou\", identify the following: contains administrative territorial entity.||w000740,w096551,w084476",
+    "question_id": "2hop__144763_599630",
+    "hop": 2,
+    "question": "For \"Wenzhou\", identify the following: contains administrative territorial entity.",
+    "passages": [
+      {
+        "title": "Bogot\u00e1",
+        "text": "Bogot\u00e1 (/ \u02c8bo\u028a\u0261\u0259t\u0251\u02d0 /, / \u02ccb\u0252\u0261\u0259\u02c8t\u0251\u02d0 /, / \u02ccbo\u028a - /; Spanish pronunciation: (bo\u0263o\u02c8ta) (listen)), officially Bogot\u00e1, Distrito Capital, abbreviated Bogot\u00e1, D.C., and formerly known as Santaf\u00e9 de Bogot\u00e1 between 1991 and 2000, is the capital and largest city of Colombia, administered as the Capital District, although often thought of as part of Cundinamarca. Bogot\u00e1 is a territorial entity of the first order, with the same administrative status as the departments of Colombia. It is the political, economic, administrative, industrial, artistic, cultural, and sports center of the country."
+      },
+      {
+        "title": "Sanjiang Church",
+        "text": "Sanjiang Church (\u4e09\u6c5f\u57fa\u7763\u6559\u5802) was a Christian church located in Yongjia County, near Wenzhou, in Zhejiang Province, China. The church was completed in December 2013. The city of Wenzhou is a port city believed to have China's largest Christian community. Local Christians claim as many as 15 percent of the residents Christians with the majority being Protestant. British missionary George Stott had set up churches in this area towards the end of the 19th century."
+      },
+      {
+        "title": "Minsk Region",
+        "text": "Minsk Region or Minsk Voblas\u0107 or Minsk Oblast (, \"Minskaja vob\u0142as\u0107\" ; , \"Minskaja oblastj\") is one of the regions of Belarus. Its administrative center is Minsk, although it is a separate administrative territorial entity of Belarus. As of 2011, the region's population is 1,411,500."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__223823_29905||1||For \"Canadian Broadcasting Centre\", identify the following: owned by.||w096186,w082107,w092687",
+    "question_id": "2hop__223823_29905",
+    "hop": 1,
+    "question": "For \"Canadian Broadcasting Centre\", identify the following: owned by.",
+    "passages": [
+      {
+        "title": "CKRD-FM",
+        "text": "Owned by Touch Canada Broadcasting (2006) Inc. (the general partner) and 1188011 Alberta Ltd. and Touch Canada Broadcasting Inc. (the limited partners), carrying on business as Touch Canada Broadcasting Limited Partnership, the station received Canadian Radio-television and Telecommunications Commission on December 8, 2009."
+      },
+      {
+        "title": "CKXC-FM",
+        "text": "CKXC-FM is a Canadian radio station broadcasting at 93.5 FM in Kingston, Ontario owned by Rogers Media. The station currently broadcasts a country music format branded as Country 93.5."
+      },
+      {
+        "title": "CBC Television",
+        "text": "Most CBC television stations, including those in the major cities, are owned and operated by the CBC itself. CBC O&O stations operate as a mostly seamless national service with few deviations from the main network schedule, although there are some regional differences from time to time. For on-air identification, most CBC stations use the CBC brand rather than their call letters, not identifying themselves specifically until sign-on or sign-off (though some, like Toronto's CBLT, do not ID themselves at all except through PSIP). All CBC O&O stations have a standard call letter naming convention, in that the first two letters are \"CB\" (an ITU prefix allocated not to Canada, but to Chile) and the last letter is \"T\". Only the third letter varies from market to market; however, that letter is typically the same as the third letter of the CBC Radio One and CBC Radio 2 stations in the same market. An exception to this rule are the CBC North stations in Yellowknife, Whitehorse and Iqaluit, whose call signs begin with \"CF\" due to their historic association with the CBC's Frontier Coverage Package prior to the advent of microwave and satellite broadcasting."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__61752_54024||1||who was on the throne when macbeth was written||w011383,w033363,w095730",
+    "question_id": "2hop__61752_54024",
+    "hop": 1,
+    "question": "who was on the throne when macbeth was written",
+    "passages": [
+      {
+        "title": "Lulach",
+        "text": "Lulach was the son of Gruoch of Scotland, from her first marriage to Gille Coemg\u00e1in, Mormaer of Moray, and thus the stepson of Macbeth (Mac Bethad mac Findla\u00edch). Following the death of Macbeth at the Battle of Lumphanan on 15 August 1057, the king's followers placed Lulach on the throne. He has the distinction of being the first king of Scotland of whom there are coronation details available: he was crowned, probably on 8 September 1057 at Scone. Lulach appears to have been a weak king, as his nicknames suggest, and ruled only for a few months before being assassinated and usurped by Malcolm III."
+      },
+      {
+        "title": "Macbeth",
+        "text": "Macbeth (/ m\u0259k\u02c8b\u025b\u03b8 /; full title The Tragedy of Macbeth) is a tragedy by William Shakespeare; it is thought to have been first performed in 1606. It dramatises the damaging physical and psychological effects of political ambition on those who seek power for its own sake. Of all the plays that Shakespeare wrote during the reign of James I, who was patron of Shakespeare's acting company, Macbeth most clearly reflects the playwright's relationship with his sovereign. It was first published in the Folio of 1623, possibly from a prompt book, and is Shakespeare's shortest tragedy."
+      },
+      {
+        "title": "Macbeth",
+        "text": "While Duncan is asleep, Macbeth stabs him, despite his doubts and a number of supernatural portents, including a hallucination of a bloody dagger. He is so shaken that Lady Macbeth has to take charge. In accordance with her plan, she frames Duncan's sleeping servants for the murder by placing bloody daggers on them. Early the next morning, Lennox, a Scottish nobleman, and Macduff, the loyal Thane of Fife, arrive. A porter opens the gate and Macbeth leads them to the king's chamber, where Macduff discovers Duncan's body. Macbeth murders the guards to prevent them from professing their innocence, but claims he did so in a fit of anger over their misdeeds. Duncan's sons Malcolm and Donalbain flee to England and Ireland, respectively, fearing that whoever killed Duncan desires their demise as well. The rightful heirs' flight makes them suspects and Macbeth assumes the throne as the new King of Scotland as a kinsman of the dead king. Banquo reveals this to the audience, and while sceptical of the new King Macbeth, he remembers the witches' prophecy about how his own descendants would inherit the throne; this makes him suspicious of Macbeth."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__161151_42352||1||Where can bison antiquus be found?||w075267,w085417,w064441",
+    "question_id": "2hop__161151_42352",
+    "hop": 1,
+    "question": "Where can bison antiquus be found?",
+    "passages": [
+      {
+        "title": "Bison antiquus",
+        "text": "Bison antiquus, the ancient or antique bison, is an extinct species of bison that lived in North America until around 10,000 years ago (ya). It was one of the most common large herbivores on the North American continent during the late Pleistocene, and is a direct ancestor of the living American bison."
+      },
+      {
+        "title": "Bison antiquus",
+        "text": "During the later Pleistocene epoch, between 240,000 and 220,000 years ago, steppe wisent (B. priscus) migrated from Siberia into Alaska across the Bering Land Bridge. Bison priscus inhabited northern North America throughout the remainder of the Pleistocene. In western North America, B. priscus evolved into long-horned bison, B. latifrons, which then evolved into B. antiquus. The larger B. latifrons appears to have died out by about 20,000 ya. After the extinction of B. latifrons, B. antiquus became increasingly abundant in parts of midcontinent North America from 18,000 ya until about 10,000 ya, after which the species appears to have given rise to the living species, B. bison. B. antiquus is the most commonly recovered large mammalian herbivore from the La Brea tar pits.B. antiquus was taller, had larger bones and horns, and was 15-25% larger overall than modern bison. It reached up to 2.27 m (7.5 ft) tall, 4.6 m (15 ft) long, and a weight of 1,588 kg (3500 lb). From tip to tip, the horns of B. antiquus measured about 3 ft (nearly 1 m)."
+      },
+      {
+        "title": "Saiga antelope",
+        "text": "They also lived in Beringian North America during the Pleistocene. Today, the dominant subspecies (S. t. tatarica) is only found in one location in Russia (in the Republic of Kalmykia and Astrakhan Oblast) and three areas in Kazakhstan (the Ural, Ustiurt, and Betpak-Dala populations). A proportion of the Ustiurt population migrates south to Uzbekistan and occasionally Turkmenistan in winter. It is extinct in the People's Republic of China and southwestern Mongolia. It was hunted extensively in Romania and Moldova until it became extinct in those regions at the end of the 18th century. The Mongolian subspecies (S. t. mongolica) is found only in western Mongolia."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__161151_42352||1||Where can bison antiquus be found?||w075267,w085417,w061244",
+    "question_id": "2hop__161151_42352",
+    "hop": 1,
+    "question": "Where can bison antiquus be found?",
+    "passages": [
+      {
+        "title": "Bison antiquus",
+        "text": "Bison antiquus, the ancient or antique bison, is an extinct species of bison that lived in North America until around 10,000 years ago (ya). It was one of the most common large herbivores on the North American continent during the late Pleistocene, and is a direct ancestor of the living American bison."
+      },
+      {
+        "title": "Bison antiquus",
+        "text": "During the later Pleistocene epoch, between 240,000 and 220,000 years ago, steppe wisent (B. priscus) migrated from Siberia into Alaska across the Bering Land Bridge. Bison priscus inhabited northern North America throughout the remainder of the Pleistocene. In western North America, B. priscus evolved into long-horned bison, B. latifrons, which then evolved into B. antiquus. The larger B. latifrons appears to have died out by about 20,000 ya. After the extinction of B. latifrons, B. antiquus became increasingly abundant in parts of midcontinent North America from 18,000 ya until about 10,000 ya, after which the species appears to have given rise to the living species, B. bison. B. antiquus is the most commonly recovered large mammalian herbivore from the La Brea tar pits.B. antiquus was taller, had larger bones and horns, and was 15-25% larger overall than modern bison. It reached up to 2.27 m (7.5 ft) tall, 4.6 m (15 ft) long, and a weight of 1,588 kg (3500 lb). From tip to tip, the horns of B. antiquus measured about 3 ft (nearly 1 m)."
+      },
+      {
+        "title": "Cooper Bison Kill Site",
+        "text": "The Cooper Bison Kill Site is an archaeological site near Fort Supply in Harper County, Oklahoma, United States. Located along the Beaver River, it was explored in 1993 and 1994 and found to contain artifacts of the Folsom tradition, including arrowheads. It is believed that these artifacts are the results of hunters killing bison in an arroyo. The hunters of this culture found the site continuously useful; the known artifacts are believed to be the results of three different hunts."
+      }
+    ],
+    "reason": "p5_hop1_recovery"
+  },
+  {
+    "context_key": "2hop__207597_63853||1||For \"Caledon River\", identify the following: mouth of the watercourse.||w090468,w095935,w016510",
+    "question_id": "2hop__207597_63853",
+    "hop": 1,
+    "question": "For \"Caledon River\", identify the following: mouth of the watercourse.",
+    "passages": [
+      {
+        "title": "Plymouth",
+        "text": "The settlement of Plympton, further up the River Plym than the current Plymouth, was also an early trading port, but the river silted up in the early 11th century and forced the mariners and merchants to settle at the current day Barbican near the river mouth. At the time this village was called Sutton, meaning south town in Old English. The name Plym Mouth, meaning \"mouth of the River Plym\" was first mentioned in a Pipe Roll of 1211. The name Plymouth first officially replaced Sutton in a charter of King Henry VI in 1440. See Plympton for the derivation of the name Plym."
+      },
+      {
+        "title": "Yukon River",
+        "text": "The Yukon River is a major watercourse of northwestern North America. The river's source is in British Columbia, Canada, from which it flows through the Canadian Yukon Territory (itself named after the river). The lower half of the river lies in the U.S. state of Alaska. The river is long and empties into the Bering Sea at the Yukon\u2013Kuskokwim Delta. The average flow is 6,430 m/s (227,000\u00a0ft/s). The total drainage area is 832,700\u00a0km (321,500\u00a0mi), of which 323,800\u00a0km (126,300\u00a0mi) is in Canada. The total area is more than 25% larger than Texas or Alberta."
+      },
+      {
+        "title": "Capel River",
+        "text": "An artificial river mouth was cut through the sand dunes adjacent to the Stirling Wetlands in 1880 to allow it to flow directly into Geographe Bay."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__207597_63853||1||For \"Caledon River\", identify the following: mouth of the watercourse.||w020680,w023722,w016510",
+    "question_id": "2hop__207597_63853",
+    "hop": 1,
+    "question": "For \"Caledon River\", identify the following: mouth of the watercourse.",
+    "passages": [
+      {
+        "title": "Orange River",
+        "text": "Orange Gariep, Oranje, Senqu River Sunset over the Orange River near Upington in the Northern Cape Countries Lesotho, South Africa, Namibia Tributaries - right Caledon River, Vaal River, Fish River (Namibia) Landmarks Gariep Dam, Augrabies Falls Source Thaba Putsoa - location Maloti Mountains (Drakensberg), Lesotho - elevation 3,350 m (10,991 ft) Mouth Alexander Bay - location Atlantic Ocean Length 2,200 km (1,367 mi) Basin 973,000 km (375,677 sq mi) Discharge - average 365 m / s (12,890 cu ft / s) The course and watershed of the Orange River, Caledon River and Vaal River. This map shows a conservative border for the watershed. Specifically, the Kalahari basin is excluded, as some sources say it is endorheic. Some other sources using computational methods show a basin which includes parts of Botswana (and hence of the Kalahari)."
+      },
+      {
+        "title": "Upper Orange Water Management Area",
+        "text": "Upper Orange WMA, or Upper Orange Water Management Area (coded: 13), Includes the following major rivers: the Modder River, Riet River, Caledon River and Orange River, and covers the following Dams:"
+      },
+      {
+        "title": "Capel River",
+        "text": "An artificial river mouth was cut through the sand dunes adjacent to the Stirling Wetlands in 1880 to allow it to flow directly into Geographe Bay."
+      }
+    ],
+    "reason": "p5_hop1_recovery"
+  },
+  {
+    "context_key": "2hop__434218_29905||1||For \"Don Newman\", identify the following: employer.||w028393,w096198,w003337",
+    "question_id": "2hop__434218_29905",
+    "hop": 1,
+    "question": "For \"Don Newman\", identify the following: employer.",
+    "passages": [
+      {
+        "title": "Newman, California",
+        "text": "Newman is a city in Stanislaus County, California, United States. The population was 10,224 at the 2010 census, up from 7,093 at the 2000 census. It is part of the Modesto Metropolitan Statistical Area. Founded by Simon Newman in 1888, the City of Newman is part of the west side of California's Central Valley. Known for its annual Fall Festival and small-town charm, the City of Newman retains its rural flavor while keeping up with larger and more urbanized communities. The city is under a mandate from the county's Local Agency Formation Commission to adopt an agricultural land preservation strategy. The city could approve an urban growth limit policy that would establish the sphere of influence boundary lasting for 25 years."
+      },
+      {
+        "title": "Don Newman (broadcaster)",
+        "text": "During major political events in the United States, he anchored coverage of it from the Canadian Embassy in Washington. The only events he did not anchor from Washington were the State of the Union addresses and the state funeral of Reagan. He anchored coverage of both those events from the CBC Ottawa bureau, where his daily politics program is based."
+      },
+      {
+        "title": "Frederic G. Donner",
+        "text": "He graduated from the University of Michigan with a degree in economics, worked briefly for a Chicago accounting firm, and then joined General Motors's New York staff as an accountant in 1926, and worked there for 32 years."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__434218_29905||2||How many of CBC Ottawa bureau 's mandatory transmitters were updated before the deadline?||w092675,w092676,w092679",
+    "question_id": "2hop__434218_29905",
+    "hop": 2,
+    "question": "How many of CBC Ottawa bureau 's mandatory transmitters were updated before the deadline?",
+    "passages": [
+      {
+        "title": "CBC Television",
+        "text": "On August 18, 2011, the CRTC issued a decision that allows CBC's mandatory market rebroadcasting transmitters in analogue to remain on-air until August 31, 2012. Before that deadline, CBC's licence renewal process would take place and CBC's digital transition plans would be examined as part of that process. The requirement remains for all of CBC's full-power transmitters occupying channels 52 to 69 to either relocate to channels 2 to 51 or become low-power transmitters. In some cases, CBC has opted to reduce the power of existing transmitters to low-power transmitters, which will result in signal loss for some viewers."
+      },
+      {
+        "title": "CBC Television",
+        "text": "While its fellow Canadian broadcasters converted most of their transmitters to digital by the Canadian digital television transition deadline of August 31, 2011, CBC converted only about half of the analogue transmitters in mandatory areas to digital (15 of 28 markets with CBC Television stations, and 14 of 28 markets with T\u00e9l\u00e9vision de Radio-Canada stations). Due to financial difficulties reported by the corporation, the corporation published digital transition plans for none of its analogue retransmitters in mandatory markets to be converted to digital by the deadline. Under this plan, communities that receive analogue signals by rebroadcast transmitters in mandatory markets would lose their over-the-air signals as of the deadline. Rebroadcast transmitters account for 23 of the 48 CBC and Radio-Canada transmitters in mandatory markets. Mandatory markets losing both CBC and Radio-Canada over-the-air signals include London, Ontario (metropolitan area population 457,000) and Saskatoon, Saskatchewan (metro area population 257,000). In both of those markets, the corporation's television transmitters are the only ones that were not planned to be converted to digital by the deadline."
+      },
+      {
+        "title": "CBC Television",
+        "text": "On August 6, 2010, the CBC issued a press release stating that due to financial reasons, the CBC and Radio-Canada would only transition 27 transmitters total, one in each market where there was an originating station (i.e. a CBC or Radio-Canada television station located in that market). Further, the CBC stated in the release, that only 15 of the transmitters would be in place by August 31, 2011 due to lack of available funds, and that the remainder would not be on the air until as late as August 31, 2012. Additionally, the CBC stated in the release that it was asking the CRTC for permission to continue broadcasting in analogue until the identified transmitters for transition were up and running. At the time of the press release, only eight of the corporation's transmitters (four CBC and four Radio Canada) were broadcasting in digital."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__434218_29905||1||For \"Don Newman\", identify the following: employer.||w096198,w007789,w034923",
+    "question_id": "2hop__434218_29905",
+    "hop": 1,
+    "question": "For \"Don Newman\", identify the following: employer.",
+    "passages": [
+      {
+        "title": "Don Newman (broadcaster)",
+        "text": "During major political events in the United States, he anchored coverage of it from the Canadian Embassy in Washington. The only events he did not anchor from Washington were the State of the Union addresses and the state funeral of Reagan. He anchored coverage of both those events from the CBC Ottawa bureau, where his daily politics program is based."
+      },
+      {
+        "title": "Employer Identification Number",
+        "text": "The Employer Identification Number (EIN), also known as the Federal Employer Identification Number (FEIN) or the Federal Tax Identification Number, is a unique nine - digit number assigned by the Internal Revenue Service (IRS) to business entities operating in the United States for the purposes of identification. When the number is used for identification rather than employment tax reporting, it is usually referred to as a Taxpayer Identification Number (TIN), and when used for the purposes of reporting employment taxes, it is usually referred to as an EIN. These numbers are used for tax administration and must be not used for any other purpose. For example, the EIN should not be used in tax lien auction or sales, lotteries, etc."
+      },
+      {
+        "title": "Brad Carlton",
+        "text": "Brad Carlton is a fictional character from the CBS soap opera The Young and the Restless, portrayed by Don Diamont. The character became a mainstay on the series for over ten years. He was known for his relationships with Traci Abbott, Ashley Abbott and Victoria Newman, as well as his business rivalries with Jack Abbott and Victor Newman. In 2009, the character drowned in a frozen lake."
+      }
+    ],
+    "reason": "p5_hop1_recovery"
+  },
+  {
+    "context_key": "2hop__122565_37168||1||What is the name university that educated Mohamed Abu Hamed?||w049185,w007538,w093942",
+    "question_id": "2hop__122565_37168",
+    "hop": 1,
+    "question": "What is the name university that educated Mohamed Abu Hamed?",
+    "passages": [
+      {
+        "title": "Mohamed Abu Hamed",
+        "text": "Mohamed Abu Hamed Shaheen graduated from the Accounting Department, Faculty of Commerce, Cairo University in 1995. Following 11 September events in the US, Abu Hamed registered a Ph.D. thesis in \"Philosophy of Political Sciences and the Relation between Religion and Politics\". The aim was to monitor the history of how these religions affected the politics, whether this impact is negative or positive and how to prevent the overlapping of religion and politics. Shaheen works in designing and evaluating financial information and international control systems and auditing. He is registered with the Ministry of Finance as a Chartered Accountant. Abu Hamed owns an Egyptian joint-stock company named 'Life Concept' this is specialized in financial consultancies, strategic planning and financial crisis management."
+      },
+      {
+        "title": "University of al-Qarawiyyin",
+        "text": "The University of al - Qarawiyyin, also written Al Quaraouiyine or Al - Karaouine (Arabic: \u062c\u0627\u0645\u0639\u0629 \u0627\u0644\u0642\u0631\u0648\u064a\u064a\u0646 \u200e; Berber: \u2d5c\u2d49\u2d4e\u2d63\u2d33\u2d49\u2d37\u2d30 \u2d4f \u2d4d\u2d47\u2d30\u2d55\u2d30\u2d61\u2d49\u2d62\u2d62\u2d49\u2d4f; French: Universit\u00e9 Al Quaraouiyine), is a university located in Fez, Morocco. It is the oldest existing, continually operating and the first degree - awarding educational institution in the world according to UNESCO and Guinness World Records and is sometimes referred to as the oldest university. It was founded by Fatima al - Fihri in 859 with an associated madrasa, which subsequently became one of the leading spiritual and educational centers of the historic Muslim world. It was incorporated into Morocco's modern state university system in 1963."
+      },
+      {
+        "title": "Suliman Bashear",
+        "text": "Suliman Bashear PhD (, Sulaym\u0101n Bash\u012br, ; 1947\u2013October 1991) was a leading Druze Arab scholar and professor, who taught at Birzeit University, An-Najah National University, and the Hebrew University of Jerusalem. Bashear was noted for his work on the early historiography of Islam."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__122565_37168||2||According to QS World University Rankings where does Cairo University rank?||w092869,w019293,w007538",
+    "question_id": "2hop__122565_37168",
+    "hop": 2,
+    "question": "According to QS World University Rankings where does Cairo University rank?",
+    "passages": [
+      {
+        "title": "Egypt",
+        "text": "Cairo University is ranked as 401-500 according to the Academic Ranking of World Universities (Shanghai Ranking) and 551-600 according to QS World University Rankings. American University in Cairo is ranked as 360 according to QS World University Rankings and Al-Azhar University, Alexandria University and Ain Shams University fall in the 701+ range. Egypt is currently opening new research institutes for the aim of modernising research in the nation, the most recent example of which is Zewail City of Science and Technology."
+      },
+      {
+        "title": "London",
+        "text": "A number of world-leading education institutions are based in London. In the 2014/15 QS World University Rankings, Imperial College London is ranked joint 2nd in the world (alongside The University of Cambridge), University College London (UCL) is ranked 5th, and King's College London (KCL) is ranked 16th. The London School of Economics has been described as the world's leading social science institution for both teaching and research. The London Business School is considered one of the world's leading business schools and in 2015 its MBA programme was ranked second best in the world by the Financial Times."
+      },
+      {
+        "title": "University of al-Qarawiyyin",
+        "text": "The University of al - Qarawiyyin, also written Al Quaraouiyine or Al - Karaouine (Arabic: \u062c\u0627\u0645\u0639\u0629 \u0627\u0644\u0642\u0631\u0648\u064a\u064a\u0646 \u200e; Berber: \u2d5c\u2d49\u2d4e\u2d63\u2d33\u2d49\u2d37\u2d30 \u2d4f \u2d4d\u2d47\u2d30\u2d55\u2d30\u2d61\u2d49\u2d62\u2d62\u2d49\u2d4f; French: Universit\u00e9 Al Quaraouiyine), is a university located in Fez, Morocco. It is the oldest existing, continually operating and the first degree - awarding educational institution in the world according to UNESCO and Guinness World Records and is sometimes referred to as the oldest university. It was founded by Fatima al - Fihri in 859 with an associated madrasa, which subsequently became one of the leading spiritual and educational centers of the historic Muslim world. It was incorporated into Morocco's modern state university system in 1963."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__124807_135019||1||What is Nephalion's father's name?||w088881,w092496,w087204",
+    "question_id": "2hop__124807_135019",
+    "hop": 1,
+    "question": "What is Nephalion's father's name?",
+    "passages": [
+      {
+        "title": "Nephalion",
+        "text": "In Greek mythology, Nephalion (Ancient Greek: \u039d\u03b7\u03c6\u03b1\u03bb\u03af\u03c9\u03bd\u03b1) was one of the four sons of Minos who lived on the Greek island of Paros. Nephalion and his brothers Eurymedon, Khryses, and Philolaus rebelled against Herakles and murdered two sailors from one of his vessels that had washed up ashore on the rocks of Paros."
+      },
+      {
+        "title": "Neoptolemus",
+        "text": "Neoptolemus (; Ancient Greek: \u039d\u03b5\u03bf\u03c0\u03c4\u03cc\u03bb\u03b5\u03bc\u03bf\u03c2, \"Neoptolemos\", \"new warrior\"), also called Pyrrhus (; \u03a0\u03cd\u03c1\u03c1\u03bf\u03c2, \"Pyrrhos\", \"red\", for his red hair), was the son of the warrior Achilles and the princess Deidamia in Greek mythology, and also the mythical progenitor of the ruling dynasty of the Molossians of ancient Epirus."
+      },
+      {
+        "title": "Alexios II Komnenos",
+        "text": "Alexios II Komnenos or Alexius II Comnenus () (10 September 1169October 1183) was Byzantine emperor from 1180 to 1183. He was the son of Emperor Manuel I Komnenos and Maria, daughter of Raymond of Poitiers, prince of Antioch. He was the long-awaited male heir and was named Alexius as a fulfilment of the AIMA prophecy."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__124807_135019||2||Who is Minos 's mother?||w088880,w037268,w004277",
+    "question_id": "2hop__124807_135019",
+    "hop": 2,
+    "question": "Who is Minos 's mother?",
+    "passages": [
+      {
+        "title": "Minos",
+        "text": "In Greek mythology, Minos (; , \"Min\u014ds\") was the first King of Crete, son of Zeus and Europa. Every nine years, he made King Aegeus pick seven young boys and seven young girls to be sent to Daedalus's creation, the labyrinth, to be eaten by the Minotaur. After his death, Minos became a judge of the dead in the underworld."
+      },
+      {
+        "title": "Mary, mother of Jesus",
+        "text": "The statement that Joseph \"knew her not till she brought forth her first born son\" (Matthew 1:25 DouayRheims) has been debated among scholars, with some saying that she did not remain a virgin and some saying that she was a perpetual virgin. Other scholars contend that the Greek word heos (i.e., until) denotes a state up to a point, but does not mean that the state ended after that point, and that Matthew 1:25 does not confirm or deny the virginity of Mary after the birth of Jesus. According to Biblical scholar Bart Ehrman the Hebrew word almah, meaning young woman of childbearing age, was translated into Greek as parthenos, which only means virgin, in Isaiah 7:14, which is commonly believed by Christians to be the prophecy of the Virgin Mary referred to in Matthew 1:23. While Matthew and Luke give differing versions of the virgin birth, John quotes the uninitiated Philip and the disbelieving Jews gathered at Galilee referring to Joseph as Jesus's father."
+      },
+      {
+        "title": "Ko Yong-hui",
+        "text": "Ko Yong-hui (; 26 June 1952 \u2013 13 August 2004), also spelled Ko Young-hee, was the North Korean supreme leader Kim Jong-il's consort and the mother of North Korea's current leader, Kim Jong-un. Within North Korea she is only referred to by titles, such as \"The Respected Mother who is the Most Faithful and Loyal 'Subject' to the Dear Leader Comrade Supreme Commander\", \"The Mother of Pyongyang\", and \"The Mother of Great Songun Korea.\""
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__124807_135019||1||What is Nephalion's father's name?||w088881,w092496,w086399",
+    "question_id": "2hop__124807_135019",
+    "hop": 1,
+    "question": "What is Nephalion's father's name?",
+    "passages": [
+      {
+        "title": "Nephalion",
+        "text": "In Greek mythology, Nephalion (Ancient Greek: \u039d\u03b7\u03c6\u03b1\u03bb\u03af\u03c9\u03bd\u03b1) was one of the four sons of Minos who lived on the Greek island of Paros. Nephalion and his brothers Eurymedon, Khryses, and Philolaus rebelled against Herakles and murdered two sailors from one of his vessels that had washed up ashore on the rocks of Paros."
+      },
+      {
+        "title": "Neoptolemus",
+        "text": "Neoptolemus (; Ancient Greek: \u039d\u03b5\u03bf\u03c0\u03c4\u03cc\u03bb\u03b5\u03bc\u03bf\u03c2, \"Neoptolemos\", \"new warrior\"), also called Pyrrhus (; \u03a0\u03cd\u03c1\u03c1\u03bf\u03c2, \"Pyrrhos\", \"red\", for his red hair), was the son of the warrior Achilles and the princess Deidamia in Greek mythology, and also the mythical progenitor of the ruling dynasty of the Molossians of ancient Epirus."
+      },
+      {
+        "title": "Michael Gerald Ford",
+        "text": "Michael Gerald Ford (born March 14, 1950) is the oldest of four children of U.S. President Gerald R. Ford and Betty Ford. Prior to his birth, Ford's mother wanted to name him after his father. However, Ford's father had always disliked being called \"Junior\" and he refused to \"inflict the nickname on any son.\" The Fords settled on his name as a compromise."
+      }
+    ],
+    "reason": "p5_hop1_recovery"
+  },
+  {
+    "context_key": "2hop__10122_18974||1||Min dialects are spoken on the border where?||w078002,w010782,w087675",
+    "question_id": "2hop__10122_18974",
+    "hop": 1,
+    "question": "Min dialects are spoken on the border where?",
+    "passages": [
+      {
+        "title": "Tajikistan",
+        "text": "Tajikistan is landlocked, and is the smallest nation in Central Asia by area. It lies mostly between latitudes 36\u00b0 and 41\u00b0 N (a small area is north of 41\u00b0), and longitudes 67\u00b0 and 75\u00b0 E (a small area is east of 75\u00b0). It is covered by mountains of the Pamir range, and more than fifty percent of the country is over 3,000 meters (9,800 ft) above sea level. The only major areas of lower land are in the north (part of the Fergana Valley), and in the southern Kofarnihon and Vakhsh river valleys, which form the Amu Darya. Dushanbe is located on the southern slopes above the Kofarnihon valley."
+      },
+      {
+        "title": "Tibet",
+        "text": "The language has numerous regional dialects which are generally not mutually intelligible. It is employed throughout the Tibetan plateau and Bhutan and is also spoken in parts of Nepal and northern India, such as Sikkim. In general, the dialects of central Tibet (including Lhasa), Kham, Amdo and some smaller nearby areas are considered Tibetan dialects. Other forms, particularly Dzongkha, Sikkimese, Sherpa, and Ladakhi, are considered by their speakers, largely for political reasons, to be separate languages. However, if the latter group of Tibetan-type languages are included in the calculation, then 'greater Tibetan' is spoken by approximately 6 million people across the Tibetan Plateau. Tibetan is also spoken by approximately 150,000 exile speakers who have fled from modern-day Tibet to India and other countries."
+      },
+      {
+        "title": "Hokkien",
+        "text": "Hokkien /h\u0252\u02c8ki\u025bn/ (traditional Chinese: \u798f\u5efa\u8a71; simplified Chinese: \u798f\u5efa\u8bdd; pinyin: F\u00faji\u00e0nhu\u00e0; Pe\u030dh-\u014de-j\u012b: Hok-ki\u00e0n o\u0113) or Quanzhang (Quanzhou\u2013Zhangzhou / Chinchew\u2013Changchew; BP: Zu\u00e1nzi\u016b\u2013Zi\u0101ngzi\u016b) is a group of mutually intelligible Min Nan Chinese dialects spoken throughout Southeast Asia, Taiwan, and by many other overseas Chinese. Hokkien originated from a dialect in southern Fujian. It is closely related to the Teochew, though mutual comprehension is difficult, and is somewhat more distantly related to Hainanese. Besides Hokkien, there are also other Min and Hakka dialects in Fujian province, most of which are not mutually intelligible with Hokkien."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__10122_18974||1||Min dialects are spoken on the border where?||w070593,w000566,w087675",
+    "question_id": "2hop__10122_18974",
+    "hop": 1,
+    "question": "Min dialects are spoken on the border where?",
+    "passages": [
+      {
+        "title": "Zhejiang",
+        "text": "Zhejiang is mountainous and has therefore fostered the development of many distinct local cultures. Linguistically speaking, Zhejiang is extremely diverse. Most inhabitants of Zhejiang speak Wu, but the Wu dialects are very diverse, especially in the south, where one valley may speak a dialect completely unintelligible to the next valley a few kilometers away. Other varieties of Chinese are spoken as well, mostly along the borders; Mandarin and Huizhou dialects are spoken on the border with Anhui, while Min dialects are spoken on the border with Fujian. (See Hangzhou dialect, Shaoxing dialect, Ningbo dialect, Wenzhou dialect, Taizhou dialect, Jinhua dialect, and Quzhou dialect for more information)."
+      },
+      {
+        "title": "Dialect",
+        "text": "Unlike most languages that use alphabets to indicate the pronunciation, Chinese characters have developed from logograms that do not always give hints to its pronunciation. Although the written characters remained relatively consistent for the last two thousand years, the pronunciation and grammar in different regions has developed to an extent that the varieties of the spoken language are often mutually unintelligible. As a series of migration to the south throughout the history, the regional languages of the south, including Xiang, Wu, Gan, Min, Yue (Cantonese), and Hakka often show traces of Old Chinese or Middle Chinese. From the Ming dynasty onward, Beijing has been the capital of China and the dialect spoken in Beijing has had the most prestige among other varieties. With the founding of the Republic of China, Standard Mandarin was designated as the official language, based on the spoken language of Beijing. Since then, other spoken varieties are regarded as fangyan (dialects). Cantonese is still the most commonly used language in Hong Kong, Macau and among some overseas Chinese communities, whereas Southern Min has been accepted in Taiwan as an important local language along with Mandarin."
+      },
+      {
+        "title": "Hokkien",
+        "text": "Hokkien /h\u0252\u02c8ki\u025bn/ (traditional Chinese: \u798f\u5efa\u8a71; simplified Chinese: \u798f\u5efa\u8bdd; pinyin: F\u00faji\u00e0nhu\u00e0; Pe\u030dh-\u014de-j\u012b: Hok-ki\u00e0n o\u0113) or Quanzhang (Quanzhou\u2013Zhangzhou / Chinchew\u2013Changchew; BP: Zu\u00e1nzi\u016b\u2013Zi\u0101ngzi\u016b) is a group of mutually intelligible Min Nan Chinese dialects spoken throughout Southeast Asia, Taiwan, and by many other overseas Chinese. Hokkien originated from a dialect in southern Fujian. It is closely related to the Teochew, though mutual comprehension is difficult, and is somewhat more distantly related to Hainanese. Besides Hokkien, there are also other Min and Hakka dialects in Fujian province, most of which are not mutually intelligible with Hokkien."
+      }
+    ],
+    "reason": "p5_hop1_recovery"
+  },
+  {
+    "context_key": "2hop__17827_54024||1||Who sold off part of the Crown Freehold?||w095725,w065568,w094753",
+    "question_id": "2hop__17827_54024",
+    "hop": 1,
+    "question": "Who sold off part of the Crown Freehold?",
+    "passages": [
+      {
+        "title": "Buckingham Palace",
+        "text": "Various owners leased it from royal landlords and the freehold was the subject of frenzied speculation during the 17th century. By then, the old village of Eye Cross had long since fallen into decay, and the area was mostly wasteland. Needing money, James I sold off part of the Crown freehold but retained part of the site on which he established a 4-acre (16,000 m2) mulberry garden for the production of silk. (This is at the northwest corner of today's palace.) Clement Walker in Anarchia Anglicana (1649) refers to \"new-erected sodoms and spintries at the Mulberry Garden at S. James's\"; this suggests it may have been a place of debauchery. Eventually, in the late 17th century, the freehold was inherited from the property tycoon Sir Hugh Audley by the great heiress Mary Davies."
+      },
+      {
+        "title": "Plymouth",
+        "text": "On the northern outskirts of the city, Crownhill Fort is a well restored example of a \"Palmerston's Folly\". It is owned by the Landmark Trust and is open to the public."
+      },
+      {
+        "title": "Buckingham Palace",
+        "text": "The palace, like Windsor Castle, is owned by the Crown Estate. It is not the monarch's personal property, unlike Sandringham House and Balmoral Castle. Many of the contents from Buckingham Palace, Windsor Castle, Kensington Palace, and St James's Palace are part of the Royal Collection, held in trust by the Sovereign; they can, on occasion, be viewed by the public at the Queen's Gallery, near the Royal Mews. Unlike the palace and the castle, the purpose-built gallery is open continually and displays a changing selection of items from the collection. It occupies the site of the chapel destroyed by an air raid in World War II. The palace's state rooms have been open to the public during August and September and on selected dates throughout the year since 1993. The money raised in entry fees was originally put towards the rebuilding of Windsor Castle after the 1992 fire devastated many of its state rooms. 476,000 people visited the palace in the 2014\u201315 financial year."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__17827_54024||2||who is king James I who translated the bible||w089040,w017351,w006200",
+    "question_id": "2hop__17827_54024",
+    "hop": 2,
+    "question": "who is king James I who translated the bible",
+    "passages": [
+      {
+        "title": "King James Version",
+        "text": "It was first printed by Robert Barker, the King's Printer, and was the third translation into English approved by the English Church authorities: The first had been the Great Bible, commissioned in the reign of King Henry VIII (1535), and the second had been the Bishops' Bible, commissioned in the reign of Queen Elizabeth I (1568). In January 1604, King James I convened the Hampton Court Conference, where a new English version was conceived in response to the problems of the earlier translations perceived by the Puritans, a faction of the Church of England. The translation is noted for its ``majesty of style '', and has been described as one of the most important books in English culture and a driving force in the shaping of the English - speaking world."
+      },
+      {
+        "title": "King James Version",
+        "text": "The King James Version (KJV), also known as the King James Bible (KJB) or simply the Authorized Version (AV), is an English translation of the Christian Bible for the Church of England begun in 1604 and completed in 1611. The books of the King James Version include the 39 books of the Old Testament, an intertestamental section containing 14 books of the Apocrypha (most of which correspond to books in the Vulgate Deuterocanon adhered to by Roman Catholics), and the 27 books of the New Testament."
+      },
+      {
+        "title": "King James Version",
+        "text": "The King James Version (KJV), also known as the King James Bible (KJB) or simply the Authorized Version (AV), is an English translation of the Christian Bible for the Church of England, begun in 1604 and completed in 1611. The books of the King James Version include the 39 books of the Old Testament, an intertestamental section containing 14 books of the Apocrypha, and the 27 books of the New Testament."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__554145_88622||1||For \"NSA in popular culture\", identify the following: main subject.||w089017,w007146,w003785",
+    "question_id": "2hop__554145_88622",
+    "hop": 1,
+    "question": "For \"NSA in popular culture\", identify the following: main subject.",
+    "passages": [
+      {
+        "title": "National Security Agency in popular culture",
+        "text": "The National Security Agency (NSA), the main signals intelligence organization of the United States, has been featured in numerous works of spy fiction over the past decades, with its depictions augmenting along with the growing public awareness of this highly-secretive organization. NSA's mystique makes it a popular candidate for the role of a powerful antagonist and the agency has been portrayed performing tasks that are illegal."
+      },
+      {
+        "title": "Madonna (entertainer)",
+        "text": "Madonna's use of sexual imagery has benefited her career and catalyzed public discourse on sexuality and feminism. As Roger Chapman documents in Culture Wars: An Encyclopedia of Issues, Viewpoints, and Voices, Volume 1 (2010), she has drawn frequent condemnation from religious organizations, social conservatives and parental watchdog groups for her use of explicit, sexual imagery and lyrics, religious symbolism, and otherwise \"irreverent\" behavior in her live performances. The Times wrote that she had \"started a revolution amongst women in music ... Her attitudes and opinions on sex, nudity, style and sexuality forced the public to sit up and take notice.\" Professor John Fiske noted that the sense of empowerment that Madonna offers is inextricably connected with the pleasure of exerting some control over the meanings of self, of sexuality, and of one's social relations. In Doing Gender in Media, Art and Culture (2009), the authors noted that Madonna, as a female celebrity, performer, and pop icon, is able to unsettle standing feminist reflections and debates. According to lesbian feminist Sheila Jeffreys, Madonna represents woman's occupancy of what Monique Wittig calls the category of sex, as powerful, and appears to gleefully embrace the performance of the sexual corv\u00e9e allotted to women. Professor Sut Jhally has referred to Madonna as \"an almost sacred feminist icon.\""
+      },
+      {
+        "title": "Culture",
+        "text": "From the 1970s onward, Stuart Hall's pioneering work, along with that of his colleagues Paul Willis, Dick Hebdige, Tony Jefferson, and Angela McRobbie, created an international intellectual movement. As the field developed it began to combine political economy, communication, sociology, social theory, literary theory, media theory, film/video studies, cultural anthropology, philosophy, museum studies and art history to study cultural phenomena or cultural texts. In this field researchers often concentrate on how particular phenomena relate to matters of ideology, nationality, ethnicity, social class, and/or gender.[citation needed] Cultural studies has a concern with the meaning and practices of everyday life. These practices comprise the ways people do particular things (such as watching television, or eating out) in a given culture. This field studies the meanings and uses people attribute to various objects and practices. Specifically, culture involves those meanings and practices held independently of reason. Watching television in order to view a public perspective on a historical event should not be thought of as culture, unless referring to the medium of television itself, which may have been selected culturally; however, schoolchildren watching television after school with their friends in order to \"fit in\" certainly qualifies, since there is no grounded reason for one's participation in this practice. Recently, as capitalism has spread throughout the world (a process called globalization), cultural studies has begun[when?] to analyze local and global forms of resistance to Western hegemony.[citation needed] Globalization in this context can be defined as western civilization in other ways, it undermines the cultural integrity of other culture and it is therefore repressive, exploitative and harmful to most people in different places."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__554145_88622||2||who is the head of NSA||w023900,w079781,w092344",
+    "question_id": "2hop__554145_88622",
+    "hop": 2,
+    "question": "who is the head of NSA",
+    "passages": [
+      {
+        "title": "National Security Advisor (United States)",
+        "text": "The Assistant to the President for National Security Affairs (APNSA), commonly referred to as the National Security Advisor (NSA) or at times informally termed the NSC Advisor, is a senior aide in the Executive Office of the President, based at the West Wing of the White House, who serves as the chief in - house advisor to the President of the United States on national security issues. The National Security Advisor is appointed by the President and does not require confirmation by the Senate, but an appointment of a three or four - star general to the role requires Senate reconfirmation of military rank."
+      },
+      {
+        "title": "Director of National Intelligence",
+        "text": "Director of National Intelligence of the United States of America Seal of the Director of National Intelligence Incumbent Dan Coats since March 16, 2017 United States Intelligence Community Member of Cabinet - level, National Security Council Reports to The President Seat Washington, D.C. Appointer The President with Senate advice and consent Term length Appointed Precursor Director of Central Intelligence (CIA) Formation April 22, 2005; 12 years ago (2005 - 04 - 22) First holder John Negroponte Deputy Principal Deputy Director Susan M. Gordon Website www.dni.gov"
+      },
+      {
+        "title": "United States Department of Justice",
+        "text": "The department is headed by the United States Attorney General, who is nominated by the President and confirmed by the Senate and is a member of the Cabinet. The current Attorney General is Jeff Sessions."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__554145_88622||2||who is the head of NSA||w079781,w023900,w020889",
+    "question_id": "2hop__554145_88622",
+    "hop": 2,
+    "question": "who is the head of NSA",
+    "passages": [
+      {
+        "title": "Director of National Intelligence",
+        "text": "Director of National Intelligence of the United States of America Seal of the Director of National Intelligence Incumbent Dan Coats since March 16, 2017 United States Intelligence Community Member of Cabinet - level, National Security Council Reports to The President Seat Washington, D.C. Appointer The President with Senate advice and consent Term length Appointed Precursor Director of Central Intelligence (CIA) Formation April 22, 2005; 12 years ago (2005 - 04 - 22) First holder John Negroponte Deputy Principal Deputy Director Susan M. Gordon Website www.dni.gov"
+      },
+      {
+        "title": "National Security Advisor (United States)",
+        "text": "The Assistant to the President for National Security Affairs (APNSA), commonly referred to as the National Security Advisor (NSA) or at times informally termed the NSC Advisor, is a senior aide in the Executive Office of the President, based at the West Wing of the White House, who serves as the chief in - house advisor to the President of the United States on national security issues. The National Security Advisor is appointed by the President and does not require confirmation by the Senate, but an appointment of a three or four - star general to the role requires Senate reconfirmation of military rank."
+      },
+      {
+        "title": "United States Secretary of Homeland Security",
+        "text": "The current Acting Secretary of Homeland Security is Elaine Duke following the appointment of the then - incumbent secretary, John F. Kelly, to the post of White House Chief of Staff by President Donald Trump. It was announced on October 12, 2017, that Kirstjen Nielsen was nominated as Secretary of the Department of Homeland Security by President Donald Trump. She requires a Senate approval before being officially confirmed."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  }
+]

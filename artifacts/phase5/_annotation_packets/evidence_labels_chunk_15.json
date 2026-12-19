@@ -1,0 +1,378 @@
+[
+  {
+    "context_key": "2hop__84103_345851||1||who plays the girl in spider man homecoming||w087089,w087090,w087092",
+    "question_id": "2hop__84103_345851",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The Spider-Man: Homecoming passages list Tom Holland, Zendaya, Marisa Tomei, and other cast members, but they never say who plays the girl. A cast list without that role assignment does not establish the answer.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__84103_345851||2||For \"Zendaya\", identify the following: record label.||w087099,w056701,w013921",
+    "question_id": "2hop__84103_345851",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Zendaya album passage states that she signed with Hollywood Records and that the album was released by Hollywood Records. The Replay passage likewise says the single was released through Hollywood Records.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__711946_269414||1||For \"All Your Faded Things\", identify the following: performer.||w095136,w007842,w093414",
+    "question_id": "2hop__711946_269414",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The All Your Faded Things passage states that the album was released by Anna Oxygen. The other passages concern unrelated songs.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__711946_269414||2||For \"Anna Oxygen\", identify the following: record label.||w095137,w095136,w085539",
+    "question_id": "2hop__711946_269414",
+    "hop": 2,
+    "label": "ambiguous",
+    "justification": "The This Is an Exercise passage says Anna Oxygen's 2006 album was released on Kill Rock Stars, while All Your Faded Things says her 2003 album was released under Cold Crush Records. The question does not identify a single release or label.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__808562_72813||1||For \"Don't Be Cruel\", identify the following: performer.||w092064,w092070,w048806",
+    "question_id": "2hop__808562_72813",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Don't Be Cruel song passage states that the song was recorded by Bobby Brown, and the album passage identifies Don't Be Cruel as his second studio album. The remaining passage is about Nick Lowe's Cruel to Be Kind.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__808562_72813||2||who does Bobby Brown play in the wire||w092061,w087077,w019895",
+    "question_id": "2hop__808562_72813",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The Police of The Wire passage describes a character named Bobby Brown as a Western District officer, but it does not say that the singer Bobby Brown plays a role in The Wire. The other passages concern Clancy Brown and Alan Autry.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__2299_1783||1||In what historical era does the book take place?||w013912,w071092,w096428",
+    "question_id": "2hop__2299_1783",
+    "hop": 1,
+    "label": "ambiguous",
+    "justification": "The hop question does not name the book. The Door in the Wall passage says that story is set in the Middle Ages, while The Burning Land is set in the 9th-century Anglo-Saxon kingdoms, so the passages do not identify a single target.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__2299_1783||2||Who was mayor of New York during Middle Ages ?||w088276,w058968,w089511",
+    "question_id": "2hop__2299_1783",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages name William Russell Grace as a New York City mayor, John Doherty as a New York politician, and Sy Schulman as mayor of White Plains. None states a mayor of New York during the Middle Ages.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__2299_1783||2||Who was mayor of New York during Middle Ages ?||w089519,w092212,w089512",
+    "question_id": "2hop__2299_1783",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages name William O'Dwyer as mayor from 1946 to 1950, an unnamed interim mayor in 2017, and William Lafayette Strong as mayor from 1895 to 1897. None of those terms is in the Middle Ages.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__14092_8311||1||Who was John's eldest son?||w028410,w016785,w016667",
+    "question_id": "2hop__14092_8311",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The Prince John passage says he was the fifth son of George V, and the King John passages discuss John's brothers and the succession after Richard, but none names an eldest son of John.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__14092_8311||1||Who was John's eldest son?||w086856,w016785,w016667",
+    "question_id": "2hop__14092_8311",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The first John, King of England passage states that his eldest son, Henry III, ruled as king for the majority of the 13th century. The other passages do not name a competing eldest son.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__83405_158262||1||who was the president of confederate states of america||w089551,w089548,w089524",
+    "question_id": "2hop__83405_158262",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Jefferson Davis passage states that he served as the only President of the Confederate States from 1861 to 1865. The office passage lists Jefferson Davis as both first and final holder.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__83405_158262||2||When did Jefferson Davis end his fight in the Mexican-American war?||w032378,w089568,w083472",
+    "question_id": "2hop__83405_158262",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The Jefferson Davis passage says he fought in the Mexican-American War (1846-1848) as colonel of a volunteer regiment, but it does not state when his own fighting ended. The war-duration dates are not a stated end of Davis's fight.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__83405_158262||2||When did Jefferson Davis end his fight in the Mexican-American war?||w032378,w013378,w089551",
+    "question_id": "2hop__83405_158262",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages again say Davis fought in the Mexican-American War dated 1846 to 1848, without stating when he ended his fight. The remaining Jefferson Davis passage covers his Confederate presidency, not that war.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__62020_158262||1||who was the president of the confederacy states||w089551,w089548,w089524",
+    "question_id": "2hop__62020_158262",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Jefferson Davis passage states that he was the only President of the Confederate States from 1861 to 1865. The office infobox likewise names Jefferson Davis as first and final holder.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__62020_158262||2||When did Jefferson Davis end his fight in the Mexican-American war?||w032378,w089568,w083472",
+    "question_id": "2hop__62020_158262",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The Jefferson Davis passage states that he fought in the Mexican-American War (1846-1848), but it does not say when his fight ended. The Civil War conclusion passage is about a later conflict.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__62020_158262||2||When did Jefferson Davis end his fight in the Mexican-American war?||w032378,w013378,w089551",
+    "question_id": "2hop__62020_158262",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages give the Mexican-American War years 1846-1848 and say Davis fought in that war, without stating when his own service or fighting ended. No more specific end date is given.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__8347_8311||1||Under whom was the chapter house built?||w086815,w077662,w061836",
+    "question_id": "2hop__8347_8311",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The first Westminster Abbey passage states that the chapter house was built under Henry III, between about 1245 and 1253. The other passages do not name a different builder.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__8347_8311||2||When was Henry III crowned?||w086806,w089001,w086898",
+    "question_id": "2hop__8347_8311",
+    "hop": 2,
+    "label": "ambiguous",
+    "justification": "The Westminster Abbey passage says Henry III was crowned in Gloucester in 1216 and crowned again in the abbey on 17 May 1220. The Coronation passage likewise gives 1216 and 1220, and the question does not identify which coronation is meant.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__16632_110014||1||Who described the use of bitumen and pitch to tar ships?||w028589,w091054,w091056",
+    "question_id": "2hop__16632_110014",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The second Asphalt passage states that Pierre Belon described in Observations in 1553 that a mixture of pitch and bitumen was used in Dubrovnik for tarring of ships. The other passages do not name a competing describer.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__16632_110014||2||The date of birth for Pierre Belon is what?||w091057,w057284,w086257",
+    "question_id": "2hop__16632_110014",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Pierre Belon passage gives the life dates 1517-1564, stating 1517 as the birth year. The other passages give birth dates for Pierre Billon and Jean-Pierre Bel, who are different people.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__73615_42173||1||who abolished the dual system of government in bengal||w005148,w089901,w034467",
+    "question_id": "2hop__73615_42173",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Nawabs of Bengal passage states that by 1773 the British East India Company formed the Bengal Presidency and abolished the system of Dual Government. The other passages do not name a different abolisher.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__73615_42173||2||When was Warren Hastings established?||w020652,w095066,w030301",
+    "question_id": "2hop__73615_42173",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The Warren Hastings passage gives his birth and death dates and his years as Governor-General, but it does not say when Warren Hastings was established. The other passages concern his impeachment and a church designer.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__73615_42173||2||When was Warren Hastings established?||w020652,w089913,w027462",
+    "question_id": "2hop__73615_42173",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The Modern history passage says the Company appointed Warren Hastings as first Governor-General in 1772, and the rupee passage says he established a bank, but neither states when Warren Hastings himself was established.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__799936_20273||1||For \"The First Blast of the Trumpet Against the Monstruous Regiment of Women\", identify the following: author.||w087197,w099313,w101468",
+    "question_id": "2hop__799936_20273",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The First Blast passage states that the work is by the Scottish reformer John Knox, published in 1558. The other passages name authors of unrelated works.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__799936_20273||2||What year did John Knox past away?||w083084,w054604,w087215",
+    "question_id": "2hop__799936_20273",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The only stated death year is 8 February 1778 for John Knox the British Army officer. The John Knox House and Margaret Knox passages discuss the Scottish reformer but do not state the year he died.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__500379_126537||1||For \"Burroughs Corporation\", identify the following: followed by.||w077273,w038270,w077270",
+    "question_id": "2hop__500379_126537",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The passages discuss Burroughs: The Movie, the H. T. Hackney Company, and Augusten Burroughs's memoir. None mentions Burroughs Corporation or what followed it.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__500379_126537||1||For \"Burroughs Corporation\", identify the following: followed by.||w095820,w077271,w089575",
+    "question_id": "2hop__500379_126537",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Robert Smallwood passage says Burroughs Corporation later became Unisys after a merger with Sperry, and the Unisys passage states that Unisys was formed in 1986 through the merger of Sperry and Burroughs.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__39420_39345||1||Who was the president of Notre Dame in 2012?||w094406,w094409,w094407",
+    "question_id": "2hop__39420_39345",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The University of Notre Dame passage states that since 2005 Notre Dame has been led by John I. Jenkins, who took over from Malloy on July 1, 2005. Malloy's stated term ended in 2005, and no later president is named.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__39420_39345||2||When did John I. Jenkins become the president of Notre Dame?||w094409,w094407,w064346",
+    "question_id": "2hop__39420_39345",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The first University of Notre Dame passage states that Jenkins took over the position from Malloy on July 1, 2005. The other passages discuss earlier presidents or Jenkins as president as of 2012 without a different start date.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__539184_119915||1||For \"Ibn Abbad al-Rundi\", identify the following: place of birth.||w088045,w068375,w018125",
+    "question_id": "2hop__539184_119915",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Ibn Abbad al-Rundi passage states that he was born in Ronda. The other passages give birthplaces for different people.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__539184_119915||2||In which year Taifa of Ronda ceased to exist?||w088030,w088022,w088029",
+    "question_id": "2hop__539184_119915",
+    "hop": 2,
+    "label": "ambiguous",
+    "justification": "The Taifa of Ronda passage says it existed from 1039 to 1065, and also that from 1065 until 1091 it was under the control of the Taifa of Seville. Both 1065 and 1091 are stated as endpoints, and the question does not pick one.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__103889_86452||1||Where was Zaw Win Thet from?||w101194,w029419,w017937",
+    "question_id": "2hop__103889_86452",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Zaw Win Thet passage states that he was born on 1 March 1991 in Kyonpyaw, Pathein District, Ayeyarwady Division, Myanmar. The other passages give birthplaces for different people.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__103889_86452||2||when did burma change its name to Kyonpyaw, Pathein District, Ayeyarwady Division, Myanmar||w045486,w099968,w066215",
+    "question_id": "2hop__103889_86452",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The Names of Myanmar and Myanmar passages state that the official English name changed from Burma to Myanmar in 1989. No passage says Burma changed its name to Kyonpyaw, Pathein District, Ayeyarwady Division, Myanmar.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__103889_86452||2||when did burma change its name to Kyonpyaw, Pathein District, Ayeyarwady Division, Myanmar||w045486,w099968,w001237",
+    "question_id": "2hop__103889_86452",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages date the Burma-to-Myanmar renaming to 1989 and mention airline name changes, but none states that Burma changed its name to Kyonpyaw or gives a date for that renaming.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__516918_126537||1||For \"Sperry Corporation\", identify the following: followed by.||w095815,w077271,w041705",
+    "question_id": "2hop__516918_126537",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Unisys passages state that Unisys was formed in 1986 through the merger of mainframe corporations Sperry and Burroughs. The Sperry Top-Sider passage is about a shoe brand, not a successor company.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__516918_126537||2||In what year did 1986 first exist?||w078344,w060873,w100087",
+    "question_id": "2hop__516918_126537",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages mention the 1986 FIFA World Cup and earlier Melbourne dates, but none states a year in which 1986 first existed. Events held in 1986 do not answer that question.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__516918_126537||2||In what year did 1986 first exist?||w060873,w100087,w002781",
+    "question_id": "2hop__516918_126537",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The 1986 FIFA World Cup and Bangles single passages refer to events in 1986, but they do not state a year when 1986 first existed.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__73615_20510||1||who abolished the dual system of government in bengal||w005148,w089901,w034467",
+    "question_id": "2hop__73615_20510",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Nawabs of Bengal passage states that by 1773 the British East India Company formed the Bengal Presidency and abolished the system of Dual Government. The other passages do not name another abolisher.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__73615_20510||2||When was Warren Hastings chartered?||w020652,w019604,w095066",
+    "question_id": "2hop__73615_20510",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The Warren Hastings passage gives birth, death, and office dates, but it does not say when Warren Hastings was chartered. The other passages concern a Hastings MP and the impeachment.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__73615_20510||2||When was Warren Hastings chartered?||w020652,w089913,w095066",
+    "question_id": "2hop__73615_20510",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The Modern history passage says the Company appointed Warren Hastings Governor-General in 1772, which is an appointment rather than a charter of Hastings. No passage states when Warren Hastings was chartered.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__622637_120171||1||For \"Starship Command\", identify the following: publisher.||w095853,w031534,w097362",
+    "question_id": "2hop__622637_120171",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Starship Command passage identifies the 1983 game as Acornsoft's Starship Command. The other passages concern different games and do not name another publisher for Starship Command.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__34734_92852||1||What nation initiated hostilities?||w074860,w049801,w017183",
+    "question_id": "2hop__34734_92852",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "Both Korean War passages state that the war began when North Korea invaded South Korea. The Seven Years' War passage does not name a nation that initiated those hostilities.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__34734_92852||2||when did the us stop trading with North Korea||w072534,w101065,w033967",
+    "question_id": "2hop__34734_92852",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The Economy of North Korea passage discusses trade totals but does not say when the US stopped trading with North Korea. The other passages cover US trade restrictions with Japan and the Korean War.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__34734_92852||2||when did the us stop trading with North Korea||w076513,w072534,w049400",
+    "question_id": "2hop__34734_92852",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages discuss Korean War deployments, North Korean trade totals, and the division of Korea. None states when the United States stopped trading with North Korea.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__144317_120065||1||What city was Hans-Joachim Merker born?||w089626,w078455,w046023",
+    "question_id": "2hop__144317_120065",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Hans-Joachim Merker passage states that he was born on 7 October 1929 in Merseburg. The other passages give birthplaces for Bjorn Merker and Paul Merker.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__144317_120065||2||What year did Merseburg end?||w064515,w093753,w021117",
+    "question_id": "2hop__144317_120065",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The Merseburg passage gives later political changes, including 1738 and 1815, but it does not say that Merseburg ended. The other passages date the end of the Holy Roman Empire, not Merseburg.",
+    "provenance": "coding_agent_provisional"
+  }
+]

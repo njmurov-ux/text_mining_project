@@ -1,0 +1,1220 @@
+[
+  {
+    "context_key": "2hop__107185_64006||1||Which was the country for B\u00e2ton \u00e0 feu?||w090461,w063317,w080194",
+    "question_id": "2hop__107185_64006",
+    "hop": 1,
+    "question": "Which was the country for B\u00e2ton \u00e0 feu?",
+    "passages": [
+      {
+        "title": "B\u00e2ton \u00e0 feu",
+        "text": "The B\u00e2ton \u00e0 feu, or Baston \u00e0 feu (French for \"Fire stick\"), is a type of hand cannon developed in the 14th century in Western Europe. This weapon type corresponds to the portable artillery of the second half of 14th century."
+      },
+      {
+        "title": "Paraguay",
+        "text": "Paraguay (; ; , ), officially the Republic of Paraguay (; ), is a country in South America. It is bordered by Argentina to the south and southwest, Brazil to the east and northeast, and Bolivia to the northwest. Although it is one of only two landlocked countries in South America (the other is Bolivia), the country has coasts, beaches and ports on the Paraguay and Paran\u00e1 rivers that give exit to the Atlantic Ocean through the . Due to its central location in South America, it is sometimes referred to as \"Coraz\u00f3n de Sudam\u00e9rica\" (\"Heart of South America\")."
+      },
+      {
+        "title": "Togo",
+        "text": "Togo (), officially the Togolese Republic (), is a country in West Africa bordered by Ghana to the west, Benin to the east and Burkina Faso to the north. The sovereign state extends south to the Gulf of Guinea, where its capital Lom\u00e9 is located. Togo covers , making it one of the smallest countries in Africa, with a population of approximately /1e6 round 1 million."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__124933_653666||1||What is the name of Julia Murdock Smith father?||w038973,w043265,w015137",
+    "question_id": "2hop__124933_653666",
+    "hop": 1,
+    "question": "What is the name of Julia Murdock Smith father?",
+    "passages": [
+      {
+        "title": "Julia Murdock Smith",
+        "text": "Julia Murdock Smith Dixon Middleton (May 1, 1831 \u2013 September 12, 1880) was an early member of the Latter Day Saint movement and the eldest surviving child and only daughter of Joseph Smith and Emma Hale Smith. She was adopted by the Smiths."
+      },
+      {
+        "title": "Julia Lennon",
+        "text": "Julia Lennon (n\u00e9e Stanley; 12 March 1914 \u2013 15 July 1958) was the mother of English musician John Lennon, who was born during her marriage to Alfred Lennon. After complaints to Liverpool's Social Services by her eldest sister, Mimi Smith (n\u00e9e Stanley), she handed over the care of her son to her sister. She later had one daughter after an affair with a Welsh soldier, but the baby was given up for adoption after pressure from her family. She then had two daughters, Julia and Jackie, with John 'Bobby' Dykins. She never divorced her husband, preferring to live as the common-law wife of Dykins for the rest of her life."
+      },
+      {
+        "title": "Joseph S. Murdock",
+        "text": "Joseph Stacy Murdock (June 26, 1822 \u2013 February 14, 1899) was an American colonizer, leader, and Latter-day Saint hymn writer. He wrote the words to \"Come Listen to a Prophet's Voice.\""
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__124933_653666||2||For \"Joseph Smith\", identify the following: mother.||w088093,w038973,w082135",
+    "question_id": "2hop__124933_653666",
+    "hop": 2,
+    "question": "For \"Joseph Smith\", identify the following: mother.",
+    "passages": [
+      {
+        "title": "History of Joseph Smith by His Mother",
+        "text": "History of Joseph Smith by His Mother is a biography of Joseph Smith, founder of the Latter Day Saint movement, according to his mother, Lucy Mack Smith. It was originally titled Biographical Sketches of Joseph Smith, the Prophet, and His Progenitors for Many Generations and was published by Orson Pratt in Liverpool in 1853."
+      },
+      {
+        "title": "Julia Murdock Smith",
+        "text": "Julia Murdock Smith Dixon Middleton (May 1, 1831 \u2013 September 12, 1880) was an early member of the Latter Day Saint movement and the eldest surviving child and only daughter of Joseph Smith and Emma Hale Smith. She was adopted by the Smiths."
+      },
+      {
+        "title": "Saint Joseph",
+        "text": "Joseph (Hebrew: \u05d9\u05d5\u05b9\u05e1\u05b5\u05e3 \u200e, translit. Yosef; Greek: \u1f38\u03c9\u03c3\u03ae\u03c6, translit. Ios\u00e9ph) is a figure in the Gospels who was married to Mary, Jesus' mother, and, in the Christian tradition, was Jesus's legal father. Joseph is venerated as Saint Joseph in the Catholic Church, Orthodox Church, Oriental Orthodox Church, Anglican Communion, Lutheranism, and Methodism. Some differing views are due to theological interpretations versus historical views."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__593633_82341||1||For \"Newt Perry\", identify the following: place of death.||w096601,w002524,w100057",
+    "question_id": "2hop__593633_82341",
+    "hop": 1,
+    "question": "For \"Newt Perry\", identify the following: place of death.",
+    "passages": [
+      {
+        "title": "Newt Perry",
+        "text": "Perry was born in Valdosta, Georgia in 1908. After living in Tampa for several years, he and his family moved to the Ocala, Florida area in 1922. His father was a railroad conductor, and Ocala represented the midpoint of his train route. Perry was happy to discover that he could swim in the clean, clear water at Silver Springs, and he would walk the six miles from Ocala to the springs. In order to earn pocket change, he started teaching local residents to swim for twenty-five cents per lesson. In 1924, Perry became Ocala High School's swim coach and star swimmer; he was only 16 years old at the time. He once swam 25 miles in seven hours, 28 minutes."
+      },
+      {
+        "title": "Stephen Perry (writer)",
+        "text": "Stephen \"Steve\" J. Perry (December 12, 1954 \u2013 May 2010) was an American writer of animated cartoons and comic books. He was murdered in 2010, allegedly by a roommate."
+      },
+      {
+        "title": "A River Runs Through It (film)",
+        "text": "Soon after the fishing excursion, Norman is again contacted by the police. They tell him that Paul has been found beaten to death in an alley, and that all the bones in his right hand have also been broken. Norman goes home and tells his parents the sad news. The story then jumps ahead a few years to a sermon being given by John with Mrs. Maclean, Norman, Jessie and their two children in attendance. The narrator mentions that John dies soon after this sermon. The last scene is of Norman as an old man, back in the Montana river where he used to fish with his family many years before. He mentions that nearly everyone from his youth is dead, including Jessie, and that he is haunted by waters."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__593633_82341||1||For \"Newt Perry\", identify the following: place of death.||w096601,w023605,w003919",
+    "question_id": "2hop__593633_82341",
+    "hop": 1,
+    "question": "For \"Newt Perry\", identify the following: place of death.",
+    "passages": [
+      {
+        "title": "Newt Perry",
+        "text": "Perry was born in Valdosta, Georgia in 1908. After living in Tampa for several years, he and his family moved to the Ocala, Florida area in 1922. His father was a railroad conductor, and Ocala represented the midpoint of his train route. Perry was happy to discover that he could swim in the clean, clear water at Silver Springs, and he would walk the six miles from Ocala to the springs. In order to earn pocket change, he started teaching local residents to swim for twenty-five cents per lesson. In 1924, Perry became Ocala High School's swim coach and star swimmer; he was only 16 years old at the time. He once swam 25 miles in seven hours, 28 minutes."
+      },
+      {
+        "title": "Alexander Graham Bell",
+        "text": "Bell died of complications arising from diabetes on August 2, 1922, at his private estate, Beinn Bhreagh, Nova Scotia, at age 75. Bell had also been afflicted with pernicious anemia. His last view of the land he had inhabited was by moonlight on his mountain estate at 2:00 a.m.[N 29][N 30] While tending to him after his long illness, Mabel, his wife, whispered, \"Don't leave me.\" By way of reply, Bell traced the sign for \"no\" in the air \u2014and then he died."
+      },
+      {
+        "title": "Pataliputra",
+        "text": "Two important early Buddhist councils are recorded in early Buddhist texts as being held here, the First Buddhist council immediately following the death of the Buddha and the Second Buddhist council in the reign of Ashoka. Jain and Brahmanical sources identify Udayabhadra, son of Ajatashatru, as the king who first established Pataliputra as the capital of Magadha."
+      }
+    ],
+    "reason": "p5_hop1_recovery"
+  },
+  {
+    "context_key": "2hop__44652_165532||1||who played zeb in how the west was won||w017382,w100939,w047583",
+    "question_id": "2hop__44652_165532",
+    "hop": 1,
+    "question": "who played zeb in how the west was won",
+    "passages": [
+      {
+        "title": "How the West Was Won (film)",
+        "text": "George Peppard as Zeb Rawlings Andy Devine as Corporal Peterson Harry Morgan as Gen. Ulysses S. Grant John Wayne as Gen. William Tecumseh Sherman Russ Tamblyn as Confederate deserter Raymond Massey as President Abraham Lincoln"
+      },
+      {
+        "title": "John Schneider (screen actor)",
+        "text": "John Richard Schneider (born April 8, 1960) is an American actor and country music singer. He is best known for his portrayal of Beauregard ``Bo ''Duke in the American television action / comedy series The Dukes of Hazzard, (opposite Tom Wopat, Catherine Bach and James Best), Jonathan Kent in the 2001 -- 11 TV series Smallville (an adaptation of Superman), and James`` Jim'' Cryer on the television series The Haves and the Have Nots, created by Tyler Perry."
+      },
+      {
+        "title": "Never Back Down 2: The Beatdown",
+        "text": "Evan Peters as Max Cooperman Dean Geyer as Mike Stokes Alex Meraz as Zack Gomes Todd Duffee as Tim Newhouse Scott Epstein as Justin Epstein Jillian Murray as Eve Michael Jai White as Case Walker Laura Cayouette as Vale Lyoto Machida as Himself ``Big ''John McCarthy as Himself Eddie Bravo as D.J. Bravo"
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__44652_165532||2||For \"George Peppard\", identify the following: spouse.||w094014,w038329,w086013",
+    "question_id": "2hop__44652_165532",
+    "hop": 2,
+    "question": "For \"George Peppard\", identify the following: spouse.",
+    "passages": [
+      {
+        "title": "Five Days from Home",
+        "text": "Five Days from Home is a 1979 American drama film directed by and starring George Peppard, with Sherry Boucher, Savannah Smith, Neville Brand, Victor Campos, and Robert Donner."
+      },
+      {
+        "title": "Sydney Smith Haldimand Dickens",
+        "text": "Sydney Smith Haldimand Dickens (18 April 1847 \u2013 2 May 1872) was a Royal Navy officer; the fifth son and seventh child of English novelist Charles Dickens and his wife Catherine."
+      },
+      {
+        "title": "George Wickham",
+        "text": "George Wickham Gender Male Occupation Officer in Colonel Forster's regiment. Income Less than 100 pounds a year. Family Spouse (s) Lydia Bennet Romantic interest (s) Georgiana Darcy Elizabeth Bennet Mary King"
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__44652_165532||2||For \"George Peppard\", identify the following: spouse.||w000340,w086548,w050616",
+    "question_id": "2hop__44652_165532",
+    "hop": 2,
+    "question": "For \"George Peppard\", identify the following: spouse.",
+    "passages": [
+      {
+        "title": "Moon River",
+        "text": "Mercer and Mancini wrote the song for Audrey Hepburn to sing in the film Breakfast at Tiffany's. The lyrics, written by Mercer, are reminiscent of his childhood in Savannah, Georgia, including its waterways. As a child, he had picked huckleberries in summer, and connected them with a carefree childhood and Mark Twain's Huckleberry Finn. Although an instrumental version is played over the film's opening titles, the lyrics are first heard in a scene where Paul ``Fred ''Varjak (George Peppard) discovers Holly Golightly (Hepburn) singing the song, and accompanying herself on the guitar, while sitting on the fire escape outside their apartments."
+      },
+      {
+        "title": "Breakfast at Tiffany's (film)",
+        "text": "Breakfast at Tiffany's is a 1961 American romantic comedy film directed by Blake Edwards and written by George Axelrod, loosely based on Truman Capote's 1958 novella of the same name. Starring Audrey Hepburn and George Peppard, and featuring Patricia Neal, Buddy Ebsen, Martin Balsam, and Mickey Rooney, the film was initially released on October 5, 1961 by Paramount Pictures."
+      },
+      {
+        "title": "Breakfast at Tiffany's (film)",
+        "text": "George Peppard as Paul Varjak (nicknamed ``Fred ''by Holly, for his resemblance to her brother) - Writer - New neighbor and kept man of`` 2E''"
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__502473_634689||1||For \"Mehmet Hayri Tarhan\", identify the following: place of birth.||w095497,w095495,w063563",
+    "question_id": "2hop__502473_634689",
+    "hop": 1,
+    "question": "For \"Mehmet Hayri Tarhan\", identify the following: place of birth.",
+    "passages": [
+      {
+        "title": "Mehmet Hayri Tarhan",
+        "text": "Mehmet Hayri Tarhan (1884; Tirnovadjik (Malko Tarnovo) \u2013 December 11, 1934; Ankara) was a military officer of the Ottoman Army and a general of the Turkish Army."
+      },
+      {
+        "title": "Mehmet Ero\u011flu",
+        "text": "Mehmet Ero\u011flu (born 2 October 1948) is a Turkish novelist. His most known work is \"Iss\u0131zl\u0131\u011f\u0131n Ortas\u0131nda\" (\"In the Midst of Solitude\")."
+      },
+      {
+        "title": "Mehmet Hayri Bey",
+        "text": "Mehmet Hayri Bey (1879; Konya - 1928; ?) was an officer of the Ottoman Army and the Turkish Army. Turkish diplomat."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__502473_634689||2||For \"Tirnovadjik (Malko Tarnovo)\", identify the following: capital of.||w095498,w024061,w095497",
+    "question_id": "2hop__502473_634689",
+    "hop": 2,
+    "question": "For \"Tirnovadjik (Malko Tarnovo)\", identify the following: capital of.",
+    "passages": [
+      {
+        "title": "Malko Tarnovo Municipality",
+        "text": "Malko Tarnovo Municipality (Bulgarian: \u041e\u0431\u0449\u0438\u043d\u0430 \u041c\u0430\u043b\u043a\u043e \u0422\u044a\u0440\u043d\u043e\u0432\u043e, \"Obshtina Malko Tarnovo\") is a municipality in Burgas Province, Bulgaria. It includes the town of Malko Tarnovo and a number of villages."
+      },
+      {
+        "title": "Veliko Tarnovo Municipality",
+        "text": "Veliko Tarnovo Municipality () is a municipality (\"obshtina\") in Veliko Tarnovo Province, Central-North Bulgaria, located mostly in the so-called Fore-Balkan area north of Stara planina mountain. It is named after its administrative centre - the old capital of the country, the city of Veliko Tarnovo which is also the main town of the province."
+      },
+      {
+        "title": "Mehmet Hayri Tarhan",
+        "text": "Mehmet Hayri Tarhan (1884; Tirnovadjik (Malko Tarnovo) \u2013 December 11, 1934; Ankara) was a military officer of the Ottoman Army and a general of the Turkish Army."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__684839_139312||1||For \"Real Life\", identify the following: cast member.||w096866,w084228,w087611",
+    "question_id": "2hop__684839_139312",
+    "hop": 1,
+    "question": "For \"Real Life\", identify the following: cast member.",
+    "passages": [
+      {
+        "title": "Real Life (1979 film)",
+        "text": "Real Life is a 1979 American comedy film starring Albert Brooks (in his directorial debut), who also co-authored the screenplay. It is a spoof of the 1973 reality television program \"An American Family\" and portrays a documentary filmmaker named Albert Brooks who attempts to live with and film a dysfunctional family for one full year."
+      },
+      {
+        "title": "Aurora Teagarden",
+        "text": "Bruce Dawson as John Queensland, an active member of the Real Murders Club who shares Aurora's passion to solve murders and later starts dating Aurora's mother"
+      },
+      {
+        "title": "Grown Ups (film)",
+        "text": "Salma Hayek as Roxanne Feder Jake Goldberg as Greg Feder Cameron Boyce as Keith Feder Alexys Nicole Sanchez as Becky Feder"
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__684839_139312||2||What was Albert Brooks nominated for?||w096879,w096877,w027213",
+    "question_id": "2hop__684839_139312",
+    "hop": 2,
+    "question": "What was Albert Brooks nominated for?",
+    "passages": [
+      {
+        "title": "Albert Brooks",
+        "text": "Albert Lawrence Brooks (born Albert Lawrence Einstein; July 22, 1947) is an American actor, filmmaker, author, and comedian. He received an Academy Award nomination for Best Supporting Actor for 1987's Broadcast News and was widely praised for his performance in the 2011 film Drive. His voice acting credits include Marlin in Finding Nemo (2003) and Finding Dory (2016), and recurring guest voices for The Simpsons, including Russ Cargill in The Simpsons Movie (2007). He has directed, written, and starred in several comedy films, such as Modern Romance (1981), Lost in America (1985), and Defending Your Life (1991). He is also the author of 2030: The Real Story of What Happens to America (2011)."
+      },
+      {
+        "title": "2030 (novel)",
+        "text": "2030: The Real Story of What Happens to America is the first novel by American actor and comedian Albert Brooks."
+      },
+      {
+        "title": "Albert Brooks",
+        "text": "Brooks also acted in other writers' and directors' films during the 1980s and 1990s. He had a cameo in the opening scene of \"\", playing a driver whose passenger (Dan Aykroyd) has a shocking secret. In James L. Brooks's hit \"Broadcast News\" (1987), Albert Brooks was nominated for an Academy Award for Best Supporting Actor for playing an insecure, supremely ethical network TV reporter, who offers the rhetorical question, \"Wouldn't this be a great world if insecurity and desperation made us more attractive?\" He also won positive notices for his role in 1998's \"Out of Sight\", playing an untrustworthy banker and ex-convict."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__752214_639679||1||For \"Queen of the Elephants\", identify the following: author.||w092426,w089369,w031041",
+    "question_id": "2hop__752214_639679",
+    "hop": 1,
+    "question": "For \"Queen of the Elephants\", identify the following: author.",
+    "passages": [
+      {
+        "title": "Queen of the Elephants",
+        "text": "Queen of the Elephants is a book written by the conservationist and travel writer Mark Shand and the corresponding BBC documentary \"Queen of the Elephants\", based on the life of the first female mahout in recent times\u2014Parbati Barua of Kaziranga. The book went on to win the award, providing free publicity simultaneously to the profession of mahouts, and to Kaziranga."
+      },
+      {
+        "title": "Elephant (stories)",
+        "text": "Elephant is a collection of short stories by American writer Raymond Carver published in Great Britain, 1988. The stories in the collection were first published in the United States in \"Where I'm Calling From: New & Selected Stories\" (1988)."
+      },
+      {
+        "title": "Queen of the Summer Stars",
+        "text": "Queen of the Summer Stars is a 1991 novel by Persia Woolley and is the second volume of the Guinevere trilogy that relate the Arthurian legend from the perspective of Guinevere. The novel introduces Lancelot and also outlines King Arthur's victory at the Battle of Badon Hill as well as his betrayal by his halfsister Morgan la Fay, the death of Merlin and the death of Morgause by her son Agravain Guinevere takes in and raises Mordred Morgause and Arthur's son after Mordred is revealed to Guinevere as King Arthur's son."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__752214_639679||2||For \"Mark Shand\", identify the following: spouse.||w000467,w075207,w030771",
+    "question_id": "2hop__752214_639679",
+    "hop": 2,
+    "question": "For \"Mark Shand\", identify the following: spouse.",
+    "passages": [
+      {
+        "title": "Mark Sloan (Grey's Anatomy)",
+        "text": "Mark Everett Sloan, M.D., F.A.C.S. is a fictional character from ABC's medical drama television series Grey's Anatomy, portrayed by Eric Dane. Created by series producer Shonda Rhimes, the character was introduced in season two as Dr. Derek Shepherd's best friend who acted as the catalyst for the end of Shepherd's marriage when Shepherd caught Sloan sleeping with his wife, Dr. Addison Montgomery. Soon after moving to Seattle Grace Hospital as an attending specializing in plastic surgery to reconcile with Derek, Mark earned the nickname ``McSteamy ''for his good looks by the female interns. Mark's focal storyline in the series involved his romantic relationship with Dr. Lexie Grey. Both he and Lexie sustained life - threatening injuries after an aviation accident in the eighth season finale, which resulted in their deaths. Seattle Grace is later renamed Grey - Sloan Memorial Hospital in their memory."
+      },
+      {
+        "title": "The Shand Group",
+        "text": "The Shand Group (also known as TSG) is an independent, integrated advertising and marketing agency located in Santa Barbara, CA, and operating satellite offices in Los Angeles, New York, San Francisco, Seattle and Austin. The agency was founded in Los Angeles in 1982 by president Bobby Shand, and operates with ten to thirty employees and contract associates. Marketing services include: market positioning and strategy, brand identity, advertising and collateral, web development, media planning and placement. TSG\u2019s client base includes products and services aimed at the upscale consumer and trade markets."
+      },
+      {
+        "title": "Mark Sloan (Grey's Anatomy)",
+        "text": "Mark first appears in season two, introduced as a highly respected otolaryngologist sub-specialized in plastic surgery and the childhood best friend of neurosurgeon Derek Shepherd (Patrick Dempsey). Derek explains that Mark had an affair with his wife, Addison (Kate Walsh) while they were living in New York. Mark travels to Seattle, intent on convincing Addison to return with him, but his offer is rejected and Derek declines to renew their friendship. Mark returns during season three at Addison's drunken behest, but she again rejects him once sober. Undeterred, Mark sells his successful private practice (which he previously shared with Derek) and takes over the plastics program at Seattle Grace Hospital. During Meredith's morphine rampage, Mark finds out about his nickname McSteamy which was given to him by her during his first trip to Seattle back when he attempted to get Addison back and earn Derek's friendship back. It is later revealed that Mark has at some point slept with all of Derek's sisters. Mark has a brief fling with Addison's friend, orthopedic surgeon Callie Torres (Sara Ramirez), and develops a friendship with Derek's girlfriend, intern Meredith Grey (Ellen Pompeo). It is revealed that after Derek left New York, Mark and Addison continued their relationship for two months, during which she conceived and aborted his child. Just weeks after moving to Seattle he quickly observes that Derek's true love was Meredith and tries to convince Addison that her marriage with Derek was over. Mark enters into a sixty - day abstinence pact with Addison, agreeing that if they can remain celibate for that time, Addison will give their relationship another chance. Addison ultimately breaks the pact by having sex with intern Alex Karev (Justin Chambers), and soon thereafter departs from Seattle to work in Los Angeles."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__752214_639679||2||For \"Mark Shand\", identify the following: spouse.||w092426,w030771,w001539",
+    "question_id": "2hop__752214_639679",
+    "hop": 2,
+    "question": "For \"Mark Shand\", identify the following: spouse.",
+    "passages": [
+      {
+        "title": "Queen of the Elephants",
+        "text": "Queen of the Elephants is a book written by the conservationist and travel writer Mark Shand and the corresponding BBC documentary \"Queen of the Elephants\", based on the life of the first female mahout in recent times\u2014Parbati Barua of Kaziranga. The book went on to win the award, providing free publicity simultaneously to the profession of mahouts, and to Kaziranga."
+      },
+      {
+        "title": "Mark Sloan (Grey's Anatomy)",
+        "text": "Mark first appears in season two, introduced as a highly respected otolaryngologist sub-specialized in plastic surgery and the childhood best friend of neurosurgeon Derek Shepherd (Patrick Dempsey). Derek explains that Mark had an affair with his wife, Addison (Kate Walsh) while they were living in New York. Mark travels to Seattle, intent on convincing Addison to return with him, but his offer is rejected and Derek declines to renew their friendship. Mark returns during season three at Addison's drunken behest, but she again rejects him once sober. Undeterred, Mark sells his successful private practice (which he previously shared with Derek) and takes over the plastics program at Seattle Grace Hospital. During Meredith's morphine rampage, Mark finds out about his nickname McSteamy which was given to him by her during his first trip to Seattle back when he attempted to get Addison back and earn Derek's friendship back. It is later revealed that Mark has at some point slept with all of Derek's sisters. Mark has a brief fling with Addison's friend, orthopedic surgeon Callie Torres (Sara Ramirez), and develops a friendship with Derek's girlfriend, intern Meredith Grey (Ellen Pompeo). It is revealed that after Derek left New York, Mark and Addison continued their relationship for two months, during which she conceived and aborted his child. Just weeks after moving to Seattle he quickly observes that Derek's true love was Meredith and tries to convince Addison that her marriage with Derek was over. Mark enters into a sixty - day abstinence pact with Addison, agreeing that if they can remain celibate for that time, Addison will give their relationship another chance. Addison ultimately breaks the pact by having sex with intern Alex Karev (Justin Chambers), and soon thereafter departs from Seattle to work in Los Angeles."
+      },
+      {
+        "title": "Home Improvement (TV series)",
+        "text": "The series centers on the Taylor family, which consists of Tim (Tim Allen), his wife Jill (Patricia Richardson) and their three children: the oldest child, Brad (Zachery Ty Bryan), the middle child, Randy (Jonathan Taylor Thomas) and youngest child, Mark (Taran Noah Smith). The Taylors live in suburban Detroit, and have a neighbor named Wilson (Earl Hindman) who is often the go - to guy for solving the Taylors' problems."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__761291_87295||1||For \"Home: A Memoir of My Early Years\", identify the following: author.||w096770,w069986,w090749",
+    "question_id": "2hop__761291_87295",
+    "hop": 1,
+    "question": "For \"Home: A Memoir of My Early Years\", identify the following: author.",
+    "passages": [
+      {
+        "title": "Home: A Memoir of My Early Years",
+        "text": "Home: A Memoir of My Early Years is a best-selling memoir written by Julie Andrews. It was published on April 1, 2008, by Hyperion."
+      },
+      {
+        "title": "At Home: A Short History of Private Life",
+        "text": "At Home: A Short History of Private Life is a history of domestic life written by Bill Bryson. It was published in May 2010. The book covers topics of the commerce, architecture, technology and geography that have shaped homes into what they are today, told through a series of \"tours\" through Bryson's Norfolk rectory that quickly digress into the history of each particular room."
+      },
+      {
+        "title": "Home (Robinson novel)",
+        "text": "Home is a novel written by the Pulitzer Prize-winning American author Marilynne Robinson. Published in 2008, it is Robinson's third novel, preceded by \"Housekeeping\" in 1980 and \"Gilead\" in 2004."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__761291_87295||2||who does Julie Andrews play in princess diaries||w007239,w015884,w096645",
+    "question_id": "2hop__761291_87295",
+    "hop": 2,
+    "question": "who does Julie Andrews play in princess diaries",
+    "passages": [
+      {
+        "title": "The Princess Diaries (film)",
+        "text": "Julie Andrews as Queen Clarisse Renaldi Anne Hathaway as Mia Thermopolis H\u00e9ctor Elizondo as Joseph Heather Matarazzo as Lilly Moscovitz Mandy Moore as Lana Thomas Caroline Goodall as Helen Thermopolis, Mia's mother Robert Schwartzman as Michael Moscovitz Erik von Detten as Josh Bryant Patrick Flueger as Jeremiah Hart Sean O'Bryan as Patrick O'Connell, Mia's Debate teacher Sandra Oh as Vice Principal Geraldine Gupta Kathleen Marshall as Charlotte Kutaway Mindy Burbano as Gym teacher Ms. Anita Harbula Ren\u00e9 Auberjonois as Voice of Philippe Renaldi Larry Miller as Paolo Puttanesca Patrick Richwood as Mr. Robutusen Mayor Willie Brown as himself Fat Louie as himself"
+      },
+      {
+        "title": "The Princess Diaries 2: Royal Engagement",
+        "text": "Most of the cast returned from the first film, including Julie Andrews, Anne Hathaway, H\u00e9ctor Elizondo, Heather Matarazzo, and Larry Miller. Garry Marshall returned to direct and Debra Martin Chase to produce. New characters include Viscount Mabrey (John Rhys - Davies), Lord Nicholas Devereaux (Chris Pine), and Andrew Jacoby (Callum Blue)."
+      },
+      {
+        "title": "The Princess Diaries (film)",
+        "text": "The Princess Diaries is a 2001 American teen romantic comedy film directed by Garry Marshall and written by Gina Wendkos, based on Meg Cabot's 2000 novel of the same name. It stars Anne Hathaway (in her film debut) as Mia Thermopolis, a teenager who discovers that she is the heir to the throne of the fictional Kingdom of Genovia, ruled by her grandmother Queen dowager Clarisse Renaldi (Julie Andrews). The film also stars Heather Matarazzo, H\u00e9ctor Elizondo, Mandy Moore, and Robert Schwartzman."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__449673_91104||1||For \"RESOURCESAT-2\", identify the following: operator.||w093703,w000120,w079093",
+    "question_id": "2hop__449673_91104",
+    "hop": 1,
+    "question": "For \"RESOURCESAT-2\", identify the following: operator.",
+    "passages": [
+      {
+        "title": "Resourcesat-2",
+        "text": "Resourcesat-2 is a follow on mission to Resourcesat-1 and the eighteenth Indian Remote Sensing satellite built by ISRO. The new satellite provides the same services as the original RESOURCESAT-1, but was also designed to \"provide data with enhanced multispectral and spatial coverage\". Compared to Resourcesat-1, LISS-4 multispectral swath has been enhanced from 23\u00a0km to 70\u00a0km based on user needs. Suitable changes including miniaturization in payload electronics have been incorporated in Resourcesat-2. Resourcesat-2 along with Youthsat and X-Sat (Singapore) was launched on PSLV-C16 on 20 April 2011."
+      },
+      {
+        "title": "European Language Resources Association",
+        "text": "Since its foundation in 1995, the European Language Resources Association has been a conduit for the distribution of speech, written and terminology Language Resources (LRs) for the Human Language Technology (HLT), a key compound of IST. In order to do so, a number of technical and logistic, commercial (prices, fees, royalties), legal (licensing, Intellectual Property Rights, Management), and information dissemination issues had to be addressed. Since its foundation, ELRA's mission has enlarged slightly, broadening its objectives and responsibilities towards the HLT community. ELRA is also involved in the production, or commissioning of the production, of language resources through a number of initiatives, also actively committed to the evaluation of language engineering tools as well as to the identification of new resources. The set up of the identification number ISLRN endorsed by NLP12 in 2013, is the most recent initiative led by ELDA to enhance the identification of Language Resources and their citation in publications."
+      },
+      {
+        "title": "Julienne Aisner",
+        "text": "Julienne Marie Louise Aisner (n\u00e9e Simart; 30 December 1899 \u2014 15 February 1947) was a World War II resistance agent, working with the Special Operations Executive (SOE)."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__449673_91104||2||the experimental satellite which was forerunner to communication satellite of ISRO is called||w081511,w093667,w093676",
+    "question_id": "2hop__449673_91104",
+    "hop": 2,
+    "question": "the experimental satellite which was forerunner to communication satellite of ISRO is called",
+    "passages": [
+      {
+        "title": "ATS-6",
+        "text": "ATS - 6 (Applications Technology Satellite - 6) was a NASA experimental satellite, built by Fairchild Space and Electronics Division It has been called the world's first educational satellite as well as world's first experimental Direct Broadcast Satellite as part of the Satellite Instructional Television Experiment between NASA and Indian Space Research Organisation (ISRO). It was launched May 30, 1974, and decommissioned July 1979. At the time of launch, it was the most powerful telecommunication satellite in orbit. ATS - 6 carried no fewer than 23 different experiments, and introduced several breakthroughs. It was the first 3 - axis stabilized spacecraft in geostationary orbit. It was also the first to use experimentally with some success electric propulsion in geostationary orbit. It also carried several particle physics experiments, including the first heavy ion detector in geostationary orbit."
+      },
+      {
+        "title": "Communications satellite",
+        "text": "The first and historically most important application for communication satellites was in intercontinental long distance telephony. The fixed Public Switched Telephone Network relays telephone calls from land line telephones to an earth station, where they are then transmitted to a geostationary satellite.  The downlink follows an analogous path.  Improvements in submarine communications cables through the use of fiber-optics caused some decline in the use of satellites for fixed telephony in the late 20th century."
+      },
+      {
+        "title": "GSAT-7",
+        "text": "GSAT-7 or INSAT-4F is a multi-band military communications satellite developed by ISRO. The Indian Navy is the user of the multi-band communication spacecraft, which has been operational since September 2013. According to defense experts, the satellite will enable the navy to extend its blue water capabilities and stop relying on foreign satellites like Inmarsat, which provide communication services to its ships."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__6736_6733||1||Where are the most speakers found?||w092563,w092606,w015061",
+    "question_id": "2hop__6736_6733",
+    "hop": 1,
+    "question": "Where are the most speakers found?",
+    "passages": [
+      {
+        "title": "Catalan language",
+        "text": "Central Catalan is considered the standard pronunciation of the language and has the highest number of speakers. It is spoken in the densely populated regions of the Barcelona province, the eastern half of the province of Tarragona, and most of the province of Girona."
+      },
+      {
+        "title": "Somalis",
+        "text": "The exact number of speakers of Somali is unknown. One source estimates that there are 7.78 million speakers of Somali in Somalia itself and 12.65 million speakers globally. The Somali language is spoken by ethnic Somalis in Greater Somalia and the Somali diaspora."
+      },
+      {
+        "title": "Geographical distribution of French speakers",
+        "text": "According to a 2014 estimate by the Organisation internationale de la Francophonie, 274 million people worldwide can speak French, of which 212 million use the language daily, while the remaining 62 million have learnt it as a foreign language. Despite a decline in the number of learners of French in Europe, the overall number of speakers is rising, largely because of its presence in high - fertility African countries: of the 212 million who use French daily, 54.7% are living in Africa."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__6736_6733||2||To what division does Barcelona province belong?||w091171,w011713,w091165",
+    "question_id": "2hop__6736_6733",
+    "hop": 2,
+    "question": "To what division does Barcelona province belong?",
+    "passages": [
+      {
+        "title": "FC Barcelona",
+        "text": "Barcelona is one of three founding members of the Primera Divisi\u00f3n that have never been relegated from the top division, along with Athletic Bilbao and Real Madrid. In 2009, Barcelona became the first Spanish club to win the continental treble consisting of La Liga, Copa del Rey, and the UEFA Champions League, and also became the first football club to win six out of six competitions in a single year, completing the sextuple in also winning the Spanish Super Cup, UEFA Super Cup and FIFA Club World Cup. In 2011, the club became European champions again and won five trophies. This Barcelona team, which reached a record six consecutive Champions League semi-finals and won 14 trophies in just four years under Pep Guardiola, is considered by some in the sport to be the greatest team of all time. In June 2015, Barcelona became the first European club in history to achieve the continental treble twice."
+      },
+      {
+        "title": "FC Barcelona",
+        "text": "After Laporta's departure from the club in June 2010, Sandro Rosell was soon elected as the new president. The elections were held on 13 June, where he got 61.35% (57,088 votes, a record) of total votes. Rosell signed David Villa from Valencia for \u20ac40 million and Javier Mascherano from Liverpool for \u20ac19 million. In November 2010, Barcelona defeated their main rival, Real Madrid 5\u20130 in El Cl\u00e1sico. In the 2010\u201311 season, Barcelona retained the La Liga trophy, their third title in succession, finishing with 96 points. In April 2011, the club reached the Copa del Rey final, losing 1\u20130 to Real Madrid at the Mestalla in Valencia. In May, Barcelona defeated Manchester United in the 2011 Champions League Final 3\u20131 held at Wembley Stadium, a repeat of the 2009 final, winning their fourth European Cup. In August 2011, La Masia graduate Cesc F\u00e0bregas was bought from Arsenal and he would help Barcelona defend the Spanish Supercup against Real Madrid. The Supercup victory brought the total number of official trophies to 73, matching the number of titles won by Real Madrid."
+      },
+      {
+        "title": "FC Barcelona",
+        "text": "Barcelona is the only European club to have played continental football every season since 1955, and one of three clubs to have never been relegated from La Liga, along with Athletic Bilbao and Real Madrid. In 2009, Barcelona became the first club in Spain to win the treble consisting of La Liga, Copa del Rey, and the Champions League. That same year, it also became the first football club ever to win six out of six competitions in a single year, thus completing the sextuple, comprising the aforementioned treble and the Spanish Super Cup, UEFA Super Cup and FIFA Club World Cup. In the 2014\u201315 season, Barcelona won another historic treble, making them the first club in European football to win the treble twice."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__6736_6733||2||To what division does Barcelona province belong?||w091171,w091165,w011713",
+    "question_id": "2hop__6736_6733",
+    "hop": 2,
+    "question": "To what division does Barcelona province belong?",
+    "passages": [
+      {
+        "title": "FC Barcelona",
+        "text": "Barcelona is one of three founding members of the Primera Divisi\u00f3n that have never been relegated from the top division, along with Athletic Bilbao and Real Madrid. In 2009, Barcelona became the first Spanish club to win the continental treble consisting of La Liga, Copa del Rey, and the UEFA Champions League, and also became the first football club to win six out of six competitions in a single year, completing the sextuple in also winning the Spanish Super Cup, UEFA Super Cup and FIFA Club World Cup. In 2011, the club became European champions again and won five trophies. This Barcelona team, which reached a record six consecutive Champions League semi-finals and won 14 trophies in just four years under Pep Guardiola, is considered by some in the sport to be the greatest team of all time. In June 2015, Barcelona became the first European club in history to achieve the continental treble twice."
+      },
+      {
+        "title": "FC Barcelona",
+        "text": "Barcelona is the only European club to have played continental football every season since 1955, and one of three clubs to have never been relegated from La Liga, along with Athletic Bilbao and Real Madrid. In 2009, Barcelona became the first club in Spain to win the treble consisting of La Liga, Copa del Rey, and the Champions League. That same year, it also became the first football club ever to win six out of six competitions in a single year, thus completing the sextuple, comprising the aforementioned treble and the Spanish Super Cup, UEFA Super Cup and FIFA Club World Cup. In the 2014\u201315 season, Barcelona won another historic treble, making them the first club in European football to win the treble twice."
+      },
+      {
+        "title": "FC Barcelona",
+        "text": "After Laporta's departure from the club in June 2010, Sandro Rosell was soon elected as the new president. The elections were held on 13 June, where he got 61.35% (57,088 votes, a record) of total votes. Rosell signed David Villa from Valencia for \u20ac40 million and Javier Mascherano from Liverpool for \u20ac19 million. In November 2010, Barcelona defeated their main rival, Real Madrid 5\u20130 in El Cl\u00e1sico. In the 2010\u201311 season, Barcelona retained the La Liga trophy, their third title in succession, finishing with 96 points. In April 2011, the club reached the Copa del Rey final, losing 1\u20130 to Real Madrid at the Mestalla in Valencia. In May, Barcelona defeated Manchester United in the 2011 Champions League Final 3\u20131 held at Wembley Stadium, a repeat of the 2009 final, winning their fourth European Cup. In August 2011, La Masia graduate Cesc F\u00e0bregas was bought from Arsenal and he would help Barcelona defend the Spanish Supercup against Real Madrid. The Supercup victory brought the total number of official trophies to 73, matching the number of titles won by Real Madrid."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__88834_356793||1||who plays nim in return to nim's island||w091409,w088246,w008528",
+    "question_id": "2hop__88834_356793",
+    "hop": 1,
+    "question": "who plays nim in return to nim's island",
+    "passages": [
+      {
+        "title": "Return to Nim's Island",
+        "text": "Bindi Irwin as Nim Rusoe Matthew Lillard as Jack Rusoe Toby Wallace as Edmund John Waters as Booker BJ and Friday as Selkie Pumpkin as Fred Nathan Derrick as Felix Jack Pearson as Ben Sebastian Gregory as Frankie"
+      },
+      {
+        "title": "Sean Patrick Flanery",
+        "text": "Sean Patrick Flanery (born October 11, 1965) is an American actor, author, and martial artist, known for playing Connor MacManus in The Boondock Saints, Greg Stillson in The Dead Zone, Jeremy ``Powder ''Reed in Powder, Indiana Jones in The Young Indiana Jones Chronicles, as well as Bobby Dagen in Saw: The Final Chapter. He is also known for his role as Sam Gibson on The Young and the Restless in 2011. He starred in Devil's Carnival, a short film which was screened on tour beginning in April, 2012. In 2016, he released his first novel, Jane Two, a coming - of - age story drawing inspiration from his own childhood and early experiences. It was released to generally positive acclaim."
+      },
+      {
+        "title": "Total Drama All-Stars and Pahkitew Island",
+        "text": "Peter Oldring as Ezekiel from Episodes 1 and 9 and an ``Intern ''from Episode 9 Brian Froud as`` The Killer'' from Episode 1 Katie Crown as Izzy from Episode 7 Alex House as ``Jos\u00e9 '', Alejandro's brother from Episode 7 James Wallis as`` Cop # 1'' from Episode 8 Scott McCord as Owen from Episode 13"
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__88834_356793||2||For \"Bindi Irwin\", identify the following: father.||w091416,w091398,w084983",
+    "question_id": "2hop__88834_356793",
+    "hop": 2,
+    "question": "For \"Bindi Irwin\", identify the following: father.",
+    "passages": [
+      {
+        "title": "My Daddy, the Crocodile Hunter",
+        "text": "My Daddy, the Crocodile Hunter is a one-hour television documentary film that is hosted by Bindi Irwin and details her life and growing career and also serves as a memorial for her father, famed naturalist and conservationist Steve Irwin, better known as The Crocodile Hunter who died in 2006. She has inherited his legacy and continues his work."
+      },
+      {
+        "title": "Bindi the Jungle Girl",
+        "text": "Bindi the Jungle Girl is an Australian children's television nature documentary series, presented by Bindi Irwin, the daughter of Steve and Terri Irwin. The series is produced and shot in Queensland by The Best Picture Show Company for Discovery Kids and the Australian Broadcasting Corporation. The first series was scheduled for 26 episodes, and ran from 9 June 2007 until 31 May 2008 on American networks Discovery Kids and simulcast on Animal Planet and on ABC1 in Australia from 18 July 2007. Also appearing on the show are Bindi's mother Terri, her younger brother Robert, and Steve Irwin's \"best mate\" and director of Australia Zoo, Wes Mannion. Bindi performs songs and dances with a group called the Crocmen, and answers questions from viewers in the \"Bindi's Blog\" segment."
+      },
+      {
+        "title": "Julia Irwin",
+        "text": "Julia Claire Irwin (born 8 November 1951), Australian politician, was an Australian Labor Party member of the Australian House of Representatives from October 1998 to July 2010, representing the Division of Fowler, New South Wales. Irwin was born in Sydney and was variously a bank officer, trade union administration officer and electorate officer before entering politics."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__123214_22402||1||Where did Daniel Th\u00fcrer study or work?||w095540,w014866,w068284",
+    "question_id": "2hop__123214_22402",
+    "hop": 1,
+    "question": "Where did Daniel Th\u00fcrer study or work?",
+    "passages": [
+      {
+        "title": "Daniel Th\u00fcrer",
+        "text": "Daniel Th\u00fcrer (born 6 June 1945 in St. Gallen) is a Swiss jurist and professor emeritus of international, comparative constitutional and European law at the University of Zurich. He is a member of the International Committee of the Red Cross, and of the Institut de Droit International, and presides the German International Law Association. Currently, he is a Fernand Braudel Senior Fellow at the European University Institute in Florence."
+      },
+      {
+        "title": "Daniel Houghton",
+        "text": "Daniel Houghton (1740\u20131791) was an Irish explorer and one of the earliest Europeans to travel through the interior of West Africa."
+      },
+      {
+        "title": "Daniel P. Bolger",
+        "text": "Daniel P. Bolger of Aurora, Illinois is an author, historian, and retired Lieutenant General (promoted 21 May 2010) of the United States Army. He currently holds a special faculty appointment in the Department of History at North Carolina State University, where he teaches military history."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__123214_22402||2||How many students attend University of Zurich ?||w045476,w021512,w082940",
+    "question_id": "2hop__123214_22402",
+    "hop": 2,
+    "question": "How many students attend University of Zurich ?",
+    "passages": [
+      {
+        "title": "Switzerland",
+        "text": "There are 12 universities in Switzerland, ten of which are maintained at cantonal level and usually offer a range of non-technical subjects. The first university in Switzerland was founded in 1460 in Basel (with a faculty of medicine) and has a tradition of chemical and medical research in Switzerland. The biggest university in Switzerland is the University of Zurich with nearly 25,000 students. The two institutes sponsored by the federal government are the ETHZ in Z\u00fcrich (founded 1855) and the EPFL in Lausanne (founded 1969 as such, formerly an institute associated with the University of Lausanne) which both have an excellent international reputation.[note 10]"
+      },
+      {
+        "title": "Armenia",
+        "text": "In the 1988\u201389 school year, 301 students per 10,000 population were in specialized secondary or higher education, a figure slightly lower than the Soviet average. In 1989 some 58% of Armenians over age fifteen had completed their secondary education, and 14% had a higher education. In the 1990\u201391 school year, the estimated 1,307 primary and secondary schools were attended by 608,800 students. Another seventy specialized secondary institutions had 45,900 students, and 68,400 students were enrolled in a total of ten postsecondary institutions that included universities. In addition, 35% of eligible children attended preschools. In 1992 Armenia's largest institution of higher learning, Yerevan State University, had eighteen departments, including ones for social sciences, sciences, and law. Its faculty numbered about 1,300 teachers and its student population about 10,000 students. The National Polytechnic University of Armenia is operating since 1933."
+      },
+      {
+        "title": "Canton of Z\u00fcrich",
+        "text": "The canton of Z\u00fcrich ( ) is a Swiss canton in the northeastern part of the country. With a population of (as of ), it is the most populated canton in the country.. Its capital is the city of Z\u00fcrich. The official language is German. The local Swiss German dialect, called \"Z\u00fcrit\u00fc\u00fctsch\", is commonly spoken. In English the name of the canton and its capital is often written without an umlaut."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__32887_578772||1||What dynasty can the oldest wooden buildings in China be dated to?||w092541,w092575,w098876",
+    "question_id": "2hop__32887_578772",
+    "hop": 1,
+    "question": "What dynasty can the oldest wooden buildings in China be dated to?",
+    "passages": [
+      {
+        "title": "Han dynasty",
+        "text": "Timber was the chief building material during the Han dynasty; it was used to build palace halls, multi-story residential towers and halls and single-story houses. Because wood decays rapidly, the only remaining evidence of Han wooden architecture is a collection of scattered ceramic roof tiles. The oldest surviving wooden halls in China date to the Tang dynasty (618\u2013907 AD). Architectural historian Robert L. Thorp points out the scarcity of Han-era archaeological remains, and claims that often unreliable Han-era literary and artistic sources are used by historians for clues about lost Han architecture."
+      },
+      {
+        "title": "History of China",
+        "text": "The earliest known written records of the history of China date from as early as 1250 BC, from the Shang dynasty (c. 1600 -- 1046 BC). Ancient historical texts such as the Records of the Grand Historian (c. 100 BC) and the Bamboo Annals (296 BC) describe a Xia dynasty (c. 2070 -- 1600 BC) before the Shang, but no writing is known from the period, and Shang writings do not indicate the existence of the Xia. The Shang ruled in the Yellow River valley, which is commonly held to be the cradle of Chinese civilization. However, Neolithic civilizations originated at various cultural centers along both the Yellow River and Yangtze River. These Yellow River and Yangtze civilizations arose millennia before the Shang. With thousands of years of continuous history, China is one of the world's oldest civilizations, and is regarded as one of the cradles of civilization."
+      },
+      {
+        "title": "Nanjing",
+        "text": "The first emperor of the Ming dynasty, Zhu Yuanzhang (the Hongwu Emperor), who overthrew the Yuan dynasty, renamed the city Yingtian, rebuilt it, and made it the dynastic capital in 1368. He constructed a 48 km (30 mi) long city wall around Yingtian, as well as a new Ming Palace complex, and government halls. It took 200,000 laborers 21 years to finish the project. The present-day City Wall of Nanjing was mainly built during that time and today it remains in good condition and has been well preserved. It is among the longest surviving city walls in China. The Jianwen Emperor ruled from 1398 to 1402."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__32887_578772||2||For \"Tang dynasty\", identify the following: instance of.||w041671,w096558,w092576",
+    "question_id": "2hop__32887_578772",
+    "hop": 2,
+    "question": "For \"Tang dynasty\", identify the following: instance of.",
+    "passages": [
+      {
+        "title": "Tang dynasty",
+        "text": "The L\u01d0 family (\u674e) founded the dynasty, seizing power during the decline and collapse of the Sui Empire. The dynasty was briefly interrupted when Empress Wu Zetian seized the throne, proclaiming the Second Zhou dynasty (690\u2013705) and becoming the only Chinese empress regnant.  In two censuses of the 7th and 8th centuries, the Tang records estimated the population by number of registered households at about 50 million people.  Yet, even when the central government was breaking down and unable to compile an accurate census of the population in the 9th century, it is estimated that the population had grown by then to about 80 million people.  With its large population base, the dynasty was able to raise professional and conscripted armies of hundreds of thousands of troops to contend with nomadic powers in dominating Inner Asia and the lucrative trade-routes along the Silk Road.  Various kingdoms and states paid tribute to the Tang court, while the Tang also conquered or subdued several regions which it indirectly controlled through a protectorate system.  Besides political hegemony, the Tang also exerted a powerful cultural influence over neighboring East Asian states such as those in Japan and Korea."
+      },
+      {
+        "title": "Tang dynasty",
+        "text": "Zhu Wen, originally a salt smuggler who had served under the rebel Huang Chao, surrendered to Tang forces. By helping to defeat Huang, he was renamed Zhu Quanzhong and granted a series of rapid military promotions to military governor of Xuanwu Circuit. Zhu later conquered many circuits and became the most powerful warlord. In 903 he controlled the imperial court and forced Emperor Zhaozong of Tang moved the capital to Luoyang, preparing to take the throne himself. In 904 Zhu assassinated Emperor Zhaozong to replace him with the emperor's young son Emperor Ai of Tang. In 905 Zhu executed 9 brothers of Emperor Ai as well as many officials and Empress Dowager He. In 907 the Tang dynasty was ended when Zhu deposed the Emperor Ai and took the throne for himself (known posthumously as Emperor Taizu of Later Liang). He established the Later Liang, which inaugurated the Five Dynasties and Ten Kingdoms period. A year later Zhu had the deposed Emperor Ai poisoned to death."
+      },
+      {
+        "title": "T\u00e1ng (surname)",
+        "text": "Tang (; Chinese: \u5510, mandarin Pinyin: \"T\u00e1ng\"; Japanese: \u5510/\u3068\u3046/\u304b\u3089; Korean: \ub2f9/\u5510; Cantonese : Tong; old Chinese read Dang), is a Chinese surname. The three languages also have the surname with the same character but different pronunciation/romanization. In Korean, it is usually romanized also as Dang. In Japanese, the surname is often romanized as To. In Vietnamese, it is commonly written as \u0110\u01b0\u1eddng (the anglicized variation is Duong, not be confused with Vietnamese surname D\u01b0\u01a1ng which is also anglicized as Duong). It is pronounced dh\u0251ng in Middle Chinese, and lh\u0101\u014b in Old Chinese."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__32887_578772||1||What dynasty can the oldest wooden buildings in China be dated to?||w092541,w053643,w092575",
+    "question_id": "2hop__32887_578772",
+    "hop": 1,
+    "question": "What dynasty can the oldest wooden buildings in China be dated to?",
+    "passages": [
+      {
+        "title": "Han dynasty",
+        "text": "Timber was the chief building material during the Han dynasty; it was used to build palace halls, multi-story residential towers and halls and single-story houses. Because wood decays rapidly, the only remaining evidence of Han wooden architecture is a collection of scattered ceramic roof tiles. The oldest surviving wooden halls in China date to the Tang dynasty (618\u2013907 AD). Architectural historian Robert L. Thorp points out the scarcity of Han-era archaeological remains, and claims that often unreliable Han-era literary and artistic sources are used by historians for clues about lost Han architecture."
+      },
+      {
+        "title": "Wood",
+        "text": "A 2011 discovery in the Canadian province of New Brunswick uncovered the earliest known plants to have grown wood, approximately 395 to 400 million years ago. Wood can be dated by carbon dating and in some species by dendrochronology to make inferences about when a wooden object was created."
+      },
+      {
+        "title": "History of China",
+        "text": "The earliest known written records of the history of China date from as early as 1250 BC, from the Shang dynasty (c. 1600 -- 1046 BC). Ancient historical texts such as the Records of the Grand Historian (c. 100 BC) and the Bamboo Annals (296 BC) describe a Xia dynasty (c. 2070 -- 1600 BC) before the Shang, but no writing is known from the period, and Shang writings do not indicate the existence of the Xia. The Shang ruled in the Yellow River valley, which is commonly held to be the cradle of Chinese civilization. However, Neolithic civilizations originated at various cultural centers along both the Yellow River and Yangtze River. These Yellow River and Yangtze civilizations arose millennia before the Shang. With thousands of years of continuous history, China is one of the world's oldest civilizations, and is regarded as one of the cradles of civilization."
+      }
+    ],
+    "reason": "p5_hop1_recovery"
+  },
+  {
+    "context_key": "2hop__501624_181960||1||For \"The Mud Bath\", identify the following: creator.||w090249,w090243,w090254",
+    "question_id": "2hop__501624_181960",
+    "hop": 1,
+    "question": "For \"The Mud Bath\", identify the following: creator.",
+    "passages": [
+      {
+        "title": "The Mud Bath",
+        "text": "The Mud Bath is a 1914 oil-on-canvas painting by David Bomberg. The work is considered a masterpiece of Bomberg's work in this period. Bomberg was a founder member of the London Group, and the painting is considered a leading example of Vorticism, although Bomberg resisted being described as a Vorticist."
+      },
+      {
+        "title": "The Child's Bath",
+        "text": "The Child's Bath (or The Bath) is an 1893 oil painting by American artist Mary Cassatt. The subject matter and the overhead perspective were inspired by Japanese woodblocks. It shows dignity in motherhood and has a style similar to that of Degas."
+      },
+      {
+        "title": "Klaus-J\u00fcrgen Bathe",
+        "text": "Klaus-J\u00fcrgen Bathe is a civil engineer, professor of mechanical engineering at the Massachusetts Institute of Technology, and founder of ADINA R&D, who specializes in computational mechanics. Bathe is considered to be one of the pioneers in the field of finite element analysis and its applications."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__501624_181960||2||For \"David Bomberg\", identify the following: educated at.||w090246,w009931,w018204",
+    "question_id": "2hop__501624_181960",
+    "hop": 2,
+    "question": "For \"David Bomberg\", identify the following: educated at.",
+    "passages": [
+      {
+        "title": "David Bomberg",
+        "text": "Bomberg was one of the most audacious of the exceptional generation of artists who studied at the Slade School of Art under Henry Tonks, and which included Mark Gertler, Stanley Spencer, C.R.W. Nevinson and Dora Carrington. Bomberg painted a series of complex geometric compositions combining the influences of cubism and futurism in the years immediately preceding World War I; typically using a limited number of striking colours, turning humans into simple, angular shapes, and sometimes overlaying the whole painting a strong grid-work colouring scheme. He was expelled from the Slade School of Art in 1913, with agreement between the senior teachers Tonks, Frederick Brown and Philip Wilson Steer, because of the audacity of his breach from the conventional approach of that time."
+      },
+      {
+        "title": "Idwal Robling",
+        "text": "Robling was born in Ynyshir in the Rhondda Valley, where he attended the local grammar school. His education was interrupted by the Second World War, and upon being called up was accepted for service in the Royal Navy. However, he was selected by ballot to become a Bevin Boy so instead of going to the Navy he was conscripted to work in the coal mines. After the war, he resumed his education and qualified as a teacher after attending Caerleon College and Loughborough University, although instead of teaching he decided on a different career and became a manager at the Lovell's sweet factory in Newport, Monmouthshire."
+      },
+      {
+        "title": "Edward Hugh",
+        "text": "He was born Edward Hugh Bengree-Jones in Liverpool, and studied at the London School of Economics, but was drawn more to philosophy, science, sociology and literature. His eclectic intellectual pursuits kept him not only from getting a doctorate, but also prevented him from gaining a full-time professorship."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__157339_156796||1||What river does Thuli River turn into?||w015242,w054059,w099657",
+    "question_id": "2hop__157339_156796",
+    "hop": 1,
+    "question": "What river does Thuli River turn into?",
+    "passages": [
+      {
+        "title": "Thuli River",
+        "text": "The Thuli River, former name Tuli River, is a major tributary of the Shashe River in Zimbabwe. It rises near Matopo Mission, Matobo District, and flows into the Shashe River near Tuli village."
+      },
+      {
+        "title": "Tura River",
+        "text": "The Tura River (), also known as Dolgaya River (Long River, ) is a historically important Siberian river which flows eastward from the central Ural Mountains into the Tobol River, a part of the Ob River basin. The main town on it is Tyumen."
+      },
+      {
+        "title": "Tsibritsa",
+        "text": "The Tsibritsa (, pronounced ; also transliterated as \"Cibrica\", \"Tzibritza\"; ) is a river in the western Danubian Plain of northern Bulgaria and a right tributary of the Danube. The river originates in the Shiroka Planina (\"Wide Mountain\") area of the Fore-Balkan Mountains near the Serbian border and flows in a northeast direction diagonally through Montana Province. East of the village of Dolni Tsibar in Valchedram municipality, it flows into the Danube."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__157339_156796||2||What does Shashe River flow into?||w015240,w095877,w015242",
+    "question_id": "2hop__157339_156796",
+    "hop": 2,
+    "question": "What does Shashe River flow into?",
+    "passages": [
+      {
+        "title": "Shashe River",
+        "text": "The Shashe River (or Shashi River) is a major left-bank tributary of the Limpopo River in Zimbabwe. It rises northwest of Francistown, Botswana and flows into the Limpopo River where Botswana, Zimbabwe and South Africa meet."
+      },
+      {
+        "title": "Hushe River",
+        "text": "The Hushe River is a tributary river to the Shyok River which itself is tributary to the Indus River. The main source of the Hushe River is the Gondogoro Glacier. Some streams also flow from other glaciers of the Hushe valley. The Hushe river joins with Saltoro River at Haldi village before joining the Shyok River. Both the Hushe and Saltoro rivers join the Shyok river at the Tsa thang Ghursa village."
+      },
+      {
+        "title": "Thuli River",
+        "text": "The Thuli River, former name Tuli River, is a major tributary of the Shashe River in Zimbabwe. It rises near Matopo Mission, Matobo District, and flows into the Shashe River near Tuli village."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__157339_156796||1||What river does Thuli River turn into?||w015242,w048866,w091108",
+    "question_id": "2hop__157339_156796",
+    "hop": 1,
+    "question": "What river does Thuli River turn into?",
+    "passages": [
+      {
+        "title": "Thuli River",
+        "text": "The Thuli River, former name Tuli River, is a major tributary of the Shashe River in Zimbabwe. It rises near Matopo Mission, Matobo District, and flows into the Shashe River near Tuli village."
+      },
+      {
+        "title": "Brahmaputra River",
+        "text": "The Brahmaputra (/ \u02ccbr\u0251\u02d0m\u0259\u02c8pu\u02d0tr\u0259 / is one of the major rivers of Asia, a trans - boundary river which flows through China, India and Bangladesh. As such, it is known by various names in the region: Assamese: \u09ac\u09cd\u09f0\u09b9\u09cd\u09ae\u09aa\u09c1\u09a4\u09cd\u09f0 \u09a8\u09a6 ('\u09a8\u09a6' n\u00f4d, masculine form of '\u09a8\u09a6\u09c0' n\u00f4di ``river '') Br\u00f4hm\u00f4putr\u00f4 (b\u0279\u0254\u0266m\u0254put\u0279\u0254); Sanskrit: \u092c\u094d\u0930\u0939\u094d\u092e\u092a\u0941\u0924\u094d\u0930, IAST: Brahmaputra; Tibetan: \u0f61\u0f62 \u0f0b \u0f40\u0fb3\u0f74\u0f44\u0f66 \u0f0b \u0f42\u0f59\u0f44 \u0f0b \u0f54\u0f7c \u0f0b, Wylie: yar klung gtsang po Yarlung Tsangpo; simplified Chinese: \u5e03\u62c9\u9a6c\u666e\u7279\u62c9\u6cb3; traditional Chinese: \u5e03\u62c9\u99ac\u666e\u7279\u62c9\u6cb3; pinyin: B\u00f9l\u0101m\u01cep\u01d4t\u00e8l\u0101 H\u00e9. It is also called Tsangpo - Brahmaputra (when referring to the whole river including the stretch within Tibet). The Manas River, which runs through Bhutan, joins it at Jogighopa, in India. It is the ninth largest river in the world by discharge, and the 15th longest."
+      },
+      {
+        "title": "Pawnee River",
+        "text": "The Pawnee River is a river in southwestern Kansas in the United States, about long. It is a tributary of the Arkansas River, which in turn is a branch of the Mississippi River."
+      }
+    ],
+    "reason": "p5_hop1_recovery"
+  },
+  {
+    "context_key": "2hop__30390_92972||1||When did Hayek start working on Abuse of Reason?||w018998,w074242,w087610",
+    "question_id": "2hop__30390_92972",
+    "hop": 1,
+    "question": "When did Hayek start working on Abuse of Reason?",
+    "passages": [
+      {
+        "title": "Friedrich Hayek",
+        "text": "During World War II, Hayek began the \u2018Abuse of Reason\u2019 project. His goal was to show how a number of then-popular doctrines and beliefs had a common origin in some fundamental misconceptions about the social science. In his philosophy of science, which has much in common with that of his good friend Karl Popper, Hayek was highly critical of what he termed scientism: a false understanding of the methods of science that has been mistakenly forced upon the social sciences, but that is contrary to the practices of genuine science. Usually, scientism involves combining the philosophers' ancient demand for demonstrative justification with the associationists' false view that all scientific explanations are simple two-variable linear relationships."
+      },
+      {
+        "title": "Friedrich Hayek",
+        "text": "At the University of Vienna, Hayek earned doctorates in law and political science in 1921 and 1923 respectively; and he also studied philosophy, psychology, and economics. For a short time, when the University of Vienna closed, Hayek studied in Constantin von Monakow's Institute of Brain Anatomy, where Hayek spent much of his time staining brain cells. Hayek's time in Monakow's lab, and his deep interest in the work of Ernst Mach, inspired Hayek's first intellectual project, eventually published as The Sensory Order (1952). It located connective learning at the physical and neurological levels, rejecting the \"sense data\" associationism of the empiricists and logical positivists. Hayek presented his work to the private seminar he had created with Herbert Furth called the Geistkreis."
+      },
+      {
+        "title": "Friedrich Hayek",
+        "text": "With the help of Mises, in the late 1920s Hayek founded and served as director of the Austrian Institute for Business Cycle Research, before joining the faculty of the London School of Economics (LSE) in 1931 at the behest of Lionel Robbins. Upon his arrival in London, Hayek was quickly recognised as one of the leading economic theorists in the world, and his development of the economics of processes in time and the co-ordination function of prices inspired the ground-breaking work of John Hicks, Abba Lerner, and many others in the development of modern microeconomics."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__864201_80026||1||For \"Volcano Girls\", identify the following: performer.||w095880,w095879,w088553",
+    "question_id": "2hop__864201_80026",
+    "hop": 1,
+    "question": "For \"Volcano Girls\", identify the following: performer.",
+    "passages": [
+      {
+        "title": "Volcano Girls",
+        "text": "\"Volcano Girls\" is a single by the American alternative rock band Veruca Salt, released in 1997 on their album \"Eight Arms to Hold You\". It was written by Nina Gordon who also sang lead vocals, with Louise Post performing backup vocals. This song was used at the beginning of the dark comedy movie \"Jawbreaker\", released in 1999."
+      },
+      {
+        "title": "Del LaGrace Volcano",
+        "text": "Del LaGrace Volcano (born July 26th, 1957) is a genderqueer artist, performer, and activist from California. A formally trained photographer, Del's work includes installation, performance and film and interrogates the performance of gender on several levels, especially the performance of masculinity and femininity."
+      },
+      {
+        "title": "Lava Ground",
+        "text": "Lava Ground is the debut album from Jamaican reggae artist I Wayne. The album features guest appearances from Fire Chess, Harmony and Fire Star. As well as production from P. Henry, M.Miller, O. Hibbert etc. The album includes the hits \"Living In Love\" and \"Can't Satisfy Her\"."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__864201_80026||2||who played Nina Gordon in willy wonka and the chocolate factory||w023513,w084953,w022130",
+    "question_id": "2hop__864201_80026",
+    "hop": 2,
+    "question": "who played Nina Gordon in willy wonka and the chocolate factory",
+    "passages": [
+      {
+        "title": "Denise Nickerson",
+        "text": "In 1971, Nickerson was cast as the nymphet Lolita in the 1971 ill - fated musical, Lolita, My Love during its run on Boston, which closed on the road. Also at this time, Nickerson landed her signature role as gum - chewing Violet Beauregarde in the 1971 film Willy Wonka & the Chocolate Factory. From 1972 -- 73, Nickerson joined the cast of The Electric Company as ``Allison '', a member of the Short Circus music group. Producers saw the potential in the fresh - faced Nickerson and often had her singing lead on several songs, including`` The Sweet Sweet Sway.'' She also guest starred as Pamela (one of two dates Peter Brady had on one night) in one of the final The Brady Bunch episodes, ``Two Petes in a Pod ''. She also auditioned for the role of Regan MacNeil, a role that ultimately went to Linda Blair, in The Exorcist."
+      },
+      {
+        "title": "Peter Ostrum",
+        "text": "Peter Gardner Ostrum (/ \u02c8pi\u02d0t\u0259r \u02c8o\u028astr\u0259m /; born November 1957) is an American veterinarian and former child actor whose only film role was as Charlie Bucket in the 1971 motion picture Willy Wonka & the Chocolate Factory."
+      },
+      {
+        "title": "Peter Ostrum",
+        "text": "Peter Gardner Ostrum (/ \u02c8o\u028astr\u0259m /; born November 1, 1957) is an American veterinarian and former child actor whose only film role was as Charlie Bucket in the 1971 motion picture Willy Wonka & the Chocolate Factory."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__72118_83769||1||who is playing batman in the justice league movie||w090340,w078147,w090334",
+    "question_id": "2hop__72118_83769",
+    "hop": 1,
+    "question": "who is playing batman in the justice league movie",
+    "passages": [
+      {
+        "title": "Justice League (film)",
+        "text": "Justice League is a 2017 American superhero film based on the DC Comics superhero team of the same name, distributed by Warner Bros. Pictures. It is the follow - up to 2016's Batman v Superman: Dawn of Justice and the fifth installment in the DC Extended Universe (DCEU). The film is directed by Zack Snyder, written by Chris Terrio and Joss Whedon, and features an ensemble cast that includes Ben Affleck, Henry Cavill, Gal Gadot, Ezra Miller, Jason Momoa, and Ray Fisher as the titular team, with Amy Adams, Jeremy Irons, Diane Lane, Connie Nielsen, and J.K. Simmons in supporting roles. In the film, Batman and Wonder Woman recruit The Flash, Aquaman, and Cyborg after Superman's death to save the world from the catastrophic threat of Steppenwolf and his army of Parademons."
+      },
+      {
+        "title": "Justice League (film)",
+        "text": "Justice League is a 2017 American superhero film based on the DC Comics superhero team of the same name, distributed by Warner Bros. Pictures. It is the fifth installment in the DC Extended Universe (DCEU) and is the follow - up to 2016's Batman v Superman: Dawn of Justice. The film is directed by Zack Snyder, with a screenplay by Chris Terrio and Joss Whedon, from a story by Terrio and Snyder, and features an ensemble cast that includes Ben Affleck, Henry Cavill, Gal Gadot, Ezra Miller, Jason Momoa, Ray Fisher, Amy Adams, Jeremy Irons, Diane Lane, Connie Nielsen, and J.K. Simmons. In Justice League, the superhero team, consisting of Batman (Affleck), Wonder Woman (Gadot), Flash (Miller), Aquaman (Momoa), and Cyborg (Fisher) forms to honor the memory of Superman (Cavill) and to save Earth from the catastrophic threat of Steppenwolf (Ciar\u00e1n Hinds) and his army of Parademons."
+      },
+      {
+        "title": "Justice League (film)",
+        "text": "Justice League is a 2017 American superhero film based on the DC Comics superhero team of the same name, distributed by Warner Bros. Pictures. It is the fifth installment in the DC Extended Universe (DCEU). The film is directed by Zack Snyder, with a screenplay by Chris Terrio and Joss Whedon, from a story by Terrio and Snyder, and features an ensemble cast that includes Ben Affleck, Henry Cavill, Amy Adams, Gal Gadot, Ezra Miller, Jason Momoa, Ray Fisher, Jeremy Irons, Diane Lane, Connie Nielsen, and J.K. Simmons. In Justice League, the superhero team, consisting of Batman, Wonder Woman, Flash, Aquaman, and Cyborg forms to honor the memory of Superman and to save earth from the catastrophic threat of Steppenwolf and his army of Parademons."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__72118_83769||2||who did Ben Affleck play in dazed and confused||w090323,w064460,w090319",
+    "question_id": "2hop__72118_83769",
+    "hop": 2,
+    "question": "who did Ben Affleck play in dazed and confused",
+    "passages": [
+      {
+        "title": "Dazed and Confused (film)",
+        "text": "Freshman Mitch Kramer (Wiley Wiggins) escapes the initial hazing with his best friend Carl Burnett (Esteban Powell), but is later cornered after a baseball game and violently paddled. Fred O'Bannion (Ben Affleck), a senior participating in the hazing tradition for a second year after failing to graduate, delights in punishing Mitch. Pink gives the injured Mitch a ride home and offers to take him cruising with friends that night. Plans for the evening are ruined when Kevin Pickford's (Shawn Andrews) parents discover his intention to host a keg party. Elsewhere, the intellectual trio of Cynthia Dunn (Marissa Ribisi), Tony Olson (Anthony Rapp), and Mike Newhouse (Adam Goldberg) decide to participate in the evening's activities. Pink and his friend David Wooderson (Matthew McConaughey), a man in his early 20s who still socializes with high school students, pick up Mitch and head for the Emporium, a pool hall frequented by teenagers."
+      },
+      {
+        "title": "Dazed and Confused (film)",
+        "text": "Dazed and Confused is a 1993 American coming - of - age comedy film written and directed by Richard Linklater. The film features a large ensemble cast of actors who would later become stars, including Jason London, Ben Affleck, Milla Jovovich, Cole Hauser, Parker Posey, Adam Goldberg, Joey Lauren Adams, Matthew McConaughey, Nicky Katt, and Rory Cochrane. The plot follows various groups of Texas teenagers during the last day of school in 1976."
+      },
+      {
+        "title": "Matthew McConaughey",
+        "text": "Matthew McConaughey (; born November 4, 1969) is an American actor and producer. He first gained notice for his supporting performance in the coming-of-age comedy Dazed and Confused (1993), which is considered by many to be the actor's breakout role . After a number of supporting roles in films including Angels in the Outfield and Texas Chainsaw Massacre: The Next Generation (1994), McConaughey's breakthrough performance as a leading man came in the legal drama A Time to Kill (1996). He followed this with leading performances in the science fiction film Contact and the historical drama Amistad (1997), the comedy-drama The Newton Boys (1998), the satire EDtv (1999), the war drama U-571 (2000) and the psychological thriller Frailty (2001)."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__55463_19033||1||who has won the intercontinental championship the most||w078738,w090762,w019938",
+    "question_id": "2hop__55463_19033",
+    "hop": 1,
+    "question": "who has won the intercontinental championship the most",
+    "passages": [
+      {
+        "title": "List of WWE Intercontinental Champions",
+        "text": "Overall, there have been 78 different Intercontinental Champions. Chris Jericho holds the record for the most reigns with nine, The Honky Tonk Man holds the longest reign at 454 days. Only three other wrestlers -- Pedro Morales, Don Muraco, and Randy Savage -- have held the championship for a continuous reign of more than a year. The current champion is The Miz, who is in his seventh reign. He won the championship by defeating Dean Ambrose at Extreme Rules in Baltimore, Maryland on June 4, 2017."
+      },
+      {
+        "title": "List of WWE Intercontinental Champions",
+        "text": "Overall, there have been 79 different Intercontinental Champions. Chris Jericho holds the record for the most reigns with nine, The Honky Tonk Man holds the longest reign at 454 days. Only three other wrestlers -- Pedro Morales, Don Muraco, and Randy Savage -- have held the championship for a continuous reign of more than a year. The current champion is Roman Reigns, who is in his first reign. He won the championship by defeating The Miz on Raw in Houston, Texas on November 20, 2017."
+      },
+      {
+        "title": "FIFA Club World Cup",
+        "text": "Barcelona hold the record for most victories, winning the competition three times. Corinthians' inaugural victory remains the best result from a host nation's national league champions. Teams from Spain have won the tournament five times, the most for any nation."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__55463_19033||2||Where did Chris Jericho win in 2008?||w010973,w090701,w057990",
+    "question_id": "2hop__55463_19033",
+    "hop": 2,
+    "question": "Where did Chris Jericho win in 2008?",
+    "passages": [
+      {
+        "title": "Jake Deitchler",
+        "text": "Jacob \"Jake\" Deitchler (born December 1, 1989) is a retired American wrestler who won a position on the United States Olympic Greco-Roman wrestling team in 2008. Deitchler, from Ramsey, Minnesota, is a former University of Minnesota wrestler and is only the third wrestler in history to come directly from high school to earn a spot on the United States Olympic Team."
+      },
+      {
+        "title": "Professional wrestling",
+        "text": "A referee may stop the match when they or official ring physician decides that a wrestler cannot safely continue the match. This may be decided if the wrestler cannot continue the match due to an injury. At the Great American Bash in 2008, Chris Jericho was declared the winner of a match against Shawn Michaels when Michaels could not defend himself due to excessive blood loss and impaired vision. At NXT TakeOver: Rival in 2015, the referee stopped the match when Sami Zayn could not defend himself due to an injury sustained against Kevin Owens for the NXT Championship."
+      },
+      {
+        "title": "The Jericho Mile",
+        "text": "The Jericho Mile is a 1979 Emmy Award-winning United States TV crime film, directed by Michael Mann. The film won five awards, including three Emmy Awards. The story is set at Folsom Prison, where the movie was filmed on location in the prison itself amongst the prison population."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__726717_610238||1||For \"National Cycle Route 57\", identify the following: part of.||w084931,w084933,w051397",
+    "question_id": "2hop__726717_610238",
+    "hop": 1,
+    "question": "For \"National Cycle Route 57\", identify the following: part of.",
+    "passages": [
+      {
+        "title": "National Cycle Route 57",
+        "text": "National Cycle Route 57 is part of the United Kingdom's National Cycle Network. When complete, it will run west to east from Farmington, Gloucestershire near Northleach to Welwyn Garden City in Hertfordshire."
+      },
+      {
+        "title": "National Cycle Network",
+        "text": "The National Cycle Network (NCN) is the national cycling route network of the United Kingdom, which was established to encourage cycling throughout Britain, as well as for the purposes of bicycle touring. It was created by the charity Sustrans who were aided by a \u00a342.5\u00a0million National Lottery grant. In 2017, the 16,575 mile network was used for over 786\u00a0million trips."
+      },
+      {
+        "title": "China Road",
+        "text": "The book documents Gifford's 2004 trip across China National Highway 312 from Shanghai to the China-Kazakhstan border and his observations of China. Gifford was at the end of his term as a China correspondent for National Public Radio (NPR), and his experiences were the basis of several NPR stories."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__726717_610238||2||For \"United Kingdom's National Cycle Network\", identify the following: instance of.||w084933,w084931,w013991",
+    "question_id": "2hop__726717_610238",
+    "hop": 2,
+    "question": "For \"United Kingdom's National Cycle Network\", identify the following: instance of.",
+    "passages": [
+      {
+        "title": "National Cycle Network",
+        "text": "The National Cycle Network (NCN) is the national cycling route network of the United Kingdom, which was established to encourage cycling throughout Britain, as well as for the purposes of bicycle touring. It was created by the charity Sustrans who were aided by a \u00a342.5\u00a0million National Lottery grant. In 2017, the 16,575 mile network was used for over 786\u00a0million trips."
+      },
+      {
+        "title": "National Cycle Route 57",
+        "text": "National Cycle Route 57 is part of the United Kingdom's National Cycle Network. When complete, it will run west to east from Farmington, Gloucestershire near Northleach to Welwyn Garden City in Hertfordshire."
+      },
+      {
+        "title": "Robin Sharman",
+        "text": "Robin Sharman (born 8 December 1979) is an English road racing cyclist and coach from Repton, Derbyshire. He competed in the Under-23 road races at the UCI Road World Championships in 2000 and 2001.He represented England at the 2006 Commonwealth Games, competing in the road event but did not finish the race. In February 2009 Sharman was appointed Olympic Development Programme Coach for the Great Britain junior squad, following a year as a coach for British Cycling's Go Ride scheme in the East Midlands."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__825727_584042||1||For \"Maycon Carvalho Inez\", identify the following: member of sports team.||w090192,w096828,w051675",
+    "question_id": "2hop__825727_584042",
+    "hop": 1,
+    "question": "For \"Maycon Carvalho Inez\", identify the following: member of sports team.",
+    "passages": [
+      {
+        "title": "Maycon Carvalho Inez",
+        "text": "Maycon Calvalho Inez (born 21 July 1986) is a Brazilian football player who currently plays for Goyang Hi FC. He is known for his pace and ability to position himself inside the 18-yard box."
+      },
+      {
+        "title": "Henri Caroine",
+        "text": "Henri Caroine (born 7 September 1981) is a Tahitian footballer currently playing for Horizon Patho. He is a member of Tahiti national football team."
+      },
+      {
+        "title": "Picon (footballer)",
+        "text": "Fernando Picon da Silva, known as Picon (born 6 February 1976) is a Brazilian professional football defender last playing with Ituano Futebol Clube."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__825727_584042||2||For \"Goyang Hi FC\", identify the following: league.||w004317,w021717,w056835",
+    "question_id": "2hop__825727_584042",
+    "hop": 2,
+    "question": "For \"Goyang Hi FC\", identify the following: league.",
+    "passages": [
+      {
+        "title": "Kim Young-chul (footballer)",
+        "text": "Kim Young-chul (born June 30, 1976) is a South Korean former footballer who recently played as a defender for Bucheon FC 1995 in the Challengers League. He is current coach of Goyang Daekyo WFC. Since moving to Seongnam Ilhwa Chunma from Konkuk University, he has remained loyal to the Seongnam Ilhwa Chunma, except for spells with Gwangju Sangmu Bulsajo and Icheon Sangmu during his mandatory two-year period of military service. He has amassed over 150 appearances for Seongnam Ilhwa Chunma since he first joined the club in 1999. Since July 2010, he has played for Bucheon FC."
+      },
+      {
+        "title": "Zhao Hejing",
+        "text": "Zhao Hejing started his football career with top tier side Chongqing Lifan and would make his league debut for the team on 3 July 2005 against Sichuan Guancheng where he conceded a penalty that led his club losing 2-1. Despite the defeat, Zhao would gradually establish himself as a regular; however, by the end of the 2006 season, he was part of the team that was relegated. He remained faithful towards the team and would be a vital player as the club won promotion back into the top tier at the end of the 2008 season. His return to the top tier often saw the club struggle within the league and Chongqing were once again relegated at the end of the 2010 season."
+      },
+      {
+        "title": "Li Kun",
+        "text": "Li Kun started his professional football career in 2001 at top tier military club Bayi Football Team after graduating from their youth team. He initially started out as a striker and would go on to make eight league appearances within his debut season. The following season would see Li progress to become a squad regular within the team while the club experienced a disappointing season and finished thirteenth within the league. By the 2003 league season Bayi were struggling to adopt to the financial requirements required for full professionalism within Chinese football and when the team experienced relegation at the end of the season the club was disbanded."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__825727_584042||2||For \"Goyang Hi FC\", identify the following: league.||w090192,w095678,w062439",
+    "question_id": "2hop__825727_584042",
+    "hop": 2,
+    "question": "For \"Goyang Hi FC\", identify the following: league.",
+    "passages": [
+      {
+        "title": "Maycon Carvalho Inez",
+        "text": "Maycon Calvalho Inez (born 21 July 1986) is a Brazilian football player who currently plays for Goyang Hi FC. He is known for his pace and ability to position himself inside the 18-yard box."
+      },
+      {
+        "title": "2004 Chinese Super League",
+        "text": "The 2004 Chinese Super League is the debut season of the establishment of the Chinese Football Association Super League (\u4e2d\u56fd\u8db3\u7403\u534f\u4f1a\u8d85\u7ea7\u8054\u8d5b or \u4e2d\u8d85), also known as the Chinese Super League. Sponsored by Siemens Mobile it is the eleventh season of professional association football league and the 43rd top-tier league season in China. The premier football league in China under the auspices of the Chinese Football Association the season started on May 15 and ended December 4 where it was planned that no teams would be relegated at the end of the season."
+      },
+      {
+        "title": "Zeng Cheng",
+        "text": "Zeng Cheng started his football career at top tier side Wuhan Guanggu; however, he was soon loaned out to Indonesia Super League side Persebaya for more playing time at the beginning of the 2005 season. On his return to Wuhan, he would be allowed to make his league debut at the end of the league season on 5 November 2005 in a 1-1 draw against Shanghai Shenhua. For several seasons, Zeng would play understudy to Deng Xiaofei until Wuhan quit the league and were subsequently relegated in the 2008 season after the club's management did not accept the punishment given to them by the Chinese Football Association after a scuffle broke out during a league game against Beijing Guoan on 27 September 2008."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__2148_78851||1||The Amateur Boxing Golden Gloves are held at which location in NYC?||w024927,w081532,w014261",
+    "question_id": "2hop__2148_78851",
+    "hop": 1,
+    "question": "The Amateur Boxing Golden Gloves are held at which location in NYC?",
+    "passages": [
+      {
+        "title": "Jimmy McNeece",
+        "text": "Jimmy McNeece was a professional American Lightweight boxer from Oakdale, Long Island, New York. As an amateur boxer, McNeece won the 1976 New York Golden Gloves 112\u00a0lb. Open Championship. McNeece defeated amateur standout and future professional boxing star Paul Devorce in the finals at Madison Square Garden."
+      },
+      {
+        "title": "New York City",
+        "text": "The annual United States Open Tennis Championships is one of the world's four Grand Slam tennis tournaments and is held at the National Tennis Center in Flushing Meadows-Corona Park, Queens. The New York Marathon is one of the world's largest, and the 2004\u20132006 events hold the top three places in the marathons with the largest number of finishers, including 37,866 finishers in 2006. The Millrose Games is an annual track and field meet whose featured event is the Wanamaker Mile. Boxing is also a prominent part of the city's sporting scene, with events like the Amateur Boxing Golden Gloves being held at Madison Square Garden each year. The city is also considered the host of the Belmont Stakes, the last, longest and oldest of horse racing's Triple Crown races, held just over the city's border at Belmont Park on the first or second Sunday of June. The city also hosted the 1932 U.S. Open golf tournament and the 1930 and 1939 PGA Championships, and has been host city for both events several times, most notably for nearby Winged Foot Golf Club."
+      },
+      {
+        "title": "Ralph Lally",
+        "text": "Ralph Francis Lally (February 12, 1948 \u2013 December 18, 2011) was an American Golden Gloves Champion from Lowell, Massachusetts. Lally fought over 75 Golden Gloves bouts throughout the United States and Canada, winning 67 knockouts. He was selected to fight in the Olympics, but was drafted into the Vietnam War."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__2148_78851||2||which professional sports team would you not see play a home game in Madison Square Garden||w082304,w025915,w003087",
+    "question_id": "2hop__2148_78851",
+    "hop": 2,
+    "question": "which professional sports team would you not see play a home game in Madison Square Garden",
+    "passages": [
+      {
+        "title": "New York City",
+        "text": "New York City is home to the headquarters of the National Football League, Major League Baseball, the National Basketball Association, the National Hockey League, and Major League Soccer. The New York metropolitan area hosts the most sports teams in these five professional leagues. Participation in professional sports in the city predates all professional leagues, and the city has been continuously hosting professional sports since the birth of the Brooklyn Dodgers in 1882. The city has played host to over forty major professional teams in the five sports and their respective competing leagues, both current and historic. Four of the ten most expensive stadiums ever built worldwide (MetLife Stadium, the new Yankee Stadium, Madison Square Garden, and Citi Field) are located in the New York metropolitan area. Madison Square Garden, its predecessor, as well as the original Yankee Stadium and Ebbets Field, are some of the most famous sporting venues in the world, the latter two having been commemorated on U.S. postage stamps."
+      },
+      {
+        "title": "Sports in the New York metropolitan area",
+        "text": "At Madison Square Garden, New Yorkers can watch the New York Knicks play NBA basketball, while the New York Liberty play in the WNBA. The Barclays Center in Brooklyn is home to the Brooklyn Nets NBA basketball team. The Nets began playing in Brooklyn in 2012, the first major professional sports team to play in the historic borough in half a century. Before the merger of the defunct American Basketball Association with the NBA during the 1976 -- 1977 season, the New York Nets, who shared the same home stadium (Nassau Veterans Memorial Coliseum) on Long Island with the NHL's New York Islanders, were a two - time champion in the ABA and starred the famous Hall of Fame forward Julius Erving. During the first season of the merger (1976 -- 77), the Nets continued to play on Long Island, although Erving's contract had by then been sold to the Philadelphia 76ers. The Nets transferred to New Jersey then next season and became known as the New Jersey Nets, and later moved to Brooklyn prior to the 2012 -- 2013 NBA season."
+      },
+      {
+        "title": "New York Knicks",
+        "text": "The New York Knickerbockers, commonly referred to as the Knicks, are an American professional basketball team based in the New York City borough of Manhattan. The Knicks compete in the National Basketball Association (NBA) as a member of the Atlantic Division of the Eastern Conference. The team plays its home games at Madison Square Garden, located in the borough of Manhattan. They are one of two NBA teams located in New York City; the other is the Brooklyn Nets. The team, established by Ned Irish in 1946, was one of the founding members of the Basketball Association of America (BAA), which became the NBA after merging with the rival National Basketball League (NBL) in 1949. Along with the Boston Celtics, the Knicks are one of only two original NBA teams still located in its original city."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__21103_16334||1||What group of Jews represent the bulk of modern Jewry?||w073485,w022910,w093162",
+    "question_id": "2hop__21103_16334",
+    "hop": 1,
+    "question": "What group of Jews represent the bulk of modern Jewry?",
+    "passages": [
+      {
+        "title": "Jews",
+        "text": "Ashkenazi Jews represent the bulk of modern Jewry, with at least 70% of Jews worldwide (and up to 90% prior to World War II and the Holocaust). As a result of their emigration from Europe, Ashkenazim also represent the overwhelming majority of Jews in the New World continents, in countries such as the United States, Canada, Argentina, Australia, and Brazil. In France, the immigration of Jews from Algeria (Sephardim) has led them to outnumber the Ashkenazim. Only in Israel is the Jewish population representative of all groups, a melting pot independent of each group's proportion within the overall world Jewish population."
+      },
+      {
+        "title": "Jews",
+        "text": "Jews are often identified as belonging to one of two major groups: the Ashkenazim and the Sephardim. Ashkenazim, or \"Germanics\" (Ashkenaz meaning \"Germany\" in Hebrew), are so named denoting their German Jewish cultural and geographical origins, while Sephardim, or \"Hispanics\" (Sefarad meaning \"Spain/Hispania\" or \"Iberia\" in Hebrew), are so named denoting their Spanish/Portuguese Jewish cultural and geographic origins. The more common term in Israel for many of those broadly called Sephardim, is Mizrahim (lit. \"Easterners\", Mizrach being \"East\" in Hebrew), that is, in reference to the diverse collection of Middle Eastern and North African Jews who are often, as a group, referred to collectively as Sephardim (together with Sephardim proper) for liturgical reasons, although Mizrahi Jewish groups and Sephardi Jews proper are ethnically distinct."
+      },
+      {
+        "title": "Jews",
+        "text": "Judaism shares some of the characteristics of a nation, an ethnicity, a religion, and a culture, making the definition of who is a Jew vary slightly depending on whether a religious or national approach to identity is used. Generally, in modern secular usage Jews include three groups: people who were born to a Jewish family regardless of whether or not they follow the religion, those who have some Jewish ancestral background or lineage (sometimes including those who do not have strictly matrilineal descent), and people without any Jewish ancestral background or lineage who have formally converted to Judaism and therefore are followers of the religion."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__21103_16334||2||The 2010 study found that what modern population is most closely related to Ashkenazi Jews ?||w093043,w093045,w093035",
+    "question_id": "2hop__21103_16334",
+    "hop": 2,
+    "question": "The 2010 study found that what modern population is most closely related to Ashkenazi Jews ?",
+    "passages": [
+      {
+        "title": "Ashkenazi Jews",
+        "text": "The genome-wide genetic study carried out in 2010 by Behar et al. examined the genetic relationships among all major Jewish groups, including Ashkenazim, as well as the genetic relationship between these Jewish groups and non-Jewish ethnic populations. The study found that contemporary Jews (excluding Indian and Ethiopian Jews) have a close genetic relationship with people from the Levant. The authors explained that \"the most parsimonious explanation for these observations is a common genetic origin, which is consistent with an historical formulation of the Jewish people as descending from ancient Hebrew and Israelite residents of the Levant\"."
+      },
+      {
+        "title": "Ashkenazi Jews",
+        "text": "A 2006 study found Ashkenazi Jews to be a clear, homogeneous genetic subgroup. Strikingly, regardless of the place of origin, Ashkenazi Jews can be grouped in the same genetic cohort \u2013 that is, regardless of whether an Ashkenazi Jew's ancestors came from Poland, Russia, Hungary, Lithuania, or any other place with a historical Jewish population, they belong to the same ethnic group. The research demonstrates the endogamy of the Jewish population in Europe and lends further credence to the idea of Ashkenazi Jews as an ethnic group. Moreover, though intermarriage among Jews of Ashkenazi descent has become increasingly common, many Haredi Jews, particularly members of Hasidic or Hareidi sects, continue to marry exclusively fellow Ashkenazi Jews. This trend keeps Ashkenazi genes prevalent and also helps researchers further study the genes of Ashkenazi Jews with relative ease. It is noteworthy that these Haredi Jews often have extremely large families."
+      },
+      {
+        "title": "Ashkenazi Jews",
+        "text": "A 2010 study on Jewish ancestry by Atzmon-Ostrer et al. stated \"Two major groups were identified by principal component, phylogenetic, and identity by descent (IBD) analysis: Middle Eastern Jews and European/Syrian Jews. The IBD segment sharing and the proximity of European Jews to each other and to southern European populations suggested similar origins for European Jewry and refuted large-scale genetic contributions of Central and Eastern European and Slavic populations to the formation of Ashkenazi Jewry\", as both groups \u2013 the Middle Eastern Jews and European/Syrian Jews \u2013 shared common ancestors in the Middle East about 2500 years ago. The study examines genetic markers spread across the entire genome and shows that the Jewish groups (Ashkenazi and non Ashkenazi) share large swaths of DNA, indicating close relationships and that each of the Jewish groups in the study (Iranian, Iraqi, Syrian, Italian, Turkish, Greek and Ashkenazi) has its own genetic signature but is more closely related to the other Jewish groups than to their fellow non-Jewish countrymen. Atzmon's team found that the SNP markers in genetic segments of 3 million DNA letters or longer were 10 times more likely to be identical among Jews than non-Jews. Results of the analysis also tally with biblical accounts of the fate of the Jews. The study also found that with respect to non-Jewish European groups, the population most closely related to Ashkenazi Jews are modern-day Italians. The study speculated that the genetic-similarity between Ashkenazi Jews and Italians may be due to inter-marriage and conversions in the time of the Roman Empire. It was also found that any two Ashkenazi Jewish participants in the study shared about as much DNA as fourth or fifth cousins."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__847433_11402||1||For \"census county division\", identify the following: creator.||w086762,w048456,w095403",
+    "question_id": "2hop__847433_11402",
+    "hop": 1,
+    "question": "For \"census county division\", identify the following: creator.",
+    "passages": [
+      {
+        "title": "Census county division",
+        "text": "A Census County Division (CCD) is a subdivision of a county used by the United States Census Bureau for the purpose of presenting statistical data. A CCD is a relatively permanent statistical area delineated cooperatively by the Census Bureau and state and local government authorities. CCDs are defined in 21 states that do not have well-defined and stable minor civil divisions (MCDs), such as townships, with local governmental purposes, or where the MCDs are deemed to be \"unsatisfactory for the collection, presentation, and analysis of census statistics\"."
+      },
+      {
+        "title": "McFarlan, North Carolina",
+        "text": "McFarlan is a town in Anson County, North Carolina, United States. The population was 117 at the 2010 census. The town was named after Alan McFarland, a railroad official."
+      },
+      {
+        "title": "Crockett County",
+        "text": "Crockett County is the name of two counties in the United States, both named for frontiersman and politician Davy Crockett:"
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__847433_11402||2||According to United States Census Bureau , what is the total area in square miles?||w021959,w011663,w086698",
+    "question_id": "2hop__847433_11402",
+    "hop": 2,
+    "question": "According to United States Census Bureau , what is the total area in square miles?",
+    "passages": [
+      {
+        "title": "Geography of the United States",
+        "text": "From 1989 through 1996, the total area of the US was listed as 9,372,610 km2 (3,618,780 sq mi) (land + inland water only). The listed total area changed to 9,629,091 km2 (3,717,813 sq mi) in 1997 (Great Lakes area and coastal waters added), to 9,631,418 km2 (3,718,711 sq mi) in 2004, to 9,631,420 km2 (3,718,710 sq mi) in 2006, and to 9,826,630 km2 (3,794,080 sq mi) in 2007 (territorial waters added). Currently, the CIA World Factbook gives 9,826,675 km2 (3,794,100 sq mi), the United Nations Statistics Division gives 9,629,091 km2 (3,717,813 sq mi), and the Encyclop\u00e6dia Britannica gives 9,522,055 km2 (3,676,486 sq mi)(Great Lakes area included but not coastal waters). These source consider only the 50 states and the Federal District, and exclude overseas territories."
+      },
+      {
+        "title": "Oklahoma City",
+        "text": "According to the United States Census Bureau, the city has a total area of 620.34 square miles (1,606.7 km2), of which, 601.11 square miles (1,556.9 km2) of it is land and 19.23 square miles (49.8 km2) of it is water. The total area is 3.09 percent water."
+      },
+      {
+        "title": "Atlantic City, New Jersey",
+        "text": "According to the United States Census Bureau, the city had a total area of 17.037 square miles (44.125 km2), including 10.747 square miles (27.835 km2) of land and 6.290 square miles (16.290 km2) of water (36.92%)."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__847433_11402||1||For \"census county division\", identify the following: creator.||w086762,w090766,w060696",
+    "question_id": "2hop__847433_11402",
+    "hop": 1,
+    "question": "For \"census county division\", identify the following: creator.",
+    "passages": [
+      {
+        "title": "Census county division",
+        "text": "A Census County Division (CCD) is a subdivision of a county used by the United States Census Bureau for the purpose of presenting statistical data. A CCD is a relatively permanent statistical area delineated cooperatively by the Census Bureau and state and local government authorities. CCDs are defined in 21 states that do not have well-defined and stable minor civil divisions (MCDs), such as townships, with local governmental purposes, or where the MCDs are deemed to be \"unsatisfactory for the collection, presentation, and analysis of census statistics\"."
+      },
+      {
+        "title": "Campbell, California",
+        "text": "Campbell is a city in Santa Clara County, California, and part of Silicon Valley, in the San Francisco Bay Area. As of the 2016 U.S. Census, Campbell's population is 42,584. Although not a major high-tech city like many of its neighbors, Campbell is the original home of eBay and of its creator, Pierre Omidyar."
+      },
+      {
+        "title": "County of Northern Lights",
+        "text": "The County of Northern Lights is a municipal district in northwest Alberta, Canada. Located in Census Division 17, its municipal office is located in the Town of Manning."
+      }
+    ],
+    "reason": "p5_hop1_recovery"
+  },
+  {
+    "context_key": "2hop__810884_22402||1||For \"Edith Humphrey\", identify the following: educated at.||w095587,w095586,w020437",
+    "question_id": "2hop__810884_22402",
+    "hop": 1,
+    "question": "For \"Edith Humphrey\", identify the following: educated at.",
+    "passages": [
+      {
+        "title": "Edith Humphrey",
+        "text": "Edith Humphrey was the youngest of the seven surviving children of John Charles Humphrey (1833\u20131903), a clerk at the London Metropolitan Board of Works, and his wife Louisa (n\u00e9e Frost, 1831\u20131910), a teacher. John Humphrey had started life in poor circumstances, his father having been a bootmaker, and he was a great supporter of education for his daughters as well as his sons. Edith grew up in a middle-class household in Kentish Town, London. Her two elder sisters became teachers, and her brothers, including Herbert Alfred Humphrey (1868\u20131951), inventor of the Humphrey pump, and William Humphrey (1863\u20131898), head of the Fourah Bay College in Freetown, Sierra Leone, were educated to degree level."
+      },
+      {
+        "title": "Edith Humphrey",
+        "text": "Edith Ellen Humphrey (11 September 1875 \u2013 25 February 1978) was a British inorganic chemist who carried out pioneering work in co-ordination chemistry at the University of Zurich under Alfred Werner. She is thought to be the first British woman to obtain a doctorate in chemistry."
+      },
+      {
+        "title": "Lawrence Humphrey",
+        "text": "Lawrence Humphrey (or Laurence Humfrey) DD (1527? \u2013 1 February 1590) was an English theologian, who was President of Magdalen College, Oxford, and Dean successively of Gloucester and Winchester."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__365236_19320||1||For \"Mario Pani\", identify the following: educated at.||w037824,w036394,w047032",
+    "question_id": "2hop__365236_19320",
+    "hop": 1,
+    "question": "For \"Mario Pani\", identify the following: educated at.",
+    "passages": [
+      {
+        "title": "Alberto Jori",
+        "text": "Born in Mantua, on his father's side he is the descendant of an old noble Swiss family of barons (Freiherren) from Ticino and patricians from Zurich. On his mother's side he is related to a long Jewish line of Mantuan rabbis, from which the kabbalists Moses ben Mordecai Zacuto (also known as the Ramaz), Solomon Aviad Sar Shalom Basilea and the mathematician Gino Fano were also members. He studied in Padua, Cambridge and Heidelberg and received a grant from the Alexander von Humboldt Foundation. In 2003, with his book on Aristotle, he won the prize of the International Academy of the History of Science (Paris, Sorbonne). He is Professor of Philosophy at the University of T\u00fcbingen, Germany, and is an exponent of the School of \"Practical Philosophy\"."
+      },
+      {
+        "title": "Fausto Brizzi",
+        "text": "Fausto Brizzi got a Degree in directing at the \"Centro Sperimentale di Cinematografia\" in July 1994. After several theatrical experience and some rewarded shorts, from 1994 he dedicated in writing television and film plots."
+      },
+      {
+        "title": "Mario Laserna Pinz\u00f3n",
+        "text": "Mario Laserna Pinz\u00f3n (August 21, 1923 \u2013 July 16, 2013) was a Colombian educator and politician born in Paris of Colombian parents. Laserna Pinz\u00f3n is credited for being the founder of the Los Andes University in Bogot\u00e1, which was incorporated in 1948 and is a private institution modeled on the United States liberal arts educational system. He also served as Senator of Colombia, and Ambassador to France and Austria and is an author of several books."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__365236_19320||1||For \"Mario Pani\", identify the following: educated at.||w087595,w036081,w031866",
+    "question_id": "2hop__365236_19320",
+    "hop": 1,
+    "question": "For \"Mario Pani\", identify the following: educated at.",
+    "passages": [
+      {
+        "title": "Torre Insignia",
+        "text": "Torre Insignia (also called Torre Banobras and the Nonoalco Tlatelolco Tower) is a building designed by Mario Pani Darqui which is located on the corner of Avenida Ricardo Flores Magnon and Avenida de los Insurgentes Norte, in the Tlateloco housing complex in Cuauht\u00e9moc in Mexico City. At its completion in 1962, the tower became the second tallest building in Mexico after the Torre Latinoamericana. The tower is not currently in use and is being renovated. It is the tallest building in the Tlatelolco area and the third highest in the Avenida Insurgentes. The building housed the headquarters of Banobras. The building has a pyramid shape and was built with a reinforced concrete frame. It has been remodeled at least twice and is one of the most important buildings in the city, besides having the tallest carillon in the world; there are 47 bells made by Petit & Fritsen."
+      },
+      {
+        "title": "Murtaza Bhutto",
+        "text": "Born in Karachi on 18 September 1954, Bhutto received his early education at St. Mary's Academy. He later passed his 'O' levels from the Karachi Grammar School in 1971. In 1972, Murtaza went off to Harvard University where he took his bachelor's degree. For a period of time, he was the roommate of Texas gubernatorial candidate and former mayor of Houston, Bill White. In 1976, Bhutto graduated with his thesis entitled \"\"Modicum of Harmony\"\". His thesis dealt with the spread of nuclear weapons in general, and the implications of India's nuclear weapons on Pakistan in particular. Murtaza went on to attend Christ Church Oxford, his father's alma mater, for a three-year MLitt degree course. Bhutto submitted his master thesis, containing a vast argumentative work on Nuclear strategic studies, where he advocated for Pakistan's right to develop its nuclear deterrence programme to counter Indian nuclear programme. While in Europe studying for his PhD studies, Benazir Bhutto had notified Murtaza Bhutto about the \"coup d'\u00e9tat\" led by General Zia-ul-Haq. Murtaza, along with his siblings, returned to Pakistan immediately. However, Zulfikar Ali Bhutto advised his children to leave the country in the shortest time possible. Murtaza was on the verge of rushing home when he received a message from his father asking him to remain abroad where he could mobilise an international campaign for his release."
+      },
+      {
+        "title": "Bruno della Chiesa",
+        "text": "Bruno della Chiesa (born 7 July 1962) is a linguist of Italian, French and German descent, who describes himself as an \"engaged cosmopolitan\". He teaches at Harvard University and is considered one of the main founders of educational neuroscience, is known to have coined the terms \"neuromyth\" (2002) and \"neuro-hijacking\" (2013) and has established theories on the \"motivational vortex\" (2007) and on the \u201ctesseracts in the brain\u201d (2008). He also created the international science fiction festival Utopiales."
+      }
+    ],
+    "reason": "p5_hop1_recovery"
+  },
+  {
+    "context_key": "2hop__152027_141308||1||What was the record label of Cold Turkey?||w010497,w085544,w014153",
+    "question_id": "2hop__152027_141308",
+    "hop": 1,
+    "question": "What was the record label of Cold Turkey?",
+    "passages": [
+      {
+        "title": "Cold Turkey",
+        "text": "\"Cold Turkey\" is a song written by John Lennon, released as a single in 1969 by the Plastic Ono Band on Apple Records, catalogue Apples 1001 in the United Kingdom, Apple 1813 in the United States. It is the second solo single issued by Lennon, and it peaked at number 30 on the \"Billboard\" Hot 100 and number 14 on the UK Singles Chart. The song's first appearance on an album was \"Live Peace in Toronto 1969\" where the song had been performed live on 13 September 1969 with Lennon reading the lyrics off a clip-board."
+      },
+      {
+        "title": "Nothing Records",
+        "text": "Nothing Records was an American record label specializing in industrial rock and electronic music, founded by John Malm Jr. and Trent Reznor in 1992. It is considered an example of a vanity label, where an artist is able to run a label with some degree of independence from within a larger parent company, in this case being Interscope Records."
+      },
+      {
+        "title": "Velour Recordings",
+        "text": "Velour Recordings is an American record label founded in 1999 in New York City by Jeff Krasno and Sean Hoess."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__152027_141308||2||What company is Apple Records part of?||w005986,w013775,w090284",
+    "question_id": "2hop__152027_141308",
+    "hop": 2,
+    "question": "What company is Apple Records part of?",
+    "passages": [
+      {
+        "title": "Apple Records",
+        "text": "Apple Records is a record label founded by the Beatles in 1968 as a division of Apple Corps Ltd. It was initially intended as a creative outlet for the Beatles, both as a group and individually, plus a selection of other artists including Mary Hopkin, James Taylor, Badfinger, and Billy Preston. In practice, the roster had become dominated by the mid-1970s with releases of the former Beatles as solo artists. Allen Klein managed the label from 1969 to 1973, then it was managed by Neil Aspinall on behalf of the Beatles and their heirs. Aspinall retired in 2007 and was replaced by Jeff Jones."
+      },
+      {
+        "title": "History of Apple Inc.",
+        "text": "Apple Inc., formerly Apple Computer, Inc., is a multinational corporation that creates consumer electronics, personal computers, servers, and computer software, and is a digital distributor of media content. The company also has a chain of retail stores known as Apple Stores. Apple's core product lines are the iPhone smart phone, iPad tablet computer, iPod portable media players, and Macintosh computer line. Founders Steve Jobs and Steve Wozniak created Apple Computer on April 1, 1976, and incorporated the company on January 3, 1977, in Cupertino, California."
+      },
+      {
+        "title": "MCA Records",
+        "text": "MCA Records was an American record label owned by MCA Inc., which later gave way to the larger MCA Music Entertainment Group (now Universal Music Group), which the label was part of until its dissolution in 2003. The label's country division MCA Nashville is a still active imprint of Universal Music Group Nashville."
+      }
+    ],
+    "reason": "r00_calibration"
+  }
+]

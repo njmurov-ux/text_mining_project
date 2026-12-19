@@ -1,0 +1,466 @@
+[
+  {
+    "context_key": "2hop__88406_83289||2||Ariana Grande, Savan Kotecha one last time guy in video||w013006,w090518,w090541",
+    "question_id": "2hop__88406_83289",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The One Last Time music-video passage states that the video stars Matt Bennett. The other passages name Savan Kotecha as a writer of One Last Time and of No Tears Left to Cry, but they do not name another man in the video.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__108336_772156||1||Which was the creator of Allegory of Isabella d'Este's Coronation?||w089772,w009892,w093378",
+    "question_id": "2hop__108336_772156",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Allegory of Isabella d'Este's Coronation passage states that the painting is by Lorenzo Costa the Elder. The other passages describe different works and a different Isabella.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__108336_772156||2||For \"Lorenzo Costa the Elder\", identify the following: place of death.||w037810,w087879,w056430",
+    "question_id": "2hop__108336_772156",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages cover Lorenzo Costa the Younger, Lorenzo d'Alessandro, and Silvio Spaventa. None of them states a place of death for Lorenzo Costa the Elder.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__108336_772156||2||For \"Lorenzo Costa the Elder\", identify the following: place of death.||w037810,w089772,w099573",
+    "question_id": "2hop__108336_772156",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The Allegory passage names Lorenzo Costa the Elder as the painter, but it does not give his place of death. The other passages concern Lorenzo Costa the Younger and Martin of Aragon.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__388523_75487||1||For \"James Rajotte\", identify the following: member of political party.||w093291,w074630,w085073",
+    "question_id": "2hop__388523_75487",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The James Rajotte passage states that he was a member of the Conservative Party of Canada in the House of Commons. The other passages name parties of different politicians.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__388523_75487||2||federal leader of Conservative Party of Canada||w093289,w093309,w017151",
+    "question_id": "2hop__388523_75487",
+    "hop": 2,
+    "label": "ambiguous",
+    "justification": "The question does not specify which federal leader or time period is meant, and the passages name both Stephen Harper and Andrew Scheer as Conservative Party leaders.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__63214_319330||1||who was president the prohibition of alcohol went into effect||w092367,w094844,w081795",
+    "question_id": "2hop__63214_319330",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The passages date the Eighteenth Amendment's effect to January 16, 1920 and mention Woodrow Wilson's veto of the Volstead Act, but they never state who was president when prohibition went into effect.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__63214_319330||2||For \"Woodrow Wilson\", identify the following: child.||w094892,w001453,w094839",
+    "question_id": "2hop__63214_319330",
+    "hop": 2,
+    "label": "ambiguous",
+    "justification": "The Woodrow Wilson infobox passage lists Children as Margaret, Jessie, and Eleanor, and the Jessie Woodrow Wilson Sayre passage also identifies her as his daughter. The question does not identify which child is the target.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__8496_21567||1||There is no evidence of a Slavic settlement where before c. 600 AD?||w054118,w067744,w016622",
+    "question_id": "2hop__8496_21567",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The first Slavs passage states that no archaeological evidence of a Slavic settlement in the Balkans could be securely dated before c. 600 AD. The other Slavs passages discuss later settlement without naming a competing place for that claim.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__8496_21567||2||Who introduced a system of musical notation used in the Balkans in the 14th century?||w095346,w011733,w022357",
+    "question_id": "2hop__8496_21567",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Late Middle Ages passage states that John Kukuzelis, a reformer from the first half of the 14th century, introduced a system of notation widely used in the Balkans. The other passages describe later notation systems and do not name a competing introducer.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__142621_225454||1||Which artist is Permission to Fly co-written and recorded by?||w055187,w046752,w032116",
+    "question_id": "2hop__142621_225454",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The Permission to Fly passage says the album is by Jordan Pruitt, but it does not state that she co-wrote it. The other passages concern different songs titled Fly.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__60229_38663||1||when did the first cake mix come out||w089463,w023558,w026928",
+    "question_id": "2hop__60229_38663",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The Cake passage says a company established the first line of cake in a box during the Great Depression, but it gives no date. The other passages discuss Dairy Queen products and Aunt Jemima pancake mix.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__2150_78851||1||At what venue does the Amateur Boxing Golden Gloves take place?||w043819,w024927,w092004",
+    "question_id": "2hop__2150_78851",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The Jimmy McNeece passage says the 1976 New York Golden Gloves finals were at Madison Square Garden, but it does not state the venue of the Amateur Boxing Golden Gloves as a recurring event. The other passages concern unrelated arenas and championships.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__2150_78851||1||At what venue does the Amateur Boxing Golden Gloves take place?||w081532,w030776,w024927",
+    "question_id": "2hop__2150_78851",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The New York City passage states that the Amateur Boxing Golden Gloves are held at Madison Square Garden each year. The other passages concern a professional fight and a 1976 Golden Gloves finalist.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__137061_45752||1||Which place is Step Up Revolution in?||w073452,w058774,w008273",
+    "question_id": "2hop__137061_45752",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The Step Up Revolution passage gives an alternate title, Step Up 4: Miami Heat, but it does not state where the film is set or takes place. The other passages are about unrelated places and films.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__22885_160040||1||What religious scripture can be fit into a large, loose definition of legal literature?||w092360,w092377,w010732",
+    "question_id": "2hop__22885_160040",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Literature passage states that the early parts of the Bible could be seen as legal literature. The other passages discuss church-state separation and do not name another religious scripture as legal literature.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__22885_160040||2||Who is the guy defending this stuff from the Bible ?||w090803,w001265,w044955",
+    "question_id": "2hop__22885_160040",
+    "hop": 2,
+    "label": "ambiguous",
+    "justification": "The question does not identify which biblical claim or which defender is meant. The Criticism of Christianity passage names Blaise Pascal and Josh McDowell as defending biblical prophecy, so more than one equally stated defender appears.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__22885_160040||2||Who is the guy defending this stuff from the Bible ?||w090803,w088592,w087178",
+    "question_id": "2hop__22885_160040",
+    "hop": 2,
+    "label": "ambiguous",
+    "justification": "The question does not identify a single target. The Criticism of Christianity passage names both Blaise Pascal and Josh McDowell as defending biblical prophecy, while the other passages do not resolve that choice.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__704217_82341||1||For \"Sean Hampton\", identify the following: place of birth.||w096651,w009704,w047758",
+    "question_id": "2hop__704217_82341",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Sean Hampton passage states that he was born in Ocala, Florida. The other passages give birthplaces of different people.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__704217_82341||2||where is Ocala, Florida in the state of florida||w096531,w011133,w060606",
+    "question_id": "2hop__704217_82341",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Ocala, Florida passage states that Ocala is a city located in Northern Florida. The other passages describe the state and a highway that passes through Ocala.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__161872_21567||1||Where did Jack participate in a covert mission?||w035077,w015925,w040931",
+    "question_id": "2hop__161872_21567",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The Jack Bauer passage says he worked with CTU and the FBI, but it does not name a covert mission or its location. The other passages concern a film titled Where's Jack? and activist Jack Thompson.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__161872_21567||1||Where did Jack participate in a covert mission?||w017186,w095344,w026971",
+    "question_id": "2hop__161872_21567",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The 24 passage states that Jack and Palmer were involved with a covert American mission in the Balkans. The Die Hard passage mentions a CIA mission in Russia but does not call it covert, and Happy Gilmore is unrelated.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__488811_30110||1||For \"Erich Zakowski\", identify the following: place of birth.||w086681,w006805,w061725",
+    "question_id": "2hop__488811_30110",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Erich Zakowski passage states that he was born on 25 November 1934 in East Prussia. The other passages give birthplaces of different people.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__488811_30110||2||What happened to the Curonians who lived in the area in East Prussia ?||w051454,w012372,w007364",
+    "question_id": "2hop__488811_30110",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The first East Prussia passage states that many Curonians fled during the evacuation and that those who remained were expelled by the Soviet Union. The other East Prussia passages discuss later settlement of other groups.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__256553_617289||1||For \"Liu Bin\", identify the following: father.||w009662,w009660,w086118",
+    "question_id": "2hop__256553_617289",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The passages name fathers of Liu Feng, Liu Can, and Liu Yin. None of them mentions Liu Bin or his father.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__256553_617289||1||For \"Liu Bin\", identify the following: father.||w005134,w086132,w062469",
+    "question_id": "2hop__256553_617289",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The passages discuss Ibrahim ibn Muhammad, Abdul Rahman bin Faisal, and Jia Chong. None of them mentions Liu Bin or identifies his father.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__538735_3299||1||For \"Addicted\", identify the following: performer.||w088166,w015672,w089436",
+    "question_id": "2hop__538735_3299",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Addicted (Ace Young song) passage states that Addicted is Ace Young's single. Jane's Addiction is a band name, and Addicted to a Dollar is a different song.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__538735_3299||2||Which season was Ace Young on?||w030916,w055311,w021159",
+    "question_id": "2hop__538735_3299",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages describe Atlanta, Ang TV, and actor Mark L. Young. None of them mentions Ace Young or a season he appeared on.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__538735_3299||2||Which season was Ace Young on?||w088156,w015672,w048972",
+    "question_id": "2hop__538735_3299",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The American Idol passage states that Ace Young was a season five finalist. The other passages concern his later single and an unrelated television series.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__51760_122023||1||who did mel brooks play in mr peabody and sherman||w075073,w096122,w096879",
+    "question_id": "2hop__51760_122023",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Mr. Peabody & Sherman cast passage lists Albert Einstein (Mel Brooks). The other passages give production credits and describe Albert Brooks, a different actor.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__51760_122023||2||What is the name of university that educated Albert Einstein ?||w037955,w084678,w037948",
+    "question_id": "2hop__51760_122023",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The Alfred Kleiner passage says Kleiner was Einstein's doctoral advisor and a professor at the University of Zurich, but it does not state that Einstein was educated at that university. The other passages concern Einstein's residence and his son's career.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__51760_122023||1||who did mel brooks play in mr peabody and sherman||w075073,w096122,w096111",
+    "question_id": "2hop__51760_122023",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Mr. Peabody & Sherman cast passage lists Albert Einstein (Mel Brooks). The Wayback Machine passage mentions Peabody's Improbable History but does not name a role for Mel Brooks.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__159816_37168||1||Where did Hawass graduate from university?||w092896,w046151,w028071",
+    "question_id": "2hop__159816_37168",
+    "hop": 1,
+    "label": "ambiguous",
+    "justification": "The Zahi Hawass passage states that he earned a bachelor's degree from Alexandria University, a diploma from Cairo University, and master's and doctoral degrees from the University of Pennsylvania. The question does not identify which university graduation is meant.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__159816_37168||2||According to QS World University Rankings where does Alexandria University rank?||w092869,w068145,w087532",
+    "question_id": "2hop__159816_37168",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Egypt passage states that Alexandria University falls in the 701+ range according to QS World University Rankings. The other passages give rankings for unrelated universities.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__347652_47134||1||For \"Memorial Union\", identify the following: owned by.||w089743,w014117,w002786",
+    "question_id": "2hop__347652_47134",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The Memorial Union passage says the building is the student activity center at Oregon State University, but it does not state an owner. The other passages concern KU unions and a memorial fountain.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__135029_712629||1||Who is the mother of Prince Edward, Earl of Wessex?||w024861,w086885,w094766",
+    "question_id": "2hop__135029_712629",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Prince Edward, Earl of Wessex passage states that he is the third son of Queen Elizabeth II and Prince Philip. The other passages identify Sophie as his wife and Lady Louise as his daughter.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__390055_82341||1||For \"Rosalie King\", identify the following: place of death.||w096648,w090327,w050982",
+    "question_id": "2hop__390055_82341",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Rosalie King passage states that she died on June 11, 1997, in Ocala, Florida. The other passages give death places of Queen Victoria and Elizabeth I.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__390055_82341||2||where is Ocala, Florida in the state of florida||w096531,w011133,w060606",
+    "question_id": "2hop__390055_82341",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Ocala, Florida passage states that Ocala is a city located in Northern Florida. The other passages describe the state and a highway that passes through Ocala.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__269766_43945||1||For \"The Age of Reason\", identify the following: author.||w089159,w046531,w069765",
+    "question_id": "2hop__269766_43945",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Age of Reason passage states that the work is by Thomas Paine. The Humanism passage also attributes The Age of Reason to Paine, and James Reasoner is a different writer.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__269766_43945||2||common sense which was written by Thomas Paine was an important work because it||w089149,w060195,w089159",
+    "question_id": "2hop__269766_43945",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Common Sense passage states that the pamphlet advocated independence from Great Britain, and the Thomas Paine passage says it crystallized the demand for independence. The Age of Reason passage is about a different work.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__373544_80420||1||For \"Robert Khayat\", identify the following: educated at.||w089694,w009931,w032006",
+    "question_id": "2hop__373544_80420",
+    "hop": 1,
+    "label": "ambiguous",
+    "justification": "The Robert Khayat passage states that he has B.A. and J.D. degrees from the University of Mississippi and an LL.M. from Yale University. Two equally supported institutions are named, and the question does not identify one.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__373544_80420||2||who was the first african american student to attend University of Mississippi||w091717,w091691,w024028",
+    "question_id": "2hop__373544_80420",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "Both James Meredith passages state that in 1962 he became the first African-American student admitted to the University of Mississippi. The University of South Carolina passage names a first black student at a different university.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__157285_556157||1||What river does Mtetengwe River turn into?||w083518,w055989,w101683",
+    "question_id": "2hop__157285_556157",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Mtetengwe River passage states that it is a tributary of the Mzingwane River. The other passages describe unrelated rivers.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__159902_362941||1||Who does the Chester arthur coin feature?||w085516,w085514,w023855",
+    "question_id": "2hop__159902_362941",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The passages describe British five-pound, one-pound, and five-pence coins featuring Queen Elizabeth II. None of them mentions a Chester Arthur coin or whom it features.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__159902_362941||1||Who does the Chester arthur coin feature?||w005816,w085514,w023855",
+    "question_id": "2hop__159902_362941",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The First Ladies passage states that the coin for Chester A. Arthur's First Lady depicts suffragette Alice Paul. The other passages describe British coins featuring Queen Elizabeth II.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__35137_22943||1||Who wrote The Canon of Medicine?||w092980,w092939,w093974",
+    "question_id": "2hop__35137_22943",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The History of science passage states that Ibn Sina's notable medical works include The Canon of Medicine, and the Avicenna passage attributes the Canon of Medicine to Avicenna. The Pharmacy passage does not name a competing author of that work.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__35137_22943||2||Where did Ibn Sīnā think Venus was in relation to the sun?||w082730,w000117,w092980",
+    "question_id": "2hop__35137_22943",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The first Avicenna passage states that he used a claimed observation of Venus to establish that Venus was, at least sometimes, below the Sun. The other Avicenna passages discuss philosophy and medicine and do not give a competing position.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__832795_350510||1||For \"Be the One\", identify the following: performer.||w084888,w030118,w096992",
+    "question_id": "2hop__832795_350510",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Be the One (album) passage states that the album is by Jackie Jackson. The other passages concern differently titled songs, He Could Be the One and I'm the One.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__832795_350510||2||For \"Jackie Jackson\", identify the following: member of.||w084896,w101320,w101324",
+    "question_id": "2hop__832795_350510",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Jackie Jackson album passage states that he is the eldest member of The Jackson 5, and The Jackson 5 passage lists Jackie among the founding members. The Jackson family passage describes the family rather than naming a competing group membership.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__57638_72467||1||who has the highest point average in nba history||w023489,w023472,w095176",
+    "question_id": "2hop__57638_72467",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The passages give Wilt Chamberlain's single-season points-per-game record and Kobe Bryant's career averages. They do not state who holds the highest career point average in NBA history.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__57638_72467||2||where did Wilt Chamberlain go in the nba draft||w029764,w095169,w023864",
+    "question_id": "2hop__57638_72467",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages describe the 1984, 2016, and 2018 NBA drafts. None of them mentions Wilt Chamberlain or where he was selected.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__57638_72467||1||who has the highest point average in nba history||w023489,w087134,w023298",
+    "question_id": "2hop__57638_72467",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Michael Jordan passage states that he holds the NBA record for highest career regular season scoring average, 30.12 points per game. The scoring-leaders passages give season records, not a competing career average.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__57638_72467||2||where did Wilt Chamberlain go in the nba draft||w023860,w095169,w023864",
+    "question_id": "2hop__57638_72467",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages describe the 2016 and 2018 NBA drafts. None of them mentions Wilt Chamberlain or a draft selection involving him.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__215124_83837||1||For \"Rain Is a Good Thing\", identify the following: performer.||w094446,w090928,w040627",
+    "question_id": "2hop__215124_83837",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Rain Is a Good Thing passage states that the song was recorded by Luke Bryan. The other passages concern differently titled songs.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__215124_83837||2||who sings home alone tonight with Luke Bryan||w021893,w094479,w023163",
+    "question_id": "2hop__215124_83837",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Home Alone Tonight passage states that Luke Bryan recorded the song as a duet with Karen Fairchild. The other passages concern a different Luke Bryan song and the film Home Alone.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__748182_78303||1||For \"Top Dog\", identify the following: cast member.||w093424,w027286,w096092",
+    "question_id": "2hop__748182_78303",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Top Dog (1995 film) passage states that the film stars Chuck Norris, naming a cast member. The Val Lehman passage uses Top Dog as a nickname in Prisoner, and A Dog's Purpose is a different film.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__748182_78303||2||what was Chuck Norris name in walker texas ranger||w093400,w046954,w030864",
+    "question_id": "2hop__748182_78303",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Walker, Texas Ranger cast table lists Cordell Walker as portrayed by Chuck Norris. The other passages concern a Power Rangers character and a different Chuck Norris film.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__373759_136043||1||For \"Heartbeat\", identify the following: performer.||w024675,w063706,w038019",
+    "question_id": "2hop__373759_136043",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Heartbeat (Don Johnson song) passage states that Heartbeat is a 1986 song by Don Johnson. Heartbeat Radio is an album by Sondre Lerche, and Heartbeat Song is a different Kelly Clarkson title.",
+    "provenance": "coding_agent_provisional"
+  }
+]

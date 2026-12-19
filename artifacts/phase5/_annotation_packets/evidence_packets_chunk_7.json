@@ -1,0 +1,1220 @@
+[
+  {
+    "context_key": "2hop__152027_141308||1||What was the record label of Cold Turkey?||w010497,w002715,w084330",
+    "question_id": "2hop__152027_141308",
+    "hop": 1,
+    "question": "What was the record label of Cold Turkey?",
+    "passages": [
+      {
+        "title": "Cold Turkey",
+        "text": "\"Cold Turkey\" is a song written by John Lennon, released as a single in 1969 by the Plastic Ono Band on Apple Records, catalogue Apples 1001 in the United Kingdom, Apple 1813 in the United States. It is the second solo single issued by Lennon, and it peaked at number 30 on the \"Billboard\" Hot 100 and number 14 on the UK Singles Chart. The song's first appearance on an album was \"Live Peace in Toronto 1969\" where the song had been performed live on 13 September 1969 with Lennon reading the lyrics off a clip-board."
+      },
+      {
+        "title": "DFA Records",
+        "text": "DFA Records is an American independent record label founded in 2001 by Mo' Wax co-founder Tim Goldsworthy, musician James Murphy, and manager Jonathan Galkin. They previously had a production team called The DFA, consisting of Goldsworthy and Murphy."
+      },
+      {
+        "title": "26th government of Turkey",
+        "text": "The 26th government of Turkey (20 November 1961 \u2013 25 June 1962), also known as the \"first coalition government of Turkey\" and the \"eight government of \u0130smet \u0130n\u00f6n\u00fc\", was the first civilian government following the 1960 Turkish coup d'\u00e9tat. The prime minister, \u0130smet \u0130n\u00f6n\u00fc, was the leader of the Republican People's Party (CHP) and a former president of Turkey. The CHP was joined in coalition by the Justice Party (AP)."
+      }
+    ],
+    "reason": "p5_hop1_recovery"
+  },
+  {
+    "context_key": "2hop__65576_80026||1||who is the spoilt character in charlie and the chocolate factory||w095773,w095767,w095763",
+    "question_id": "2hop__65576_80026",
+    "hop": 1,
+    "question": "who is the spoilt character in charlie and the chocolate factory",
+    "passages": [
+      {
+        "title": "List of Charlie and the Chocolate Factory characters",
+        "text": "Charlie Bucket is a title character and the protagonist of Charlie and the Chocolate Factory, its sequel Charlie and the Great Glass Elevator, and the film adaptations of these books. He is depicted as a kind - hearted, nice, selfless, sweet, brave, but poor boy that lives with his mother, father and four bedridden grandparents. Charlie was to have been a little black boy at the outset, but the detail was changed at the insistence of Dahl's literary agent to better appeal to audiences. In 1971, he has a newspaper route after school. He and his family follow the progress of the hunt for the Golden Tickets in newspapers, in films, and on television. Unlike the first four finalists, Charlie is honest and generous. In the 1971 film, Charlie was portrayed by Peter Ostrum, in his only film appearance. His nationality is never explicitly stated, but in the 1971 film, he speaks with an American accent, and in the 2005 film, he speaks with an English accent. The filmmakers have stated that it was their intention that Charlie's hometown be kept ambiguous."
+      },
+      {
+        "title": "List of Charlie and the Chocolate Factory characters",
+        "text": "The character was played by David Kelly in the 2005 film adaptation, Charlie and the Chocolate Factory. Veteran actor Gregory Peck was originally selected to play the role, but he died in 2003 before filming began. This version of the character is written as more calm than the 1971 version. An original backstory to Grandpa Joe's past was added to Tim Burton's film, wherein it is said that Joe worked for Wonka until the latter fired all his workers from his factory due to constant corporate espionage by rival confectionery manufacturers. When he returns to the factory with Charlie for the tour, Wonka asks if he was a spy working for a competing factory before he humbly welcomes him back."
+      },
+      {
+        "title": "List of Charlie and the Chocolate Factory characters",
+        "text": "Violet Beauregarde Charlie and the Chocolate Factory character First appearance Charlie and the Chocolate Factory Created by Roald Dahl Portrayed by Denise Nickerson (1971) AnnaSophia Robb (2005) Voiced by AnnaSophia Robb (2005 video game) Dallas Lovato (Tom and Jerry: Willy Wonka and the Chocolate Factory) Information Gender Female Family Ginger Beauregarde (mother) Sam Beauregarde (father) Nationality American"
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__65576_80026||1||who is the spoilt character in charlie and the chocolate factory||w095777,w095776,w095767",
+    "question_id": "2hop__65576_80026",
+    "hop": 1,
+    "question": "who is the spoilt character in charlie and the chocolate factory",
+    "passages": [
+      {
+        "title": "Charlie and the Chocolate Factory (film)",
+        "text": "Charlie and the Chocolate Factory is a 2005 musical fantasy comedy film directed by Tim Burton and written by John August, based on the 1964 British novel of the same name by Roald Dahl. The film stars Johnny Depp as Willy Wonka and Freddie Highmore as Charlie Bucket. The storyline follows Charlie, who wins a contest and, along with four other contest winners, is led by Wonka on a tour of his chocolate factory, the most magnificent in the world."
+      },
+      {
+        "title": "Charlie and the Chocolate Factory (film)",
+        "text": "Charlie and the Chocolate Factory is a 2005 musical fantasy comedy film directed by Tim Burton and written by John August, based on the 1964 British novel of the same name by Roald Dahl. The film stars Johnny Depp as Willy Wonka and Freddie Highmore as Charlie Bucket. The storyline follows Charlie, who wins a contest and is along with four other contest winners, subsequently led by Wonka on a tour of his chocolate factory, the most magnificent in the world."
+      },
+      {
+        "title": "List of Charlie and the Chocolate Factory characters",
+        "text": "The character was played by David Kelly in the 2005 film adaptation, Charlie and the Chocolate Factory. Veteran actor Gregory Peck was originally selected to play the role, but he died in 2003 before filming began. This version of the character is written as more calm than the 1971 version. An original backstory to Grandpa Joe's past was added to Tim Burton's film, wherein it is said that Joe worked for Wonka until the latter fired all his workers from his factory due to constant corporate espionage by rival confectionery manufacturers. When he returns to the factory with Charlie for the tour, Wonka asks if he was a spy working for a competing factory before he humbly welcomes him back."
+      }
+    ],
+    "reason": "p5_hop1_recovery"
+  },
+  {
+    "context_key": "2hop__778212_22458||1||For \"Scottish Football Association\", identify the following: member of.||w031328,w001122,w001123",
+    "question_id": "2hop__778212_22458",
+    "hop": 1,
+    "question": "For \"Scottish Football Association\", identify the following: member of.",
+    "passages": [
+      {
+        "title": "Inverness Caledonian Thistle F.C.",
+        "text": "Inverness Caledonian Thistle Full name Inverness Caledonian Thistle Football Club Nickname (s) Caley Thistle Caley Jags The Pride of the Highlands Founded August 1994; 23 years ago (1994 - 08) as Caledonian Thistle Football Club Ground Caledonian Stadium, Inverness Ground Capacity 7,750 (seated) Chairman Graham Rae Manager John Robertson League Scottish Championship 2016 -- 17 Scottish Premiership, 12th (relegated) Website Club website Home colours Away colours Current season"
+      },
+      {
+        "title": "Association football",
+        "text": "The laws of the game are determined by the International Football Association Board (IFAB). The Board was formed in 1886 after a meeting in Manchester of The Football Association, the Scottish Football Association, the Football Association of Wales, and the Irish Football Association. FIFA, the international football body, was formed in Paris in 1904 and declared that they would adhere to Laws of the Game of the Football Association. The growing popularity of the international game led to the admittance of FIFA representatives to the International Football Association Board in 1913. The board consists of four representatives from FIFA and one representative from each of the four British associations."
+      },
+      {
+        "title": "European Club Association",
+        "text": "Formed on the dissolution of the G-14 group in January 2008, as from the 2017-19 membership cycle, the European Club Association represents 232 clubs, made up of 109 Ordinary Members and 123 Associated Members, with at least one from each of the 54 national associations. The precise number of Ordinary Member clubs from each member association will be established every two years at the end of the UEFA season on the basis of the UEFA ranking of its member associations according to the following principles:"
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__778212_22458||2||What does International Football Association Board stand for?||w001122,w096725,w096786",
+    "question_id": "2hop__778212_22458",
+    "hop": 2,
+    "question": "What does International Football Association Board stand for?",
+    "passages": [
+      {
+        "title": "Association football",
+        "text": "The laws of the game are determined by the International Football Association Board (IFAB). The Board was formed in 1886 after a meeting in Manchester of The Football Association, the Scottish Football Association, the Football Association of Wales, and the Irish Football Association. FIFA, the international football body, was formed in Paris in 1904 and declared that they would adhere to Laws of the Game of the Football Association. The growing popularity of the international game led to the admittance of FIFA representatives to the International Football Association Board in 1913. The board consists of four representatives from FIFA and one representative from each of the four British associations."
+      },
+      {
+        "title": "Association football",
+        "text": "There are 17 laws in the official Laws of the Game, each containing a collection of stipulation and guidelines. The same laws are designed to apply to all levels of football, although certain modifications for groups such as juniors, seniors, women and people with physical disabilities are permitted. The laws are often framed in broad terms, which allow flexibility in their application depending on the nature of the game. The Laws of the Game are published by FIFA, but are maintained by the International Football Association Board (IFAB). In addition to the seventeen laws, numerous IFAB decisions and other directives contribute to the regulation of football."
+      },
+      {
+        "title": "Association football",
+        "text": "The goalkeepers are the only players allowed to touch the ball with their hands or arms while it is in play and only in their penalty area. Outfield players mostly use their feet to strike or pass the ball, but may also use their head or torso to do so instead. The team that scores the most goals by the end of the match wins. If the score is level at the end of the game, either a draw is declared or the game goes into extra time and/or a penalty shootout depending on the format of the competition. The Laws of the Game were originally codified in England by The Football Association in 1863. Association football is governed internationally by the International Federation of Association Football (FIFA; French: F\u00e9d\u00e9ration Internationale de Football Association), which organises World Cups for both men and women every four years."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__37765_85990||1||What political group has a disproportionately large number of Protestants?||w092393,w021597,w020873",
+    "question_id": "2hop__37765_85990",
+    "hop": 1,
+    "question": "What political group has a disproportionately large number of Protestants?",
+    "passages": [
+      {
+        "title": "Protestantism",
+        "text": "Collectively encompassing more than 900 million adherents, or nearly forty percent of Christians worldwide, Protestantism is present on all populated continents.[t] The movement is more divided theologically and ecclesiastically than either Eastern Orthodoxy or Roman Catholicism, lacking both structural unity and central human authority. Some Protestant churches do have a worldwide scope and distribution of membership (notably, the Anglican Communion), while others are confined to a single country, or even are solitary church bodies or congregations (such as the former Prussian Union of churches). Nondenominational, evangelical, independent and other churches are on the rise, and constitute a significant part of Protestant Christianity."
+      },
+      {
+        "title": "Protestantism",
+        "text": "There are more than 900 million Protestants worldwide,[ad] among approximately 2.4 billion Christians.[ae] In 2010, a total of more than 800 million included 300 million in Sub-Saharan Africa, 260 million in the Americas, 140 million in Asia-Pacific region, 100 million in Europe and 2 million in Middle East-North Africa. Protestants account for nearly forty percent of Christians worldwide and more than one tenth of the total human population. Various estimates put the percentage of Protestants in relation to the total number of world's Christians at 33%, 36%, 36.7%, and 40%, while in relation to the world's population at 11.6% and 13%."
+      },
+      {
+        "title": "Alaska",
+        "text": "According to statistics collected by the Association of Religion Data Archives from 2010, about 34% of Alaska residents were members of religious congregations. 100,960 people identified as Evangelical Protestants, 50,866 as Roman Catholic, and 32,550 as mainline Protestants. Roughly 4% are Mormon, 0.5% are Jewish, 1% are Muslim, 0.5% are Buddhist, and 0.5% are Hindu. The largest religious denominations in Alaska as of 2010[update] were the Catholic Church with 50,866 adherents, non-denominational Evangelical Protestants with 38,070 adherents, The Church of Jesus Christ of Latter-day Saints with 32,170 adherents, and the Southern Baptist Convention with 19,891 adherents. Alaska has been identified, along with Pacific Northwest states Washington and Oregon, as being the least religious states of the USA, in terms of church membership."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__37765_85990||1||What political group has a disproportionately large number of Protestants?||w035612,w021597,w091530",
+    "question_id": "2hop__37765_85990",
+    "hop": 1,
+    "question": "What political group has a disproportionately large number of Protestants?",
+    "passages": [
+      {
+        "title": "The Big Oven",
+        "text": "The Big Oven is an 1899 Russian short story attributed to Leo Tolstoy about a man (in other tellings of the tale, a couple) whose house has a malfunctioning oven. Thinking his neighbour to be jealous of his large house, the character ignores out of hand his suggestion to have the oven repaired. But even taking into account the ensuing Russian winter, he finds that the oven requires a disproportionately large amount of firewood to maintain a livable minimum temperature in the house...and ends up having to tear down his fences, outbuildings, and outer rooms for fuel to keep the oven going, until eventually he is left with nothing but the oven itself and has to go away and live with strangers."
+      },
+      {
+        "title": "Protestantism",
+        "text": "There are more than 900 million Protestants worldwide,[ad] among approximately 2.4 billion Christians.[ae] In 2010, a total of more than 800 million included 300 million in Sub-Saharan Africa, 260 million in the Americas, 140 million in Asia-Pacific region, 100 million in Europe and 2 million in Middle East-North Africa. Protestants account for nearly forty percent of Christians worldwide and more than one tenth of the total human population. Various estimates put the percentage of Protestants in relation to the total number of world's Christians at 33%, 36%, 36.7%, and 40%, while in relation to the world's population at 11.6% and 13%."
+      },
+      {
+        "title": "Protestantism",
+        "text": "In European countries which were most profoundly influenced by the Reformation, Protestantism still remains the most practiced religion. These include the Nordic countries and the United Kingdom. In other historical Protestant strongholds such as Germany, the Netherlands, Switzerland, Latvia, Estonia and Hungary, it remains one of the most popular religions. Although Czech Republic was the site of one of the most significant pre-reformation movements, there are only few Protestant adherents; mainly due to historical reasons like persecution of Protestants by the Catholic Habsburgs, restrictions during the Communist rule, and also the ongoing secularization. Over the last several decades, religious practice has been declining as secularization has increased. According to a 2012 study about Religiosity in the European Union in 2012 by Eurobarometer, Protestants made up 12% of the EU population. According to Pew Research Center, Protestants constituted nearly one fifth (or 17.8%) of the continent's Christian population in 2010. Clarke and Beyer estimate that Protestants constituted 15% of all Europeans in 2009, while Noll claims that less than 12% of them lived in Europe in 2010."
+      }
+    ],
+    "reason": "p5_hop1_recovery"
+  },
+  {
+    "context_key": "2hop__82858_654855||1||who ran as the socialist candidate for president in 1912||w086258,w086256,w086249",
+    "question_id": "2hop__82858_654855",
+    "hop": 1,
+    "question": "who ran as the socialist candidate for president in 1912",
+    "passages": [
+      {
+        "title": "1912 United States presidential election",
+        "text": "Roosevelt had served as president from 1901 to 1909, and Taft had won the 1908 Republican president nomination with Roosevelt's support. Displeased with Taft's actions as president, Roosevelt challenged Taft at the 1912 Republican National Convention. After Taft and his conservative allies narrowly prevailed at the Republican convention, Roosevelt rallied his progressive supporters and launched a third party bid. With the support of William Jennings Bryan and other progressives, Wilson won the Democratic Party's presidential nomination on the 46th ballot. Meanwhile, the Socialist Party renominated its perennial standard - bearer, Eugene V. Debs."
+      },
+      {
+        "title": "George A. Nelson",
+        "text": "George A. Nelson (November 15, 1873 \u2013 May 4, 1962) was a dairy farmer, a farm organization leader, and an American socialist politician. He is best remembered as the 1936 candidate of the Socialist Party of America for Vice President of the United States."
+      },
+      {
+        "title": "1920 United States presidential election",
+        "text": "Socialist Party candidate Eugene V. Debs received 913,664 popular votes (3.4 percent), despite the fact that he was in prison at the time for advocating non-compliance with the draft during World War I. This was the largest number of popular votes ever received by a Socialist Party candidate in the United States, although not the largest percentage of the popular vote. Debs received double this percentage in the election of 1912. The 1920 election was Debs' fifth and last attempt to become president."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__82858_654855||2||For \"Eugene V. Debs\", identify the following: member of political party.||w086240,w097770,w086249",
+    "question_id": "2hop__82858_654855",
+    "hop": 2,
+    "question": "For \"Eugene V. Debs\", identify the following: member of political party.",
+    "passages": [
+      {
+        "title": "Eugene V. Debs",
+        "text": "Eugene Victor Debs (November 5, 1855 \u2013 October 20, 1926) was an American socialist, political activist, trade unionist, one of the founding members of the Industrial Workers of the World (IWW) and five times the candidate of the Socialist Party of America for President of the United States. Through his presidential candidacies as well as his work with labor movements, Debs eventually became one of the best-known socialists living in the United States."
+      },
+      {
+        "title": "Democratic Party of Oregon",
+        "text": "The Democratic Party of Oregon, based in Portland, is the official Oregon affiliate of the United States Democratic Party. It is recognized by the state of Oregon as a major political party, along with the Oregon Republican Party. The State Central Committee, made up of two delegates elected from each of Oregon's 36 counties and one additional delegate for every 15,000 registered Democrats, is the main authoritative body of the party. After Oregon was admitted into the Union in 1859, the Democratic party controlled the state. Oregon elected twice as many Democrats as Republicans between 1859 and 1879 in statewide elections for governor, secretary of state, state treasurer, and congressmen. The party holds 38 members in the State House that has 60 representatives total, and 18 members in the State Senate, out of 30 delegates total. The party also holds the Governor's office (Kate Brown), Attorney General (Ellen Rosenblum), Labor Commissioner (Val Hoyle), and State Treasurer (Tobias Read). The Democrats also have both U.S senate positions in their state and send four of the five U.S House representatives from Oregon to D.C."
+      },
+      {
+        "title": "1920 United States presidential election",
+        "text": "Socialist Party candidate Eugene V. Debs received 913,664 popular votes (3.4 percent), despite the fact that he was in prison at the time for advocating non-compliance with the draft during World War I. This was the largest number of popular votes ever received by a Socialist Party candidate in the United States, although not the largest percentage of the popular vote. Debs received double this percentage in the election of 1912. The 1920 election was Debs' fifth and last attempt to become president."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__506035_325512||1||For \"Larkin I. Smith\", identify the following: place of birth.||w087853,w005761,w087856",
+    "question_id": "2hop__506035_325512",
+    "hop": 1,
+    "question": "For \"Larkin I. Smith\", identify the following: place of birth.",
+    "passages": [
+      {
+        "title": "Larkin I. Smith",
+        "text": "Smith was born in Poplarville, Mississippi to Nona Orene Bounds and her husband Hezekiah K. Smith, Sr. Smith was named after his maternal grandfather Larkin Bounds and his maternal uncle Irvin E. Bounds. He received his bachelor's degree from William Carey University and then served at various positions in the police forces in both Pearl River and then Harrison counties. He became the police chief in Gulfport and thereafter the Harrison County sheriff."
+      },
+      {
+        "title": "Joseph Smith",
+        "text": "Smith was born on December 23, 1805 in Sharon, Vermont to Lucy Mack Smith and her husband Joseph Sr., a merchant and farmer. Modern DNA testing of Smith's relatives suggests that his family were of Irish descent, as he carried a rare Y-DNA marker within Haplogroup R1b which is found almost entirely in people of Northwestern Irish descent."
+      },
+      {
+        "title": "Larkin's Hundred",
+        "text": "Larkin's Hundred, also known as The Castle, is a historic home at Harwood, Anne Arundel County, Maryland, United States. It is a two-story brick house. Although tradition holds that it was built in 1704 by Thomas Larkin, a son of John Larkin of nearby Larkin's Hill Farm, evidence suggest it was actually constructed in the second quarter of the 18th century for Captain Joseph Cowman, a mariner and wealthy Quaker. A white clapboard kitchen wing at the west end was added in 1870. A noteworthy interior feature is a graceful stairway of American walnut."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__506035_325512||2||For \"Poplarville, Mississippi\", identify the following: located in the administrative territorial entity.||w087850,w061255,w041422",
+    "question_id": "2hop__506035_325512",
+    "hop": 2,
+    "question": "For \"Poplarville, Mississippi\", identify the following: located in the administrative territorial entity.",
+    "passages": [
+      {
+        "title": "Poplarville, Mississippi",
+        "text": "Poplarville is a city in Pearl River County, Mississippi, United States. As of the 2010 census, the city population was 2,894. It is the county seat of Pearl River County. It hosts an annual Blueberry Jubilee, which includes rides, craft vendors and rodeos."
+      },
+      {
+        "title": "Mississippi",
+        "text": "Mississippi ( (listen)) is a state located in the southeastern region of the United States. Mississippi is the 32nd largest and 34th-most populous of the 50 United States. Mississippi is bordered to north by Tennessee, to the east by Alabama, to the south by the Gulf of Mexico, to the southwest by Louisiana, and to the northwest by Arkansas.  Mississippi's western boundary is largely defined by the Mississippi River.  Jackson is both the state's capital and largest city.  Greater Jackson, with an estimated population of 580,166 in 2018, is the most populous metropolitan area in Mississippi and the 95th-most populous in the United States."
+      },
+      {
+        "title": "Poplar Hills, Kentucky",
+        "text": "Poplar Hills is a home rule-class city in Jefferson County, Kentucky, United States. A part of the Louisville Metro government, it is Kentucky's only city with a majority African-American population. The population was 362 at the 2010 census. It currently has the highest population density for any city in Kentucky, and is the only Kentucky city that is on the highest population densities of American cities list. It currently ranks 19th on the list, and has the second-lowest population for any city on that list. It is tied with Mobile City, Texas, as the smallest city by total area on the list."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__827940_277334||1||For \"One More Time\", identify the following: author.||w091303,w090570,w090541",
+    "question_id": "2hop__827940_277334",
+    "hop": 1,
+    "question": "For \"One More Time\", identify the following: author.",
+    "passages": [
+      {
+        "title": "One More Time (book)",
+        "text": "One More Time is a memoir by comedian Carol Burnett. It was published by Random House in 1986 and became a \"New York Times\" non-fiction bestseller."
+      },
+      {
+        "title": "...Baby One More Time (song)",
+        "text": "``... Baby One More Time ''is a song recorded by American singer Britney Spears from her debut studio album of the same title (1999). It was written by Max Martin and produced by Martin and Rami. After recording and sending a demo tape with an unused song from Toni Braxton, Spears signed a multi-album deal with Jive.``... Baby One More Time'' is a pop song that refers to a girl's feelings after a break - up with her boyfriend."
+      },
+      {
+        "title": "One Last Time (Ariana Grande song)",
+        "text": "\"One Last Time\" is a song recorded by American singer Ariana Grande for her second studio album \"My Everything\". It was written by David Guetta, Savan Kotecha, Giorgio Tuinfort, Rami Yacoub, and Carl Falk. The song was produced by the latter two, with Tuinfort serving as a co-producer and Ilya serving both as a co-producer and vocal producer. \"One Last Time\" was first released on the iTunes Store on August 22, 2014 as the second promotional single from the album. On February 10, 2015, the song was sent to contemporary hit radio as the fifth and final single from the album. A French version of the song featuring French singer Kendji Girac, alternatively titled \"Attends-moi\", was released on February 16, 2015 in France, Belgium and Switzerland. It is also included on the deluxe version of Girac's debut studio album \"Kendji\" (2015). An Italian version of the song featuring Italian rapper Fedez was released on May 26, 2015 only in Italy."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__827940_277334||2||For \"Carol Burnett\", identify the following: child.||w086102,w008679,w024994",
+    "question_id": "2hop__827940_277334",
+    "hop": 2,
+    "question": "For \"Carol Burnett\", identify the following: child.",
+    "passages": [
+      {
+        "title": "Invisible Child",
+        "text": "Invisible Child is a 1999 American television drama film starring Rita Wilson as a mother who imagines she has three children when she has only two. Fearing his wife may be institutionalized because of her delusional disorder, her husband goes along with this charade as though it is perfectly normal. The 10-year-old daughter assists her father in facilitating the delusion. The youngest child seems to really believe that he has a sister named \"Maggie.\" They hire a nanny who initially goes along with the family's unusual situation, but she becomes concerned about the effects on the real children and reports the family to child protective services."
+      },
+      {
+        "title": "The Carol Burnett Show",
+        "text": "The Carol Burnett Show is an American variety/sketch comedy television show starring Carol Burnett, Harvey Korman, Vicki Lawrence, and Lyle Waggoner. Original episodes ran from 1967 to 1978. In 1975, frequent guest star Tim Conway became a regular after Waggoner left the series. In 1977, Dick Van Dyke replaced Korman but it was agreed that it was not a match and he left after 10 episodes. The show originally ran on CBS from September 11, 1967, to March 29, 1978, for 279 episodes, and again with nine episodes in the fall of 1991. The series originated in CBS Television City's Studio 33, and won 25 primetime Emmy Awards, was ranked number 16 on \"TV Guide\"s 50 Greatest TV Shows of All Time in 2002, and in 2007 was listed as one of \"Time\" magazine's 100 Best TV Shows of All Time."
+      },
+      {
+        "title": "Forrest Gump",
+        "text": "Sally Field as Mrs. Gump: Field reflected on the character, ``She's a woman who loves her son unconditionally.... A lot of her dialogue sounds like slogans, and that's just what she intends. ''"
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__827940_277334||2||For \"Carol Burnett\", identify the following: child.||w039277,w039991,w008679",
+    "question_id": "2hop__827940_277334",
+    "hop": 2,
+    "question": "For \"Carol Burnett\", identify the following: child.",
+    "passages": [
+      {
+        "title": "Annie (1982 film)",
+        "text": "Annie is a 1982 American musical film adapted from the Broadway musical of the same name by Charles Strouse, Martin Charnin, and Thomas Meehan, which in turn is based on Little Orphan Annie, the 1924 comic strip by Harold Gray. The film was directed by John Huston, scripted by Carol Sobieski, and stars Albert Finney, Carol Burnett, Ann Reinking, Tim Curry, Bernadette Peters, Geoffrey Holder, Edward Herrmann, and Aileen Quinn in her film debut. Set during the Great Depression, the film tells the story of Annie, an orphan from New York City who is taken in by America's richest billionaire Oliver Warbucks. Filming took place for six weeks at Monmouth University in New Jersey."
+      },
+      {
+        "title": "Furt",
+        "text": "\"Furt\" is the eighth episode of the second season of the American musical television series \"Glee\", and the thirtieth episode overall. It was written by series creator Ryan Murphy, directed by Carol Banker, and premiered on Fox in the United States on November\u00a023, 2010. The episode features a guest appearance by actress Carol Burnett as a Nazi hunter and mother of cheerleading coach Sue Sylvester (Jane Lynch), who shows up for the first time in years, just in time to attend Sue's wedding to herself. The long-anticipated wedding of Burt Hummel (Mike O'Malley) and Carole Hudson (Romy Rosemont) is also featured, and the bullying storyline reaches a climax that results in Kurt (Chris Colfer) transferring from McKinley High to Dalton Academy at the end of the episode."
+      },
+      {
+        "title": "The Carol Burnett Show",
+        "text": "The Carol Burnett Show is an American variety/sketch comedy television show starring Carol Burnett, Harvey Korman, Vicki Lawrence, and Lyle Waggoner. Original episodes ran from 1967 to 1978. In 1975, frequent guest star Tim Conway became a regular after Waggoner left the series. In 1977, Dick Van Dyke replaced Korman but it was agreed that it was not a match and he left after 10 episodes. The show originally ran on CBS from September 11, 1967, to March 29, 1978, for 279 episodes, and again with nine episodes in the fall of 1991. The series originated in CBS Television City's Studio 33, and won 25 primetime Emmy Awards, was ranked number 16 on \"TV Guide\"s 50 Greatest TV Shows of All Time in 2002, and in 2007 was listed as one of \"Time\" magazine's 100 Best TV Shows of All Time."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__623501_297043||1||For \"Lostock Dam\", identify the following: located on terrain feature.||w087474,w087473,w020684",
+    "question_id": "2hop__623501_297043",
+    "hop": 1,
+    "question": "For \"Lostock Dam\", identify the following: located on terrain feature.",
+    "passages": [
+      {
+        "title": "Lostock Dam",
+        "text": "Lostock Dam is a minor rockfill and clay core embankment dam with a concrete lined, flip bucket spillway across the Paterson River upstream of the village of East Gresford in the Hunter region of New South Wales, Australia. The dam's purpose includes flood mitigation, irrigation, water supply and conservation. Mini hydro-power facilities were retrofitted in 2010. The impounded reservoir is also called Lostock Dam."
+      },
+      {
+        "title": "Tallebudgera Creek Dam",
+        "text": "The Tallebudgera Creek Dam, or colloquially Tally Dam, is a decommissioned embankment dam across the upper reaches of the Tallebudgera Creek, located in the South East region of Queensland, Australia. The initial purpose of the dam from its establishment until its decommissioning during the 1970s was for the supply of potable water to the Gold Coast region. There is no public access to the dam."
+      },
+      {
+        "title": "Glacier View Dam",
+        "text": "Glacier View Dam was proposed in 1943 on the North Fork of the Flathead River, on the western border of Glacier National Park in Montana. The tall dam, to be designed and constructed by the U.S. Army Corps of Engineers in the canyon between Huckleberry Mountain and Glacier View Mountain, would have flooded in excess of of the park. In the face of determined opposition from the National Park Service and conservation groups, the dam was never built."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__623501_297043||2||For \"Paterson River\", identify the following: mouth of the watercourse.||w087479,w001157,w078210",
+    "question_id": "2hop__623501_297043",
+    "hop": 2,
+    "question": "For \"Paterson River\", identify the following: mouth of the watercourse.",
+    "passages": [
+      {
+        "title": "Paterson River",
+        "text": "Paterson River, a perennial river that is part of the Hunter River catchment, is located in the Hunter and Mid North Coast regions of New South Wales, Australia."
+      },
+      {
+        "title": "Paddys River (South West Slopes, New South Wales)",
+        "text": "Paddys River, a watercourse of the Murray catchment within the Murray\u2013Darling basin, is located in the Australian Alpine region of New South Wales, Australia."
+      },
+      {
+        "title": "Hudson River",
+        "text": "The Hudson River is a 315 - mile (507 km) river that flows from north to south primarily through eastern New York in the United States. The river originates in the Adirondack Mountains of Upstate New York, flows through the Hudson Valley, and eventually drains into the Atlantic Ocean, between New York City and Jersey City. The river serves as a political boundary between the states of New Jersey and New York, and further north between New York counties. The lower half of the river is a tidal estuary occupying the Hudson Fjord, an inlet which formed during the most recent period of North American glaciation, estimated at 26,000 to 13,300 years ago. Tidal waters influence the Hudson's flow from as far north as Troy."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__623501_297043||2||For \"Paterson River\", identify the following: mouth of the watercourse.||w087479,w087470,w087465",
+    "question_id": "2hop__623501_297043",
+    "hop": 2,
+    "question": "For \"Paterson River\", identify the following: mouth of the watercourse.",
+    "passages": [
+      {
+        "title": "Paterson River",
+        "text": "Paterson River, a perennial river that is part of the Hunter River catchment, is located in the Hunter and Mid North Coast regions of New South Wales, Australia."
+      },
+      {
+        "title": "Cup and Saucer Creek",
+        "text": "Cup and Saucer Creek, an urban watercourse of the Cooks River catchment, is located in the Canterbury-Bankstown region of Sydney, in New South Wales, Australia."
+      },
+      {
+        "title": "Wolli Creek",
+        "text": "Wolli Creek () is an urban watercourse of the Cooks River catchment located in the southern suburbs of Sydney, in New South Wales, Australia."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__463353_80420||1||For \"Swayze Field\", identify the following: owned by.||w091719,w041173,w052727",
+    "question_id": "2hop__463353_80420",
+    "hop": 1,
+    "question": "For \"Swayze Field\", identify the following: owned by.",
+    "passages": [
+      {
+        "title": "Swayze Field",
+        "text": "Oxford-University Stadium at Swayze Field is the home of the University of Mississippi Rebels college baseball team and is located in Oxford, Mississippi. It is named in honor of Tom Swayze, a former Ole Miss baseball player and coach."
+      },
+      {
+        "title": "McCormick Field",
+        "text": "Lewis McCormick Field is a baseball stadium in Asheville, North Carolina. It is the home field of the Asheville Tourists minor league baseball team. As befits the hilly city of Asheville, the ballpark sits on a section of level ground partway up one of the city's hills, providing a picturesque atmosphere. It is the oldest minor-league park in regular use."
+      },
+      {
+        "title": "Ford Field",
+        "text": "Ford Field is a multi-purpose domed stadium located in Downtown Detroit, Michigan, United States, owned by the Detroit / Wayne County Stadium Authority. It is primarily used for American football as the home field of the Detroit Lions of the National Football League (NFL) as well as the annual Quick Lane Bowl college football bowl game and state championship football games for the MHSAA. The regular seating capacity is approximately 65,000, though it is expandable up to 70,000 for football and 80,000 for basketball. The naming rights were purchased by the Ford Motor Company at $40 million over 20 years; the Ford family holds a controlling interest in the company, and a member of the Ford family has controlled the Lions franchise since 1963."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__463353_80420||1||For \"Swayze Field\", identify the following: owned by.||w091719,w010140,w052727",
+    "question_id": "2hop__463353_80420",
+    "hop": 1,
+    "question": "For \"Swayze Field\", identify the following: owned by.",
+    "passages": [
+      {
+        "title": "Swayze Field",
+        "text": "Oxford-University Stadium at Swayze Field is the home of the University of Mississippi Rebels college baseball team and is located in Oxford, Mississippi. It is named in honor of Tom Swayze, a former Ole Miss baseball player and coach."
+      },
+      {
+        "title": "Stan Kroenke",
+        "text": "Enos Stanley Kroenke (/ \u02c8kro\u028a\u014bki /; born July 29, 1947) is an American business entrepreneur. He is the owner of Kroenke Sports & Entertainment, Denver Nuggets of the NBA, Colorado Avalanche of the NHL, Colorado Rapids of Major League Soccer, Colorado Mammoth of the National Lacrosse League and the Los Angeles Rams of the NFL."
+      },
+      {
+        "title": "Ford Field",
+        "text": "Ford Field is a multi-purpose domed stadium located in Downtown Detroit, Michigan, United States, owned by the Detroit / Wayne County Stadium Authority. It is primarily used for American football as the home field of the Detroit Lions of the National Football League (NFL) as well as the annual Quick Lane Bowl college football bowl game and state championship football games for the MHSAA. The regular seating capacity is approximately 65,000, though it is expandable up to 70,000 for football and 80,000 for basketball. The naming rights were purchased by the Ford Motor Company at $40 million over 20 years; the Ford family holds a controlling interest in the company, and a member of the Ford family has controlled the Lions franchise since 1963."
+      }
+    ],
+    "reason": "p5_hop1_recovery"
+  },
+  {
+    "context_key": "2hop__821368_14251||1||For \"Doing His Bit\", identify the following: cast member.||w089498,w085878,w038685",
+    "question_id": "2hop__821368_14251",
+    "hop": 1,
+    "question": "For \"Doing His Bit\", identify the following: cast member.",
+    "passages": [
+      {
+        "title": "Doing His Bit",
+        "text": "Doing His Bit is a 1917 British silent comedy film directed by Edwin J. Collins and starring George Robey and Marjorie Hume and Howard Boddey. It was one of a number of films featuring Robey, one of the leading music hall stars of the era."
+      },
+      {
+        "title": "Bit part",
+        "text": "Bit parts are often significant in the story line and sometimes pivotal, as in Jack Albertson's role as a postal worker in the 1947 feature film Miracle on 34th Street. Some characters with bit parts attract significant attention. Constantin Stanislavski remarked that ``there are no small parts, only small actors. ''"
+      },
+      {
+        "title": "Jay Baruchel",
+        "text": "Jonathan Adam Saunders Baruchel (/ \u02c8b\u00e6ru\u02d0\u02cc\u0283\u025bl /; born April 9, 1982) is a Canadian actor, comedian, screenwriter, director, and producer. He played Josh Greenberg in the FXX comedy television series Man Seeking Woman and played the lead character in Judd Apatow's comedy series, Undeclared. He is known for his voice role as Hiccup Horrendous Haddock III in the How to Train Your Dragon franchise, and for his roles in comedy movies such as Knocked Up, Tropic Thunder, Fanboys, She's Out of My League, Goon, and This Is the End."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__821368_14251||2||What George Robey line is believed to have started the archie nickname?||w002261,w096803,w052447",
+    "question_id": "2hop__821368_14251",
+    "hop": 2,
+    "question": "What George Robey line is believed to have started the archie nickname?",
+    "passages": [
+      {
+        "title": "Anti-aircraft warfare",
+        "text": "The term air defence was probably first used by Britain when Air Defence of Great Britain (ADGB) was created as a Royal Air Force command in 1925. However, arrangements in the UK were also called 'anti-aircraft', abbreviated as AA, a term that remained in general use into the 1950s. After the First World War it was sometimes prefixed by 'Light' or 'Heavy' (LAA or HAA) to classify a type of gun or unit. Nicknames for anti-aircraft guns include AA, AAA or triple-A, an abbreviation of anti-aircraft artillery; \"ack-ack\" (from the spelling alphabet used by the British for voice transmission of \"AA\"); and archie (a World War I British term probably coined by Amyas Borton and believed to derive via the Royal Flying Corps from the music-hall comedian George Robey's line \"Archibald, certainly not!\")."
+      },
+      {
+        "title": "Archie Shaw",
+        "text": "Archie Shaw (7 August 1922 \u2013 1985) was a Scottish footballer who played for Motherwell. He also represented the Scottish League twice."
+      },
+      {
+        "title": "Archie Styles",
+        "text": "Arthur Styles (born 3 September 1949), known as Archie Styles, is an English former professional footballer who played as a left back. He made more than 150 appearances in the Football League for several clubs."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__151750_141308||1||What was the record label of Magic Christian Music?||w090288,w095535,w080944",
+    "question_id": "2hop__151750_141308",
+    "hop": 1,
+    "question": "What was the record label of Magic Christian Music?",
+    "passages": [
+      {
+        "title": "Magic Christian Music",
+        "text": "Magic Christian Music is the debut album by the British rock band Badfinger, released in early 1970 on Apple Records. Three tracks from the LP are featured in the film \"The Magic Christian\", which also gives the album its title. However, \"Magic Christian Music\" is not an official soundtrack album for the film."
+      },
+      {
+        "title": "Magic (Smash Mouth album)",
+        "text": "Magic is the seventh studio album by American rock band Smash Mouth, released on September 4, 2012 through 429 Records. It is their first album in six years since the release of \"Summer Girl\" in 2006. It is also the first album without original guitarist and primary songwriter Greg Camp since his departure from the band."
+      },
+      {
+        "title": "Raw Energy Records",
+        "text": "Raw Energy Records was a Canadian independent record label, based in Toronto, Ontario, Canada. The music label was established in the late 1980s by founder entrepreneur and music journalist Graeme Boyce, initially to distribute the debut EP by King Apparatus, \"Loud Party\". Prior to launching Raw Energy, Boyce was a staff writer for \"RPM\"."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__151750_141308||2||What company is Apple Records part of?||w005986,w013775,w090284",
+    "question_id": "2hop__151750_141308",
+    "hop": 2,
+    "question": "What company is Apple Records part of?",
+    "passages": [
+      {
+        "title": "Apple Records",
+        "text": "Apple Records is a record label founded by the Beatles in 1968 as a division of Apple Corps Ltd. It was initially intended as a creative outlet for the Beatles, both as a group and individually, plus a selection of other artists including Mary Hopkin, James Taylor, Badfinger, and Billy Preston. In practice, the roster had become dominated by the mid-1970s with releases of the former Beatles as solo artists. Allen Klein managed the label from 1969 to 1973, then it was managed by Neil Aspinall on behalf of the Beatles and their heirs. Aspinall retired in 2007 and was replaced by Jeff Jones."
+      },
+      {
+        "title": "History of Apple Inc.",
+        "text": "Apple Inc., formerly Apple Computer, Inc., is a multinational corporation that creates consumer electronics, personal computers, servers, and computer software, and is a digital distributor of media content. The company also has a chain of retail stores known as Apple Stores. Apple's core product lines are the iPhone smart phone, iPad tablet computer, iPod portable media players, and Macintosh computer line. Founders Steve Jobs and Steve Wozniak created Apple Computer on April 1, 1976, and incorporated the company on January 3, 1977, in Cupertino, California."
+      },
+      {
+        "title": "MCA Records",
+        "text": "MCA Records was an American record label owned by MCA Inc., which later gave way to the larger MCA Music Entertainment Group (now Universal Music Group), which the label was part of until its dissolution in 2003. The label's country division MCA Nashville is a still active imprint of Universal Music Group Nashville."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__35137_22896||1||Who wrote The Canon of Medicine?||w092980,w092939,w093974",
+    "question_id": "2hop__35137_22896",
+    "hop": 1,
+    "question": "Who wrote The Canon of Medicine?",
+    "passages": [
+      {
+        "title": "Avicenna",
+        "text": "George Sarton, the author of The History of Science, described Ibn S\u012bn\u0101 as \"one of the greatest thinkers and medical scholars in history\" and called him \"the most famous scientist of Islam and one of the most famous of all races, places, and times.\" He was one of the Islamic world's leading writers in the field of medicine. Along with Rhazes, Abulcasis, Ibn al-Nafis, and al-Ibadi, Ibn S\u012bn\u0101 is considered an important compiler of early Muslim medicine. He is remembered in the Western history of medicine as a major historical figure who made important contributions to medicine and the European Renaissance. His medical texts were unusual in that where controversy existed between Galen and Aristotle's views on medical matters (such as anatomy), he preferred to side with Aristotle, where necessary updating Aristotle's position to take into account post-Aristotelian advances in anatomical knowledge. Aristotle's dominant intellectual influence among medieval European scholars meant that Avicenna's linking of Galen's medical writings with Aristotle's philosophical writings in the Canon of Medicine (along with its comprehensive and logical organisation of knowledge) significantly increased Avicenna's importance in medieval Europe in comparison to other Islamic writers on medicine. His influence following translation of the Canon was such that from the early fourteenth to the mid-sixteenth centuries he was ranked with Hippocrates and Galen as one of the acknowledged authorities, princeps medicorum (\"prince of physicians\")."
+      },
+      {
+        "title": "History of science",
+        "text": "Ibn Sina (Avicenna) is regarded as the most influential philosopher of Islam. He pioneered the science of experimental medicine and was the first physician to conduct clinical trials. His two most notable works in medicine are the Kit\u0101b al-shif\u0101\u02be (\"Book of Healing\") and The Canon of Medicine, both of which were used as standard medicinal texts in both the Muslim world and in Europe well into the 17th century. Amongst his many contributions are the discovery of the contagious nature of infectious diseases, and the introduction of clinical pharmacology."
+      },
+      {
+        "title": "Pharmacy",
+        "text": "In Ancient Greece, Diocles of Carystus (4th century BC) was one of several men studying the medicinal properties of plants. He wrote several treatises on the topic. The Greek physician Pedanius Dioscorides is famous for writing a five volume book in his native Greek \u03a0\u03b5\u03c1\u03af \u03cd\u03bb\u03b7\u03c2 \u03b9\u03b1\u03c4\u03c1\u03b9\u03ba\u03ae\u03c2 in the 1st century AD. The Latin translation De Materia Medica (Concerning medical substances) was used a basis for many medieval texts, and was built upon by many middle eastern scientists during the Islamic Golden Age. The title coined the term materia medica."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__35137_22896||2||What is the name of one library that Ibn S\u012bn\u0101 had access to?||w050216,w092924,w000117",
+    "question_id": "2hop__35137_22896",
+    "hop": 2,
+    "question": "What is the name of one library that Ibn S\u012bn\u0101 had access to?",
+    "passages": [
+      {
+        "title": "Avicenna",
+        "text": "Ibn Sina subsequently settled at Rey, in the vicinity of modern Tehran, the home town of Rhazes; where Majd Addaula, a son of the last Buwayhid emir, was nominal ruler under the regency of his mother (Seyyedeh Khatun). About thirty of Ibn Sina's shorter works are said to have been composed in Rey. Constant feuds which raged between the regent and her second son, Shams al-Daula, however, compelled the scholar to quit the place. After a brief sojourn at Qazvin he passed southwards to Hamad\u00e3n where Shams al-Daula, another Buwayhid emir, had established himself. At first, Ibn Sina entered into the service of a high-born lady; but the emir, hearing of his arrival, called him in as medical attendant, and sent him back with presents to his dwelling. Ibn Sina was even raised to the office of vizier. The emir decreed that he should be banished from the country. Ibn Sina, however, remained hidden for forty days in sheikh Ahmed Fadhel's house, until a fresh attack of illness induced the emir to restore him to his post. Even during this perturbed time, Ibn Sina persevered with his studies and teaching. Every evening, extracts from his great works, the Canon and the Sanatio, were dictated and explained to his pupils. On the death of the emir, Ibn Sina ceased to be vizier and hid himself in the house of an apothecary, where, with intense assiduity, he continued the composition of his works."
+      },
+      {
+        "title": "Muslim world",
+        "text": "One of the common definitions for \"Islamic philosophy\" is \"the style of philosophy produced within the framework of Islamic culture.\" Islamic philosophy, in this definition is neither necessarily concerned with religious issues, nor is exclusively produced by Muslims. The Persian scholar Ibn Sina (Avicenna) (980\u20131037) had more than 450 books attributed to him. His writings were concerned with various subjects, most notably philosophy and medicine. His medical textbook The Canon of Medicine was used as the standard text in European universities for centuries. He also wrote The Book of Healing, an influential scientific and philosophical encyclopedia."
+      },
+      {
+        "title": "Avicenna",
+        "text": "Ibn S\u012bn\u0101 wrote extensively on early Islamic philosophy, especially the subjects logic, ethics, and metaphysics, including treatises named Logic and Metaphysics. Most of his works were written in Arabic \u2013 then the language of science in the Middle East \u2013 and some in Persian. Of linguistic significance even to this day are a few books that he wrote in nearly pure Persian language (particularly the Danishnamah-yi 'Ala', Philosophy for Ala' ad-Dawla'). Ibn S\u012bn\u0101's commentaries on Aristotle often criticized the philosopher,[citation needed] encouraging a lively debate in the spirit of ijtihad."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__35137_22896||2||What is the name of one library that Ibn S\u012bn\u0101 had access to?||w092980,w092939,w028504",
+    "question_id": "2hop__35137_22896",
+    "hop": 2,
+    "question": "What is the name of one library that Ibn S\u012bn\u0101 had access to?",
+    "passages": [
+      {
+        "title": "Avicenna",
+        "text": "George Sarton, the author of The History of Science, described Ibn S\u012bn\u0101 as \"one of the greatest thinkers and medical scholars in history\" and called him \"the most famous scientist of Islam and one of the most famous of all races, places, and times.\" He was one of the Islamic world's leading writers in the field of medicine. Along with Rhazes, Abulcasis, Ibn al-Nafis, and al-Ibadi, Ibn S\u012bn\u0101 is considered an important compiler of early Muslim medicine. He is remembered in the Western history of medicine as a major historical figure who made important contributions to medicine and the European Renaissance. His medical texts were unusual in that where controversy existed between Galen and Aristotle's views on medical matters (such as anatomy), he preferred to side with Aristotle, where necessary updating Aristotle's position to take into account post-Aristotelian advances in anatomical knowledge. Aristotle's dominant intellectual influence among medieval European scholars meant that Avicenna's linking of Galen's medical writings with Aristotle's philosophical writings in the Canon of Medicine (along with its comprehensive and logical organisation of knowledge) significantly increased Avicenna's importance in medieval Europe in comparison to other Islamic writers on medicine. His influence following translation of the Canon was such that from the early fourteenth to the mid-sixteenth centuries he was ranked with Hippocrates and Galen as one of the acknowledged authorities, princeps medicorum (\"prince of physicians\")."
+      },
+      {
+        "title": "History of science",
+        "text": "Ibn Sina (Avicenna) is regarded as the most influential philosopher of Islam. He pioneered the science of experimental medicine and was the first physician to conduct clinical trials. His two most notable works in medicine are the Kit\u0101b al-shif\u0101\u02be (\"Book of Healing\") and The Canon of Medicine, both of which were used as standard medicinal texts in both the Muslim world and in Europe well into the 17th century. Amongst his many contributions are the discovery of the contagious nature of infectious diseases, and the introduction of clinical pharmacology."
+      },
+      {
+        "title": "Madrasa",
+        "text": "In the medieval Islamic world, an elementary school was known as a maktab, which dates back to at least the 10th century. Like madaris (which referred to higher education), a maktab was often attached to an endowed mosque. In the 11th century, the famous Persian Islamic philosopher and teacher Ibn S\u012bn\u0101 (known as Avicenna in the West), in one of his books, wrote a chapter about the maktab entitled \"The Role of the Teacher in the Training and Upbringing of Children,\" as a guide to teachers working at maktab schools. He wrote that children can learn better if taught in classes instead of individual tuition from private tutors, and he gave a number of reasons for why this is the case, citing the value of competition and emulation among pupils, as well as the usefulness of group discussions and debates. Ibn S\u012bn\u0101 described the curriculum of a maktab school in some detail, describing the curricula for two stages of education in a maktab school."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__145220_58439||1||Where was Camille Cottin born?||w101208,w101209,w013107",
+    "question_id": "2hop__145220_58439",
+    "hop": 1,
+    "question": "Where was Camille Cottin born?",
+    "passages": [
+      {
+        "title": "Camille Cottin",
+        "text": "Camille Cottin () (born 1 December 1978) is a French film, television and stage actress. She became well-known in 2013 for playing her role in the series of comedy sketches of \"La Connasse\" on channel Canal+."
+      },
+      {
+        "title": "Camille Cottin",
+        "text": "Camille Cottin was born in Paris, but spent her teenage years in London before returning to France, where she became a high school English teacher. At the same time, she took classes at a theater and dramatic art school and then with the company \"Th\u00e9\u00e2tre du Voyageur\". She played small roles in many films and television series. In 2009, she joined the \"Troupe \u00e0 Palmade\". She appeared the same year in an advertisement for a Japanese telephone, directed by Wes Anderson with Brad Pitt, with music by Serge Gainsbourg with the song \"Poup\u00e9e de cire, poup\u00e9e de son\" sung by France Gall."
+      },
+      {
+        "title": "Cottin SAS",
+        "text": "Cottin SAS is a family held business based in Paris, France. It specializes in the creation of high end luxury goods for technology items, such as \"luxury computers\", iPad and iPhone decorations and baggage. Its located in Paris, as well as in boutiques and the internet. The products revolve around providing technological devices with a more humanistic touch."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__145220_58439||2||what part of Paris is notre dame in||w070960,w035812,w045335",
+    "question_id": "2hop__145220_58439",
+    "hop": 2,
+    "question": "what part of Paris is notre dame in",
+    "passages": [
+      {
+        "title": "Paris",
+        "text": "The centre of Paris contains the most visited monuments in the city, including the Notre Dame Cathedral and the Louvre as well as the Sainte-Chapelle; Les Invalides, where the tomb of Napoleon is located, and the Eiffel Tower are located on the Left Bank south-west of the centre. The banks of the Seine from the Pont de Sully to the Pont d'I\u00e9na have been listed as a UNESCO World Heritage Site since 1991. Other landmarks are laid out east to west along the historic axis of Paris, which runs from the Louvre through the Tuileries Garden, the Luxor Column in the Place de la Concorde, the Arc de Triomphe, to the Grande Arche of La D\u00e9fense."
+      },
+      {
+        "title": "University of Notre Dame",
+        "text": "Because of its Catholic identity, a number of religious buildings stand on campus. The Old College building has become one of two seminaries on campus run by the Congregation of Holy Cross. The current Basilica of the Sacred Heart is located on the spot of Fr. Sorin's original church, which became too small for the growing college. It is built in French Revival style and it is decorated by stained glass windows imported directly from France. The interior was painted by Luigi Gregori, an Italian painter invited by Fr. Sorin to be artist in residence. The Basilica also features a bell tower with a carillon. Inside the church there are also sculptures by Ivan Mestrovic. The Grotto of Our Lady of Lourdes, which was built in 1896, is a replica of the original in Lourdes, France. It is very popular among students and alumni as a place of prayer and meditation, and it is considered one of the most beloved spots on campus."
+      },
+      {
+        "title": "Canton of Notre-Dame-de-Bondeville",
+        "text": "The Canton of Notre-Dame-de-Bondeville is a canton situated in the Seine-Maritime d\u00e9partement and in the Normandy region of northern France."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__149710_108549||1||What show is Hawkgirl from?||w030093,w090112,w080497",
+    "question_id": "2hop__149710_108549",
+    "hop": 1,
+    "question": "What show is Hawkgirl from?",
+    "passages": [
+      {
+        "title": "Supergirl (TV series)",
+        "text": "Supergirl is an American superhero action - adventure television series developed by Ali Adler, Greg Berlanti and Andrew Kreisberg (the latter two having previously created Arrow and The Flash) that originally aired on CBS and premiered on October 26, 2015. It is based on the DC Comics character Supergirl, created by Otto Binder and Al Plastino, and stars Melissa Benoist in the title role. Supergirl is a costumed superheroine who is Superman's cousin and one of the last surviving Kryptonians."
+      },
+      {
+        "title": "Hawkgirl",
+        "text": "In the \"Smallville\" episode, \"Absolute Justice\", Hawkgirl's weaponry and mask are on display at the JSA brownstone. Her hawk helmet has a crack across the right side, and Hawkman notes that she has been dead for several years. He confirms that she is his wife, Shayera Hall, and that both have been reincarnated many times through the ages. She is later featured in the second episode of the show's tenth and final season, entitled \"Shield\". She appears in a brief flashback cameo while Carter Hall tells Lois Lane about their past lives as Prince Khufu and Chay-Ara. She is portrayed by Sahar Biniaz. In the episode \"Icarus\", Carter Hall is killed while saving Lois from General Slade Wilson and a gas explosion in Oliver Queen's office at the LuthorCorp building. Members of the show's nascent Justice League lay Carter to rest in an Egyptian tomb alongside the body of Shayera. As with Carter's, Shayera's helmet and mace are placed on top of her casket in honor and respect."
+      },
+      {
+        "title": "Cybergirl",
+        "text": "Cybergirl is an Australian children's television series that first screened on Network Ten in Australia. The 26 episode series was created by Jonathan M. Shiff, whose previous series include the BAFTA-award-winning \"Ocean Girl\". Cybergirl has also screened on ABC on 6:00am, Thursday and on other networks outside Australia. In 2007 it aired as \"Cy-An 6000\" on the Kabillion on-demand network but no reason is given for the name change."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__149710_108549||2||Who is Smallville by?||w090028,w071276,w095790",
+    "question_id": "2hop__149710_108549",
+    "hop": 2,
+    "question": "Who is Smallville by?",
+    "passages": [
+      {
+        "title": "Smallville",
+        "text": "Smallville is an American television series developed by writer-producers Alfred Gough and Miles Millar, based on the DC Comics character Superman created by Jerry Siegel and Joe Shuster. The series, initially broadcast by The WB, premiered on October 16, 2001. After \"Smallville\"s fifth season, The WB and UPN merged to form The CW, the series' later United States broadcaster. \"Smallville\", which ended its tenth and final season on May 13, 2011, follows Clark Kent (Tom Welling) in the fictional town of Smallville, Kansas, before he becomes known as Superman. The first four seasons focus on Clark and his friends in high school. After season five \"Smallville\" ventures into adult settings, eventually focusing on his career at the \"Daily Planet\" and introducing other DC comic-book superheroes and villains."
+      },
+      {
+        "title": "Smallville (season 8)",
+        "text": "The eighth season of \"Smallville\", an American television series, began airing on September 18, 2008. The series recounts the early adventures of Kryptonian Clark Kent as he adjusts to life in the fictional town of Smallville, Kansas, during the years before he becomes Superman. The eighth season comprises 22 episodes and concluded its initial airing on May 14, 2009, marking the third season to air on The CW television network. Regular cast members during season eight include Tom Welling, Allison Mack, Erica Durance, Aaron Ashmore, along with new series regulars Cassidy Freeman, Sam Witwer, and Justin Hartley."
+      },
+      {
+        "title": "Lois Lane (Smallville)",
+        "text": "Lois Lane is a fictional character on the television series Smallville; she was portrayed continually by Erica Durance since her first appearance in the season four premier ``Crusade ''to the series finale. Durance began as a guest star in season four but was promoted to series regular status beginning in season five. The character of Lois Lane, first created for comic books by Jerry Siegel and Joe Shuster in 1938 to be the love interest for Clark Kent and his alter - ego Superman, was adapted to television in 2001 by Alfred Gough and Miles Millar -- this is the fourth time the character has been adapted into a live - action television series."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__108158_83769||1||The artwork Push, Nevada was by who?||w090322,w090328,w006466",
+    "question_id": "2hop__108158_83769",
+    "hop": 1,
+    "question": "The artwork Push, Nevada was by who?",
+    "passages": [
+      {
+        "title": "Push, Nevada",
+        "text": "Created by Ben Affleck and Sean Bailey (co-producer of \"Project Greenlight\") and co-produced with Matt Damon and Chris Moore, \"Push, Nevada\" was unique in that it offered viewers a chance to follow along and solve the mystery of Push for a prize of $1,045,000. Each episode contained clues, from web addresses in the opening credits to specific phrases uttered by characters in the show, each having its own significance to the mystery."
+      },
+      {
+        "title": "Push, Nevada",
+        "text": "Push, Nevada is an American mystery television series set in the fictional town of Push, Nevada. It premiered on September 17, 2002 on ABC, and ran for 7 episodes before it became one of the first shows to be canceled during the Fall 2002 season."
+      },
+      {
+        "title": "Michael Shulman (writer)",
+        "text": "Michael Shulman (born April 28, 1973) is an American writer, artist, and pop culture expert, residing in Las Vegas, Nevada."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__108158_83769||1||The artwork Push, Nevada was by who?||w090322,w090328,w056928",
+    "question_id": "2hop__108158_83769",
+    "hop": 1,
+    "question": "The artwork Push, Nevada was by who?",
+    "passages": [
+      {
+        "title": "Push, Nevada",
+        "text": "Created by Ben Affleck and Sean Bailey (co-producer of \"Project Greenlight\") and co-produced with Matt Damon and Chris Moore, \"Push, Nevada\" was unique in that it offered viewers a chance to follow along and solve the mystery of Push for a prize of $1,045,000. Each episode contained clues, from web addresses in the opening credits to specific phrases uttered by characters in the show, each having its own significance to the mystery."
+      },
+      {
+        "title": "Push, Nevada",
+        "text": "Push, Nevada is an American mystery television series set in the fictional town of Push, Nevada. It premiered on September 17, 2002 on ABC, and ran for 7 episodes before it became one of the first shows to be canceled during the Fall 2002 season."
+      },
+      {
+        "title": "Nevada",
+        "text": "Nevada (Spanish for ``snowy ''; see pronunciations) is a state in the Western, Mountain West, and Southwestern regions of the United States of America. Nevada is the 7th most extensive, the 34th most populous, but the 9th least densely populated of the 50 United States. Nearly three - quarters of Nevada's people live in Clark County, which contains the Las Vegas -- Paradise metropolitan area where three of the state's four largest incorporated cities are located. Nevada's capital is Carson City. Nevada is officially known as the`` Silver State'' because of the importance of silver to its history and economy. It is also known as the ``Battle Born State '', because it achieved statehood during the Civil War (the words`` Battle Born'' also appear on the state flag); as the ``Sagebrush State '', for the native plant of the same name; and as the`` Sage - hen State''. Nevada borders Oregon to the northwest, Idaho to the northeast, California to the west, Arizona to the southeast and Utah to the east."
+      }
+    ],
+    "reason": "p5_hop1_recovery"
+  },
+  {
+    "context_key": "2hop__693157_131890||1||For \"Athlete\", identify the following: location of formation.||w087304,w045196,w041791",
+    "question_id": "2hop__693157_131890",
+    "hop": 1,
+    "question": "For \"Athlete\", identify the following: location of formation.",
+    "passages": [
+      {
+        "title": "Athlete (band)",
+        "text": "Athlete are an English indie rock band formed in Deptford, London, comprising Joel Pott (lead vocals and guitar), Carey Willetts (bass and backing vocals), Stephen Roberts (drums and backing vocals) and Tim Wanstall (keyboards and backing vocals)."
+      },
+      {
+        "title": "Myron Simpson",
+        "text": "Myron Simpson (born 30 July 1990 in Auckland) is a semi-professional New Zealand road and track cyclist. Following a successful track cycling career which includes a silver medal in the Omnium at the UCI Junior Track World Championships in Mexico (2007) and a fourth placing in the 1000m time trial at the 2010 Commonwealth Games in Delhi, India, Simpson's focus has switched somewhat to road cycling. In November, 2012 he was signed by Luxembourg-based UCI Continental cycling team for the 2013 European summer but was forced to return home early after injuring his shoulder."
+      },
+      {
+        "title": "Savatheda Fynes",
+        "text": "Savatheda Fynes (born October 17, 1974) is a track and field sprint athlete, competing internationally for Bahamas. She is an Olympic gold medalist in the 4 x 100 meter relay race. Some sources spell her first name \"Sevatheda.\""
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__693157_131890||2||Which is the body of water by Deptford, London ?||w087306,w049370,w098013",
+    "question_id": "2hop__693157_131890",
+    "hop": 2,
+    "question": "Which is the body of water by Deptford, London ?",
+    "passages": [
+      {
+        "title": "Deptford",
+        "text": "Deptford borders the areas of Brockley and Lewisham to the south, New Cross to the west and Rotherhithe to the north west; Deptford Creek divides it from Greenwich to the east, and the River Thames separates the area from the Isle of Dogs to the north east; it is contained within the London SE8 post code area. The area referred to as North Deptford is the only part of the London Borough of Lewisham to front the Thames and is sandwiched between Rotherhithe and Greenwich. Much of this riverside estate is populated by the former Naval Dockyards, now known as Convoys Wharf, the Pepys Estate and some eastern fringes of the old Surrey Commercial Docks."
+      },
+      {
+        "title": "River Ravensbourne",
+        "text": "The River Ravensbourne is a tributary of the River Thames in south London, England. It flows into the tidal River Thames at Deptford, where its tidal reach is known as Deptford Creek."
+      },
+      {
+        "title": "Appleford-on-Thames",
+        "text": "Appleford-on-Thames is a village and civil parish on the south bank of the River Thames about north of Didcot, Oxfordshire. It was part of Berkshire until the 1974 local government boundary changes. The 2011 Census recorded the parish's population as 350."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__130984_55721||1||What state is Sandy High School located?||w029068,w065509,w051814",
+    "question_id": "2hop__130984_55721",
+    "hop": 1,
+    "question": "What state is Sandy High School located?",
+    "passages": [
+      {
+        "title": "Sandy High School",
+        "text": "Sandy High School (formerly known as Sandy Union High School) is a public high school in Sandy, Oregon, United States, established in 1917. Originally located in a two-story schoolhouse, the high school was given its own standalone brick structure, used now as Cedar Ridge Middle School, in 1923, to accommodate a growing student body as the Portland metropolitan area and surrounding cities expanded in population."
+      },
+      {
+        "title": "Crestwood High School (Georgia)",
+        "text": "Crestwood High School, on Colonel Drive (Dunwoody, Georgia, United States) in what is now known as Sandy Springs, opened in the Fall of 1972 to relieve overcrowding at nearby Roswell High School and North Springs High School."
+      },
+      {
+        "title": "Big Sandy, West Virginia",
+        "text": "Big Sandy is a census-designated place (CDP) located in McDowell County, West Virginia, United States. As of the 2010 census, its population is 168. The town's name comes from the Big Sandy River, a major tributary of the Ohio River which forms the boundary between West Virginia and Kentucky."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__130984_55721||2||where does it rain the most in Oregon||w044501,w065317,w090771",
+    "question_id": "2hop__130984_55721",
+    "hop": 2,
+    "question": "where does it rain the most in Oregon",
+    "passages": [
+      {
+        "title": "Climate of Oregon",
+        "text": "The Pacific Ocean, the moisture - laden air above it, and the storms moving from it over the Oregon coast, are major factors in the state's precipitation patterns. As humid ocean air flows east from the ocean and encounters the Coast Range, it rises steeply, cools, and loses moisture through condensation, which produces heavy rain. The heaviest precipitation in the state occurs at 2,000 to 4,000 feet (610 to 1,220 m) above sea level in these coastal mountains. At lower elevations along the coast, orographic precipitation is less intense but still produces 60 to 80 inches (1,500 to 2,000 mm) a year."
+      },
+      {
+        "title": "Oregon",
+        "text": "Oregon (/ \u02c8\u0254\u02d0r\u026a\u0261\u0259n / (listen)) is a state in the Pacific Northwest region on the West coast of the United States. The Columbia River delineates much of Oregon's northern boundary along Washington state, while the Snake River delineates much of its eastern boundary along Idaho. The parallel 42 \u00b0 north delineates the southern boundary with California and Nevada. Oregon is one of only three states of the contiguous United States to have a coastline on the Pacific Ocean."
+      },
+      {
+        "title": "Willamette River",
+        "text": "The Willamette River ( ) is a major tributary of the Columbia River, accounting for 12 to 15\u00a0percent of the Columbia's flow. The Willamette's main stem is long, lying entirely in northwestern Oregon in the United States. Flowing northward between the Oregon Coast Range and the Cascade Range, the river and its tributaries form the Willamette Valley, a basin that contains two-thirds of Oregon's population, including the state capital, Salem, and the state's largest city, Portland, which surrounds the Willamette's mouth at the Columbia."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__846921_160249||1||For \"Aeacides of Epirus\", identify the following: child.||w092499,w093345,w028455",
+    "question_id": "2hop__846921_160249",
+    "hop": 1,
+    "question": "For \"Aeacides of Epirus\", identify the following: child.",
+    "passages": [
+      {
+        "title": "Phthia of Epirus",
+        "text": "Phthia (in Greek \u03a6\u03b8\u03af\u03b1; lived 4th century BC), was a Greek queen, daughter of Menon of Pharsalus, the Thessalian hipparch, and wife of Aeacides, king of Epirus, by whom she became the mother of the celebrated Pyrrhus, as well as of two daughters: Deidamia, the wife of Demetrius Poliorcetes, and Troias, of whom nothing more is known."
+      },
+      {
+        "title": "Iscah",
+        "text": "Iscah ( \u2013 \"Yisk\u0101h\"; ) is the daughter of Haran and the niece of Abraham in the Book of Genesis. The passage in which Iscah is mentioned is extremely brief. As a result rabbinical scholars have developed theories to explain it, typically adopting the claim that Iscah was an alternate name for Sarah (Sarai), the wife of Abraham, particularly that it denoted her role as a prophetess."
+      },
+      {
+        "title": "Maher-shalal-hash-baz",
+        "text": "Maher - shalal - hash - baz (/ \u02ccme\u026ah\u0259r \u0283\u00e6l\u00e6l \u02c8h\u00e6\u0283 b\u0251\u02d0z /; Hebrew: \u05de\u05b7\u05d4\u05b5\u05e8 \u05e9\u05b8\u05c1\u05dc\u05b8\u05dc \u05d7\u05b8\u05e9\u05c1 \u05d1\u05b7\u05bc\u05d6 \u202c Mah\u00ear\u0161\u0101l\u0101l\u1e25\u0101\u0161baz -- ``Hurry to the spoils! ''or`` He has made haste to the plunder!'' -- was the second mentioned prophetic - name child in Isaiah chapter 7 -- 9."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__846921_160249||2||In which years did the war with Pyrrhus occur?||w092479,w014641,w092461",
+    "question_id": "2hop__846921_160249",
+    "hop": 2,
+    "question": "In which years did the war with Pyrrhus occur?",
+    "passages": [
+      {
+        "title": "Pyrrhic victory",
+        "text": "\"Pyrrhic victory\" is named after King Pyrrhus of Epirus, whose army suffered irreplaceable casualties in defeating the Romans at the Battle of Heraclea in 280 BC and the Battle of Asculum in 279 BC, during the Pyrrhic War. After the latter battle, Plutarch relates in a report by Dionysius:"
+      },
+      {
+        "title": "Roman Republic",
+        "text": "Despite early victories, Pyrrhus found his position in Italy untenable. Rome steadfastly refused to negotiate with Pyrrhus as long as his army remained in Italy. Facing unacceptably heavy losses from each encounter with the Roman army, Pyrrhus withdrew from the peninsula (hence the term \"Pyrrhic victory\"). In 275 BC, Pyrrhus again met the Roman army at the Battle of Beneventum. While Beneventum was indecisive, Pyrrhus realised his army had been exhausted and reduced by years of foreign campaigns. Seeing little hope for further gains, he withdrew completely from Italy."
+      },
+      {
+        "title": "Hieronymus of Cardia",
+        "text": "He wrote a history of the Diadochi and their descendants, encompassing the period from the death of Alexander to the war with Pyrrhus (323\u2013272 BC), which is one of the chief authorities used by Diodorus Siculus (xviii.\u2013xx.) and also by Plutarch in his life of Pyrrhus."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__286_574195||1||Who said Beyonc\u00e9 is the heir-apparent diva of the United States?||w090935,w015536,w088784",
+    "question_id": "2hop__286_574195",
+    "hop": 1,
+    "question": "Who said Beyonc\u00e9 is the heir-apparent diva of the United States?",
+    "passages": [
+      {
+        "title": "Beyonc\u00e9",
+        "text": "Beyonc\u00e9 Giselle Knowles-Carter (/bi\u02d0\u02c8j\u0252nse\u026a/ bee-YON-say) (born September 4, 1981) is an American singer, songwriter, record producer and actress. Born and raised in Houston, Texas, she performed in various singing and dancing competitions as a child, and rose to fame in the late 1990s as lead singer of R&B girl-group Destiny's Child. Managed by her father, Mathew Knowles, the group became one of the world's best-selling girl groups of all time. Their hiatus saw the release of Beyonc\u00e9's debut album, Dangerously in Love (2003), which established her as a solo artist worldwide, earned five Grammy Awards and featured the Billboard Hot 100 number-one singles \"Crazy in Love\" and \"Baby Boy\"."
+      },
+      {
+        "title": "Beyonc\u00e9",
+        "text": "Beyonc\u00e9 Giselle Knowles - Carter (/ bi\u02d0\u02c8j\u0252nse\u026a /; born September 4, 1981) is an American singer, songwriter, actress, and businesswoman. Born and raised in Houston, Texas, Beyonc\u00e9 performed in various singing and dancing competitions as a child. Beyonc\u00e9 rose to fame in the late 1990s as lead singer of the R&B girl - group Destiny's Child. Managed by her father, Mathew Knowles, the group became one of the world's best - selling girl groups in history. Their hiatus saw Beyonc\u00e9's theatrical film debut in Austin Powers in Goldmember (2002) and the release of her debut album, Dangerously in Love (2003). The album established her as a solo artist worldwide, earned five Grammy Awards, and featured the Billboard Hot 100 number one singles ``Crazy in Love ''and`` Baby Boy''."
+      },
+      {
+        "title": "Beyonc\u00e9",
+        "text": "Beyonc\u00e9 Giselle Knowles - Carter (/ bi\u02d0\u02c8j\u0252nse\u026a /; born September 4, 1981) is an American singer, songwriter, performer, and actress. Born and raised in Houston, Texas, Beyonc\u00e9 performed in various singing and dancing competitions as a child. She rose to fame in the late 1990s as lead singer of the R&B girl - group Destiny's Child. Managed by her father, Mathew Knowles, the group became one of the world's best - selling girl groups in history. Their hiatus saw Beyonc\u00e9's theatrical film debut in Austin Powers in Goldmember (2002) and the release of her debut album, Dangerously in Love (2003). The album established her as a solo artist worldwide, debuting at number one on the US Billboard 200 chart and earning five Grammy Awards, and featured the Billboard Hot 100 number one singles ``Crazy in Love ''and`` Baby Boy''."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__286_574195||1||Who said Beyonc\u00e9 is the heir-apparent diva of the United States?||w052522,w052524,w009808",
+    "question_id": "2hop__286_574195",
+    "hop": 1,
+    "question": "Who said Beyonc\u00e9 is the heir-apparent diva of the United States?",
+    "passages": [
+      {
+        "title": "Beyonc\u00e9",
+        "text": "In The New Yorker music critic Jody Rosen described Beyonc\u00e9 as \"the most important and compelling popular musician of the twenty-first century..... the result, the logical end point, of a century-plus of pop.\" When The Guardian named her Artist of the Decade, Llewyn-Smith wrote, \"Why Beyonc\u00e9? [...] Because she made not one but two of the decade's greatest singles, with Crazy in Love and Single Ladies (Put a Ring on It), not to mention her hits with Destiny's Child; and this was the decade when singles \u2013 particularly R&B singles \u2013 regained their status as pop's favourite medium. [...] [She] and not any superannuated rock star was arguably the greatest live performer of the past 10 years.\" In 2013, Beyonc\u00e9 made the Time 100 list, Baz Luhrmann writing \"no one has that voice, no one moves the way she moves, no one can hold an audience the way she does... When Beyonc\u00e9 does an album, when Beyonc\u00e9 sings a song, when Beyonc\u00e9 does anything, it's an event, and it's broadly influential. Right now, she is the heir-apparent diva of the USA \u2014 the reigning national voice.\" In 2014, Beyonc\u00e9 was listed again on the Time 100 and also featured on the cover of the issue."
+      },
+      {
+        "title": "Beyonc\u00e9",
+        "text": "Beyonc\u00e9 has stated that she is personally inspired by US First Lady Michelle Obama, saying \"She proves you can do it all\" and she has described Oprah Winfrey as \"the definition of inspiration and a strong woman\". She has also discussed how Jay Z is a continuing inspiration to her, both with what she describes as his lyrical genius and in the obstacles he has overcome in his life. Beyonc\u00e9 has expressed admiration for the artist Jean-Michel Basquiat, posting in a letter \"what I find in the work of Jean-Michel Basquiat, I search for in every day in music... he is lyrical and raw\". In February 2013, Beyonc\u00e9 said that Madonna inspired her to take control of her own career. She commented: \"I think about Madonna and how she took all of the great things she achieved and started the label and developed other artists. But there are not enough of those women.\"."
+      },
+      {
+        "title": "Beyonc\u00e9",
+        "text": "Beyonc\u00e9 names Michael Jackson as her major musical influence. Aged five, Beyonc\u00e9 attended her first ever concert where Jackson performed and she claims to have realised her purpose. When she presented him with a tribute award at the World Music Awards in 2006, Beyonc\u00e9 said, \"if it wasn't for Michael Jackson, I would never ever have performed.\" She admires Diana Ross as an \"all-around entertainer\" and Whitney Houston, who she said \"inspired me to get up there and do what she did.\" She credits Mariah Carey's singing and her song \"Vision of Love\" as influencing her to begin practicing vocal runs as a child. Her other musical influences include Aaliyah, Prince, Lauryn Hill, Sade Adu, Donna Summer, Mary J. Blige, Janet Jackson, Anita Baker and Rachelle Ferrell."
+      }
+    ],
+    "reason": "p5_hop1_recovery"
+  },
+  {
+    "context_key": "2hop__286_574195||2||For \"Baz Luhrmann\", identify the following: educated at.||w006878,w012279,w037403",
+    "question_id": "2hop__286_574195",
+    "hop": 2,
+    "question": "For \"Baz Luhrmann\", identify the following: educated at.",
+    "passages": [
+      {
+        "title": "Liselotte Herrmann",
+        "text": "Born in Berlin, Liselotte Herrmann, an engineer\u2019s daughter, had a middle class liberal upbringing. After completing her \"Abitur\" exams in 1929, she went to work as a laboratory assistant in a chemical factory to prepare her studies in chemistry. Later that year, her family moved to Stuttgart, where she attended the Technical College. In 1931, she switched to biology, studying at the Humboldt University in Berlin."
+      },
+      {
+        "title": "Lilli Jahn",
+        "text": "Lilli Jahn was born as Lilli Schl\u00fcchterer, daughter of a wealthy tradesman who lived in Cologne as a liberal assimilated Jew. She got a quite progressive education for a girl at that time: She was taking her A-levels in 1919 at Kaiserin-Augusta-School in Cologne and started after that studying medicine in W\u00fcrzburg, Halle (Saale), Freiburg im Breisgau and Cologne. Her sister Elsa who was a year younger than she was studied chemistry. 1924 Lilli finished her studies successfully and got her conferral of a doctorate with a thesis about Hematology. Firstly she worked on a temporary employment at a doctor's practice and the \"Israelitischens Asyl f\u00fcr Kranke und Altersschwache\" in Cologne."
+      },
+      {
+        "title": "Karl Friedrich Gottlob Wetzel",
+        "text": "Karl Friedrich Gottlob Wetzel (14 September 1779, Bautzen \u2014 29 July 1819, Bamberg) was a German writer. He studied medicine in Leipzig and Jena, then philosophy."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__286_574195||2||For \"Baz Luhrmann\", identify the following: educated at.||w034748,w060555,w060552",
+    "question_id": "2hop__286_574195",
+    "hop": 2,
+    "question": "For \"Baz Luhrmann\", identify the following: educated at.",
+    "passages": [
+      {
+        "title": "Romeo + Juliet",
+        "text": "William Shakespeare's Romeo and Juliet (shortened to Romeo + Juliet) is a 1996 American romantic crime film directed, co-produced, and co-written by Baz Luhrmann, co-produced by Gabriella Martinelli, and co-written by Craig Pearce, being an adaptation and modernization of William Shakespeare's tragedy Romeo and Juliet. The film stars Leonardo DiCaprio and Claire Danes in the leading roles of Romeo and Juliet, who instantly fall in love when Romeo crashes a party and meets her, despite their being members of the Montague and Capulet family; Brian Dennehy, John Leguizamo, Pete Postlethwaite, Paul Sorvino, and Diane Venora star in supporting roles."
+      },
+      {
+        "title": "The Great Gatsby (2013 film)",
+        "text": "The Great Gatsby is a 2013 romantic drama film based on F. Scott Fitzgerald's 1925 novel of the same name. The film was co-written and directed by Baz Luhrmann and stars Leonardo DiCaprio as the eponymous Jay Gatsby, with Tobey Maguire, Carey Mulligan, Joel Edgerton, Isla Fisher and Elizabeth Debicki. Jay-Z served as executive producer. Production began in 2011 and took place in Australia, with a $105 million net production budget. The film follows the life and times of millionaire Jay Gatsby (DiCaprio) and his neighbor Nick Carraway (Maguire), who recounts his encounter with Gatsby at the height of the Roaring Twenties on Long Island."
+      },
+      {
+        "title": "The Great Gatsby (2013 film)",
+        "text": "The Great Gatsby is a 2013 romantic drama film based on F. Scott Fitzgerald's 1925 novel of the same name. The film was co-written and directed by Baz Luhrmann and stars Leonardo DiCaprio as the eponymous Jay Gatsby, with Tobey Maguire, Carey Mulligan, Joel Edgerton, Isla Fisher and Elizabeth Debicki. Production began in 2011 and took place in Australia, with a $105 million net production budget. The film follows the life and times of millionaire Jay Gatsby and his neighbor Nick Carraway (Tobey Maguire), who recounts his encounter with Gatsby at the height of the Roaring Twenties on Long Island."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__17192_77606||1||Who secured southern Lebanon?||w100422,w101234,w057207",
+    "question_id": "2hop__17192_77606",
+    "hop": 1,
+    "question": "Who secured southern Lebanon?",
+    "passages": [
+      {
+        "title": "Israel",
+        "text": "On 11 March 1978, a PLO guerilla raid from Lebanon led to the Coastal Road Massacre. Israel responded by launching an invasion of southern Lebanon to destroy the PLO bases south of the Litani River. Most PLO fighters withdrew, but Israel was able to secure southern Lebanon until a UN force and the Lebanese army could take over. The PLO soon resumed its policy of attacks against Israel. In the next few years, the PLO infiltrated the south and kept up a sporadic shelling across the border. Israel carried out numerous retaliatory attacks by air and on the ground."
+      },
+      {
+        "title": "Battle of Maroun al-Ras",
+        "text": "The Battle of Maroun al-Ras was a battle of the 2006 Lebanon War that took place in Maroun ar-Ras, a small village in southern Lebanon on the border with Israel, and Jall ad-Dayr, a nearby Hizbullah stronghold. This battle was the first serious ground battle in the 2006 Lebanon war. It was fought to a large extent by elite forces on both sides and would have huge consequences for the future of the war. Although Israeli forces captured most of the town, they did not fully secure it."
+      },
+      {
+        "title": "South Governorate",
+        "text": "South Governorate (Arabic: \u0627\u0644\u062c\u0646\u0648\u0628\u200e; transliterated:  al-Janub) is one of the governorates of Lebanon.  South Lebanon has a population of 500,000 inhabitants and an area of 929.6 km\u00b2. The capital is Sidon. The lowest elevation is sea-level; the highest is 1,000 meters. The local population is religiously diverse and includes Shia and Sunni Muslims, Orthodox, Maronite, Protestant, and Greek Catholic Christians. Temperatures can drop to 4 \u00b0C during winter with a lot of rain and snow on the higher ground.  In the humid summer, temperatures can rise to 30 \u00b0C in the coastal areas. The governorate has several rivers: the Litani, Zahrani, Naqura, Awali, Qasmiye, and Hasbani. The area is famous for its citrus and banana farms. Its main cities are Sidon, Tyre and Jezzine. And Al-Marwanieh, also called \"Mo's day3a\", is in the South Governorate"
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__17192_77606||2||the geographical location of Israel was strategic in ancient times because||w045294,w100404,w016382",
+    "question_id": "2hop__17192_77606",
+    "hop": 2,
+    "question": "the geographical location of Israel was strategic in ancient times because",
+    "passages": [
+      {
+        "title": "Beth-zur",
+        "text": "Beth-Zur (also Beit Tzur, Bethsura) is a biblical site of historic and archaeological importance in the mountains of Hebron in southern Judea, now part of the West Bank. Beth Zur is mentioned several times in the Hebrew Bible and the writings of the Roman Jewish historian Josephus. The Battle of Beth-Zur took place here in 164 BCE."
+      },
+      {
+        "title": "Israel",
+        "text": "Israel (/\u02c8\u026azre\u026a\u0259l/ or /\u02c8\u026azri\u02d0\u0259l/; Hebrew: \u05d9\u05b4\u05e9\u05b0\u05c2\u05e8\u05b8\u05d0\u05b5\u05dc\u200e Yisr\u0101'el; Arabic: \u0625\u0650\u0633\u0652\u0631\u064e\u0627\u0626\u0650\u064a\u0644\u200e Isr\u0101\u02bc\u012bl), officially the State of Israel (Hebrew: \u05de\u05b0\u05d3\u05b4\u05d9\u05e0\u05b7\u05ea \u05d9\u05b4\u05e9\u05b0\u05c2\u05e8\u05b8\u05d0\u05b5\u05dc\u200e Med\u012bnat Yisr\u0101'el [medi\u02c8nat jis\u0281a\u02c8\u0294el] ( listen); Arabic: \u062f\u0648\u0644\u0629 \u0625\u0650\u0633\u0652\u0631\u064e\u0627\u0626\u0650\u064a\u0644\u200e Dawlat Isr\u0101\u02bc\u012bl [dawlat \u0294isra\u02d0\u02c8\u0294i\u02d0l]), is a sovereign state in Western Asia. The country is situated in the Middle East at the southeastern shore of the Mediterranean Sea and the northern shore of the Gulf of Aqaba in the Red Sea. It shares land borders with Lebanon to the north, Syria in the northeast, Jordan on the east, the Palestinian territories (which are claimed by the State of Palestine and are partially controlled by Israel) comprising the West Bank and Gaza Strip to the east and west, respectively, and Egypt to the southwest. It contains geographically diverse features within its relatively small area. Israel's financial and technology center is Tel Aviv while Jerusalem is both the self-designated capital and most populous individual city under the country's governmental administration. Israeli sovereignty over Jerusalem is internationally unrecognized.[note 1]"
+      },
+      {
+        "title": "Israel",
+        "text": "The notion of the \"Land of Israel\", known in Hebrew as Eretz Yisrael, has been important and sacred to the Jewish people since Biblical times. According to the Torah, God promised the land to the three Patriarchs of the Jewish people. On the basis of scripture, the period of the three Patriarchs has been placed somewhere in the early 2nd millennium BCE, and the first Kingdom of Israel was established around the 11th century BCE. Subsequent Israelite kingdoms and states ruled intermittently over the next four hundred years, and are known from various extra-biblical sources."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__80834_148696||1||who was the first viceroy of the british empire in india||w035052,w068322,w094726",
+    "question_id": "2hop__80834_148696",
+    "hop": 1,
+    "question": "who was the first viceroy of the british empire in india",
+    "passages": [
+      {
+        "title": "Governor-General of India",
+        "text": "The Governor - General of India (or, from 1858 to 1947, officially the Viceroy and Governor - General of India, commonly shortened to Viceroy of India) was originally the head of the British administration in India and, later, after Indian independence in 1947, the representative of the Indian head of state. The office was created in 1773, with the title of Governor - General of the Presidency of Fort William. The officer had direct control only over Fort William, but supervised other British East India Company officials in India. Complete authority over all of British India was granted in 1833, and the official came to be known as the ``Governor - General of India ''."
+      },
+      {
+        "title": "Satyendra Prasanna Sinha, 1st Baron Sinha",
+        "text": "Satyendra Prasanna Sinha, 1st Baron Sinha, KCSI, PC, KC, (24 March 1863 \u2013 4 March 1928) was a prominent lawyer and statesman in British India. He was the first Governor of Bihar and Orissa, first Indian Advocate-General of Bengal, first Indian to become a member of the Viceroy's executive Council and the first Indian to become a member of the British ministry. He is sometimes also referred as Satyendra Prasanno Sinha or Satyendra Prasad Sinha."
+      },
+      {
+        "title": "Governor-General of India",
+        "text": "Viceroy and Governor - General of India Standard of the Governor - General Louis Mountbatten, the last Viceroy of India & the first Governor - General during the dominion period Style His Excellency Residence Viceroy's House Appointer East India Company (to 1858) Emperor of India (from 1858) Formation 20 October 1774 First holder Warren Hastings Final holder Chakravarthi Rajagopalachari Abolished 26 January 1950"
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__80834_148696||2||What is the position of Warren Hastings ?||w020652,w019604,w095066",
+    "question_id": "2hop__80834_148696",
+    "hop": 2,
+    "question": "What is the position of Warren Hastings ?",
+    "passages": [
+      {
+        "title": "Warren Hastings",
+        "text": "Warren Hastings (6 December 1732\u00a0\u2013 22 August 1818), an English statesman, was the first Governor of the Presidency of Fort William (Bengal), the head of the Supreme Council of Bengal, and thereby the first \"de facto\" Governor-General of India from 1774 to 1785. In 1787, he was accused of corruption and impeached, but after a long trial, he was acquitted in 1795. He was made a Privy Counsellor in 1814."
+      },
+      {
+        "title": "Kenneth Warren (politician)",
+        "text": "He was educated at Aldenham School, Midsomer Norton Grammar School, King's College London and the London School of Economics. He served as Conservative Member of Parliament for Hastings from 1970\u20131983, and as Conservative Member of Parliament for Hastings and Rye from 1983 until he retired in 1992."
+      },
+      {
+        "title": "Impeachment of Warren Hastings",
+        "text": "The impeachment of Warren Hastings was a failed attempt between 1788 and 1795 to impeach the first Governor - General of India in the Parliament of Great Britain. Hastings was accused of misconduct during his time in Calcutta particularly relating to mismanagement and personal corruption. The prosecution was led by Edmund Burke and became a wider debate about the role of the East India Company and the expanding empire in India."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__80834_148696||1||who was the first viceroy of the british empire in india||w095111,w014871,w020652",
+    "question_id": "2hop__80834_148696",
+    "hop": 1,
+    "question": "who was the first viceroy of the british empire in india",
+    "passages": [
+      {
+        "title": "Simla Conference",
+        "text": "Sir Winston Churchill as prime minister and head of war cabinet proposed Field Marshal Wavell's name to his cabinet in mid-June 1943, as India's next viceroy. General Sir Claude Auchinleck who had followed Wavell in his middle eastern command was to be the next commander in chief of Indian army after Lord Wavell. In October 1943 the British Government decided to replace Lord Linlithgow with Lord Wavell as the Viceroy of India. Before assuming the viceroyalty, Lord Wavell had been head of the Indian army and thus had an understanding of the Indian situation. On becoming Viceroy, Wavell's most important task was to present a formula for the future government of India which would be acceptable to both Congress and the Muslim League."
+      },
+      {
+        "title": "Portuguese India",
+        "text": "The first viceroy, Francisco de Almeida, established his headquarters in Cochin (Cochim, Kochi). Subsequent Portuguese governors were not always of viceroy rank. After 1510, the capital of the Portuguese viceroyalty was transferred to Goa. Until the 18th century, the Portuguese governor in Goa had authority over all Portuguese possessions in the Indian Ocean, from southern Africa to southeast Asia. In 1752 Mozambique got its own separate government and in 1844 the Portuguese Government of India stopped administering the territory of Macau, Solor and Timor, and its authority was confined to the colonial holdings on the Malabar coast of present - day India."
+      },
+      {
+        "title": "Warren Hastings",
+        "text": "Warren Hastings (6 December 1732\u00a0\u2013 22 August 1818), an English statesman, was the first Governor of the Presidency of Fort William (Bengal), the head of the Supreme Council of Bengal, and thereby the first \"de facto\" Governor-General of India from 1774 to 1785. In 1787, he was accused of corruption and impeached, but after a long trial, he was acquitted in 1795. He was made a Privy Counsellor in 1814."
+      }
+    ],
+    "reason": "p5_hop1_recovery"
+  },
+  {
+    "context_key": "2hop__89764_827343||1||who played the little girl in miracle on 34th street 1947||w077234,w085874,w005221",
+    "question_id": "2hop__89764_827343",
+    "hop": 1,
+    "question": "who played the little girl in miracle on 34th street 1947",
+    "passages": [
+      {
+        "title": "Miracle on 34th Street",
+        "text": "Attorney Fred Gailey (John Payne), Doris's neighbor, takes the young divorc\u00e9e's daughter Susan (Natalie Wood) to see Santa. Doris has raised her to not believe in fairy tales, but Susan is shaken after seeing Kris speak Dutch with a girl who does not know English. Doris asks Kringle to tell Susan that he is not Santa, but he insists that he is."
+      },
+      {
+        "title": "Miracle on 34th Street",
+        "text": "Miracle on 34th Street (originally released in the United Kingdom as The Big Heart) is a 1947 American Christmas comedy - drama film written and directed by George Seaton and based on a story by Valentine Davies. It stars Maureen O'Hara, John Payne, Natalie Wood and Edmund Gwenn. The story takes place between Thanksgiving Day and Christmas Day in New York City, and focuses on the impact of a department store Santa Claus who claims to be the real Santa. The film has become a perennial Christmas favorite."
+      },
+      {
+        "title": "Miracle on 34th Street (1994 film)",
+        "text": "Richard Attenborough as Kris Kringle, said to be the real Santa Claus. He reluctantly takes on the duty as Cole's Santa Claus after the original drunk Santa is terminated. Elizabeth Perkins as Dorey Walker, Susan's mother. She is the director of special events for Cole's, and Bryan Bedford's girlfriend. Mara Wilson as Susan Walker, Dorey's 6 - year - old daughter. Dylan McDermott as Bryan Bedford, Dorey's boyfriend and neighbor. J.T. Walsh as Ed Collins, a lawyer Simon Jones as Donald Shellhammer, the general manager of Coles, known for his departing phrase ``Chin - Chin ''. James Remar as Jack Duff, a minion under the greedy Victor Landberg. Jane Leeves as Alberta Leonard, another minion under the greedy Victor Landberg. William Windom as C.F. Cole Robert Prosky as Judge Henry Harper, the city judge presiding over Kris' case. He has a grandson who is seen thinking Kris is Santa Claus in the first scene of the film. Allison Janney as a brazen woman shopper in Cole's Christmas Shopping Center. Jack McGee as Tony Falacchi, the drunk Santa who was fired from being the Cole's Santa Claus. Joss Ackland (uncredited) as Victor Landberg, owner of a competing store who is eager to see Cole's go out of business so he can buy out the facility and extend his market."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__89764_827343||2||For \"Natalie Wood\", identify the following: sibling.||w072969,w044788,w063918",
+    "question_id": "2hop__89764_827343",
+    "hop": 2,
+    "question": "For \"Natalie Wood\", identify the following: sibling.",
+    "passages": [
+      {
+        "title": "Practical Magic",
+        "text": "Evan Rachel Wood as Kylie Owens, daughter of Sally Owens, who lives with her mom and aunts after the death of her father, Michael. She looks and acts a lot like her Aunt Gillian."
+      },
+      {
+        "title": "Natasha Gregson Wagner",
+        "text": "Natasha Gregson (professionally known as Natasha Gregson Wagner: born September 29, 1970) is an American actress, the daughter of film producer Richard Gregson and actress Natalie Wood."
+      },
+      {
+        "title": "Miranda Hill",
+        "text": "Miranda Hill (Wisbech 1836\u20131910) was an English social reformer. She worked closely, from 1891, with her more famous sister Octavia Hill on major housing reform projects in England. She was the daughter of James Hill, corn merchant and banker, and Caroline Southwood Smith, the daughter of Dr Thomas Southwood Smith, the pioneer of sanitary reform. The sisters were brought up in reduced financial circumstances, and were never formally schooled. To earn her living, Miranda became a teacher at age 13."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__81379_84616||1||who sang the original version of moon river||w091849,w000340,w033690",
+    "question_id": "2hop__81379_84616",
+    "hop": 1,
+    "question": "who sang the original version of moon river",
+    "passages": [
+      {
+        "title": "Moon River",
+        "text": "``Moon River ''is a song composed by Henry Mancini with lyrics by Johnny Mercer. It was originally performed by Audrey Hepburn in the 1961 movie Breakfast at Tiffany's, winning an Academy Award for Best Original Song. The song also won the 1962 Grammy Awards for Record of the Year and Song of the Year."
+      },
+      {
+        "title": "Moon River",
+        "text": "Mercer and Mancini wrote the song for Audrey Hepburn to sing in the film Breakfast at Tiffany's. The lyrics, written by Mercer, are reminiscent of his childhood in Savannah, Georgia, including its waterways. As a child, he had picked huckleberries in summer, and connected them with a carefree childhood and Mark Twain's Huckleberry Finn. Although an instrumental version is played over the film's opening titles, the lyrics are first heard in a scene where Paul ``Fred ''Varjak (George Peppard) discovers Holly Golightly (Hepburn) singing the song, and accompanying herself on the guitar, while sitting on the fire escape outside their apartments."
+      },
+      {
+        "title": "She (Charles Aznavour song)",
+        "text": "Elvis Costello recorded a cover version of the song in 1999. This version, produced by Trevor Jones, was featured over the final sequence of the film Notting Hill, and charted throughout Europe."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__81379_84616||2||what did Audrey Hepburn won a tony for||w084668,w091900,w096706",
+    "question_id": "2hop__81379_84616",
+    "hop": 2,
+    "question": "what did Audrey Hepburn won a tony for",
+    "passages": [
+      {
+        "title": "List of awards and honours received by Audrey Hepburn",
+        "text": "Audrey Hepburn received numerous awards and honors during her career. Hepburn won, or was nominated for, awards for her work in motion pictures, television, spoken - word recording, on stage, and humanitarian work. She was five - times nominated for an Academy Award, and was awarded the 1954 Academy Award for Best Actress for her performance in Roman Holiday and the Jean Hersholt Humanitarian Award in 1993, post-humously, for her humanitarian work. She won a record three BAFTA Awards for Best British Actress in a Leading Role, from five nominations, and received a Lifetime Achievement Award in 1992. Hepburn received 10 Golden Globe Award nominations, winning two, and was the recipient of the Cecil B. DeMille Award in 1990. She also won the 1954 Tony Award for Best Performance by a Leading Actress in a Play in Ondine, and received a Special Tony Award in 1968."
+      },
+      {
+        "title": "My Fair Lady (film)",
+        "text": "The film stars Audrey Hepburn as Eliza Doolittle and Rex Harrison as Henry Higgins, with Stanley Holloway, Gladys Cooper and Wilfrid Hyde - White in supporting roles. A critical and commercial success, it won eight Academy Awards, including Best Picture, Best Actor, and Best Director. In 1998, the American Film Institute named it the 91st greatest American film of all time."
+      },
+      {
+        "title": "My Fair Lady (film)",
+        "text": "The film stars Audrey Hepburn and Rex Harrison as Eliza Doolittle and Henry Higgins respectively, with Stanley Holloway, Gladys Cooper and Wilfrid Hyde - White in supporting roles. A critical and commercial success, it won eight Academy Awards, including Best Picture, Best Actor, and Best Director. In 1998, the American Film Institute named it the 91st greatest American film of all time."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__412633_15781||1||For \"An Essay on the History of Civil Society\", identify the following: author.||w094300,w045989,w038543",
+    "question_id": "2hop__412633_15781",
+    "hop": 1,
+    "question": "For \"An Essay on the History of Civil Society\", identify the following: author.",
+    "passages": [
+      {
+        "title": "An Essay on the History of Civil Society",
+        "text": "An Essay on the History of Civil Society is a book by the Scottish Enlightenment philosopher Adam Ferguson, first published in 1767. The \"Essay\" established Ferguson's reputation in Britain and throughout Europe."
+      },
+      {
+        "title": "Dayo Gore",
+        "text": "Dayo Gore (Dayo F. Gore) is an African-American feminist scholar, former fellow of Harvard's Warren Center for North American History, formerly employed as Assistant Professor of History and of Women's Studies at the University of Massachusetts Amherst, Gore is currently Associate Professor in the Department of Ethnic Studies at University of California, San Diego. Gore is one of a new generation of young scholars active in preserving and exploring the infrequently chronicled history of 20th-century black women's radicalism, in the US and beyond. Along with Jeanne Theoharis and Komozi Woodard, Gore edited a collection of essays \"Want to Start A Revolution? Radical Women In The Black Freedom Struggle\" (NYU Press, 2009), to which she contributed the chapter \"From Communist Politics to Black Power: The Visionary Politics and Transnational Solidarities of Victoria Ama Garvin\"."
+      },
+      {
+        "title": "Victor Stafford Reid",
+        "text": "As a writer, Reid aimed to instil an awareness of legacy and tradition among the Jamaican people. His writings reflected many of the social and cultural hardships that pervade the time periods illustrated in his literary works. As literary critic Edward Baugh stated, \"[Reid\u2019s] writing shows a fondness for the rebel with a cause\u2026 he wanted people to learn about their heritage through his writing.\""
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__412633_15781||2||Who, along with Adam Ferguson , criticized the idea of social contract theorists?||w094291,w018385,w094295",
+    "question_id": "2hop__412633_15781",
+    "hop": 2,
+    "question": "Who, along with Adam Ferguson , criticized the idea of social contract theorists?",
+    "passages": [
+      {
+        "title": "Age of Enlightenment",
+        "text": "Though much of Enlightenment political thought was dominated by social contract theorists, both David Hume and Adam Ferguson criticized this camp. Hume's essay Of the Original Contract argues that governments derived from consent are rarely seen, and civil government is grounded in a ruler's habitual authority and force. It is precisely because of the ruler's authority over-and-against the subject, that the subject tacitly consents; Hume says that the subjects would \"never imagine that their consent made him sovereign\", rather the authority did so. Similarly, Ferguson did not believe citizens built the state, rather polities grew out of social development. In his 1767 An Essay on the History of Civil Society, Ferguson uses the four stages of progress, a theory that was very popular in Scotland at the time, to explain how humans advance from a hunting and gathering society to a commercial and civil society without \"signing\" a social contract."
+      },
+      {
+        "title": "Social contract",
+        "text": "In both moral and political philosophy, the social contract or political contract is a theory or model, originating during the Age of Enlightenment, that typically addresses the questions of the origin of society and the legitimacy of the authority of the state over the individual. Social contract arguments typically posit that individuals have consented, either explicitly or tacitly, to surrender some of their freedoms and submit to the authority of the ruler or magistrate (or to the decision of a majority), in exchange for protection of their remaining rights. The question of the relation between natural and legal rights, therefore, is often an aspect of social contract theory. The term takes its name from The Social Contract (Du contrat social ou Principes du droit politique), a 1762 book by Jean - Jacques Rousseau that discussed this concept."
+      },
+      {
+        "title": "The Social Contract",
+        "text": "The Social Contract, or Of the Social Contract, or Principles of Political Law (French: Du contrat social ou Principes du droit politique; 1762) by Jean - Jacques Rousseau, is a book in which Rousseau theorized about the best way to establish a political community in the face of the problems of commercial society, which he had already identified in his Discourse on Inequality (1754)."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__89403_602275||1||who developed an explanation for the photoelectric effect||w096077,w096082,w091561",
+    "question_id": "2hop__89403_602275",
+    "hop": 1,
+    "question": "who developed an explanation for the photoelectric effect",
+    "passages": [
+      {
+        "title": "Photoelectric effect",
+        "text": "In 1887, Heinrich Hertz discovered that electrodes illuminated with ultraviolet light create electric sparks more easily. In 1900, while studying black - body radiation, the German physicist Max Planck suggested that the energy carried by electromagnetic waves could only be released in ``packets ''of energy. In 1905, Albert Einstein published a paper advancing the hypothesis that light energy is carried in discrete quantized packets to explain experimental data from the photoelectric effect. This model contributed to the development of quantum mechanics. In 1914, Robert Millikan's experiment supported Einstein's model of the photoelectric effect. Einstein was awarded the Nobel Prize in 1921 for`` his discovery of the law of the photoelectric effect'', and Millikan was awarded the Nobel Prize in 1923 for ``his work on the elementary charge of electricity and on the photoelectric effect ''."
+      },
+      {
+        "title": "Planck constant",
+        "text": "The photoelectric effect is the emission of electrons (called \"photoelectrons\") from a surface when light is shone on it. It was first observed by Alexandre Edmond Becquerel in 1839, although credit is usually reserved for Heinrich Hertz, who published the first thorough investigation in 1887. Another particularly thorough investigation was published by Philipp Lenard in 1902. Einstein's 1905 paper discussing the effect in terms of light quanta would earn him the Nobel Prize in 1921, when his predictions had been confirmed by the experimental work of Robert Andrews Millikan. The Nobel committee awarded the prize for his work on the photo-electric effect, rather than relativity, both because of a bias against purely theoretical physics not grounded in discovery or experiment, and dissent amongst its members as to the actual proof that relativity was real."
+      },
+      {
+        "title": "Faraday effect",
+        "text": "Discovered by Michael Faraday in 1845, the Faraday effect was the first experimental evidence that light and electromagnetism are related. The theoretical basis of electromagnetic radiation (which includes visible light) was completed by James Clerk Maxwell in the 1860s and 1870s. This effect occurs in most optically transparent dielectric materials (including liquids) under the influence of magnetic fields."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__89403_602275||2||For \"Einstein\", identify the following: child.||w084678,w087016,w037952",
+    "question_id": "2hop__89403_602275",
+    "hop": 2,
+    "question": "For \"Einstein\", identify the following: child.",
+    "passages": [
+      {
+        "title": "Hans Albert Einstein",
+        "text": "Hans Albert Einstein ( ; May 14, 1904 \u2013 July 26, 1973) was a Swiss-American engineer and educator, the second child and first son of Albert Einstein and Mileva Mari\u0107. Hans A. Einstein was a long-time professor of Hydraulic Engineering at the University of California, Berkeley."
+      },
+      {
+        "title": "Evelyn Einstein",
+        "text": "Evelyn Einstein (28 March 1941 \u2013 13 April 2011) was the adopted daughter of Hans Albert Einstein, the son of Albert Einstein."
+      },
+      {
+        "title": "Albert Einstein",
+        "text": "The Einsteins were non-observant Ashkenazi Jews, and Albert attended a Catholic elementary school in Munich, from the age of 5, for three years. At the age of 8, he was transferred to the Luitpold Gymnasium (now known as the Albert Einstein Gymnasium), where he received advanced primary and secondary school education until he left the German Empire seven years later."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__754682_730690||1||For \"Vibullia Alcia Agrippina\", identify the following: child.||w087912,w087914,w029144",
+    "question_id": "2hop__754682_730690",
+    "hop": 1,
+    "question": "For \"Vibullia Alcia Agrippina\", identify the following: child.",
+    "passages": [
+      {
+        "title": "Vipsania Marcella",
+        "text": "Vipsania Marcella Agrippina or Marcellina or Vipsania Tertia (born 27 BC or later) was perhaps the only daughter of Roman statesman Marcus Vipsanius Agrippa by his second wife Claudia Marcella Major. If so, she was the first grandchild to Octavia Minor and first great-niece to Roman Emperor Augustus. If she truly had the name Marcella, there is no way that she was a daughter of Agrippa's first wife, Caecilia Attica. She and her elder sister Vipsania Agrippina were married off to Quintus Haterius (cos. 5 BC), Publius Quinctilius Varus (cos. 13 BC) and Tiberius (also cos. 13 BC) respectively. Cornelius Nepos \"Att\". 19 records the birth of Tiberius's future wife before the death of Atticus. She and Haterius had a son, Q. Haterius Agrippa, who was consul in AD 22 at a youthful age (probably the legal minimum of age 33 with a ten-year dispensation as a grandson of Agrippa)."
+      },
+      {
+        "title": "Vibullia Alcia Agrippina",
+        "text": "Herodes Atticus with his wife, the Roman Aristocrat Aspasia Annia Regilla, had erected a great outdoor nymphaeum (a monumental fountain) at Olympia, Greece. The monumental fountain features statues and honors members of the ruling imperial family, relatives of Herodes Atticus and his wife. Among the statues is a statue of Vibullia. The statue bust of Vibullia is on display at the Archaeological Museum of Olympia."
+      },
+      {
+        "title": "Agnolotti",
+        "text": "Agnolotti (; ) is a type of pasta typical of the Piedmont region of Italy, made with small pieces of flattened pasta dough, folded over a filling of roasted meat or vegetables. \"Agnolotti\" is the plural form of the Italian word \"agnolotto\". According to a legend, the origin of the name may come from a cook called Angiolino, or \"Angelot\", an individual from Montferrat who is said to be the inventor of the recipe. Agnolotti can be \"di magro\" or \"di grasso\" depending on their filling of vegetables or meat."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__497191_129669||1||For \"Alhandra\", identify the following: place of birth.||w085610,w009416,w047716",
+    "question_id": "2hop__497191_129669",
+    "hop": 1,
+    "question": "For \"Alhandra\", identify the following: place of birth.",
+    "passages": [
+      {
+        "title": "Alhandra (footballer)",
+        "text": "Lu\u00eds Miguel Assun\u00e7\u00e3o Joaquim (born 5 March 1979 in Vila Franca de Xira, Lisbon), known as Alhandra, is a Portuguese retired footballer who played mainly as a left back \u2013 he could also appear as a midfielder."
+      },
+      {
+        "title": "Malala Yousafzai",
+        "text": "Malala Yousafzai Yousafzai in October 2015 Native name \u0645\u0644\u0627\u0644\u0647 \u06cc\u0648\u0633\u0641\u0632\u06cd (1997 - 07 - 12) 12 July 1997 (age 20) Mingora, Swat, Pakistan Residence Birmingham, England, UK Nationality Pakistani Education Khushal Public School (2012) Edgbaston High School (2013 -- 2017) Lady Margaret Hall, Oxford (from October 2017) Occupation Activist for female education, former blogger for BBC Urdu and student Organisation The Malala Fund Known for Activist for the right to education, especially female education Parent (s) Tor Pekai Yousafzai (mother) Ziauddin Yousafzai (father) Awards Nobel Peace Prize Sakharov Prize Simone de Beauvoir Prize National Youth Peace Prize Sitara - i - Imtiaz (See Full list) Website www.malala.org"
+      },
+      {
+        "title": "Mamilla Shailaja Priya",
+        "text": "Popularly known as Priya, Mamilla Shailaja Priya was born in 1978 in Bapatla town in Andhra Pradesh, India. Her parents are Shri Mamilla Venkateswar Rao and Smt Mamilla Kusuma Kumari. She is the third among the three sisters. She has done her schooling in Hyderabad, and while in college has won the Miss College Pageant. She later started pursuing her acting career. She completed her graduation in Bachelor of Arts."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__497191_129669||2||In which state is Vila Franca de Xira, Lisbon located?||w085599,w041778,w085636",
+    "question_id": "2hop__497191_129669",
+    "hop": 2,
+    "question": "In which state is Vila Franca de Xira, Lisbon located?",
+    "passages": [
+      {
+        "title": "Vila Franca de Xira",
+        "text": "Vila Franca de Xira () is a municipality in the Lisbon District in Portugal. The population in 2011 was 136,886, in an area of 318.19\u00a0km\u00b2. Situated on both banks of the Tagus River, 32\u00a0km north-east of the Portuguese capital Lisbon, settlement in the area dates back to neolithic times, as evidenced by findings in the Cave of Pedra Furada. Vila Franca de Xira is said to have been founded by French followers of Portugal's first king, Afonso Henriques, around 1200."
+      },
+      {
+        "title": "Portugal",
+        "text": "Continental Portugal's 89,015 km2 (34,369 sq mi) territory is serviced by four international airports located near the principal cities of Lisbon, Porto, Faro and Beja. Lisbon's geographical position makes it a stopover for many foreign airlines at several airports within the country. The primary flag-carrier is TAP Portugal, although many other domestic airlines provide services within and without the country. The government decided to build a new airport outside Lisbon, in Alcochete, to replace Lisbon Portela Airport, though this plan has been stalled due to the austerity. Currently, the most important airports are in Lisbon, Porto, Faro, Funchal (Madeira), and Ponta Delgada (Azores), managed by the national airport authority group ANA \u2013 Aeroportos de Portugal."
+      },
+      {
+        "title": "P\u00f3voa de Santa Iria e Forte da Casa",
+        "text": "P\u00f3voa de Santa Iria e Forte da Casa is a civil parish in the municipality of Vila Franca de Xira, Portugal. It was formed in 2013 by the merger of the former parishes P\u00f3voa de Santa Iria and Forte da Casa. The population in 2011 was 40,404, in an area of 9.16\u00a0km\u00b2."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  }
+]

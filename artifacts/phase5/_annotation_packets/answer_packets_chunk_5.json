@@ -1,0 +1,681 @@
+[
+  {
+    "answer_id": "2hop__835171_141338::insufficient evidence",
+    "question_id": "2hop__835171_141338",
+    "question": "What company is the college where Wolf V. Vishniac studied a part of?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "City University of New York",
+    "answer_aliases": [
+      "The City University of New York"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__23459_35123::insufficient evidence",
+    "question_id": "2hop__23459_35123",
+    "question": "What was the lifespan of the most influential figure in Islamic philosophy?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "980\u20131037",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__23459_35123::980\u20131037",
+    "question_id": "2hop__23459_35123",
+    "question": "What was the lifespan of the most influential figure in Islamic philosophy?",
+    "final_answer": "980\u20131037",
+    "reference_answer": "980\u20131037",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__23459_35123::981\u20131037",
+    "question_id": "2hop__23459_35123",
+    "question": "What was the lifespan of the most influential figure in Islamic philosophy?",
+    "final_answer": "981\u20131037",
+    "reference_answer": "980\u20131037",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__130867_54221::5am",
+    "question_id": "2hop__130867_54221",
+    "question": "What time of day can you start purchasing alcohol in the state that includes Narraguagus High School?",
+    "final_answer": "5am",
+    "reference_answer": "5am",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__386236_350892::insufficient evidence",
+    "question_id": "2hop__386236_350892",
+    "question": "Where was Osbert Sitwell's sibling educated?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Eton College",
+    "answer_aliases": [],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__96410_47902::insufficient evidence",
+    "question_id": "2hop__96410_47902",
+    "question": "Who is the actor who plays the title character in The Bourne Betrayal?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Matt Damon",
+    "answer_aliases": [],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__96410_47902::Matt Damon",
+    "question_id": "2hop__96410_47902",
+    "question": "Who is the actor who plays the title character in The Bourne Betrayal?",
+    "final_answer": "Matt Damon",
+    "reference_answer": "Matt Damon",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__75169_92673::insufficient evidence",
+    "question_id": "2hop__75169_92673",
+    "question": "Where is the starting meridian for the longitude system on the world map?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "latitude 90 \u00b0 North",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__75169_92673::IERS Reference Meridian",
+    "question_id": "2hop__75169_92673",
+    "question": "Where is the starting meridian for the longitude system on the world map?",
+    "final_answer": "IERS Reference Meridian",
+    "reference_answer": "latitude 90 \u00b0 North",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__75169_92673::0\u00b0 longitude (Prime Meridian)",
+    "question_id": "2hop__75169_92673",
+    "question": "Where is the starting meridian for the longitude system on the world map?",
+    "final_answer": "0\u00b0 longitude (Prime Meridian)",
+    "reference_answer": "latitude 90 \u00b0 North",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__75169_92673::0\u00b0 longitude",
+    "question_id": "2hop__75169_92673",
+    "question": "Where is the starting meridian for the longitude system on the world map?",
+    "final_answer": "0\u00b0 longitude",
+    "reference_answer": "latitude 90 \u00b0 North",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__58691_192417::insufficient evidence",
+    "question_id": "2hop__58691_192417",
+    "question": "The league playing in the Thursday night football game is a type of what?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "sports league",
+    "answer_aliases": [
+      "Sports league",
+      "league"
+    ],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__669160_139339::Academy Award for Best Live Action Short Film",
+    "question_id": "2hop__669160_139339",
+    "question": "What was the director of Addicted to Love nominated for?",
+    "final_answer": "Academy Award for Best Live Action Short Film",
+    "reference_answer": "Academy Award for Best Live Action Short Film",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__58111_7298::Michael Bubl\u00e9",
+    "question_id": "2hop__58111_7298",
+    "question": "Who started his career on adult contemporary radio along with the person who plays andy bernard's brother on the office?",
+    "final_answer": "Michael Bubl\u00e9",
+    "reference_answer": "Michael Bubl\u00e9",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__398344_439882::insufficient evidence",
+    "question_id": "2hop__398344_439882",
+    "question": "Who is the creator of the main character in the Steven the Sword Fighter series?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Rebecca Sugar",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__398344_439882::For \"first season\", the creator is Seth MacFarlane.",
+    "question_id": "2hop__398344_439882",
+    "question": "Who is the creator of the main character in the Steven the Sword Fighter series?",
+    "final_answer": "For \"first season\", the creator is Seth MacFarlane.",
+    "reference_answer": "Rebecca Sugar",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__35137_22899::10",
+    "question_id": "2hop__35137_22899",
+    "question": "What age did the writer of The Canon of Medicine learn the entire quran?",
+    "final_answer": "10",
+    "reference_answer": "ten",
+    "answer_aliases": [
+      "Ten"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__35137_22899::insufficient evidence",
+    "question_id": "2hop__35137_22899",
+    "question": "What age did the writer of The Canon of Medicine learn the entire quran?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "ten",
+    "answer_aliases": [
+      "Ten"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__648648_173389::Middleton",
+    "question_id": "2hop__648648_173389",
+    "question": "The city which contains Broadhurst Park shares a border with what town?",
+    "final_answer": "Middleton",
+    "reference_answer": "Middleton",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__648648_173389::Scotland",
+    "question_id": "2hop__648648_173389",
+    "question": "The city which contains Broadhurst Park shares a border with what town?",
+    "final_answer": "Scotland",
+    "reference_answer": "Middleton",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__648648_173389::insufficient evidence",
+    "question_id": "2hop__648648_173389",
+    "question": "The city which contains Broadhurst Park shares a border with what town?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Middleton",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__78873_461854::Herbert Leigh Holman",
+    "question_id": "2hop__78873_461854",
+    "question": "Who is the female star in Gone with the Wind married to?",
+    "final_answer": "Herbert Leigh Holman",
+    "reference_answer": "Laurence Olivier",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__78873_461854::insufficient evidence",
+    "question_id": "2hop__78873_461854",
+    "question": "Who is the female star in Gone with the Wind married to?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Laurence Olivier",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__96062_159673::Escape from L.A.",
+    "question_id": "2hop__96062_159673",
+    "question": "What other movie did the cast member of Escape from L.A. play a character in?",
+    "final_answer": "Escape from L.A.",
+    "reference_answer": "The Hateful Eight",
+    "answer_aliases": [
+      "Hateful Eight"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__93145_54024::King James I",
+    "question_id": "2hop__93145_54024",
+    "question": "Which king, who was England's rule in 1616, translated the Bible?",
+    "final_answer": "King James I",
+    "reference_answer": "King James I of England",
+    "answer_aliases": [
+      "England"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__160092_80144::insufficient evidence",
+    "question_id": "2hop__160092_80144",
+    "question": "In 1990, who became the president of the country that Germany invaded?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Lech Wa\u0142\u0119sa",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__61714_52026::Niagara",
+    "question_id": "2hop__61714_52026",
+    "question": "What episode in the office did Pam get married to her spouse?",
+    "final_answer": "Niagara",
+    "reference_answer": "``Niagara ''",
+    "answer_aliases": [
+      "Niagara"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__61714_52026::Season 6, episodes 4 and 5",
+    "question_id": "2hop__61714_52026",
+    "question": "What episode in the office did Pam get married to her spouse?",
+    "final_answer": "Season 6, episodes 4 and 5",
+    "reference_answer": "``Niagara ''",
+    "answer_aliases": [
+      "Niagara"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__273020_57594::insufficient evidence",
+    "question_id": "2hop__273020_57594",
+    "question": "What gun was used by Pollack's director in Westworld?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "LeMat revolver",
+    "answer_aliases": [
+      "LeMat Revolver"
+    ],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__124412_402641::Chiang Hsiao-chang",
+    "question_id": "2hop__124412_402641",
+    "question": "Who is the child of Chiang Hsiao-wen's father?",
+    "final_answer": "Chiang Hsiao-chang",
+    "reference_answer": "Chiang Hsiao-wu",
+    "answer_aliases": [
+      "Alex Chiang"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__41158_22946::George Sarton",
+    "question_id": "2hop__41158_22946",
+    "question": "Who said one of the greatest thinkers was the person who proposed explanations for the origins of earthquakes and the formation of mountains?",
+    "final_answer": "George Sarton",
+    "reference_answer": "George Sarton",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__223655_463572::RCA Records",
+    "question_id": "2hop__223655_463572",
+    "question": "What record label released the debut album of the artist behind the 1993 album \"Let There be Love\".",
+    "final_answer": "RCA Records",
+    "reference_answer": "MGM Records",
+    "answer_aliases": [
+      "MGM"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__223655_463572::insufficient evidence",
+    "question_id": "2hop__223655_463572",
+    "question": "What record label released the debut album of the artist behind the 1993 album \"Let There be Love\".",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "MGM Records",
+    "answer_aliases": [
+      "MGM"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__22431_16335::insufficient evidence",
+    "question_id": "2hop__22431_16335",
+    "question": "Ashkenazi Jews and the largest single groups of foreigners in 2010 may be genetically similar due to what two factors?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "inter-marriage and conversions in the time of the Roman Empire",
+    "answer_aliases": [
+      "Roman Empire"
+    ],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__632234_122868::insufficient evidence",
+    "question_id": "2hop__632234_122868",
+    "question": "Where did the author of The National Dream go to university?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "University of British Columbia",
+    "answer_aliases": [
+      "The University of British Columbia"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__92051_827343::Richard Gregson",
+    "question_id": "2hop__92051_827343",
+    "question": "Who is the sibling of the actress who played Susan Walker in Miracle on 34th street?",
+    "final_answer": "Richard Gregson",
+    "reference_answer": "Lana Wood",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__92051_827343::insufficient evidence",
+    "question_id": "2hop__92051_827343",
+    "question": "Who is the sibling of the actress who played Susan Walker in Miracle on 34th street?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Lana Wood",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__92051_827343::Lana Wood",
+    "question_id": "2hop__92051_827343",
+    "question": "Who is the sibling of the actress who played Susan Walker in Miracle on 34th street?",
+    "final_answer": "Lana Wood",
+    "reference_answer": "Lana Wood",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__88406_83289::Savan Kotecha",
+    "question_id": "2hop__88406_83289",
+    "question": "Who stars alongside the songwriter of \"No Tears Left to Cry\" in the music video for \"one last time\"?",
+    "final_answer": "Savan Kotecha",
+    "reference_answer": "Matt Bennett",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__88406_83289::Ilya",
+    "question_id": "2hop__88406_83289",
+    "question": "Who stars alongside the songwriter of \"No Tears Left to Cry\" in the music video for \"one last time\"?",
+    "final_answer": "Ilya",
+    "reference_answer": "Matt Bennett",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__88406_83289::Elizabeth Gillies",
+    "question_id": "2hop__88406_83289",
+    "question": "Who stars alongside the songwriter of \"No Tears Left to Cry\" in the music video for \"one last time\"?",
+    "final_answer": "Elizabeth Gillies",
+    "reference_answer": "Matt Bennett",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__88406_83289::Max Landis",
+    "question_id": "2hop__88406_83289",
+    "question": "Who stars alongside the songwriter of \"No Tears Left to Cry\" in the music video for \"one last time\"?",
+    "final_answer": "Max Landis",
+    "reference_answer": "Matt Bennett",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__108336_772156::insufficient evidence",
+    "question_id": "2hop__108336_772156",
+    "question": "Where did the creator of the Allegory of Isabella d'Este's Coronation die?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Mantua",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__388523_75487::Andrew Scheer",
+    "question_id": "2hop__388523_75487",
+    "question": "Who is the federal leader of the party that James Rajotte is a member of?",
+    "final_answer": "Andrew Scheer",
+    "reference_answer": "Andrew Scheer",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__63214_319330::Margaret, Jessie, and Eleanor",
+    "question_id": "2hop__63214_319330",
+    "question": "Who is the child of the president under whom prohibition occurred?",
+    "final_answer": "Margaret, Jessie, and Eleanor",
+    "reference_answer": "Jessie Woodrow Wilson",
+    "answer_aliases": [
+      "Jessie Woodrow Wilson Sayre"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__8496_21567::John Kukuzelis",
+    "question_id": "2hop__8496_21567",
+    "question": "Who introduced a system of musical notation used during the 14th century in the place where there is no evidence of a Slavic settlement before c. 600 AD?",
+    "final_answer": "John Kukuzelis",
+    "reference_answer": "John Kukuzelis",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__142621_225454::insufficient evidence",
+    "question_id": "2hop__142621_225454",
+    "question": "What is the record label of the co-writer and recording artist of Permission to Fly?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Hollywood Records",
+    "answer_aliases": [],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__142621_225454::Hollywood Records",
+    "question_id": "2hop__142621_225454",
+    "question": "What is the record label of the co-writer and recording artist of Permission to Fly?",
+    "final_answer": "Hollywood Records",
+    "reference_answer": "Hollywood Records",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__60229_38663::insufficient evidence",
+    "question_id": "2hop__60229_38663",
+    "question": "What was the percentage the Dow Jones fell during the time the first cake mix come out?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "54.7%",
+    "answer_aliases": [],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__2150_78851::insufficient evidence",
+    "question_id": "2hop__2150_78851",
+    "question": "Which professional sports team would you not see play a home game in where the Amateur Boxing Golden Gloves takes place?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Brooklyn Nets NBA",
+    "answer_aliases": [
+      "Brooklyn"
+    ],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__2150_78851::Brooklyn Nets",
+    "question_id": "2hop__2150_78851",
+    "question": "Which professional sports team would you not see play a home game in where the Amateur Boxing Golden Gloves takes place?",
+    "final_answer": "Brooklyn Nets",
+    "reference_answer": "Brooklyn Nets NBA",
+    "answer_aliases": [
+      "Brooklyn"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__137061_45752::insufficient evidence",
+    "question_id": "2hop__137061_45752",
+    "question": "Why does the place where Step Up Revolution takes place have a duck for a mascot?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "when the school's yearbook chose its name to be ``The Ibis",
+    "answer_aliases": [],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__22885_160040::Josh McDowell",
+    "question_id": "2hop__22885_160040",
+    "question": "Who is the guy defending stuff from the religious scripture that fits into a large, loose definition of legal literature?",
+    "final_answer": "Josh McDowell",
+    "reference_answer": "Josh McDowell",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__704217_82341::Northern Florida",
+    "question_id": "2hop__704217_82341",
+    "question": "Where is Sean Hampton's birth place in the state of Florida?",
+    "final_answer": "Northern Florida",
+    "reference_answer": "in Northern Florida",
+    "answer_aliases": [
+      "Northern Florida"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__161872_21567::insufficient evidence",
+    "question_id": "2hop__161872_21567",
+    "question": "Who in the14th century introduced musical notation used where Jack later participated in a covert mission?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "John Kukuzelis",
+    "answer_aliases": [],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__161872_21567::John Kukuzelis",
+    "question_id": "2hop__161872_21567",
+    "question": "Who in the14th century introduced musical notation used where Jack later participated in a covert mission?",
+    "final_answer": "John Kukuzelis",
+    "reference_answer": "John Kukuzelis",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__488811_30110::The Curonians who lived in the area in East Prussia were expelled by the Soviet Union.",
+    "question_id": "2hop__488811_30110",
+    "question": "What happened to the Curonians who lived in the area where Erich Zakowski was born?",
+    "final_answer": "The Curonians who lived in the area in East Prussia were expelled by the Soviet Union.",
+    "reference_answer": "expelled by the Soviet Union",
+    "answer_aliases": [
+      "the Soviet Union",
+      "Soviet Union",
+      "SU"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__256553_617289::insufficient evidence",
+    "question_id": "2hop__256553_617289",
+    "question": "Who is the uncle of Liu Bin?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Liu Yin",
+    "answer_aliases": [],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__538735_3299::insufficient evidence",
+    "question_id": "2hop__538735_3299",
+    "question": "What season was the performer of Addicted a part of?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "season five",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__51760_122023::University of Zurich",
+    "question_id": "2hop__51760_122023",
+    "question": "What is the name of the university that educated the character that Mel Brooks plays in Mr. Peabody and Sherman?",
+    "final_answer": "University of Zurich",
+    "reference_answer": "Luitpold Gymnasium",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__51760_122023::insufficient evidence",
+    "question_id": "2hop__51760_122023",
+    "question": "What is the name of the university that educated the character that Mel Brooks plays in Mr. Peabody and Sherman?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Luitpold Gymnasium",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__159816_37168::701+",
+    "question_id": "2hop__159816_37168",
+    "question": "According to QS World University Rankings where does the university where Hawass graduated rank?",
+    "final_answer": "701+",
+    "reference_answer": "551-600",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__159816_37168::insufficient evidence",
+    "question_id": "2hop__159816_37168",
+    "question": "According to QS World University Rankings where does the university where Hawass graduated rank?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "551-600",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__347652_47134::insufficient evidence",
+    "question_id": "2hop__347652_47134",
+    "question": "What is the mascot of the institution that owns Memorial Union?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Benny Beaver",
+    "answer_aliases": [],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__135029_712629::insufficient evidence",
+    "question_id": "2hop__135029_712629",
+    "question": "Who is the spouse of Prince Edward, Earl of Wessex's mother?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Philip Mountbatten",
+    "answer_aliases": [],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__390055_82341::Northern Florida",
+    "question_id": "2hop__390055_82341",
+    "question": "Where in florida did Rosalie King die?",
+    "final_answer": "Northern Florida",
+    "reference_answer": "in Northern Florida",
+    "answer_aliases": [
+      "Northern Florida"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__269766_43945::1775--76",
+    "question_id": "2hop__269766_43945",
+    "question": "Common Sense which was written by the author of The Age of Reason was an important work because?",
+    "final_answer": "1775--76",
+    "reference_answer": "crystallized the rebellious demand for independence from Great Britain",
+    "answer_aliases": [
+      "Great Britain"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__269766_43945::advocated independence from Great Britain",
+    "question_id": "2hop__269766_43945",
+    "question": "Common Sense which was written by the author of The Age of Reason was an important work because?",
+    "final_answer": "advocated independence from Great Britain",
+    "reference_answer": "crystallized the rebellious demand for independence from Great Britain",
+    "answer_aliases": [
+      "Great Britain"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__373544_80420::James Meredith",
+    "question_id": "2hop__373544_80420",
+    "question": "Who was the first African American student at the university Robert Khayat was educated at?",
+    "final_answer": "James Meredith",
+    "reference_answer": "James Howard Meredith",
+    "answer_aliases": [
+      "James Meredith"
+    ],
+    "terminated": false
+  }
+]

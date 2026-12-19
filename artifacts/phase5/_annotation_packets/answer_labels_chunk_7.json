@@ -1,0 +1,478 @@
+[
+  {
+    "answer_id": "2hop__82270_177869::insufficient evidence",
+    "question_id": "2hop__82270_177869",
+    "semantic_label": "abstention",
+    "justification": "The system declined to answer with insufficient evidence instead of naming the spouse Helen Pitts Douglass.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__126306_396277::insufficient evidence",
+    "question_id": "2hop__126306_396277",
+    "semantic_label": "abstention",
+    "justification": "The system declined to answer with insufficient evidence instead of naming another notable work.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__126306_396277::Shrek!",
+    "question_id": "2hop__126306_396277",
+    "semantic_label": "incorrect",
+    "justification": "Shrek! is a different work from the reference notable work Doctor De Soto.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__128945_47686::Toronto Coach Terminal",
+    "question_id": "2hop__128945_47686",
+    "semantic_label": "correct",
+    "justification": "The answer matches the reference departure point Toronto Coach Terminal.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__199513_801817::insufficient evidence",
+    "question_id": "2hop__199513_801817",
+    "semantic_label": "abstention",
+    "justification": "The system declined to answer with insufficient evidence instead of naming the birthplace Nazareth.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__55552_158105::ease of use and enhanced support for Plug and Play (PnP)",
+    "question_id": "2hop__55552_158105",
+    "semantic_label": "correct",
+    "justification": "The answer names the same two Windows 98 features as the reference, adding only the PnP abbreviation.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__55552_158105::The passages do not specify which two features were played up by Bill Gates. Therefore, the answer cannot be established from the provided information.",
+    "question_id": "2hop__55552_158105",
+    "semantic_label": "abstention",
+    "justification": "The output refuses to answer by saying the two Windows 98 features cannot be established from the passages.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__265989_531490::Jane Greer",
+    "question_id": "2hop__265989_531490",
+    "semantic_label": "correct",
+    "justification": "The answer matches the reference mother Jane Greer.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__481809_184805::insufficient evidence",
+    "question_id": "2hop__481809_184805",
+    "semantic_label": "abstention",
+    "justification": "The system declined to answer with insufficient evidence instead of naming the horse Buckpasser.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__481809_184805::Tompion",
+    "question_id": "2hop__481809_184805",
+    "semantic_label": "incorrect",
+    "justification": "Tompion is the sibling named in the question, not the reference child Buckpasser.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__142443_768138::Ryder Scanlon",
+    "question_id": "2hop__142443_768138",
+    "semantic_label": "incorrect",
+    "justification": "Ryder Scanlon is a different person from the reference brother Matthew Lawrence.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__142443_768138::Matthew Lawrence",
+    "question_id": "2hop__142443_768138",
+    "semantic_label": "correct",
+    "justification": "The answer matches the reference brother Matthew Lawrence.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__28287_89399::Mr. Lawrence",
+    "question_id": "2hop__28287_89399",
+    "semantic_label": "correct",
+    "justification": "The answer matches the reference voice actor Mr. Lawrence.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__158010_58067::insufficient evidence",
+    "question_id": "2hop__158010_58067",
+    "semantic_label": "abstention",
+    "justification": "The system declined to answer with insufficient evidence instead of naming A.P.J. Abdul Kalam.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__73717_653666::Emma Hale Smith",
+    "question_id": "2hop__73717_653666",
+    "semantic_label": "incorrect",
+    "justification": "Emma Hale Smith is a different person from the reference mother Lucy Mack Smith.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__73717_653666::Lucy Mack Smith",
+    "question_id": "2hop__73717_653666",
+    "semantic_label": "correct",
+    "justification": "The answer matches the reference mother Lucy Mack Smith.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__22885_36240::Luke 1:56",
+    "question_id": "2hop__22885_36240",
+    "semantic_label": "incorrect",
+    "justification": "Luke 1:56 is a different scripture reference from Genesis 3:15.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__363214_590899::Santa Clara County, California",
+    "question_id": "2hop__363214_590899",
+    "semantic_label": "correct",
+    "justification": "The answer matches the official alias Santa Clara County, California for the reference county.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__363214_590899::Santa Clara County",
+    "question_id": "2hop__363214_590899",
+    "semantic_label": "correct",
+    "justification": "The answer matches the reference county Santa Clara County.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__161915_78851::Brooklyn Nets",
+    "question_id": "2hop__161915_78851",
+    "semantic_label": "correct",
+    "justification": "Brooklyn Nets identifies the same team as the reference Brooklyn Nets NBA.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__71034_343058::insufficient evidence",
+    "question_id": "2hop__71034_343058",
+    "semantic_label": "abstention",
+    "justification": "The system declined to answer with insufficient evidence instead of naming the spouse Adrian Edmondson.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__20685_712629::Philip, Duke of Edinburgh",
+    "question_id": "2hop__20685_712629",
+    "semantic_label": "correct",
+    "justification": "Philip, Duke of Edinburgh identifies the same spouse as the reference Philip Mountbatten.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__829358_754719::insufficient evidence",
+    "question_id": "2hop__829358_754719",
+    "semantic_label": "abstention",
+    "justification": "The system declined to answer with insufficient evidence instead of naming Minas Gerais.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__829358_754719::State of Minas Gerais",
+    "question_id": "2hop__829358_754719",
+    "semantic_label": "correct",
+    "justification": "State of Minas Gerais is a more precise form of the same reference entity Minas Gerais.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__403580_37168::401-500",
+    "question_id": "2hop__403580_37168",
+    "semantic_label": "incorrect",
+    "justification": "The ranking band 401-500 does not match the reference ranking 551-600.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__403580_37168::insufficient evidence",
+    "question_id": "2hop__403580_37168",
+    "semantic_label": "abstention",
+    "justification": "The system declined to answer with insufficient evidence instead of giving the QS ranking.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__159215_779396::insufficient evidence",
+    "question_id": "2hop__159215_779396",
+    "semantic_label": "abstention",
+    "justification": "The system declined to answer with insufficient evidence instead of naming the University of Glasgow.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__807257_590611::insufficient evidence",
+    "question_id": "2hop__807257_590611",
+    "semantic_label": "abstention",
+    "justification": "The system declined to answer with insufficient evidence instead of naming a cast member.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__144763_599630::insufficient evidence",
+    "question_id": "2hop__144763_599630",
+    "semantic_label": "abstention",
+    "justification": "The system declined to answer with insufficient evidence instead of naming Yongjia County.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__144763_599630::Yongjia County",
+    "question_id": "2hop__144763_599630",
+    "semantic_label": "correct",
+    "justification": "The answer matches the reference birth county Yongjia County.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__223823_29905::insufficient evidence",
+    "question_id": "2hop__223823_29905",
+    "semantic_label": "abstention",
+    "justification": "The system declined to answer with insufficient evidence instead of giving the transmitter update count.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__61752_54024::insufficient evidence",
+    "question_id": "2hop__61752_54024",
+    "semantic_label": "abstention",
+    "justification": "The system declined to answer with insufficient evidence instead of naming King James I of England.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__161151_42352::insufficient evidence",
+    "question_id": "2hop__161151_42352",
+    "semantic_label": "abstention",
+    "justification": "The system declined to answer with insufficient evidence instead of giving the colonial population.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__207597_63853::insufficient evidence",
+    "question_id": "2hop__207597_63853",
+    "semantic_label": "abstention",
+    "justification": "The system declined to answer with insufficient evidence instead of naming the river source Thaba Putsoa.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__434218_29905::insufficient evidence",
+    "question_id": "2hop__434218_29905",
+    "semantic_label": "abstention",
+    "justification": "The system declined to answer with insufficient evidence instead of giving the transmitter update count.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__122565_37168::401-500",
+    "question_id": "2hop__122565_37168",
+    "semantic_label": "incorrect",
+    "justification": "The ranking band 401-500 does not match the reference ranking 551-600.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__124807_135019::insufficient evidence",
+    "question_id": "2hop__124807_135019",
+    "semantic_label": "abstention",
+    "justification": "The system declined to answer with insufficient evidence instead of naming Europa.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__124807_135019::Europa",
+    "question_id": "2hop__124807_135019",
+    "semantic_label": "correct",
+    "justification": "The answer matches the reference mother Europa.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__10122_18974::insufficient evidence",
+    "question_id": "2hop__10122_18974",
+    "semantic_label": "abstention",
+    "justification": "The system declined to answer with insufficient evidence instead of naming Chen Zheng.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__10122_18974::Chen Zheng and Chen Yuanguang",
+    "question_id": "2hop__10122_18974",
+    "semantic_label": "partial_ambiguous",
+    "justification": "The answer includes the reference leader Chen Zheng but also names Chen Yuanguang, mixing a matching value with an extra person.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__17827_54024::King James I",
+    "question_id": "2hop__17827_54024",
+    "semantic_label": "correct",
+    "justification": "King James I identifies the same monarch as the reference King James I of England.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__554145_88622::insufficient evidence",
+    "question_id": "2hop__554145_88622",
+    "semantic_label": "abstention",
+    "justification": "The system declined to answer with insufficient evidence instead of naming ADM Michael S. Rogers.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__84103_345851::Hollywood Records",
+    "question_id": "2hop__84103_345851",
+    "semantic_label": "correct",
+    "justification": "The answer matches the reference record label Hollywood Records.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__711946_269414::insufficient evidence",
+    "question_id": "2hop__711946_269414",
+    "semantic_label": "abstention",
+    "justification": "The system declined to answer with insufficient evidence instead of naming Kill Rock Stars.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__711946_269414::Cold Crush Records",
+    "question_id": "2hop__711946_269414",
+    "semantic_label": "incorrect",
+    "justification": "Cold Crush Records is a different label from the reference Kill Rock Stars.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__808562_72813::Bobby Brown is a Western District uniformed officer.",
+    "question_id": "2hop__808562_72813",
+    "semantic_label": "correct",
+    "justification": "The sentence identifies the same Wire role as the reference, a Western District uniformed officer.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__808562_72813::Bobby Brown plays a Western District uniformed officer in The Wire.",
+    "question_id": "2hop__808562_72813",
+    "semantic_label": "correct",
+    "justification": "The sentence identifies the same Wire role as the reference, a Western District uniformed officer.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__2299_1783::insufficient evidence",
+    "question_id": "2hop__2299_1783",
+    "semantic_label": "abstention",
+    "justification": "The system declined to answer with insufficient evidence instead of naming Fiorello La Guardia.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__14092_8311::insufficient evidence",
+    "question_id": "2hop__14092_8311",
+    "semantic_label": "abstention",
+    "justification": "The system declined to answer with insufficient evidence instead of giving the coronation year 1216.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__14092_8311::1216",
+    "question_id": "2hop__14092_8311",
+    "semantic_label": "correct",
+    "justification": "The answer matches the reference year 1216.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__83405_158262::insufficient evidence",
+    "question_id": "2hop__83405_158262",
+    "semantic_label": "abstention",
+    "justification": "The system declined to answer with insufficient evidence instead of giving the year 1848.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__83405_158262::1848",
+    "question_id": "2hop__83405_158262",
+    "semantic_label": "correct",
+    "justification": "The answer matches the reference year 1848.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__62020_158262::insufficient evidence",
+    "question_id": "2hop__62020_158262",
+    "semantic_label": "abstention",
+    "justification": "The system declined to answer with insufficient evidence instead of giving the year 1848.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__62020_158262::1848",
+    "question_id": "2hop__62020_158262",
+    "semantic_label": "correct",
+    "justification": "The answer matches the reference year 1848.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__8347_8311::1216",
+    "question_id": "2hop__8347_8311",
+    "semantic_label": "correct",
+    "justification": "The answer matches the reference year 1216.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__16632_110014::1517",
+    "question_id": "2hop__16632_110014",
+    "semantic_label": "correct",
+    "justification": "The answer matches the reference birth year 1517.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__73615_42173::insufficient evidence",
+    "question_id": "2hop__73615_42173",
+    "semantic_label": "abstention",
+    "justification": "The system declined to answer with insufficient evidence instead of giving the founding year 1599.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__799936_20273::1778",
+    "question_id": "2hop__799936_20273",
+    "semantic_label": "incorrect",
+    "justification": "The year 1778 does not match the reference death year 1572.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__500379_126537::insufficient evidence",
+    "question_id": "2hop__500379_126537",
+    "semantic_label": "abstention",
+    "justification": "The system declined to answer with insufficient evidence instead of giving the merger year 1986.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__500379_126537::1935",
+    "question_id": "2hop__500379_126537",
+    "semantic_label": "incorrect",
+    "justification": "The year 1935 does not match the reference merger year 1986.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__39420_39345::July 1, 2005",
+    "question_id": "2hop__39420_39345",
+    "semantic_label": "correct",
+    "justification": "July 1, 2005 is a more precise form of the same reference tenure start year 2005.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__539184_119915::1065",
+    "question_id": "2hop__539184_119915",
+    "semantic_label": "correct",
+    "justification": "The answer matches the reference year 1065.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__103889_86452::insufficient evidence",
+    "question_id": "2hop__103889_86452",
+    "semantic_label": "abstention",
+    "justification": "The system declined to answer with insufficient evidence instead of giving the year 1989.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__516918_126537::1986",
+    "question_id": "2hop__516918_126537",
+    "semantic_label": "correct",
+    "justification": "The answer matches the reference year 1986.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__73615_20510::insufficient evidence",
+    "question_id": "2hop__73615_20510",
+    "semantic_label": "abstention",
+    "justification": "The system declined to answer with insufficient evidence instead of giving the founding year 1600.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__622637_120171::insufficient evidence",
+    "question_id": "2hop__622637_120171",
+    "semantic_label": "abstention",
+    "justification": "The system declined to answer with insufficient evidence instead of giving the end year 1986.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__34734_92852::insufficient evidence",
+    "question_id": "2hop__34734_92852",
+    "semantic_label": "abstention",
+    "justification": "The system declined to answer with insufficient evidence instead of giving the year 1940.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__144317_120065::insufficient evidence",
+    "question_id": "2hop__144317_120065",
+    "semantic_label": "abstention",
+    "justification": "The system declined to answer with insufficient evidence instead of giving the year 1738.",
+    "provenance": "coding_agent_provisional"
+  }
+]

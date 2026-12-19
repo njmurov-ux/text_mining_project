@@ -1,0 +1,1220 @@
+[
+  {
+    "context_key": "2hop__861157_135481||1||For \"1972 Federation Cup\", identify the following: instance of.||w085781,w092719,w085772",
+    "question_id": "2hop__861157_135481",
+    "hop": 1,
+    "question": "For \"1972 Federation Cup\", identify the following: instance of.",
+    "passages": [
+      {
+        "title": "1972 Federation Cup (tennis)",
+        "text": "The 1972 Federation Cup was the tenth edition of the most important competition between national teams in women's tennis. 31 nations participated in the tournament, which was held at Ellis Park in Johannesburg, South Africa from 20\u201325 March. South Africa defeated Great Britain in the final, in what was the first final not featuring United States or Australia, giving South Africa their first title. South Africa became the first team other than United States or Australia to win the Fed Cup."
+      },
+      {
+        "title": "1872 FA Cup Final",
+        "text": "The 1872 FA Cup Final was a football match between Wanderers and Royal Engineers on 16 March 1872 at Kennington Oval in London. It was the final of the first staging of the Football Association Challenge Cup (known in the modern era as the FA Cup), which became the primary cup competition in English football and the oldest football competition in the world. Fifteen teams entered the competition in its first season and, due to the rules in place at the time, Wanderers reached the final having won only one match in the four preceding rounds. In the semi-finals, they drew with the Scottish club Queen's Park, but reached the final when the Scots withdrew from the competition as they could not afford to return to London for a replay."
+      },
+      {
+        "title": "1965 Federation Cup (tennis)",
+        "text": "The 1965 Federation Cup was the third edition of what is now known as the Fed Cup. Eleven nations participated in the tournament, which was held at the Kooyong Lawn Tennis Club in Melbourne, Australia from 15\u201318 January. United States and Australia both reached the final for the third consecutive time, and Australia defended their title, defeating United States by winning both of their singles rubbers."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__861157_135481||2||What is 1972 Federation Cup named after?||w085781,w085772,w092719",
+    "question_id": "2hop__861157_135481",
+    "hop": 2,
+    "question": "What is 1972 Federation Cup named after?",
+    "passages": [
+      {
+        "title": "1972 Federation Cup (tennis)",
+        "text": "The 1972 Federation Cup was the tenth edition of the most important competition between national teams in women's tennis. 31 nations participated in the tournament, which was held at Ellis Park in Johannesburg, South Africa from 20\u201325 March. South Africa defeated Great Britain in the final, in what was the first final not featuring United States or Australia, giving South Africa their first title. South Africa became the first team other than United States or Australia to win the Fed Cup."
+      },
+      {
+        "title": "1965 Federation Cup (tennis)",
+        "text": "The 1965 Federation Cup was the third edition of what is now known as the Fed Cup. Eleven nations participated in the tournament, which was held at the Kooyong Lawn Tennis Club in Melbourne, Australia from 15\u201318 January. United States and Australia both reached the final for the third consecutive time, and Australia defended their title, defeating United States by winning both of their singles rubbers."
+      },
+      {
+        "title": "1872 FA Cup Final",
+        "text": "The 1872 FA Cup Final was a football match between Wanderers and Royal Engineers on 16 March 1872 at Kennington Oval in London. It was the final of the first staging of the Football Association Challenge Cup (known in the modern era as the FA Cup), which became the primary cup competition in English football and the oldest football competition in the world. Fifteen teams entered the competition in its first season and, due to the rules in place at the time, Wanderers reached the final having won only one match in the four preceding rounds. In the semi-finals, they drew with the Scottish club Queen's Park, but reached the final when the Scots withdrew from the competition as they could not afford to return to London for a replay."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__861157_135481||2||What is 1972 Federation Cup named after?||w085781,w085778,w085760",
+    "question_id": "2hop__861157_135481",
+    "hop": 2,
+    "question": "What is 1972 Federation Cup named after?",
+    "passages": [
+      {
+        "title": "1972 Federation Cup (tennis)",
+        "text": "The 1972 Federation Cup was the tenth edition of the most important competition between national teams in women's tennis. 31 nations participated in the tournament, which was held at Ellis Park in Johannesburg, South Africa from 20\u201325 March. South Africa defeated Great Britain in the final, in what was the first final not featuring United States or Australia, giving South Africa their first title. South Africa became the first team other than United States or Australia to win the Fed Cup."
+      },
+      {
+        "title": "Mich\u00e8le Gurdal",
+        "text": "Mich\u00e8le Gurdal (born 30 November 1952) is a Belgian professional tennis player who was most prominent in the 1970s. She represented Belgium in the Federation Cup every year between 1972 and 1980. Gurdal won one singles title on the WTA Tour, the 1976 Swiss Open."
+      },
+      {
+        "title": "Fed Cup",
+        "text": "Fed Cup is the premier international team competition in women's tennis, launched in 1963 to celebrate the 50th anniversary of the International Tennis Federation (ITF). The competition was known as the Federation Cup until 1995. The Fed Cup is the world's largest annual women's international team sports competition in terms of the number of nations that compete. The current Fed Cup Chairperson is Katrina Adams."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__263638_69048||1||For \"Tebesa Nemine\", identify the following: place of birth.||w093032,w082953,w051592",
+    "question_id": "2hop__263638_69048",
+    "hop": 1,
+    "question": "For \"Tebesa Nemine\", identify the following: place of birth.",
+    "passages": [
+      {
+        "title": "Tebesa Nemine",
+        "text": "Tebesa Nemine (born 8 February 1986 in Delta State, Nigeria) is a competitive swimmer from Nigeria and an aspiring Olympian. He is best known for winning 12 gold medals and one silver medal at the KADA 2009 Nigerian National Sports Festival in Kaduna."
+      },
+      {
+        "title": "Ufuoma McDermott",
+        "text": "Ejenobor was born in Benin City to Nigerian parents who hail from Delta State in Nigeria. She moved a lot - from Benin City to Jos, where she spent the better part of her toddler years, and later to Lagos, where she has lived for the greater part of her life and still resides till date. At the age of seven, her father coined a pet name for her: ISIO (which means \"star\" in Urhobo). She was so named after the star actress of the TELEFEST programme put together by NTA Benin, \"The Pot of Life\"."
+      },
+      {
+        "title": "Tete, Mozambique",
+        "text": "Tete is the capital city of Tete Province in Mozambique. It is located on the Zambezi River, and is the site of two of the four bridges crossing the river in Mozambique. A Swahili trade center before the Portuguese colonial era, Tete continues to dominate the west-central part of the country and region, and is the largest city on the Zambezi. In the local language, Nyungwe, Tete (or Mitete) means \"reed.\""
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__263638_69048||2||who is the chief judge of Delta State, Nigeria||w053205,w093009,w093021",
+    "question_id": "2hop__263638_69048",
+    "hop": 2,
+    "question": "who is the chief judge of Delta State, Nigeria",
+    "passages": [
+      {
+        "title": "Rosaline Bozimo",
+        "text": "Rosaline Patricia Irorefe Bozimo (born 1 January 1946) is a Nigerian lawyer who was appointed Chief Justice of Delta State with effect from 23 March 2003. She retired on 1 January 2011 and was succeeded by Honorable Justice Abiodun Smith."
+      },
+      {
+        "title": "Chief Judge of Rivers State",
+        "text": "As of 2016, Adama Lamikanra is currently the acting Chief Judge of Rivers State. She is preceded by Daisy W. Okocha, the first woman to ever serve in that office."
+      },
+      {
+        "title": "Fred Aghogho Brume",
+        "text": "Fred Aghogho Brume (25 September 1942 \u2013 12 September 2011) was elected Senator for the Delta Central constituency of Delta State, Nigeria at the start of the Nigerian Fourth Republic, running on the People's Democratic Party (PDP) platform. He took office on 29 May 1999."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__631139_75487||1||For \"John Lynch-Staunton\", identify the following: position held.||w093315,w094249,w090916",
+    "question_id": "2hop__631139_75487",
+    "hop": 1,
+    "question": "For \"John Lynch-Staunton\", identify the following: position held.",
+    "passages": [
+      {
+        "title": "John Lynch-Staunton",
+        "text": "John George Lynch-Staunton (June 19, 1930 \u2013 August 17, 2012) was a Canadian senator, who served as interim leader of the Conservative Party of Canada, from December 2003 to March 2004. He represented the Senate division of Grandville, Quebec."
+      },
+      {
+        "title": "John N. Scales",
+        "text": "John N. Scales is a former member of the Pennsylvania State Senate, serving from 1973 to 1974. Prior to his time in the Senate, he served as the District Attorney for Westmoreland County, Pennsylvania from 1969-1972 and as the Assistant District Attorney from 1966-1969. He was elected as a delegate to the Pennsylvania Constitutional Convention in 1967. An alumnus of Yale University and Harvard Law School, he was the college roommate of Dick Thornburgh, an eventual Pennsylvania Governor and United States Attorney General. Scales has also served on the Yale Board of Governors and in 2011 was awarded the Yale Medal, the school's highest honor for service to the university."
+      },
+      {
+        "title": "James Geoghegan",
+        "text": "In 1936, Geoghegan became Attorney General of Ireland, serving for less than two months. In spite of his brief tenure he assisted the government in the preparation and enactment of the External Relations Act, before being appointed a Judge of the Supreme Court on 22 December 1936. He immediately resigned his D\u00e1il seat. Geoghegan remained on the bench of the Supreme Court until his retirement, due to ill health, in April 1950. His son, Hugh Geoghegan enjoyed the distinction in 2000 of being the first appointee to Ireland's Supreme Court to follow in his father's footsteps."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__631139_75487||2||federal leader of Canadian senator||w054813,w046748,w093309",
+    "question_id": "2hop__631139_75487",
+    "hop": 2,
+    "question": "federal leader of Canadian senator",
+    "passages": [
+      {
+        "title": "Representative of the Government in the Senate",
+        "text": "Representative of the Government in the Senate Incumbent Peter Harder since 18 March 2016 Style The Honourable Member of Senate of Canada Cabinet of Canada (often, though not always) Reports to Prime Minister of Canada Appointer Prime Minister of Canada Formation 1 July 1867 First holder Alexander Campbell Salary $230,300 (2017)"
+      },
+      {
+        "title": "Senate of Canada",
+        "text": "The Senate of Canada (French: S\u00e9nat du Canada) is a component of the Parliament of Canada, along with the House of Commons and the Monarch (represented by the Governor General). The Senate is modelled after the British House of Lords and consists of 105 members appointed by the Governor General on the advice of the Prime Minister. Seats are assigned on a regional basis: four regions -- defined as Ontario, Quebec, the Maritime provinces, and the Western provinces -- each receive 24 seats, with the remaining portions of the country -- Newfoundland and Labrador and the three northern territories -- assigned the remaining 9 seats apart from these regional divisions. Senators may serve until they reach the age of 75."
+      },
+      {
+        "title": "Leader of the Official Opposition (Canada)",
+        "text": "The position is currently held by Andrew Scheer, leader of the Conservative Party, having been elected by the Conservative caucus on May 27, 2017."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__631139_75487||2||federal leader of Canadian senator||w093315,w054813,w093287",
+    "question_id": "2hop__631139_75487",
+    "hop": 2,
+    "question": "federal leader of Canadian senator",
+    "passages": [
+      {
+        "title": "John Lynch-Staunton",
+        "text": "John George Lynch-Staunton (June 19, 1930 \u2013 August 17, 2012) was a Canadian senator, who served as interim leader of the Conservative Party of Canada, from December 2003 to March 2004. He represented the Senate division of Grandville, Quebec."
+      },
+      {
+        "title": "Representative of the Government in the Senate",
+        "text": "Representative of the Government in the Senate Incumbent Peter Harder since 18 March 2016 Style The Honourable Member of Senate of Canada Cabinet of Canada (often, though not always) Reports to Prime Minister of Canada Appointer Prime Minister of Canada Formation 1 July 1867 First holder Alexander Campbell Salary $230,300 (2017)"
+      },
+      {
+        "title": "Pierre-Hugues Boisvenu",
+        "text": "Pierre-Hugues Boisvenu (born February 12, 1949) is a Canadian politician and victim's rights activist, who was appointed to the Senate of Canada on January 29, 2010 on the advice of Prime Minister Stephen Harper, representing the province of Quebec under the banner of the Conservative Party of Canada."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__333020_69048||1||For \"Orezi\", identify the following: place of birth.||w093046,w030133,w083762",
+    "question_id": "2hop__333020_69048",
+    "hop": 1,
+    "question": "For \"Orezi\", identify the following: place of birth.",
+    "passages": [
+      {
+        "title": "Orezi",
+        "text": "Esegine Allen (born 28 March 1986), better known by his stage name Orezi, is a Nigerian musician from Delta State. He rose to prominence with his song \"Rihanna\" in 2013."
+      },
+      {
+        "title": "Moshe Atzmon",
+        "text": "He was born M\u00f3se Gr\u00f3szberger in Budapest, and at the age of thirteen he emigrated with his family to Tel Aviv, Israel. He started his musical career on the horn before going to London for further studies in conducting."
+      },
+      {
+        "title": "Roza Eskenazi",
+        "text": "Eskenazi was born Sarah Skinazi to an impoverished Sephardic Jewish family in Istanbul, in the Constantinople Vilayet of the Ottoman Empire. Throughout her career she hid her real date of birth, and claimed to have been born in 1910. In fact, she was at least a decade older, and was likely born sometime between 1895 and 1897. Her father, Avram Skinazi, was a rag dealer. In addition to Roza, he and his wife Flora had two sons, Nisim, the eldest, and Sami."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__696442_51329||1||For \"Lauren Bacall\", identify the following: spouse.||w006038,w084515,w057728",
+    "question_id": "2hop__696442_51329",
+    "hop": 1,
+    "question": "For \"Lauren Bacall\", identify the following: spouse.",
+    "passages": [
+      {
+        "title": "Girlfriends' Guide to Divorce",
+        "text": "Julianna Guill as Becca Riley, Jake's new girlfriend and a successful actress on a CW show Patrick Heusinger as Max McCarthy, Abby's brother J. August Richards as Ford, husband to Abby's brother Warren Christie as Will, Abby's new boyfriend Brian Markinson as Albert, Delia's boss and long - time fling. Delia has an affair with him while engaged to Gordon Matthew Glave as Gordon Beech, Delia's client with whom she starts an affair Brandon Jay McLaren as Marco, Phoebe's love interest Aaron Staton as JD, Phoebe's love interest Jean Smart as Katherine Miller, Abby's editor Mark Valley as Dr. Harris, Abby's love interest Maury Sterling as Rob Frumpkis, Jo's ex-husband Will Kemp as Scott, the vegan confectioner at Jo's bakery Megan Hilty as Charlene, Frumpkis' new girlfriend Charles Mesure as Ralf, Phoebe's ex-husband James Lesure as Mike Brady, Charlie's baseball coach Daisy Betts as Gemma"
+      },
+      {
+        "title": "Daniel Bremer Juell",
+        "text": "Daniel Bremer Juell was born in Siljord in 1808 to district stipendiary magistrate (\"sorenskriver\") Ole Juell and his wife Caroline Kathrine n\u00e9e Bremer. He married Caroline Boeck, daughter of captain C\u00e6sar Boeck. They had three children."
+      },
+      {
+        "title": "Catherine Lowe",
+        "text": "Catherine Ligaya Lowe (n\u00e9e Mejia Giudici; born April 1986), is an American graphic designer, reality television star and the winner of the seventeenth season of ABC's \"The Bachelor\". She is married to the former bachelor, Sean Lowe."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__696442_51329||1||For \"Lauren Bacall\", identify the following: spouse.||w008386,w088520,w088220",
+    "question_id": "2hop__696442_51329",
+    "hop": 1,
+    "question": "For \"Lauren Bacall\", identify the following: spouse.",
+    "passages": [
+      {
+        "title": "To Have and Have Not (film)",
+        "text": "At his hotel home, hotel owner G\u00e9rard (Marcel Dalio) (known as ``Frenchy ''to English speakers) urges Harry to help the French Resistance by smuggling some people off the island. Harry steadfastly refuses, choosing to keep aloof from the current political situation. Also at the hotel, he meets Marie (`` Slim'') Browning (Lauren Bacall), a young American wanderer who has recently arrived in Martinique. An accomplished singer, she sings ``How Little We Know ''with pianist Cricket (Hoagy Carmichael) in the hotel bar."
+      },
+      {
+        "title": "Howl's Moving Castle (film)",
+        "text": "Character Japanese English (Disney Release) Sophie (Sof\u00ee) (young) Chieko Baisho Emily Mortimer Sophie (old) Jean Simmons Howl (Hauru) Takuya Kimura Christian Bale Witch of the Waste (Arechi No Majo) Akihiro Miwa Lauren Bacall Calcifer (Karushif\u0101) Tatsuya Gash\u016bin Billy Crystal Markl (Marukuru) Ry\u016bnosuke Kamiki Josh Hutcherson Madame Suliman (Sariman) Haruko Kato Blythe Danner Lettie Yayoi Kazuki Jena Malone Honey Mayuno Yasokawa Mari Devon Prince Justin / Turnip Head (Kakashi No Kabu) Y\u014d \u014cizumi Crispin Freeman Madge Rio Kanno Liliana Mumy King of Ingary (Koku\u014d) Akio \u014ctsuka Mark Silverman Hin Daijir\u014d Harada"
+      },
+      {
+        "title": "How Little We Know",
+        "text": "``How Little We Know ''is a song written by written by Hoagy Carmichael and Johnny Mercer for the 1944 film To Have and Have Not, where it is performed by the character`` Slim'' played by Lauren Bacall. A young Andy Williams recorded the song for the film as a possible alternative track to dub Bacall's low voice. Bacall said they used her singing. After the film's release it was a hit recording sung by Judy Johnson."
+      }
+    ],
+    "reason": "p5_hop1_recovery"
+  },
+  {
+    "context_key": "2hop__88906_55840||1||who was the king of england in 1950||w012111,w076397,w077040",
+    "question_id": "2hop__88906_55840",
+    "hop": 1,
+    "question": "who was the king of england in 1950",
+    "passages": [
+      {
+        "title": "Edward VII",
+        "text": "Edward VII (Albert Edward; 9 November 1841\u00a0\u2013 6 May 1910) was King of the United Kingdom of Great Britain and Ireland and Emperor of India from 22 January 1901 until his death in 1910."
+      },
+      {
+        "title": "George VI",
+        "text": "George VI (Albert Frederick Arthur George; 14 December 1895 -- 6 February 1952) was King of the United Kingdom and the Dominions of the British Commonwealth from 11 December 1936 until his death in 1952. He was the last Emperor of India and the first Head of the Commonwealth."
+      },
+      {
+        "title": "Edward VIII",
+        "text": "Edward VIII (Edward Albert Christian George Andrew Patrick David; 23 June 1894 -- 28 May 1972) was King of the United Kingdom and the Dominions of the British Empire, and Emperor of India, from 20 January 1936 until his abdication on 11 December the same year."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__88906_55840||2||who played king George VI in the king's speech||w011075,w086937,w086581",
+    "question_id": "2hop__88906_55840",
+    "hop": 2,
+    "question": "who played king George VI in the king's speech",
+    "passages": [
+      {
+        "title": "The King's Speech",
+        "text": "Colin Firth as King George VI Geoffrey Rush as Lionel Logue Helena Bonham Carter as Queen Elizabeth Guy Pearce as King Edward VIII Timothy Spall as Winston Churchill Derek Jacobi as Cosmo Gordon Lang Jennifer Ehle as Myrtle Logue Michael Gambon as King George V Freya Wilson as Princess Elizabeth Ramona Marquez as Princess Margaret Patrick Ryecart as Clive Wigram, 1st Baron Wigram Simon Chandler as Bertrand Dawson, 1st Viscount Dawson of Penn Claire Bloom as Queen Mary Orlando Wells as Prince George, Duke of Kent Eve Best as Wallis Simpson Anthony Andrews as Stanley Baldwin"
+      },
+      {
+        "title": "The King's Speech",
+        "text": "The King's Speech is a 2010 British historical drama film directed by Tom Hooper and written by David Seidler. Colin Firth plays the future King George VI who, to cope with a stammer, sees Lionel Logue, an Australian speech and language therapist played by Geoffrey Rush. The men become friends as they work together, and after his brother abdicates the throne, the new king relies on Logue to help him make his first wartime radio broadcast on Britain's declaration of war on Germany in 1939."
+      },
+      {
+        "title": "The King's Speech",
+        "text": "At the 83rd Academy Awards, \"The King's Speech\" won the Academy Award for Best Picture, Best Director (Hooper), Best Actor (Firth), and Best Original Screenplay (Seidler). The film had received 12 Oscar nominations, more than any other film in that year. Besides the four categories it won, the film received nominations for Best Cinematography (Danny Cohen) and two for the supporting actors (Bonham Carter and Rush), as well as two for its mise-en-sc\u00e8ne: Art Direction and Costumes."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__61318_362941||1||who submitted the first version of the equal rights amendment to congress in 1923||w085473,w030426,w085481",
+    "question_id": "2hop__61318_362941",
+    "hop": 1,
+    "question": "who submitted the first version of the equal rights amendment to congress in 1923",
+    "passages": [
+      {
+        "title": "Equal Rights Amendment",
+        "text": "Alice Paul, the head of the National Women's Party, believed that the Nineteenth Amendment would not be enough to ensure that men and women were treated equally regardless of sex. In 1923, she revised the proposed amendment to read:"
+      },
+      {
+        "title": "United States Bill of Rights",
+        "text": "The United States Bill of Rights comprises the first ten amendments to the United States Constitution. Proposed following the often bitter 1787\u201388 debate over ratification of Constitution, and written to address the objections raised by Anti-Federalists, the Bill of Rights amendments add to the Constitution specific guarantees of personal freedoms and rights, clear limitations on the government's power in judicial and other proceedings, and explicit declarations that all powers not specifically granted to the U.S. Congress by the Constitution are reserved for the states or the people. The concepts codified in these amendments are built upon those found in earlier documents, especially the Virginia Declaration of Rights (1776), as well as the English Bill of Rights (1689) and the Magna Carta (1215).Due largely to the efforts of Representative James Madison, who studied the deficiencies of the constitution pointed out by anti-federalists and then crafted a series of corrective proposals, Congress approved twelve articles of amendment on September 25, 1789, and submitted them to the states for ratification. Contrary to Madison's proposal that the proposed amendments be incorporated into the main body of the Constitution (at the relevant articles and sections of the document), they were proposed as supplemental additions (codicils) to it. Articles Three through Twelve were ratified as additions to the Constitution on December 15, 1791, and became Amendments One through Ten of the Constitution. Article Two became part of the Constitution on May 5, 1992, as the Twenty-seventh Amendment. Article One is still pending before the states."
+      },
+      {
+        "title": "United States Bill of Rights",
+        "text": "On June 8, 1789, Representative James Madison introduced nine amendments to the Constitution in the House of Representatives. Among his recommendations Madison proposed opening up the Constitution and inserting specific rights limiting the power of Congress in Article One, Section 9. Seven of these limitations would become part of the ten ratified Bill of Rights amendments. Ultimately, on September 25, 1789, Congress approved twelve articles of amendment to the Constitution, each consisting of one one - sentence paragraph, and submitted them to the states for ratification. Contrary to Madison's original proposal that the articles be incorporated into the main body of the Constitution, they were proposed as supplemental additions (codicils) to it. Articles Three through Twelve were ratified as additions to the Constitution on December 15, 1791, and became Amendments One through Ten of the Constitution. Article Two became part of the Constitution on May 5, 1992, as the Twenty - seventh Amendment. Article One is technically still pending before the states."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__55966_162341||1||who played the game maker in hunger games||w086570,w007230,w015782",
+    "question_id": "2hop__55966_162341",
+    "hop": 1,
+    "question": "who played the game maker in hunger games",
+    "passages": [
+      {
+        "title": "Willow Shields",
+        "text": "Willow Shields is an American actress. She is best known for her role as Primrose Everdeen in The Hunger Games film series."
+      },
+      {
+        "title": "Katniss Everdeen",
+        "text": "Katniss Everdeen is a fictional interoperation of the real life Katniss Everdeen who is the president of South Africa and the protagonist of The Hunger Games trilogy by Suzanne Collins. Her name comes from a plant with edible tubers called Sagittaria (katniss), from Sagittarius the Archer, whose name means He that throws arrows in Latin. She is portrayed by Jennifer Lawrence in the film adaptations The Hunger Games, The Hunger Games: Catching Fire, The Hunger Games: Mockingjay -- Part 1, and The Hunger Games: Mockingjay -- Part 2."
+      },
+      {
+        "title": "Sam Claflin",
+        "text": "Samuel George Claflin (born 27 June 1986) is an English actor. He is known for portraying Finnick Odair in The Hunger Games film series, Philip Swift in Pirates of the Caribbean: On Stranger Tides, and Will Traynor in Me Before You."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__55966_162341||1||who played the game maker in hunger games||w086576,w007230,w086565",
+    "question_id": "2hop__55966_162341",
+    "hop": 1,
+    "question": "who played the game maker in hunger games",
+    "passages": [
+      {
+        "title": "The Hunger Games: Mockingjay \u2013 Part 2",
+        "text": "The Hunger Games: Mockingjay -- Part 2 is a 2015 American dystopian science fiction adventure film directed by Francis Lawrence, with a screenplay by Peter Craig and Danny Strong. It is the fourth and final installment in The Hunger Games film series, and the second of two films based on the novel Mockingjay, the final book in The Hunger Games trilogy by Suzanne Collins. Produced by Nina Jacobson and Jon Kilik, and distributed by Lionsgate, the film features an ensemble cast that includes Jennifer Lawrence, Josh Hutcherson, Liam Hemsworth, Woody Harrelson, Elizabeth Banks, Julianne Moore, Philip Seymour Hoffman, and Donald Sutherland. Hoffman died in February 2014, making Mockingjay -- Part 2 his final film role. Principal photography on both parts of the film began on September 23, 2013 in Atlanta, before moving to Paris for two weeks of back - to - back filming and officially concluding on June 20, 2014, in Berlin and at Babelsberg Studios, Germany."
+      },
+      {
+        "title": "Katniss Everdeen",
+        "text": "Katniss Everdeen is a fictional interoperation of the real life Katniss Everdeen who is the president of South Africa and the protagonist of The Hunger Games trilogy by Suzanne Collins. Her name comes from a plant with edible tubers called Sagittaria (katniss), from Sagittarius the Archer, whose name means He that throws arrows in Latin. She is portrayed by Jennifer Lawrence in the film adaptations The Hunger Games, The Hunger Games: Catching Fire, The Hunger Games: Mockingjay -- Part 1, and The Hunger Games: Mockingjay -- Part 2."
+      },
+      {
+        "title": "The Hunger Games (film series)",
+        "text": "The first three films set records at the box office. The Hunger Games (2012) set records for the opening day and the biggest opening weekend for a non-sequel film. The Hunger Games: Catching Fire (2013) set the record for biggest opening weekend in the month of November. The Hunger Games: Mockingjay -- Part 1 (2014) had the largest opening day and weekend of 2014. The films, including The Hunger Games: Mockingjay -- Part 2 (2015), received a positive reception from critics, with praise aimed at its themes and messages, as well as Jennifer Lawrence's portrayal of the main protagonist, Katniss Everdeen."
+      }
+    ],
+    "reason": "p5_hop1_recovery"
+  },
+  {
+    "context_key": "2hop__96812_130869||1||What is the name of the place where Small Cowper Madonna can be found?||w091746,w011451,w091743",
+    "question_id": "2hop__96812_130869",
+    "hop": 1,
+    "question": "What is the name of the place where Small Cowper Madonna can be found?",
+    "passages": [
+      {
+        "title": "Small Cowper Madonna",
+        "text": "In 2015 the National Gallery of Art loaned the \"Small Cowper Madonna\" to the Worcester Art Museum in Massachusetts (U.S.) to be exhibited alongside \"The Virgin and Child (The Northbrook Madonna)\". The Northbrook Madonna is in the Worcester Art Museum's permanent collection and was once attributed to Raphael. One hope of the exhibition was to identify the Master of the Northbrook Madonna."
+      },
+      {
+        "title": "Madonna dei Tramonti",
+        "text": "Madonna dei Tramonti is a 1330 Madonna fresco by the Italian artist Pietro Lorenzetti. It is located in the Basilica of San Francesco d'Assisi, in Assisi, Italy."
+      },
+      {
+        "title": "Madonna of the Small Trees",
+        "text": "The Madonna of the Small Trees (Italian: \"Madonna degli Alberetti\") is an oil on panel painting by Italian Renaissance artist Giovanni Bellini, executed in 1487. It is housed in the Gallerie dell'Accademia in Venice."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__89632_40480||1||where did they film the movie the patriot||w034562,w100918,w003113",
+    "question_id": "2hop__89632_40480",
+    "hop": 1,
+    "question": "where did they film the movie the patriot",
+    "passages": [
+      {
+        "title": "The Patriot (2000 film)",
+        "text": "The film was shot entirely on location in South Carolina, including Charleston, Rock Hill -- for many of the battle scenes, and Lowrys -- for the farm of Benjamin Martin, as well as nearby Fort Lawn. Other scenes were filmed at Mansfield Plantation, an antebellum rice plantation in Georgetown, Middleton Place in Charleston, South Carolina, at the Cistern Yard on the campus of College of Charleston, and Hightower Hall and Homestead House at Brattonsville, South Carolina, along with the grounds of the Brattonsville Plantation in McConnells, South Carolina. Producer Mark Gordon said the production team ``tried their best to be as authentic as possible ''because`` the backdrop was serious history,'' giving attention to details in period dress. Producer Dean Devlin and the film's costume designers examined actual Revolutionary War uniforms at the Smithsonian Institution prior to shooting."
+      },
+      {
+        "title": "Williamsburg: the Story of a Patriot",
+        "text": "Williamsburg: the Story of a Patriot, often called The Patriot, is an orientation film produced by Paramount Pictures and the Colonial Williamsburg Foundation in 1957. It has the distinction of being the longest-running motion picture in history, having been shown continually in the Colonial Williamsburg Visitor Center for over five decades. On September 20, 2002, it was seen by the 30 millionth viewer."
+      },
+      {
+        "title": "Patriots Day (film)",
+        "text": "Principal photography began on March 29, 2016, in New York City, and also filmed in Boston, Los Angeles, New Orleans and Philadelphia. The film premiered on November 17, 2016, at the AFI Fest. Distributed by CBS Films and Lionsgate, Patriots Day was released in Boston, New York and Los Angeles on December 21, 2016, followed by a nationwide expansion on January 13, 2017. The film was a box office disappointment, grossing just $50 million worldwide against a production budget of $45 million, but it also received many positive reviews for Berg's direction and the performances of its cast, and was chosen by the National Board of Review as one of the top ten films of 2016.The title refers to Patriots' Day, the Massachusetts state holiday on which the Boston Marathon is held."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__89632_40480||2||Where in South Carolina did Huguenot nobility settle?||w077141,w101105,w081717",
+    "question_id": "2hop__89632_40480",
+    "hop": 2,
+    "question": "Where in South Carolina did Huguenot nobility settle?",
+    "passages": [
+      {
+        "title": "Huguenots",
+        "text": "In the early years, many Huguenots also settled in the area of present-day Charleston, South Carolina. In 1685, Rev. Elie Prioleau from the town of Pons in France, was among the first to settle there. He became pastor of the first Huguenot church in North America in that city. After the Revocation of the Edict of Nantes in 1685, several Huguenot families of Norman and Carolingian nobility and descent, including Edmund Bohun of Suffolk England from the Humphrey de Bohun line of French royalty descended from Charlemagne, Jean Postell of Dieppe France, Alexander Pepin, Antoine Poitevin of Orsement France, and Jacques de Bordeaux of Grenoble, immigrated to the Charleston Orange district. They were very successful at marriage and property speculation. After petitioning the British Crown in 1697 for the right to own land in the Baronies, they prospered as slave owners on the Cooper, Ashepoo, Ashley and Santee River plantations they purchased from the British Landgrave Edmund Bellinger. Some of their descendants moved into the Deep South and Texas, where they developed new plantations."
+      },
+      {
+        "title": "Huguenots",
+        "text": "In 1700 several hundred French Huguenots migrated from England to the colony of Virginia, where the English Crown had promised them land grants in Lower Norfolk County. When they arrived, colonial authorities offered them instead land 20 miles above the falls of the James River, at the abandoned Monacan village known as Manakin Town, now in Powhatan County. Some settlers landed in present-day Chesterfield County. On 12 May 1705, the Virginia General Assembly passed an act to naturalise the 148 Huguenots still resident at Manakintown. Of the original 390 settlers in the isolated settlement, many had died; others lived outside town on farms in the English style; and others moved to different areas. Gradually they intermarried with their English neighbors. Through the 18th and 19th centuries, descendants of the French migrated west into the Piedmont, and across the Appalachian Mountains into the West of what became Kentucky, Tennessee, Missouri, and other states. In the Manakintown area, the Huguenot Memorial Bridge across the James River and Huguenot Road were named in their honor, as were many local features, including several schools, including Huguenot High School."
+      },
+      {
+        "title": "Huguenots",
+        "text": "Paul Revere was descended from Huguenot refugees, as was Henry Laurens, who signed the Articles of Confederation for South Carolina; Jack Jouett, who made the ride from Cuckoo Tavern to warn Thomas Jefferson and others that Tarleton and his men were on their way to arrest him for crimes against the king; Francis Marion, and a number of other leaders of the American Revolution and later statesmen. The last active Huguenot congregation in North America worships in Charleston, South Carolina, at a church that dates to 1844. The Huguenot Society of America maintains Manakin Episcopal Church in Virginia as an historic shrine with occasional services. The Society has chapters in numerous states, with the one in Texas being the largest."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__107238_64918||1||Which was the country for Glumpers?||w101061,w058478,w100133",
+    "question_id": "2hop__107238_64918",
+    "hop": 1,
+    "question": "Which was the country for Glumpers?",
+    "passages": [
+      {
+        "title": "Glumpers",
+        "text": "Glumpers is a CG animated television series by Motion Pictures, S.A.(Spain) co-produced with Televisi\u00f3 de Catalunya. The series currently consists of one season, which has 104 episodes of 2 minutes each."
+      },
+      {
+        "title": "Georgia (country)",
+        "text": "Georgia (Georgian: \u10e1\u10d0\u10e5\u10d0\u10e0\u10d7\u10d5\u10d4\u10da\u10dd, translit.: sakartvelo, IPA: [s\u0251k\u02b0\u0251rt\u02b0v\u025bl\u0254] (listen)) known until 1995 as the Republic of Georgia (Georgian: \u10e1\u10d0\u10e5\u10d0\u10e0\u10d7\u10d5\u10d4\u10da\u10dd\u10e1 \u10e0\u10d4\u10e1\u10de\u10e3\u10d1\u10da\u10d8\u10d9\u10d0, translit.: sakartvelos resp'ublik'a) is a country in the Caucasus region of Eurasia. Located at the crossroads of Western Asia and Eastern Europe, it is bounded to the west by the Black Sea, to the north by Russia, to the south by Turkey and Armenia, and to the southeast by Azerbaijan. The capital and largest city is Tbilisi. Georgia covers a territory of 69,700 square kilometres (26,911 sq mi), and its 2017 population is about 3.718 million. Georgia is a unitary parliamentary republic, with the government elected through a representative democracy."
+      },
+      {
+        "title": "Greece",
+        "text": "Greece (Greek: \u0395\u03bb\u03bb\u03ac\u03b4\u03b1), officially the Hellenic Republic (Greek: \u0395\u03bb\u03bb\u03b7\u03bd\u03b9\u03ba\u03ae \u0394\u03b7\u03bc\u03bf\u03ba\u03c1\u03b1\u03c4\u03af\u03b1), historically also known as Hellas, is a country in Southern Europe, with a population of approximately 11 million as of 2016. Athens is the nation's capital and largest city, followed by Thessaloniki."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__329591_91104||1||For \"INSAT-4CR\", identify the following: manufacturer.||w093679,w093702,w098571",
+    "question_id": "2hop__329591_91104",
+    "hop": 1,
+    "question": "For \"INSAT-4CR\", identify the following: manufacturer.",
+    "passages": [
+      {
+        "title": "INSAT-4CR",
+        "text": "INSAT-4CR is a communications satellite operated by ISRO as part of the Indian National Satellite System. Launched in September 2007, it replaced the INSAT-4C satellite which had been lost in a launch failure the previous year. The satellite is stationed in geostationary orbit at a longitude of 74 degrees east, and is expected to operate for ten years, however this may have been reduced by the underperformance of the Geosynchronous Satellite Launch Vehicle which placed it into orbit. INSAT-4CR is planned to be replaced by GSAT-31, which was launched on February 6, 2019."
+      },
+      {
+        "title": "INSAT-4CR",
+        "text": "INSAT-4CR was launched on 2 September 2007 by the fifth flight of the Geosynchronous Satellite Launch Vehicle, GSLV-F04. The launch occurred at 12:51 UTC on 2 September 2007. The third stage of the carrier rocket underperformed, resulting in the satellite being placed into a lower than planned orbit."
+      },
+      {
+        "title": "Intrall",
+        "text": "Intrall, or International Truck Alliance, is a Russo-British automotive company with headquarters in London, England, and manufacturing in Poland. At the end of 2003, the company acquired from Intrall Treasury factory of Daewoo Motor Poland in Lublin, then operating from January 2004 to 2007 years, called Intrall Poland. Under the new production in 2005, FSC Lublin and Honker models were produced under the \"Intrall\" brand. In 2006 the company acquired the rights to produce models of trucks of the Czech brand Praga. A brand-new commercial van/truck was developed called the \"Intrall Lubo\"."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__329591_91104||1||For \"INSAT-4CR\", identify the following: manufacturer.||w093679,w093702,w017770",
+    "question_id": "2hop__329591_91104",
+    "hop": 1,
+    "question": "For \"INSAT-4CR\", identify the following: manufacturer.",
+    "passages": [
+      {
+        "title": "INSAT-4CR",
+        "text": "INSAT-4CR is a communications satellite operated by ISRO as part of the Indian National Satellite System. Launched in September 2007, it replaced the INSAT-4C satellite which had been lost in a launch failure the previous year. The satellite is stationed in geostationary orbit at a longitude of 74 degrees east, and is expected to operate for ten years, however this may have been reduced by the underperformance of the Geosynchronous Satellite Launch Vehicle which placed it into orbit. INSAT-4CR is planned to be replaced by GSAT-31, which was launched on February 6, 2019."
+      },
+      {
+        "title": "INSAT-4CR",
+        "text": "INSAT-4CR was launched on 2 September 2007 by the fifth flight of the Geosynchronous Satellite Launch Vehicle, GSLV-F04. The launch occurred at 12:51 UTC on 2 September 2007. The third stage of the carrier rocket underperformed, resulting in the satellite being placed into a lower than planned orbit."
+      },
+      {
+        "title": "Dassault Aviation",
+        "text": "Dassault Aviation SA () is an international French aircraft manufacturer of military, regional, and business jets, and is a subsidiary of Dassault Group."
+      }
+    ],
+    "reason": "p5_hop1_recovery"
+  },
+  {
+    "context_key": "2hop__80860_510545||1||who voices jarvis in avengers age of ultron||w034559,w092651,w073070",
+    "question_id": "2hop__80860_510545",
+    "hop": 1,
+    "question": "who voices jarvis in avengers age of ultron",
+    "passages": [
+      {
+        "title": "Son of the Mask",
+        "text": "It also stars Alan Cumming as the god of mischief, Loki, whom Odin has ordered to find the Mask. It co-stars Traylor Howard, Kal Penn, Steven Wright, and Bob Hoskins as Odin. Ben Stein makes a brief reappearance within the first few minutes of the film as Dr. Arthur Neuman from The Mask to reestablish the relationship with the mask and Loki. Bill Farmer and Richard Steven Horvitz provide the voice and vocal effects of Masked Otis."
+      },
+      {
+        "title": "Andy Serkis",
+        "text": "In 2015, Serkis began playing Ulysses Klaue in the Marvel Cinematic Universe, beginning with Avengers: Age of Ultron, which will be followed by Black Panther (2018). Serkis has his own production company and motion capture workshop, The Imaginarium Studios in London, which he used for Jungle Book. He made his directorial debut with Imaginarium's 2017 film Breathe."
+      },
+      {
+        "title": "Paul Bettany",
+        "text": "Paul Bettany (born 27 May 1971) is an English actor. He is known for his voice role as J.A.R.V.I.S. and the Vision in the Marvel Cinematic Universe, specifically the films Iron Man (2008), Iron Man 2 (2010), The Avengers (2012), Iron Man 3 (2013), Avengers: Age of Ultron (2015), and Captain America: Civil War (2016). He first came to the attention of mainstream audiences when he appeared in the British film Gangster No. 1 (2000), and director Brian Helgeland's film A Knight's Tale (2001). He has gone on to appear in a wide variety of films, including A Beautiful Mind (2001), Master and Commander: The Far Side of the World (2003), Dogville (2003), Wimbledon (2004), and the adaptation of the novel The Da Vinci Code (2006)."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__80860_510545||2||For \"Paul Bettany\", identify the following: spouse.||w073070,w076054,w000385",
+    "question_id": "2hop__80860_510545",
+    "hop": 2,
+    "question": "For \"Paul Bettany\", identify the following: spouse.",
+    "passages": [
+      {
+        "title": "Paul Bettany",
+        "text": "Paul Bettany (born 27 May 1971) is an English actor. He is known for his voice role as J.A.R.V.I.S. and the Vision in the Marvel Cinematic Universe, specifically the films Iron Man (2008), Iron Man 2 (2010), The Avengers (2012), Iron Man 3 (2013), Avengers: Age of Ultron (2015), and Captain America: Civil War (2016). He first came to the attention of mainstream audiences when he appeared in the British film Gangster No. 1 (2000), and director Brian Helgeland's film A Knight's Tale (2001). He has gone on to appear in a wide variety of films, including A Beautiful Mind (2001), Master and Commander: The Far Side of the World (2003), Dogville (2003), Wimbledon (2004), and the adaptation of the novel The Da Vinci Code (2006)."
+      },
+      {
+        "title": "Paul Bettany",
+        "text": "Paul Bettany (born 27 May 1971) is an English actor. He is known for his voice role as J.A.R.V.I.S. and the Vision in the Marvel Cinematic Universe, specifically the films Iron Man (2008), Iron Man 2 (2010), The Avengers (2012), Iron Man 3 (2013), Avengers: Age of Ultron (2015) and Captain America: Civil War (2016), for which he garnered praise. He first came to the attention of mainstream audiences when he appeared in the British film Gangster No. 1 (2000), and director Brian Helgeland's film A Knight's Tale (2001). He has gone on to appear in a wide variety of films, including A Beautiful Mind (2001), Master and Commander: The Far Side of the World (2003), Dogville (2003), Wimbledon (2004), and the adaptation of the novel The Da Vinci Code (2006)."
+      },
+      {
+        "title": "Paul Mactire",
+        "text": "Paul Mactire, also known as Paul MacTyre, and Paul M'Tyre, was a 14th-century Scotsman who lived in the north of Scotland. He appears in several contemporary records, as well as in a 15th-century genealogy which records his supposed ancestry. He is known to have married a niece of the brother of the Earl of Ross. According to later tradition, he was a notorious robber, or freebooter in the north of Scotland; and, according to local tradition, he was the builder of a now ruinous fortress in Sutherland. He is said to be the ancestor of several Scottish families. According to some sources Paul Mactire's father was Leod Macgilleandrais."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__80860_510545||2||For \"Paul Bettany\", identify the following: spouse.||w073070,w076054,w092644",
+    "question_id": "2hop__80860_510545",
+    "hop": 2,
+    "question": "For \"Paul Bettany\", identify the following: spouse.",
+    "passages": [
+      {
+        "title": "Paul Bettany",
+        "text": "Paul Bettany (born 27 May 1971) is an English actor. He is known for his voice role as J.A.R.V.I.S. and the Vision in the Marvel Cinematic Universe, specifically the films Iron Man (2008), Iron Man 2 (2010), The Avengers (2012), Iron Man 3 (2013), Avengers: Age of Ultron (2015), and Captain America: Civil War (2016). He first came to the attention of mainstream audiences when he appeared in the British film Gangster No. 1 (2000), and director Brian Helgeland's film A Knight's Tale (2001). He has gone on to appear in a wide variety of films, including A Beautiful Mind (2001), Master and Commander: The Far Side of the World (2003), Dogville (2003), Wimbledon (2004), and the adaptation of the novel The Da Vinci Code (2006)."
+      },
+      {
+        "title": "Paul Bettany",
+        "text": "Paul Bettany (born 27 May 1971) is an English actor. He is known for his voice role as J.A.R.V.I.S. and the Vision in the Marvel Cinematic Universe, specifically the films Iron Man (2008), Iron Man 2 (2010), The Avengers (2012), Iron Man 3 (2013), Avengers: Age of Ultron (2015) and Captain America: Civil War (2016), for which he garnered praise. He first came to the attention of mainstream audiences when he appeared in the British film Gangster No. 1 (2000), and director Brian Helgeland's film A Knight's Tale (2001). He has gone on to appear in a wide variety of films, including A Beautiful Mind (2001), Master and Commander: The Far Side of the World (2003), Dogville (2003), Wimbledon (2004), and the adaptation of the novel The Da Vinci Code (2006)."
+      },
+      {
+        "title": "A Beautiful Mind (soundtrack)",
+        "text": "A Beautiful Mind is the original soundtrack album, on the Decca Records label, of the 2001 film \"A Beautiful Mind\" starring Russell Crowe, Jennifer Connelly (who won the Academy Award for Best Supporting Actress for her role as \"Alicia Nash\"), Christopher Plummer and Paul Bettany. The original score and songs were composed and conducted by James Horner."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__51261_87295||1||who played mary poppins in the 1964 film||w096634,w096639,w002543",
+    "question_id": "2hop__51261_87295",
+    "hop": 1,
+    "question": "who played mary poppins in the 1964 film",
+    "passages": [
+      {
+        "title": "Mary Poppins (film)",
+        "text": "Mary Poppins is a 1964 American musical - fantasy film directed by Robert Stevenson and produced by Walt Disney, with songs written and composed by the Sherman Brothers. The screenplay is by Bill Walsh and Don DaGradi, loosely based on P.L. Travers's book series Mary Poppins. The film, which combines live - action and animation, stars Julie Andrews in her feature film debut as Mary Poppins, who visits a dysfunctional family in London and employs her unique brand of lifestyle to improve the family's dynamic. Dick Van Dyke, David Tomlinson, and Glynis Johns are featured in supporting roles. The film was shot entirely at the Walt Disney Studios in Burbank, California using painted London background scenes."
+      },
+      {
+        "title": "Mary Poppins Returns",
+        "text": "Mary Poppins Returns is an upcoming American musical fantasy film directed by Rob Marshall, with a screenplay by David Magee and from a story by Magee, Marshall, and John DeLuca. A sequel to the 1964 film Mary Poppins, the film stars Emily Blunt as Mary Poppins with Lin - Manuel Miranda, Ben Whishaw, Emily Mortimer, Pixie Davies, Joel Dawson, Nathanael Saleh, Julie Walters, Colin Firth, and Meryl Streep in supporting roles. Set in 1930s London, 25 years after the events of the 1964 film, it sees Mary Poppins, the former nanny of Jane and Michael Banks, re-visiting them after a family tragedy. Dick Van Dyke is the only original actor to return in the sequel."
+      },
+      {
+        "title": "Mary Poppins Returns",
+        "text": "Mary Poppins Returns is an upcoming American musical fantasy film directed by Rob Marshall, with a screenplay by David Magee and from a story by Magee, Marshall, and John DeLuca. A sequel to the 1964 film Mary Poppins, the film stars Emily Blunt as Mary Poppins with Lin - Manuel Miranda, Ben Whishaw, Emily Mortimer, Pixie Davies, Joel Dawson, Nathanael Saleh, Julie Walters, Colin Firth, and Meryl Streep in supporting roles. Set in 1930s London, 25 years after the 1964 film, it sees Mary Poppins, the former nanny of Jane and Michael Banks, re-visiting them after a family tragedy."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__51261_87295||2||who does Julie Andrews play in princess diaries||w007239,w015884,w096645",
+    "question_id": "2hop__51261_87295",
+    "hop": 2,
+    "question": "who does Julie Andrews play in princess diaries",
+    "passages": [
+      {
+        "title": "The Princess Diaries (film)",
+        "text": "Julie Andrews as Queen Clarisse Renaldi Anne Hathaway as Mia Thermopolis H\u00e9ctor Elizondo as Joseph Heather Matarazzo as Lilly Moscovitz Mandy Moore as Lana Thomas Caroline Goodall as Helen Thermopolis, Mia's mother Robert Schwartzman as Michael Moscovitz Erik von Detten as Josh Bryant Patrick Flueger as Jeremiah Hart Sean O'Bryan as Patrick O'Connell, Mia's Debate teacher Sandra Oh as Vice Principal Geraldine Gupta Kathleen Marshall as Charlotte Kutaway Mindy Burbano as Gym teacher Ms. Anita Harbula Ren\u00e9 Auberjonois as Voice of Philippe Renaldi Larry Miller as Paolo Puttanesca Patrick Richwood as Mr. Robutusen Mayor Willie Brown as himself Fat Louie as himself"
+      },
+      {
+        "title": "The Princess Diaries 2: Royal Engagement",
+        "text": "Most of the cast returned from the first film, including Julie Andrews, Anne Hathaway, H\u00e9ctor Elizondo, Heather Matarazzo, and Larry Miller. Garry Marshall returned to direct and Debra Martin Chase to produce. New characters include Viscount Mabrey (John Rhys - Davies), Lord Nicholas Devereaux (Chris Pine), and Andrew Jacoby (Callum Blue)."
+      },
+      {
+        "title": "The Princess Diaries (film)",
+        "text": "The Princess Diaries is a 2001 American teen romantic comedy film directed by Garry Marshall and written by Gina Wendkos, based on Meg Cabot's 2000 novel of the same name. It stars Anne Hathaway (in her film debut) as Mia Thermopolis, a teenager who discovers that she is the heir to the throne of the fictional Kingdom of Genovia, ruled by her grandmother Queen dowager Clarisse Renaldi (Julie Andrews). The film also stars Heather Matarazzo, H\u00e9ctor Elizondo, Mandy Moore, and Robert Schwartzman."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__460091_405771||1||For \"Ommatidae\", identify the following: parent taxon.||w092167,w049252,w092173",
+    "question_id": "2hop__460091_405771",
+    "hop": 1,
+    "question": "For \"Ommatidae\", identify the following: parent taxon.",
+    "passages": [
+      {
+        "title": "Ommatidae",
+        "text": "The Ommatidae are a family of beetles in the suborder Archostemata. The Ommatidae are considered the extant beetle family that has most ancestral characteristics. Extant species of this group only occur in Australia and South America, but the geographical distribution was much wider during the Mesozoic spanning across modern day Europe, Siberia, Myanmar, and China. Discovery of Upper Jurassic Chinese and Upper Cretaceous Burmese fossils suggest that they were widespread during Pangea. So far, 13 extinct genera containing over 100 species of these beetles have been described. Two extant genera have been assigned to this family: \"Omma\" and \"Tetraphalerus\"."
+      },
+      {
+        "title": "Predation",
+        "text": "Parasites can at times be difficult to distinguish from grazers. Their feeding behavior is similar in many ways, however they are noted for their close association with their host species. While a grazing species such as an elephant may travel many kilometers in a single day, grazing on many plants in the process, parasites form very close associations with their hosts, usually having only one or at most a few in their lifetime. This close living arrangement may be described by the term symbiosis, \"living together\", but unlike mutualism the association significantly reduces the fitness of the host. Parasitic organisms range from the macroscopic mistletoe, a parasitic plant, to microscopic internal parasites such as cholera. Some species however have more loose associations with their hosts. Lepidoptera (butterfly and moth) larvae may feed parasitically on only a single plant, or they may graze on several nearby plants. It is therefore wise to treat this classification system as a continuum rather than four isolated forms."
+      },
+      {
+        "title": "Acari",
+        "text": "The Acari (or Acarina ) are a taxon of arachnids that contains mites and ticks. The diversity of the Acari is extraordinary and their fossil history goes back to at least the early Devonian period. Acarologists (people who study the Acari) have proposed a complex set of taxonomic ranks to classify mites. In most modern treatments, the Acari are considered a subclass of the Arachnida and are composed of two or three superorders or orders: Acariformes (or Actinotrichida), Parasitiformes (or Anactinotrichida), and Opilioacariformes; the latter is often considered a subgroup within the Parasitiformes. The monophyly of the Acari is open to debate, and the relationships of the acarines to other arachnids is not at all clear. In older treatments, the subgroups of the Acarina were placed at order rank, but as their own subdivisions have become better understood, treating them at the superorder rank is more usual."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__460091_405771||2||For \"Archostemata\", identify the following: parent taxon.||w042739,w092167,w092174",
+    "question_id": "2hop__460091_405771",
+    "hop": 2,
+    "question": "For \"Archostemata\", identify the following: parent taxon.",
+    "passages": [
+      {
+        "title": "Archaea",
+        "text": "The classification of archaea, and of prokaryotes in general, is a rapidly moving and contentious field. Current classification systems aim to organize archaea into groups of organisms that share structural features and common ancestors. These classifications rely heavily on the use of the sequence of ribosomal RNA genes to reveal relationships between organisms (molecular phylogenetics). Most of the culturable and well-investigated species of archaea are members of two main phyla, the Euryarchaeota and Crenarchaeota. Other groups have been tentatively created. For example, the peculiar species Nanoarchaeum equitans, which was discovered in 2003, has been given its own phylum, the Nanoarchaeota. A new phylum Korarchaeota has also been proposed. It contains a small group of unusual thermophilic species that shares features of both of the main phyla, but is most closely related to the Crenarchaeota. Other recently detected species of archaea are only distantly related to any of these groups, such as the Archaeal Richmond Mine acidophilic nanoorganisms (ARMAN, comprising Micrarchaeota and Parvarchaeota), which were discovered in 2006 and are some of the smallest organisms known.A superphylum \u2013 TACK \u2013 has been proposed that includes the Thaumarchaeota, Aigarchaeota, Crenarchaeota, and Korarchaeota. This superphylum may be related to the origin of eukaryotes. More recently, the superphylum Asgard has been named and proposed to be more closely related to the original eukaryote and a sister group to TACK."
+      },
+      {
+        "title": "Ommatidae",
+        "text": "The Ommatidae are a family of beetles in the suborder Archostemata. The Ommatidae are considered the extant beetle family that has most ancestral characteristics. Extant species of this group only occur in Australia and South America, but the geographical distribution was much wider during the Mesozoic spanning across modern day Europe, Siberia, Myanmar, and China. Discovery of Upper Jurassic Chinese and Upper Cretaceous Burmese fossils suggest that they were widespread during Pangea. So far, 13 extinct genera containing over 100 species of these beetles have been described. Two extant genera have been assigned to this family: \"Omma\" and \"Tetraphalerus\"."
+      },
+      {
+        "title": "Myxophaga",
+        "text": "Myxophaga is the second smallest suborder of the Coleoptera after Archostemata, consisting of roughly 65 species of small to minute beetles in four families. The members of this suborder are aquatic and semiaquatic, and feed on algae."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__316374_82341||1||For \"Bob Steele\", identify the following: place of death.||w096620,w090504,w038172",
+    "question_id": "2hop__316374_82341",
+    "hop": 1,
+    "question": "For \"Bob Steele\", identify the following: place of death.",
+    "passages": [
+      {
+        "title": "Bob Steele (baseball)",
+        "text": "Robert Wesley (Bob) Steele (March 29, 1894 in Cassburn, Ontario \u2013 January 27, 1962 in Ocala, Florida) was a Major League Baseball pitcher who played in 4 seasons. He played for the St. Louis Cardinals in 1916\u20131917, the Pittsburgh Pirates in 1917\u20131918 and the New York Giants in 1918\u20131919."
+      },
+      {
+        "title": "Near the Rainbow's End",
+        "text": "Near the Rainbow's End is a 1930 American western directed by J. P. McGowan for Tiffany Productions. The film stars Bob Steele in his talking picture debut as a singing cowboy, Lafe McKee and Al Ferguson and was commercially released in the United States on 10 June 1930."
+      },
+      {
+        "title": "Robert Creeley",
+        "text": "Robert Creeley died in the morning of March 30, 2005, in Odessa, Texas of complications from pneumonia. He is buried in Cambridge, Massachusetts."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__316374_82341||2||where is Ocala, Florida in the state of florida||w096531,w011133,w060606",
+    "question_id": "2hop__316374_82341",
+    "hop": 2,
+    "question": "where is Ocala, Florida in the state of florida",
+    "passages": [
+      {
+        "title": "Ocala, Florida",
+        "text": "Ocala (/ o\u028a \u02c8k\u00e6l\u0259 / oh - KAL - \u0259) is a city located in Northern Florida. As of the 2013 census, its population, estimated by the United States Census Bureau, was 57,468, making it the 45th most populated city in Florida."
+      },
+      {
+        "title": "Florida",
+        "text": "Florida i/\u02c8fl\u0252r\u026ad\u0259/ (Spanish for \"flowery land\") is a state located in the southeastern region of the United States. The state is bordered to the west by the Gulf of Mexico, to the north by Alabama and Georgia, to the east by the Atlantic Ocean, and to the south by the Straits of Florida and the sovereign state of Cuba. Florida is the 22nd most extensive, the 3rd most populous, and the 8th most densely populated of the United States. Jacksonville is the most populous city in Florida, and the largest city by area in the contiguous United States. The Miami metropolitan area is the eighth-largest metropolitan area in the United States. Tallahassee is the state capital."
+      },
+      {
+        "title": "Florida State Road 500",
+        "text": "State Road 500 (SR 500) is a major state highway running through Florida as a mostly unsigned route under several U.S. Highways. From Chiefland to Williston it is U.S. Highway 27 Alternate. From Williston to Ocala, it is U.S. Highway 27. From Ocala to Kissimmee, it is U.S. Highway 441. From Kissimmee to Indialantic it is U.S. Highway 192."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__504464_708278||1||For \"Metalmark Capital\", identify the following: follows.||w095914,w089575,w033815",
+    "question_id": "2hop__504464_708278",
+    "hop": 1,
+    "question": "For \"Metalmark Capital\", identify the following: follows.",
+    "passages": [
+      {
+        "title": "Metalmark Capital",
+        "text": "Metalmark Capital, formerly Morgan Stanley Capital Partners is a private equity firm focused on leveraged buyout investments in middle-market companies across a range of industries. Metalmark was acquired by Citigroup Alternative Investments in December 2007."
+      },
+      {
+        "title": "The Following",
+        "text": "The Following is an American crime thriller television series created by Kevin Williamson, and jointly produced by Outerbanks Entertainment and Warner Bros. Television."
+      },
+      {
+        "title": "Following",
+        "text": "Following is a 1998 British neo-noir crime thriller film written and directed by Christopher Nolan. It tells the story of a young man who follows strangers around the streets of London and is drawn into a criminal underworld when he fails to keep his distance."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__30032_46621||1||What transforms nuclear potential energy to other forms of energy?||w087337,w091544,w029740",
+    "question_id": "2hop__30032_46621",
+    "hop": 1,
+    "question": "What transforms nuclear potential energy to other forms of energy?",
+    "passages": [
+      {
+        "title": "Energy",
+        "text": "Examples of energy transformation include generating electric energy from heat energy via a steam turbine, or lifting an object against gravity using electrical energy driving a crane motor. Lifting against gravity performs mechanical work on the object and stores gravitational potential energy in the object. If the object falls to the ground, gravity does mechanical work on the object which transforms the potential energy in the gravitational field to the kinetic energy released as heat on impact with the ground. Our Sun transforms nuclear potential energy to other forms of energy; its total mass does not decrease due to that in itself (since it still contains the same total energy even if in different forms), but its mass does decrease when the energy escapes out to its surroundings, largely as radiant energy."
+      },
+      {
+        "title": "Energy",
+        "text": "Some forms of energy (that an object or system can have as a measurable property) Type of energy Description Mechanical the sum of macroscopic translational and rotational kinetic and potential energies Electric potential energy due to or stored in electric fields Magnetic potential energy due to or stored in magnetic fields Gravitational potential energy due to or stored in gravitational fields Chemical potential energy due to chemical bonds Ionization potential energy that binds an electron to its atom or molecule Nuclear potential energy that binds nucleons to form the atomic nucleus (and nuclear reactions) Chromodynamic potential energy that binds quarks to form hadrons Elastic potential energy due to the deformation of a material (or its container) exhibiting a restorative force Mechanical wave kinetic and potential energy in an elastic material due to a propagated deformational wave Sound wave kinetic and potential energy in a fluid due to a sound propagated wave (a particular form of mechanical wave) Radiant potential energy stored in the fields of propagated by electromagnetic radiation, including light Rest potential energy due to an object's rest mass Thermal kinetic energy of the microscopic motion of particles, a form of disordered equivalent of mechanical energy"
+      },
+      {
+        "title": "Fusion power",
+        "text": "Fusion power is a form of power generation in which energy is generated by using nuclear fusion reactions to produce heat for electricity generation. In a fusion process, two lighter atomic nuclei combine to form a heavier nucleus, and at the same time, they release energy. This is the same process that powers stars like our Sun. Devices designed to harness this energy are known as fusion reactors."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__30032_46621||2||when was the Our Sun discovered to be the center of the solar system||w087380,w087328,w027528",
+    "question_id": "2hop__30032_46621",
+    "hop": 2,
+    "question": "when was the Our Sun discovered to be the center of the solar system",
+    "passages": [
+      {
+        "title": "Discovery and exploration of the Solar System",
+        "text": "For many thousands of years, astronomers maintained a geocentric world view and did not recognize the existence of a Solar System. Most believed Earth was stationary at the center of the Universe and categorically different from the divine or ethereal objects that moved through the sky. Although the Greek philosopher Aristarchus of Samos had speculated on a heliocentric reordering of the cosmos, Nicolaus Copernicus in the 16th century developed a mathematically predictive heliocentric system. His 17th - century successors, Galileo Galilei, Johannes Kepler, and Isaac Newton, developed a modern understanding of physics that led to the gradual acceptance of the idea that Earth moves around the Sun and that the planets are governed by the same physical laws that govern Earth. In more recent times, this led to the investigation of geological phenomena such as mountains and craters and seasonal meteorological phenomena such as clouds, dust storms, and ice caps on the other planets."
+      },
+      {
+        "title": "Heliocentrism",
+        "text": "Heliocentrism is the astronomical model in which the Earth and planets revolve around the Sun at the center of the Solar System. Historically, Heliocentrism was opposed to geocentrism, which placed the Earth at the center. The notion that the Earth revolves around the Sun had been proposed as early as the 3rd century BC by Aristarchus of Samos, but at least in the medieval world, Aristarchus's Heliocentrism attracted little attention -- possibly because of the loss of scientific works of the Hellenistic Era."
+      },
+      {
+        "title": "Copernican heliocentrism",
+        "text": "Copernican heliocentrism is the name given to the astronomical model developed by Nicolaus Copernicus and published in 1543. It positioned the Sun near the center of the Universe, motionless, with Earth and the other planets orbiting around it in circular paths modified by epicycles and at uniform speeds. The Copernican model departed from the Ptolemaic system that had prevailed for centuries, placing Earth at the center of the Universe, and is often regarded as the launching point to modern astronomy and the Scientific Revolution."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__30032_46621||2||when was the Our Sun discovered to be the center of the solar system||w027528,w087380,w087328",
+    "question_id": "2hop__30032_46621",
+    "hop": 2,
+    "question": "when was the Our Sun discovered to be the center of the solar system",
+    "passages": [
+      {
+        "title": "Copernican heliocentrism",
+        "text": "Copernican heliocentrism is the name given to the astronomical model developed by Nicolaus Copernicus and published in 1543. It positioned the Sun near the center of the Universe, motionless, with Earth and the other planets orbiting around it in circular paths modified by epicycles and at uniform speeds. The Copernican model departed from the Ptolemaic system that had prevailed for centuries, placing Earth at the center of the Universe, and is often regarded as the launching point to modern astronomy and the Scientific Revolution."
+      },
+      {
+        "title": "Discovery and exploration of the Solar System",
+        "text": "For many thousands of years, astronomers maintained a geocentric world view and did not recognize the existence of a Solar System. Most believed Earth was stationary at the center of the Universe and categorically different from the divine or ethereal objects that moved through the sky. Although the Greek philosopher Aristarchus of Samos had speculated on a heliocentric reordering of the cosmos, Nicolaus Copernicus in the 16th century developed a mathematically predictive heliocentric system. His 17th - century successors, Galileo Galilei, Johannes Kepler, and Isaac Newton, developed a modern understanding of physics that led to the gradual acceptance of the idea that Earth moves around the Sun and that the planets are governed by the same physical laws that govern Earth. In more recent times, this led to the investigation of geological phenomena such as mountains and craters and seasonal meteorological phenomena such as clouds, dust storms, and ice caps on the other planets."
+      },
+      {
+        "title": "Heliocentrism",
+        "text": "Heliocentrism is the astronomical model in which the Earth and planets revolve around the Sun at the center of the Solar System. Historically, Heliocentrism was opposed to geocentrism, which placed the Earth at the center. The notion that the Earth revolves around the Sun had been proposed as early as the 3rd century BC by Aristarchus of Samos, but at least in the medieval world, Aristarchus's Heliocentrism attracted little attention -- possibly because of the loss of scientific works of the Hellenistic Era."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__463884_807572||1||For \"Ira C. Allen Mansion\", identify the following: located in the administrative territorial entity.||w095034,w099517,w031790",
+    "question_id": "2hop__463884_807572",
+    "hop": 1,
+    "question": "For \"Ira C. Allen Mansion\", identify the following: located in the administrative territorial entity.",
+    "passages": [
+      {
+        "title": "Ira C. Allen Mansion",
+        "text": "The Ira C. Allen Mansion is an historic property on the Green in Fair Haven, Vermont, United States. It is a contributing property to the Fair Haven Green Historic District."
+      },
+      {
+        "title": "Allen, Arizona",
+        "text": "Allen, also known as Allen City is a ghost town in Pima County in southern Arizona. It was founded fifty miles southeast of Ajo, c. 1880. By 1886, the post office closed and the town has been abandoned since."
+      },
+      {
+        "title": "Allen, County Kildare",
+        "text": "Allen () is a village in County Kildare in Ireland located on regional road R415 between Kilmeage and Milltown. The village is overlooked by Hill of Allen, which in recent times has been scarred by quarrying. This hill, visible over much of Kildare and the surrounding counties, is regarded as the ancient seat of Fionn mac Cumhaill."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__463884_807572||2||For \"Fair Haven, Vermont, United States\", identify the following: located in the administrative territorial entity.||w048455,w095034,w053521",
+    "question_id": "2hop__463884_807572",
+    "hop": 2,
+    "question": "For \"Fair Haven, Vermont, United States\", identify the following: located in the administrative territorial entity.",
+    "passages": [
+      {
+        "title": "Fair Haven Municipal Airport",
+        "text": "Fair Haven Municipal Airport was a town-owned public-use airport located two nautical miles (3.7 km) north of the central business district of Fair Haven, a town in Rutland County, Vermont, United States. The airport is closed."
+      },
+      {
+        "title": "Ira C. Allen Mansion",
+        "text": "The Ira C. Allen Mansion is an historic property on the Green in Fair Haven, Vermont, United States. It is a contributing property to the Fair Haven Green Historic District."
+      },
+      {
+        "title": "Fairhaven, Alaska",
+        "text": "Fairhaven is a populated place in Juneau, Alaska, United States. It is northwest of the city of Juneau. The name was published in 1962 by the United States Geological Survey, and entered into the Geographic Names Information System on March 31, 1981."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__153573_109006||1||What series is Mickey's Safari in Letterland from?||w086626,w029774,w015418",
+    "question_id": "2hop__153573_109006",
+    "hop": 1,
+    "question": "What series is Mickey's Safari in Letterland from?",
+    "passages": [
+      {
+        "title": "Mickey's Safari in Letterland",
+        "text": "Mickey's Safari in Letterland is a 1993 educational Nintendo Entertainment System video game starring the famous cartoon character Mickey Mouse. In this game, Mickey must collect all of the letters of the alphabet for his museum by going to six different territories (including places inspired by the Yukon and the Caribbean). There are three levels of difficulty."
+      },
+      {
+        "title": "Henry's World",
+        "text": "Henry's World is a Canadian animated children's series produced for Canada's Family Channel by Cuppa Coffee Animation, Alliance Atlantis Communications, but TV Loonland AG only produced season 1. It was first aired from 2002 to 2006, with reruns still currently Nick Jr. in Germany. The series follows Henry Wiggins, a boy who has an extraordinary ability to make his wishes come true when eating his mother's mashed carrots. This was the first stop-motion animated series to be entirely produced in Canada."
+      },
+      {
+        "title": "McDonaldland",
+        "text": "McDonaldland was a fantasy world used in the marketing for McDonald's restaurants. McDonaldland was inhabited by Ronald McDonald and other characters. In addition to being used in advertising, the characters were used as the basis for equipment in the ``playplaces ''attached to some McDonald's. McDonaldland and the supporting characters were dropped from McDonald's marketing in 2003, but Ronald McDonald is still seen in commercials and in Happy Meal toys."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__691455_64006||1||For \"B\u00e2ton \u00e0 feu\", identify the following: country of origin.||w090461,w073136,w046385",
+    "question_id": "2hop__691455_64006",
+    "hop": 1,
+    "question": "For \"B\u00e2ton \u00e0 feu\", identify the following: country of origin.",
+    "passages": [
+      {
+        "title": "B\u00e2ton \u00e0 feu",
+        "text": "The B\u00e2ton \u00e0 feu, or Baston \u00e0 feu (French for \"Fire stick\"), is a type of hand cannon developed in the 14th century in Western Europe. This weapon type corresponds to the portable artillery of the second half of 14th century."
+      },
+      {
+        "title": "Ferfer (woreda)",
+        "text": "Ferfer () is one of the woredas in the Somali Region of Ethiopia, named after its major town, Ferfer. Part of the Gode Zone, Ferfer is bordered on the west by Mustahil, on the north by the Korahe Zone, and on the east and south by the Provisional Administrative Line with Somalia. Shebelle River is flowing through this woreda."
+      },
+      {
+        "title": "Buenaventura Ferreira",
+        "text": "Buenaventura Ferreira G\u00f3mez (born 4 July 1960 in Coronel Oviedo) is a Paraguayan former football striker or midfielder. He played his club football for Club Guaran\u00ed, Deportivo Cali of Colombia, Spain's CE Sabadell FC and Bolivian side Oriente Petrolero. He also played in Argentina for V\u00e9lez S\u00e1rsfield and Col\u00f3n de Santa Fe. Ferreira appeared as an international for Paraguay on several occasions, and was part of the squad that participated in the 1986 FIFA World Cup."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__691455_64006||2||as a result of the black death it is estimated that the population of Western Europe was reduced by||w081363,w075310,w075281",
+    "question_id": "2hop__691455_64006",
+    "hop": 2,
+    "question": "as a result of the black death it is estimated that the population of Western Europe was reduced by",
+    "passages": [
+      {
+        "title": "Consequences of the Black Death",
+        "text": "Consequences of the Black Death included a series of religious, social, and economic upheavals, which had profound effects on the course of European history. The Black Death was one of the most devastating pandemics in human history, peaking in Europe between 1347 and 1350 with 30% to 65% of the population killed. It reduced world population from an estimated 450 million to between 350 and 375 million. It took 80 and in some areas more than 150 years for Europe's population to recover."
+      },
+      {
+        "title": "Black Death",
+        "text": "The Black Death is thought to have originated in the arid plains of Central Asia, where it then travelled along the Silk Road, reaching Crimea by 1343. From there, it was most likely carried by Oriental rat fleas living on the black rats that were regular passengers on merchant ships. Spreading throughout the Mediterranean and Europe, the Black Death is estimated to have killed 30 -- 60% of Europe's total population. In total, the plague may have reduced the world population from an estimated 450 million down to 350 -- 375 million in the 14th century. The world population as a whole did not recover to pre-plague levels until the 17th century. The plague recurred occasionally in Europe until the 19th century."
+      },
+      {
+        "title": "Black Death",
+        "text": "The Black Death is thought to have originated in the arid plains of Central Asia, where it then travelled along the Silk Road, reaching Crimea by 1343. From there, it was most likely carried by Oriental rat fleas living on the black rats that were regular passengers on merchant ships. Spreading throughout the Mediterranean and Europe, the Black Death is estimated to have killed 30\u201360% of Europe's total population. In total, the plague reduced the world population from an estimated 450 million down to 350\u2013375 million in the 14th century. The world population as a whole did not recover to pre-plague levels until the 17th century. The plague recurred occasionally in Europe until the 19th century."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__567471_123283||1||For \"On Dangerous Ground\", identify the following: producer.||w086771,w086774,w057412",
+    "question_id": "2hop__567471_123283",
+    "hop": 1,
+    "question": "For \"On Dangerous Ground\", identify the following: producer.",
+    "passages": [
+      {
+        "title": "On Dangerous Ground",
+        "text": "On Dangerous Ground is a 1951 film noir directed by Nicholas Ray and produced by John Houseman. The screenplay was written by A. I. Bezzerides based on the novel \"Mad with Much Heart,\" by Gerald Butler. The drama features Ida Lupino, Robert Ryan, Ward Bond, and others."
+      },
+      {
+        "title": "On Dangerous Ground (1915 film)",
+        "text": "On Dangerous Ground is a 1915 American silent short film directed by Lucius Henderson. William Garwood stars with Violet Mersereau."
+      },
+      {
+        "title": "Dangerous (James Blunt song)",
+        "text": "\"Dangerous\" is a song by the British singer-songwriter James Blunt. It was released as the fifth single from his third studio album, \"Some Kind of Trouble\" on 26 July 2011. The song was written by James Blunt and Steve Robson."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__567471_123283||2||Where did John Houseman study or work?||w086740,w020321,w075516",
+    "question_id": "2hop__567471_123283",
+    "hop": 2,
+    "question": "Where did John Houseman study or work?",
+    "passages": [
+      {
+        "title": "John Houseman",
+        "text": "Houseman was born on September 22, 1902, in Bucharest, Romania, the son of May (n\u00e9e Davies) and Georges Haussmann, who ran a grain business. His mother was British, from a Christian family of Welsh and Irish descent. His father was an Alsatian-born Jew. He was educated in England at Clifton College, became a British subject, and worked in the grain trade in London before emigrating to the United States in 1925, where he took the stage name of John Houseman. He became a United States citizen in 1943."
+      },
+      {
+        "title": "Jacob Goodale Lipman",
+        "text": "Lipman was born in Friedrichstadt (now Jaunjelgava in Latvia) on November 18, 1874. Attending school in Moscow, he later attended the gymnasium in Orenburg. He and his family immigrated to the United States in 1888, quickly settling on a farm in Woodbine, New Jersey, where he learned about agriculture. In 1894, he enrolled into Rutgers College to study agricultural science and its founding principles, coming under the influence of E. V. Voorhees. He later attended Cornell University to study advanced chemistry and bacteriology. Lipman was appointed to the Rutgers New Jersey Agricultural Experiment Station in charge of its Department of Soil Chemistry and Bacteriology. Soon afterward, he became an instructor, then professor, of agricultural chemistry at nearby Rutgers College."
+      },
+      {
+        "title": "John Couchman",
+        "text": "Couchman was educated at Christ Church, Oxford. In 1933, 1934 and 1935 he was a member of the losing Oxford boat in the Boat Races. In 1936 he was a member of the crew of the eight which came fourth representing Great Britain at the 1936 Summer Olympics in Berlin."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__754826_7292||1||For \"Saxophonic\", identify the following: performer.||w091354,w021800,w063718",
+    "question_id": "2hop__754826_7292",
+    "hop": 1,
+    "question": "For \"Saxophonic\", identify the following: performer.",
+    "passages": [
+      {
+        "title": "Saxophonic",
+        "text": "Saxophonic is the seventh studio album by saxophone player Dave Koz. It was released by Capitol Records on October 7, 2003. The album peaked at number 2 on Billboard Jazz Albums chart."
+      },
+      {
+        "title": "Chris Biscoe",
+        "text": "Chris Biscoe (born 5 February 1947, Pensford, Somerset, England) is an English jazz multi-instrumentalist, a player of the alto, soprano, tenor and baritone saxophone, the alto clarinet, piccolo and flute. Biscoe is most notable for his work done with Mike Westbrook and the NYJO."
+      },
+      {
+        "title": "Kim-Erik Pedersen",
+        "text": "Kim-Erik Pedersen (born 26 April 1987 in Hamar, Norway) is a Norwegian artist and jazz musician (saxophone), known from bands like Jon Eberson / Kim-Erik Pedersen Quartet, Eberson Funk Ensemble, Andrea Rydin Berge Quintet and Anja Eline Skybakmoen."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__754826_7292||2||Along with Kenny G and Dave Koz , what artist was featured on smooth jazz stations?||w091349,w091342,w091358",
+    "question_id": "2hop__754826_7292",
+    "hop": 2,
+    "question": "Along with Kenny G and Dave Koz , what artist was featured on smooth jazz stations?",
+    "passages": [
+      {
+        "title": "A Smooth Jazz Christmas",
+        "text": "A Smooth Jazz Christmas is the sixth studio album by saxophone player Dave Koz. Koz's second holiday album was released by Capitol Records on September 25, 2001. Friends include David Benoit, Rick Braun, Kenny Loggins, Brenda Russell, and Peter White."
+      },
+      {
+        "title": "Adult contemporary music",
+        "text": "In its early years of existence, the smooth jazz format was considered to be a form of AC, although it was mainly instrumental, and related a stronger resemblance to the soft AC-styled music. For many years, artists like George Benson, Kenny G and Dave Koz had crossover hits that were played on both smooth jazz and soft AC stations."
+      },
+      {
+        "title": "The Dance (Dave Koz album)",
+        "text": "The Dance is the fifth studio album by saxophone player Dave Koz. It was released by Capitol Records on September 28, 1999. The album peaked at number 2 on Billboard Top Contemporary Jazz Albums chart. The album has been sold more than 500,000 copies and was certified Gold by the Recording Industry Association of America (RIAA)."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__75714_148696||1||who was the first govenor general of india||w055931,w068322,w035052",
+    "question_id": "2hop__75714_148696",
+    "hop": 1,
+    "question": "who was the first govenor general of india",
+    "passages": [
+      {
+        "title": "Governor-General of India",
+        "text": "Governors - General served at the pleasure of the sovereign, though the practice was to have them serve five - year terms. Governors - General could have their commission rescinded; and if one was removed, or left, a provisional governor - general was sometimes appointed until a new holder of the office could be chosen. The first Governor - General of British India was Warren Hastings, and the first Governor - General of independent India was Louis Mountbatten."
+      },
+      {
+        "title": "Satyendra Prasanna Sinha, 1st Baron Sinha",
+        "text": "Satyendra Prasanna Sinha, 1st Baron Sinha, KCSI, PC, KC, (24 March 1863 \u2013 4 March 1928) was a prominent lawyer and statesman in British India. He was the first Governor of Bihar and Orissa, first Indian Advocate-General of Bengal, first Indian to become a member of the Viceroy's executive Council and the first Indian to become a member of the British ministry. He is sometimes also referred as Satyendra Prasanno Sinha or Satyendra Prasad Sinha."
+      },
+      {
+        "title": "Governor-General of India",
+        "text": "The Governor - General of India (or, from 1858 to 1947, officially the Viceroy and Governor - General of India, commonly shortened to Viceroy of India) was originally the head of the British administration in India and, later, after Indian independence in 1947, the representative of the Indian head of state. The office was created in 1773, with the title of Governor - General of the Presidency of Fort William. The officer had direct control only over Fort William, but supervised other British East India Company officials in India. Complete authority over all of British India was granted in 1833, and the official came to be known as the ``Governor - General of India ''."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__75714_148696||2||What is the position of Warren Hastings ?||w020652,w019604,w095066",
+    "question_id": "2hop__75714_148696",
+    "hop": 2,
+    "question": "What is the position of Warren Hastings ?",
+    "passages": [
+      {
+        "title": "Warren Hastings",
+        "text": "Warren Hastings (6 December 1732\u00a0\u2013 22 August 1818), an English statesman, was the first Governor of the Presidency of Fort William (Bengal), the head of the Supreme Council of Bengal, and thereby the first \"de facto\" Governor-General of India from 1774 to 1785. In 1787, he was accused of corruption and impeached, but after a long trial, he was acquitted in 1795. He was made a Privy Counsellor in 1814."
+      },
+      {
+        "title": "Kenneth Warren (politician)",
+        "text": "He was educated at Aldenham School, Midsomer Norton Grammar School, King's College London and the London School of Economics. He served as Conservative Member of Parliament for Hastings from 1970\u20131983, and as Conservative Member of Parliament for Hastings and Rye from 1983 until he retired in 1992."
+      },
+      {
+        "title": "Impeachment of Warren Hastings",
+        "text": "The impeachment of Warren Hastings was a failed attempt between 1788 and 1795 to impeach the first Governor - General of India in the Parliament of Great Britain. Hastings was accused of misconduct during his time in Calcutta particularly relating to mismanagement and personal corruption. The prosecution was led by Edmund Burke and became a wider debate about the role of the East India Company and the expanding empire in India."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__599396_19320||1||For \"Javier Barros Sierra\", identify the following: employer.||w087580,w087581,w087576",
+    "question_id": "2hop__599396_19320",
+    "hop": 1,
+    "question": "For \"Javier Barros Sierra\", identify the following: employer.",
+    "passages": [
+      {
+        "title": "Javier Barros Sierra",
+        "text": "Javier Barros Sierra (1915-1971) was a Mexican engineer and Rector of the National Autonomous University of Mexico during the 1968 Tlatelolco massacre."
+      },
+      {
+        "title": "Javier Barros Sierra",
+        "text": "Born in Mexico city, he studied civil engineering at UNAM. He became president of the student society of the Faculty of Sciences in 1936 and University Counsellor in 1938. He taught for more than 20 years in the Escuela Nacional Preparatoria (a high school of UNAM) and the National School of Engineering (later Faculty of Engineering), of whom he was director from 1955 to 1958. He became Rector on May 5, 1966. During his rectorship, the government and the army entered Ciudad Universitaria, UNAM's main campus. In protest of these actions and the indiscriminate beating of UNAM's students, he resigned his post on September 23, 9 days before the massacre in Tlatelolco. He was reinstated as Rector after the liberation of CU, a post he held until May 5, 1970."
+      },
+      {
+        "title": "Juan Jos\u00e9 Barros",
+        "text": "Juan Jos\u00e9 Barros Araujo (born 24 June 1989 in Barranquilla, Colombia) is a Peruvian footballer. He currently plays for Uni\u00f3n Comercio in the Torneo Descentralizado."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__599396_19320||2||What worldwide ranking does National Autonomous University of Mexico hold?||w087531,w080632,w089315",
+    "question_id": "2hop__599396_19320",
+    "hop": 2,
+    "question": "What worldwide ranking does National Autonomous University of Mexico hold?",
+    "passages": [
+      {
+        "title": "Mexico City",
+        "text": "The National Autonomous University of Mexico (UNAM), located in Mexico City, is the largest university on the continent, with more than 300,000 students from all backgrounds. Three Nobel laureates, several Mexican entrepreneurs and most of Mexico's modern-day presidents are among its former students. UNAM conducts 50% of Mexico's scientific research and has presence all across the country with satellite campuses, observatories and research centres. UNAM ranked 74th in the Top 200 World University Ranking published by Times Higher Education (then called Times Higher Education Supplement) in 2006, making it the highest ranked Spanish-speaking university in the world. The sprawling main campus of the university, known as Ciudad Universitaria, was named a World Heritage Site by UNESCO in 2007."
+      },
+      {
+        "title": "Mexico City",
+        "text": "The second largest higher-education institution is the National Polytechnic Institute (IPN), which includes among many other relevant centers the Centro de Investigaci\u00f3n y de Estudios Avanzados (Cinvestav), where varied high-level scientific and technological research is done. Other major higher-education institutions in the city include the Metropolitan Autonomous University (UAM), the National School of Anthropology and History (ENAH), the Instituto Tecnol\u00f3gico Aut\u00f3nomo de M\u00e9xico (ITAM), the Monterrey Institute of Technology and Higher Education (3 campuses), the Universidad Panamericana (UP), the Universidad La Salle, the Universidad del Valle de Mexico (UVM), the Universidad An\u00e1huac, Simon Bolivar University (USB), the Alliant International University, the Universidad Iberoamericana, El Colegio de M\u00e9xico (Colmex), Escuela Libre de Derecho and the Centro de Investigaci\u00f3n y Docencia Econ\u00f3mica, (CIDE). In addition, the prestigious University of California maintains a campus known as \"Casa de California\" in the city. The Universidad Tecnol\u00f3gica de M\u00e9xico is also in Mexico City."
+      },
+      {
+        "title": "National Pedagogic University (Mexico)",
+        "text": "The National Pedagogic University ( - UPN) is Mexico's national university for teacher training. The main campus, directly adjacent to the Colegio de M\u00e9xico in Mexico City, hosts more than 5,000 students and is the largest of more than 70 UPN campuses nationwide. The university offers both undergraduate (licenciatura) and graduate programs of study."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__599396_19320||1||For \"Javier Barros Sierra\", identify the following: employer.||w087580,w087581,w018086",
+    "question_id": "2hop__599396_19320",
+    "hop": 1,
+    "question": "For \"Javier Barros Sierra\", identify the following: employer.",
+    "passages": [
+      {
+        "title": "Javier Barros Sierra",
+        "text": "Javier Barros Sierra (1915-1971) was a Mexican engineer and Rector of the National Autonomous University of Mexico during the 1968 Tlatelolco massacre."
+      },
+      {
+        "title": "Javier Barros Sierra",
+        "text": "Born in Mexico city, he studied civil engineering at UNAM. He became president of the student society of the Faculty of Sciences in 1936 and University Counsellor in 1938. He taught for more than 20 years in the Escuela Nacional Preparatoria (a high school of UNAM) and the National School of Engineering (later Faculty of Engineering), of whom he was director from 1955 to 1958. He became Rector on May 5, 1966. During his rectorship, the government and the army entered Ciudad Universitaria, UNAM's main campus. In protest of these actions and the indiscriminate beating of UNAM's students, he resigned his post on September 23, 9 days before the massacre in Tlatelolco. He was reinstated as Rector after the liberation of CU, a post he held until May 5, 1970."
+      },
+      {
+        "title": "Tucson, Arizona",
+        "text": "Much of Tucson's economic development has been centered on the development of the University of Arizona, which is currently the second largest employer in the city. Davis-Monthan Air Force Base, located on the southeastern edge of the city, also provides many jobs for Tucson residents. Its presence, as well as the presence of the US Army Intelligence Center (Fort Huachuca, the largest employer in the region in nearby Sierra Vista), has led to the development of a significant number of high-tech industries, including government contractors, in the area. The city of Tucson is also a major hub for the Union Pacific Railroad's Sunset Route that links the Los Angeles ports with the South/Southeast regions of the country."
+      }
+    ],
+    "reason": "p5_hop1_recovery"
+  },
+  {
+    "context_key": "2hop__66167_88526||1||who has the most points in a nba season||w023489,w087134,w095282",
+    "question_id": "2hop__66167_88526",
+    "hop": 1,
+    "question": "who has the most points in a nba season",
+    "passages": [
+      {
+        "title": "List of National Basketball Association annual scoring leaders",
+        "text": "Wilt Chamberlain holds the all - time records for total points scored (4,029) and points per game (50.4) in a season; both records were achieved in the 1961 -- 62 season. He also holds the rookie records for points per game when he averaged 37.6 points in the 1959 -- 60 season. Among active players, Kevin Durant has the highest point total (2,593) and the highest scoring average (32.0) in a season; both were achieved in the 2013 -- 14 season."
+      },
+      {
+        "title": "List of National Basketball Association annual scoring leaders",
+        "text": "At 21 years and 197 days, Durant is the youngest scoring leader in NBA history, averaging 30.1 points in the 2009 -- 10 season. Russell Westbrook led the league with an average of 31.6 points in the 2016 -- 17 season, when he also became the second NBA player to average a triple - double in a season. The most recent champion is James Harden."
+      },
+      {
+        "title": "List of highest-scoring NBA games",
+        "text": "The highest - scoring regular season game is the triple - overtime game between the Detroit Pistons and the Denver Nuggets on December 13, 1983. The two teams combined to score 370 points, with the Pistons defeating the Nuggets 186 -- 184. An NBA - record four players scored over 40 points in the game, including the Nuggets' Kiki Vandeweghe with a game - high 51. The two teams also set several other NBA records, including the most points scored by one team (186 points), the most points scored by a losing team (184), the most field goals by two teams (142), most field goals by one team (74) and most assists by two teams (93)."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__66167_88526||2||who was picked before Wilt Chamberlain in the nba draft||w029764,w023862,w029769",
+    "question_id": "2hop__66167_88526",
+    "hop": 2,
+    "question": "who was picked before Wilt Chamberlain in the nba draft",
+    "passages": [
+      {
+        "title": "1984 NBA draft",
+        "text": "The Houston Rockets used their first pick to draft Akeem Olajuwon, a junior center from the University of Houston. The Nigerian - born Olajuwon became the second foreign - born player to be drafted first overall, after Mychal Thompson from the Bahamas in 1978. The Portland Trail Blazers used the second overall pick to draft Sam Bowie from the University of Kentucky. The Chicago Bulls used the third pick to draft Naismith and Wooden College Player of the Year Michael Jordan from the University of North Carolina. Jordan went on to win the Rookie of the Year Award and was also selected to the All - NBA Second Team in his rookie season. Jordan's teammate at North Carolina, Sam Perkins, was drafted fourth by the Dallas Mavericks. Charles Barkley, a junior forward from Auburn University, was drafted fifth by the Philadelphia 76ers."
+      },
+      {
+        "title": "NBA high school draftees",
+        "text": "In the early years of the NBA draft, a player had to finish his four - year college eligibility to be eligible for selection. Reggie Harding, who had graduated from high school but did not enroll in a college, became the first player drafted out of high school when the Detroit Pistons selected him in the fourth round of the 1962 draft. However, the NBA rules at that time prohibited a high school player to play in the league until one year after his high school class graduated. Thus, he spent a year playing in a minor basketball league before he was drafted again in the 1963 draft by the Pistons. He finally entered the league in the 1963 -- 64 season and played four seasons in the NBA and American Basketball Association (ABA)."
+      },
+      {
+        "title": "2007 NBA draft",
+        "text": "Freshman Greg Oden from Ohio State University was drafted first overall by the Portland Trail Blazers, who won the draft lottery. However, he missed the 2007 -- 08 season due to microfracture surgery on his right knee during the pre-season. Another freshman, Kevin Durant, was drafted second overall from the University of Texas by the Seattle SuperSonics, and went on to win the Rookie of the Year Award for the 2007 -- 08 season. Oden and Durant became the first freshmen to be selected with the top two picks in the draft. Al Horford, the son of former NBA player Tito Horford, was drafted third by the Atlanta Hawks. Of the three top picks, Durant and Horford were able to enjoy solid All - Star careers, while Oden was beset by numerous microfracture surgeries on both knees that limited him to only 82 games from 2008 to 2010."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__66167_88526||2||who was picked before Wilt Chamberlain in the nba draft||w022338,w095179,w000549",
+    "question_id": "2hop__66167_88526",
+    "hop": 2,
+    "question": "who was picked before Wilt Chamberlain in the nba draft",
+    "passages": [
+      {
+        "title": "List of first overall NBA draft picks",
+        "text": "China's Yao Ming (2002) and Italy's Andrea Bargnani (2006) are the only two players without competitive experience in the United States to be drafted first overall. Eleven other international players with U.S. college experience have been drafted first overall -- Mychal Thompson (Bahamas) in 1978, Hakeem Olajuwon (Nigeria) in 1984, Patrick Ewing (Jamaica) in 1985, Tim Duncan (U.S. Virgin Islands) in 1997, Michael Olowokandi (Nigeria) in 1998, Andrew Bogut (Australia) in 2005, Kyrie Irving (Australia) in 2011, Anthony Bennett (Canada) in 2013, Andrew Wiggins (Canada) in 2014, Ben Simmons (Australia) in 2016, and Deandre Ayton (Bahamas) in 2018. Duncan is an American citizen, but is considered an ``international ''player by the NBA because he was not born in one of the fifty states or the District of Columbia. Ewing had dual Jamaican - American citizenship when he was drafted and Irving and Simmons had dual Australian - American citizenship when they were drafted."
+      },
+      {
+        "title": "2008 NBA draft",
+        "text": "For the first time in draft history the first three draft picks were all freshmen. The Chicago Bulls used the first overall pick to draft Chicago native Derrick Rose from the University of Memphis, who later went on to win the NBA Rookie of the Year Award, making him the first player to be drafted first overall and to win Rookie of the Year since LeBron James in 2003. The Miami Heat used the second pick to draft Michael Beasley from Kansas State University, and the Minnesota Timberwolves used the third pick to draft O. J. Mayo from University of Southern California. With five players taken in the draft, the University of Kansas tied University of Connecticut (2006) and University of Florida (2007) for the record with the most players selected in the first two rounds of an NBA draft. Another record was set when twelve freshmen were drafted, ten of whom were drafted in the first round. Of the players drafted, 29 are forwards, 19 are guards, and 12 are centers."
+      },
+      {
+        "title": "Philadelphia 76ers",
+        "text": "The 76ers have had a rich history, with many of the greatest players in NBA history having played for the organization, including Wilt Chamberlain, Hal Greer, Billy Cunningham, Julius Erving, Moses Malone, Charles Barkley, and Allen Iverson. They have won three NBA championships, with their first coming as the Syracuse Nationals in 1955. The second title came in the 1966 -- 67 season, a team which was led by Chamberlain. The third title came in the 1982 -- 83 season, won by a team led by Erving and Malone. The 76ers have only been back to the NBA Finals once since then: in 2001, when they lost to the Los Angeles Lakers 4 games to 1."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__315246_88622||1||For \"Simon\", identify the following: developer.||w088989,w100002,w024179",
+    "question_id": "2hop__315246_88622",
+    "hop": 1,
+    "question": "For \"Simon\", identify the following: developer.",
+    "passages": [
+      {
+        "title": "Simon (cipher)",
+        "text": "Simon is a family of lightweight block ciphers publicly released by the National Security Agency (NSA) in June 2013. Simon has been optimized for performance in hardware implementations, while its sister algorithm, Speck, has been optimized for software implementations."
+      },
+      {
+        "title": "Lockroy",
+        "text": "Born in Turin as the son of Baron General Henri Simon, who forbade his son's use of his surname in an artistic career, Joseph-Philippe Simon began as an actor under the pseudonym Lockroy at the Od\u00e9on-Th\u00e9\u00e2tre de l'Europe and the Com\u00e9die-Fran\u00e7aise in Paris before devoting himself entirely to writing. For a few months in 1848 he served as provisional administrator of the Com\u00e9die-Fran\u00e7aise."
+      },
+      {
+        "title": "Simon Wills",
+        "text": "Simon Wills (born 3 October 1976 in Auckland, New Zealand) is a former racing driver who currently runs a graphic design business."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__315246_88622||2||who is the head of National Security Agency (NSA)||w023900,w079781,w088970",
+    "question_id": "2hop__315246_88622",
+    "hop": 2,
+    "question": "who is the head of National Security Agency (NSA)",
+    "passages": [
+      {
+        "title": "National Security Advisor (United States)",
+        "text": "The Assistant to the President for National Security Affairs (APNSA), commonly referred to as the National Security Advisor (NSA) or at times informally termed the NSC Advisor, is a senior aide in the Executive Office of the President, based at the West Wing of the White House, who serves as the chief in - house advisor to the President of the United States on national security issues. The National Security Advisor is appointed by the President and does not require confirmation by the Senate, but an appointment of a three or four - star general to the role requires Senate reconfirmation of military rank."
+      },
+      {
+        "title": "Director of National Intelligence",
+        "text": "Director of National Intelligence of the United States of America Seal of the Director of National Intelligence Incumbent Dan Coats since March 16, 2017 United States Intelligence Community Member of Cabinet - level, National Security Council Reports to The President Seat Washington, D.C. Appointer The President with Senate advice and consent Term length Appointed Precursor Director of Central Intelligence (CIA) Formation April 22, 2005; 12 years ago (2005 - 04 - 22) First holder John Negroponte Deputy Principal Deputy Director Susan M. Gordon Website www.dni.gov"
+      },
+      {
+        "title": "Director of the National Security Agency",
+        "text": "# Director Photo Service Term President (s) served under MG Ralph Canine USA 1952 -- 1956 Harry S. Truman Dwight D. Eisenhower Lt Gen John Samford USAF 1956 -- 1960 Dwight D. Eisenhower VADM Laurence Frost USN 1960 -- 1962 Dwight D. Eisenhower John F. Kennedy Lt Gen Gordon Blake USAF 1962 -- 1965 John F. Kennedy Lyndon B. Johnson LTG Marshall Carter USA 1965 -- 1969 Lyndon B. Johnson Richard Nixon 6 VADM Noel Gayler USN 1969 -- 1972 Richard Nixon 7 Lt Gen Samuel C. Phillips USAF 1972 -- 1973 Richard Nixon 8 Lt Gen Lew Allen USAF 1973 -- 1977 Richard Nixon Gerald Ford Jimmy Carter 9 VADM Bobby Ray Inman USN 1977 -- 1981 Jimmy Carter Ronald Reagan 10 Lt Gen Lincoln Faurer USAF 1981 -- 1985 Ronald Reagan 11 LTG William Odom USA 1985 -- 1988 Ronald Reagan 12 VADM William Studeman USN 1988 -- 1992 Ronald Reagan George H.W. Bush 13 VADM John M. McConnell USN 1992 -- 1996 George H.W. Bush Bill Clinton 14 Lt Gen Kenneth A. Minihan USAF 1996 -- 1999 Bill Clinton 15 Lt Gen Michael Hayden USAF 1999 -- 2005 Bill Clinton George W. Bush 16 LTG / GEN Keith B. Alexander USA August 1, 2005 -- March 28, 2014 George W. Bush Barack Obama 17 ADM Michael S. Rogers USN April 2, 2014 -- present Barack Obama Donald Trump"
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__6750_6733||1||What form is innovative?||w097037,w093447,w045564",
+    "question_id": "2hop__6750_6733",
+    "hop": 1,
+    "question": "What form is innovative?",
+    "passages": [
+      {
+        "title": "Architecture",
+        "text": "Vernacular architecture became increasingly ornamental. House builders could use current architectural design in their work by combining features found in pattern books and architectural journals."
+      },
+      {
+        "title": "Avant-garde",
+        "text": "The avant - garde (from French, ``advance guard ''or`` vanguard'', literally ``fore - guard '') are people or works that are experimental, radical, or unorthodox with respect to art, culture, or society. It may be characterized by nontraditional, aesthetic innovation and initial unacceptability, and it may offer a critique of the relationship between producer and consumer."
+      },
+      {
+        "title": "Intellectual property",
+        "text": "A patent is a form of right granted by the government to an inventor, giving the owner the right to exclude others from making, using, selling, offering to sell, and importing an invention for a limited period of time, in exchange for the public disclosure of the invention. An invention is a solution to a specific technological problem, which may be a product or a process and generally has to fulfil three main requirements: it has to be new, not obvious and there needs to be an industrial applicability.:17"
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__6750_6733||2||To what division does avant-garde belong?||w093447,w064603,w022879",
+    "question_id": "2hop__6750_6733",
+    "hop": 2,
+    "question": "To what division does avant-garde belong?",
+    "passages": [
+      {
+        "title": "Avant-garde",
+        "text": "The avant - garde (from French, ``advance guard ''or`` vanguard'', literally ``fore - guard '') are people or works that are experimental, radical, or unorthodox with respect to art, culture, or society. It may be characterized by nontraditional, aesthetic innovation and initial unacceptability, and it may offer a critique of the relationship between producer and consumer."
+      },
+      {
+        "title": "Russian avant-garde",
+        "text": "The Russian avant-garde was a large, influential wave of avant-garde modern art that flourished in Russian Empire and Soviet Union, approximately from 1890 to 1930\u2014although some have placed its beginning as early as 1850 and its end as late as 1960. The term covers many separate, but inextricably related, art movements that flourished at the time; namely Suprematism, Constructivism, Russian Futurism, Cubo-Futurism, Zaum and Neo-primitivism. Given that many avant-garde artists involved were born, grew up and active in what is present day Belarus and Ukraine (including Kazimir Malevich, Aleksandra Ekster, Vladimir Tatlin, Wassily Kandinsky, David Burliuk, Alexander Archipenko), they are also attributed to the Ukrainian avant-garde."
+      },
+      {
+        "title": "Post-punk",
+        "text": "Post-punk is a heterogeneous type of rock music that emerged in the wake of the punk movement of the 1970s. Drawing inspiration from elements of punk rock while departing from its musical conventions and wider cultural affiliations, post-punk music was marked by varied, experimentalist sensibilities and its \"conceptual assault\" on rock tradition. Artists embraced electronic music, black dance styles and the avant-garde, as well as novel recording technology and production techniques. The movement also saw the frequent intersection of music with art and politics, as artists liberally drew on sources such as critical theory, cinema, performance art and modernist literature. Accompanying these musical developments were subcultures that produced visual art, multimedia performances, independent record labels and fanzines in conjunction with the music."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__6750_6733||2||To what division does avant-garde belong?||w093447,w064603,w087111",
+    "question_id": "2hop__6750_6733",
+    "hop": 2,
+    "question": "To what division does avant-garde belong?",
+    "passages": [
+      {
+        "title": "Avant-garde",
+        "text": "The avant - garde (from French, ``advance guard ''or`` vanguard'', literally ``fore - guard '') are people or works that are experimental, radical, or unorthodox with respect to art, culture, or society. It may be characterized by nontraditional, aesthetic innovation and initial unacceptability, and it may offer a critique of the relationship between producer and consumer."
+      },
+      {
+        "title": "Russian avant-garde",
+        "text": "The Russian avant-garde was a large, influential wave of avant-garde modern art that flourished in Russian Empire and Soviet Union, approximately from 1890 to 1930\u2014although some have placed its beginning as early as 1850 and its end as late as 1960. The term covers many separate, but inextricably related, art movements that flourished at the time; namely Suprematism, Constructivism, Russian Futurism, Cubo-Futurism, Zaum and Neo-primitivism. Given that many avant-garde artists involved were born, grew up and active in what is present day Belarus and Ukraine (including Kazimir Malevich, Aleksandra Ekster, Vladimir Tatlin, Wassily Kandinsky, David Burliuk, Alexander Archipenko), they are also attributed to the Ukrainian avant-garde."
+      },
+      {
+        "title": "Ellahy Amen Records",
+        "text": "Ellahy Amen Records is an American-French independent avant-garde record label, launched in 2002 by former Pigface member and experimental/avant-garde musician Leila Bela. The record label is based both in Paris, France and Austin, Texas, United States. Currently, the label has three artists signed to the roster."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__671664_646310||1||For \"Red Cross\", identify the following: located in the administrative territorial entity.||w088360,w091979,w084070",
+    "question_id": "2hop__671664_646310",
+    "hop": 1,
+    "question": "For \"Red Cross\", identify the following: located in the administrative territorial entity.",
+    "passages": [
+      {
+        "title": "Red Cross, North Carolina",
+        "text": "Red Cross is a town in Stanly County, North Carolina, United States. The population was 742 as of the 2010 Census."
+      },
+      {
+        "title": "Reden\u00e7\u00e3o, Cear\u00e1",
+        "text": "Reden\u00e7\u00e3o is a municipality in the state of Cear\u00e1, in the Northeast region of Brazil. located 55\u00a0km away from Fortaleza, the capital of the state. Reden\u00e7\u00e3o in Portuguese means redemption, and the city has this name because it was the first city in Brazil that abolished its slaves."
+      },
+      {
+        "title": "Kiri Territory",
+        "text": "Kiri Territory is an administrative region in the Mai-Ndombe District of Bandundu Province, Democratic Republic of the Congo. The headquarters is the town of Kiri."
+      }
+    ],
+    "reason": "r00_calibration"
+  }
+]

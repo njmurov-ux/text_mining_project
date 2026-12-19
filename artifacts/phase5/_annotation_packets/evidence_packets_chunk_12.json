@@ -1,0 +1,1220 @@
+[
+  {
+    "context_key": "2hop__373759_136043||2||What is Don Johnson named after?||w008391,w096280,w024675",
+    "question_id": "2hop__373759_136043",
+    "hop": 2,
+    "question": "What is Don Johnson named after?",
+    "passages": [
+      {
+        "title": "Robert Johnson",
+        "text": "Robert Leroy Johnson (May 8, 1911 -- August 16, 1938) was an American blues singer - songwriter and musician. His landmark recordings in 1936 and 1937 display a combination of singing, guitar skills, and songwriting talent that has influenced later generations of musicians. Johnson's poorly documented life and death at age 27 have given rise to much legend. One Faustian myth says that he sold his soul to the devil at a local crossroads of Mississippi highways to achieve success. As an itinerant performer who played mostly on street corners, in juke joints, and at Saturday night dances, Johnson had little commercial success or public recognition in his lifetime."
+      },
+      {
+        "title": "Don J. Jenkins",
+        "text": "Don J. Jenkins (born April 18, 1948) is a former United States Army soldier and a recipient of the United States military's highest decoration\u2014the Medal of Honor\u2014for his actions in the Vietnam War."
+      },
+      {
+        "title": "Heartbeat (Don Johnson song)",
+        "text": "\"Heartbeat\" is a 1986 song by Don Johnson. It was released as a single and included on the album of the same name. It became an international hit, peaking at number five on the \"Billboard\" Hot 100, and charting highly in many European countries."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__373759_136043||2||What is Don Johnson named after?||w024644,w024675,w011107",
+    "question_id": "2hop__373759_136043",
+    "hop": 2,
+    "question": "What is Don Johnson named after?",
+    "passages": [
+      {
+        "title": "Lyndon B. Johnson",
+        "text": "Lyndon Baines Johnson (/ \u02c8l\u026and\u0259n \u02c8be\u026anz /; August 27, 1908 -- January 22, 1973), often referred to by his initials LBJ, was an American politician who served as the 36th President of the United States from 1963 to 1969, assuming the office after having served as the 37th Vice President of the United States from 1961 to 1963. A Democrat from Texas, he also served as a United States Representative and as the Majority Leader in the United States Senate. Johnson is one of only four people who have served in all four federal elected positions."
+      },
+      {
+        "title": "Heartbeat (Don Johnson song)",
+        "text": "\"Heartbeat\" is a 1986 song by Don Johnson. It was released as a single and included on the album of the same name. It became an international hit, peaking at number five on the \"Billboard\" Hot 100, and charting highly in many European countries."
+      },
+      {
+        "title": "Johnson & Johnson",
+        "text": "Johnson & Johnson is an American multinational medical devices, pharmaceutical and consumer packaged goods manufacturing company founded in 1886. Its common stock is a component of the Dow Jones Industrial Average and the company is listed among the Fortune 500."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__543853_124498||1||For \"Labo M\", identify the following: performer.||w085823,w042150,w025069",
+    "question_id": "2hop__543853_124498",
+    "hop": 1,
+    "question": "For \"Labo M\", identify the following: performer.",
+    "passages": [
+      {
+        "title": "Labo M",
+        "text": "Labo M (2003) is the third studio album by French singer-songwriter Matthieu Chedid in his persona as -M-. It's an all-instrumental work which, considering that one of -M-'s trademarks had previously been his inventive wordplay, caused some degree of discontent amongst parts of his fan base. Remarkably successful for an instrumental work, the album entered the French charts at number 27 but proved to be a stopgap with the full studio album \"Qui de nous deux\" appearing later the same year."
+      },
+      {
+        "title": "Matthieu Chedid",
+        "text": "Matthieu Chedid (born 21 December 1971), better known by his stage name -M-, is a French rock singer-songwriter and guitar player. He holds the gold place in number of Victoires de la Musique awards, with 13 awards ."
+      },
+      {
+        "title": "Va\u00ef",
+        "text": "Adil Takhssait, better known by his stage names Va\u00ef, also M\u00e9lo or M\u00e9lopsy, is a Canadian rap and hip hop musician of Moroccan origin. Adil Takhssait was born 24 April 1979 in Paris, France, in a Moroccan family and immigrated to Canada in 1993, and established himself in Montreal. He is an author, composer and performer. He is signed to K.Pone.Inc record label."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__543853_124498||2||The father of -M- is whom?||w085822,w009870,w038586",
+    "question_id": "2hop__543853_124498",
+    "hop": 2,
+    "question": "The father of -M- is whom?",
+    "passages": [
+      {
+        "title": "Louis Chedid",
+        "text": "Louis Chedid is the son of the writer Andr\u00e9e Chedid and the father of Matthieu Chedid (better known as -M-)."
+      },
+      {
+        "title": "Child Is Father of the Man",
+        "text": "``Child is father of the man ''is an idiom originating from the poem`` My Heart Leaps Up'' by William Wordsworth. In a 1966 interview, Wilson mistakenly attributed it to Karl Menninger, and added that the saying had fascinated him. There exist many different interpretations of the phrase, the most popular of which is man being the product of habits and behavior developed in youth. According to collaborator Van Dyke Parks, he brought up the idiom to Wilson."
+      },
+      {
+        "title": "M (Peter Robb book)",
+        "text": "M is a book by Australian author Peter Robb about the Italian painter Michelangelo Merisi da Caravaggio. First published in 1998 in Australia by Duffy & Snellgrove, the book provoked controversy on its being published in Britain in 2000."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__65202_712629||1||who does the british virgin islands belong to||w094705,w054990,w047777",
+    "question_id": "2hop__65202_712629",
+    "hop": 1,
+    "question": "who does the british virgin islands belong to",
+    "passages": [
+      {
+        "title": "British Virgin Islands",
+        "text": "Virgin Islands Flag Coat of arms Motto: ``Vigilate ''(Latin)`` Be Vigilant'' Anthem: ``God Save the Queen ''Territorial song:`` Oh, Beautiful Virgin Islands'' Location of British Virgin Islands (circled in red) Status British Overseas Territory Capital and largest city Road Town 18 \u00b0 25.883 \u2032 N 64 \u00b0 37.383 \u2032 W \ufeff / \ufeff 18.431383 \u00b0 N 64.623050 \u00b0 W \ufeff / 18.431383; - 64.623050 Official languages English Ethnic groups 76.5% Black 7% White 5% Hispanic 5% Multiracial 2% East Indian 4.5% Other Demonym Virgin Islander Government Parliamentary dependency under constitutional monarchy Monarch Elizabeth II Governor Augustus Jaspert Deputy Governor V. Inez Archibald Premier Orlando Smith Responsible Minister (UK) Tariq Ahmad, Baron Ahmad of Wimbledon Legislature House of Assembly Established as a dependency of the United Kingdom Separate 1960 Autonomy 1967 Area Total 153 km (59 sq mi) Water (%) 1.6 Population 2010 census 28,054 (212th) Density 260 / km (673.4 / sq mi) (68th) GDP (PPP) estimate Total $853.4 million Per capita $43,366 Currency United States dollar (USD) Time zone AST (UTC - 4) Drives on the left Calling code + 1 - 284 ISO 3166 code VG Internet TLD. vg Source for all ethnic groups including labels: 2010 Census of Population For the Overseas Territories."
+      },
+      {
+        "title": "British Empire",
+        "text": "Britain retains sovereignty over 14 territories outside the British Isles.   In 1983, the British Nationality Act 1981 renamed the existing Crown Colonies as \"British Dependent Territories\", and in 2002 they were renamed the British Overseas Territories. Three are uninhabited except for transient military or scientific personnel; the remaining eleven are self-governing to varying degrees and are reliant on the UK for foreign relations and defence. The British government has stated its willingness to assist any Overseas Territory that wishes to proceed to independence, where that is an option, and three territories have specifically voted to remain under British sovereignty (Bermuda in 1995, Gibraltar in 2002 and the Falkland Islands in 2013).British sovereignty of several of the overseas territories is disputed by their geographical neighbours: Gibraltar is claimed by Spain, the Falkland Islands and South Georgia and the South Sandwich Islands are claimed by Argentina, and the British Indian Ocean Territory is claimed by Mauritius and Seychelles. The British Antarctic Territory is subject to overlapping claims by Argentina and Chile, while many countries do not recognise any territorial claims in Antarctica.Most former British colonies and protectorates are among the 52 member states of the Commonwealth of Nations, a non-political, voluntary association of equal members, comprising a population of around 2.2 billion people. Sixteen Commonwealth realms voluntarily continue to share the British monarch, Queen Elizabeth II, as their head of state. These sixteen nations are distinct and equal legal entities \u2013 the United Kingdom, Australia, Canada, New Zealand, Antigua and Barbuda, The Bahamas, Barbados, Belize, Grenada, Jamaica, Papua New Guinea, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, Solomon Islands and Tuvalu."
+      },
+      {
+        "title": "United States Virgin Islands",
+        "text": "The United States Virgin Islands (USVI; also called the American Virgin Islands), officially the Virgin Islands of the United States, is a group of islands in the Caribbean and an unincorporated and organized territory of the United States. The islands are geographically part of the Virgin Islands archipelago and are located in the Leeward Islands of the Lesser Antilles."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__65202_712629||2||For \"The British Virgin Islands belong to the United Kingdom as a British Overseas Territory.\", identify the following: spouse.||w094705,w054990,w062281",
+    "question_id": "2hop__65202_712629",
+    "hop": 2,
+    "question": "For \"The British Virgin Islands belong to the United Kingdom as a British Overseas Territory.\", identify the following: spouse.",
+    "passages": [
+      {
+        "title": "British Virgin Islands",
+        "text": "Virgin Islands Flag Coat of arms Motto: ``Vigilate ''(Latin)`` Be Vigilant'' Anthem: ``God Save the Queen ''Territorial song:`` Oh, Beautiful Virgin Islands'' Location of British Virgin Islands (circled in red) Status British Overseas Territory Capital and largest city Road Town 18 \u00b0 25.883 \u2032 N 64 \u00b0 37.383 \u2032 W \ufeff / \ufeff 18.431383 \u00b0 N 64.623050 \u00b0 W \ufeff / 18.431383; - 64.623050 Official languages English Ethnic groups 76.5% Black 7% White 5% Hispanic 5% Multiracial 2% East Indian 4.5% Other Demonym Virgin Islander Government Parliamentary dependency under constitutional monarchy Monarch Elizabeth II Governor Augustus Jaspert Deputy Governor V. Inez Archibald Premier Orlando Smith Responsible Minister (UK) Tariq Ahmad, Baron Ahmad of Wimbledon Legislature House of Assembly Established as a dependency of the United Kingdom Separate 1960 Autonomy 1967 Area Total 153 km (59 sq mi) Water (%) 1.6 Population 2010 census 28,054 (212th) Density 260 / km (673.4 / sq mi) (68th) GDP (PPP) estimate Total $853.4 million Per capita $43,366 Currency United States dollar (USD) Time zone AST (UTC - 4) Drives on the left Calling code + 1 - 284 ISO 3166 code VG Internet TLD. vg Source for all ethnic groups including labels: 2010 Census of Population For the Overseas Territories."
+      },
+      {
+        "title": "British Empire",
+        "text": "Britain retains sovereignty over 14 territories outside the British Isles.   In 1983, the British Nationality Act 1981 renamed the existing Crown Colonies as \"British Dependent Territories\", and in 2002 they were renamed the British Overseas Territories. Three are uninhabited except for transient military or scientific personnel; the remaining eleven are self-governing to varying degrees and are reliant on the UK for foreign relations and defence. The British government has stated its willingness to assist any Overseas Territory that wishes to proceed to independence, where that is an option, and three territories have specifically voted to remain under British sovereignty (Bermuda in 1995, Gibraltar in 2002 and the Falkland Islands in 2013).British sovereignty of several of the overseas territories is disputed by their geographical neighbours: Gibraltar is claimed by Spain, the Falkland Islands and South Georgia and the South Sandwich Islands are claimed by Argentina, and the British Indian Ocean Territory is claimed by Mauritius and Seychelles. The British Antarctic Territory is subject to overlapping claims by Argentina and Chile, while many countries do not recognise any territorial claims in Antarctica.Most former British colonies and protectorates are among the 52 member states of the Commonwealth of Nations, a non-political, voluntary association of equal members, comprising a population of around 2.2 billion people. Sixteen Commonwealth realms voluntarily continue to share the British monarch, Queen Elizabeth II, as their head of state. These sixteen nations are distinct and equal legal entities \u2013 the United Kingdom, Australia, Canada, New Zealand, Antigua and Barbuda, The Bahamas, Barbados, Belize, Grenada, Jamaica, Papua New Guinea, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, Solomon Islands and Tuvalu."
+      },
+      {
+        "title": "British Empire",
+        "text": "Britain retains sovereignty over 14 territories outside the British Isles, which were renamed the British Overseas Territories in 2002. Some are uninhabited except for transient military or scientific personnel; the remainder are self-governing to varying degrees and are reliant on the UK for foreign relations and defence. The British government has stated its willingness to assist any Overseas Territory that wishes to proceed to independence, where that is an option. British sovereignty of several of the overseas territories is disputed by their geographical neighbours: Gibraltar is claimed by Spain, the Falkland Islands and South Georgia and the South Sandwich Islands are claimed by Argentina, and the British Indian Ocean Territory is claimed by Mauritius and Seychelles. The British Antarctic Territory is subject to overlapping claims by Argentina and Chile, while many countries do not recognise any territorial claims in Antarctica."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__532383_768138||1||For \"Nothin' My Love Can't Fix\", identify the following: performer.||w004107,w030100,w013184",
+    "question_id": "2hop__532383_768138",
+    "hop": 1,
+    "question": "For \"Nothin' My Love Can't Fix\", identify the following: performer.",
+    "passages": [
+      {
+        "title": "Nothin' My Love Can't Fix",
+        "text": "\"Nothin' My Love Can't Fix\" is an R&B/new jack swing-styled pop single from American actor and singer Joey Lawrence, and is the first single from his self-titled debut album, released on February 9, 1993."
+      },
+      {
+        "title": "Can't Be Tamed (song)",
+        "text": "\"Can't Be Tamed\" is a song by American recording artist Miley Cyrus for her third studio album of the same name (2010). It was released on May 18, 2010 by Hollywood Records as the lead single from the record. The song was written by Cyrus, Antonina Armato, and Tim James. A Rockangeles remix version featuring rapper Lil Jon was included as a bonus track on digital editions of the album. According to Cyrus, \"Can't Be Tamed\" describes a desire to break out and experience freedom. The song's lyrics deal with the themes of freedom and self-expression."
+      },
+      {
+        "title": "My Love (Lionel Richie song)",
+        "text": "\"My Love\" is the title of a 1983 hit song by the American singer-songwriter Lionel Richie. It was the third single released off Richie's self-titled debut solo album. The song features harmony backing vocals by country music singer Kenny Rogers. It reached the Top 10 on three notable \"Billboard\" magazine charts in the spring of 1983: on the pop chart, the song peaked at # 5; on the adult contemporary chart, the song spent four weeks at # 1; and on the R&B chart, the song topped out at # 6. \"My Love\" was not among Richie's more successful singles in the United Kingdom, where it only managed # 70 on the UK Singles Chart. In Canada in peaked on the RPM Singles chart at #28."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__532383_768138||2||For \"Joey Lawrence\", identify the following: sibling.||w088597,w007649,w088585",
+    "question_id": "2hop__532383_768138",
+    "hop": 2,
+    "question": "For \"Joey Lawrence\", identify the following: sibling.",
+    "passages": [
+      {
+        "title": "Joey Potter",
+        "text": "``Joey Potter is a headstrong, vibrant, wily, sultry, and determined go - getter. And yet, in a gloriously contradictory manner, in spite of her tough - as - nails exterior demeanor, Joey's also a frail, sometimes uncertain, emotionally sensitive, in - need - of - love person '', said the show's official book. Joey, named for Jo in Little Women, for years had been climbing in Dawson's bedroom window and platonically sharing his bed. Joey's mother had died from cancer when Joey was thirteen and her father, Mike (Gareth Williams), was in prison for`` conspiracy to traffic in marijuana in excess of 10,000 pounds.'' Her harried, unmarried, and very pregnant sister, Bessie (Nina Repeta), about ten years older than Joey, was raising her while running the Ice House restaurant, where Joey worked as a waitress. GQ described Joey as ``kind of an uptight fussbudget -- one who's always twisted up over doing the right thing and bungling - up ways to hook up with her crush and across the creek neighbor, Dawson. ''"
+      },
+      {
+        "title": "Sibling Rivalry (Family Guy)",
+        "text": "``Sibling Rivalry ''is the 22nd episode of the fourth season of the animated comedy series Family Guy. It originally aired on Fox in the United States on March 26, 2006. The episode follows Stewie as he battles with his half - brother, Bertram (voiced by Wallace Shawn), who is born to two lesbians after Peter donates sperm. Meanwhile, Lois begins excessive eating after Peter undergoes a vasectomy and loses his interest in sex."
+      },
+      {
+        "title": "Melissa & Joey",
+        "text": "Melissa & Joey is an American sitcom television series starring Melissa Joan Hart and Joey Lawrence that aired for four seasons between 2010 and 2015 on ABC Family (now Freeform). The series follows local politician Mel Burke (Hart) and Joe Longo (Lawrence), whom Mel hires to look after her niece Lennox Scanlon (Taylor Spreitler) and nephew Ryder Scanlon (Nick Robinson) after a Ponzi scheme leaves Joe broke."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__532383_768138||2||For \"Joey Lawrence\", identify the following: sibling.||w088591,w088585,w093094",
+    "question_id": "2hop__532383_768138",
+    "hop": 2,
+    "question": "For \"Joey Lawrence\", identify the following: sibling.",
+    "passages": [
+      {
+        "title": "Gimme a Break!",
+        "text": "The sitcom takes place in Glenlawn, a fictional California suburb (certain episodes differ as to of what California city suburb was Glenlawn). Nellie Ruth ``Nell ''Harper (Nell Carter) agrees to look after the Kanisky household as a special favor to her dying friend Margaret Huffman Kanisky (played in flashback by Sharon Spelman), who was the wife of police chief Carl Kanisky (Dolph Sweet), serving as a parental figure to the Chief's three teenage daughters, Katie (Kari Michaelsen), Julie (Lauri Hendler), and Samantha (Lara Jill Miller). A foster son, Joey (Joey Lawrence), was added to the Kanisky household in Season 3."
+      },
+      {
+        "title": "Melissa & Joey",
+        "text": "Melissa & Joey is an American sitcom television series starring Melissa Joan Hart and Joey Lawrence that aired for four seasons between 2010 and 2015 on ABC Family (now Freeform). The series follows local politician Mel Burke (Hart) and Joe Longo (Lawrence), whom Mel hires to look after her niece Lennox Scanlon (Taylor Spreitler) and nephew Ryder Scanlon (Nick Robinson) after a Ponzi scheme leaves Joe broke."
+      },
+      {
+        "title": "Jumping Ship",
+        "text": "Jumping Ship (also known as Horse Sense 2) is the 2001 sequel to the Disney Channel Original Movie, \"Horse Sense\". It stars brothers Joey Lawrence, Matthew Lawrence, and Andy Lawrence. Directed by Michael Lange."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__307719_121900||1||For \"2011 Australian Open \u2013 Men's Doubles\", identify the following: winner.||w090885,w091012,w010155",
+    "question_id": "2hop__307719_121900",
+    "hop": 1,
+    "question": "For \"2011 Australian Open \u2013 Men's Doubles\", identify the following: winner.",
+    "passages": [
+      {
+        "title": "2011 Australian Open \u2013 Men's Doubles",
+        "text": "Bob and Mike Bryan, the two-time defending champions in this event, successfully defended their title. They defeated Mahesh Bhupathi and Leander Paes 6\u20133, 6\u20134 in the final."
+      },
+      {
+        "title": "2011 Valencia Open 500 \u2013 Doubles",
+        "text": "Andy Murray and Jamie Murray were the defending champions but decided to participate at Basel instead. The brothers Bob and Mike Bryan became the new champions, defeating Eric Butorac and Jean-Julien Rojer in the final."
+      },
+      {
+        "title": "2017 Australian Open \u2013 Men's singles final",
+        "text": "The 2017 Australian Open Men's Singles final was the championship tennis match of the Men's Singles tournament at the 2017 Australian Open. It was contested between Roger Federer and Rafael Nadal, ranked 17th and 9th in the world respectively. It was their record ninth meeting in a Grand Slam final in their rivalry, and their 1st meeting in a Grand Slam final since the 2011 French Open. In a rematch of the 2009 Australian Open final, which Nadal won in 5 sets, Roger Federer won the duel in 5 sets, beating Nadal for the first time in a Grand Slam since the 2007 Wimbledon final. He also trailed Nadal 3 -- 1 in the final set but won 5 games in a row to win the title. This ended a 6 - match losing streak against Nadal in Grand Slam events. Having lost all of their previous three encounters, this was the first time Federer defeated Nadal at the Australian Open and also marked Federer's first Grand Slam victory over Nadal outside the grass courts of Wimbledon. Federer extended his record of Grand Slam men's singles titles to 18 exceeding the previous record of 14 held by Pete Sampras."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__307719_121900||2||What college did Bob and Mike Bryan go to?||w038059,w020757,w050128",
+    "question_id": "2hop__307719_121900",
+    "hop": 2,
+    "question": "What college did Bob and Mike Bryan go to?",
+    "passages": [
+      {
+        "title": "Mike Bryan",
+        "text": "Mike Bryan played for Stanford University in 1997 and 1998, where he helped the Cardinal win back-to-back NCAA team championships. In 1998, he won the NCAA doubles title with his twin brother Bob."
+      },
+      {
+        "title": "Robert A. Bryan",
+        "text": "Robert Armistead Bryan (April 26, 1926 \u2013 December 27, 2017) was an American former university professor, administrator and university president. Bryan was a native of Pennsylvania, and earned his bachelor's, master's and doctorate degrees. He subsequently obtained an appointment as a professor of English literature. He was a long-time professor and academic administrator at the University of Florida, and was appointed as the university's interim president, serving from 1989 to 1990. Bryan also served as the interim president of the University of Central Florida from 1991 to 1992, and the interim president of the University of South Florida from 1993 to 1994."
+      },
+      {
+        "title": "Bryan Lee O'Malley",
+        "text": "Bryan Lee O'Malley attended St. Thomas Aquinas Catholic Secondary School in London, Ontario, Canada. He went on to start in Film Studies at the University of Western Ontario, but dropped out before completing."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__512773_346751||1||For \"Bancroft\", identify the following: located in the administrative territorial entity.||w022705,w057067,w060028",
+    "question_id": "2hop__512773_346751",
+    "hop": 1,
+    "question": "For \"Bancroft\", identify the following: located in the administrative territorial entity.",
+    "passages": [
+      {
+        "title": "Bancroft, Maine",
+        "text": "Bancroft was a town in Aroostook County, Maine, United States. The population was 68 at the 2010 census. As of 2013, the population of the town was 60. On July 1, 2015 the town voted to deorganize and become part of the unorganized territory of South Aroostook."
+      },
+      {
+        "title": "Bellevue (Accokeek, Maryland)",
+        "text": "Bellevue is a historic plantation house located at 200 Manning Road East, in Accokeek, Prince George's County, Maryland, United States. This Greek Revival style home was constructed in about 1840. It is one of only three surviving examples in Prince George's County of the once-popular Tidewater house style, typical of successful small plantations of that period. Bellevue is in excellent condition, and retains its freestanding chimneys with brick pent, as well as a roughly contemporary kitchen wing. The house stands on a five-acre, partially wooded lot which exemplifies its original plantation setting."
+      },
+      {
+        "title": "Lawing, Sarawak",
+        "text": "Lawing is a settlement in the Betong division of Sarawak, Malaysia. It lies approximately east of the state capital Kuching."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__512773_346751||2||For \"Aroostook County, Maine, United States\", identify the following: shares border with.||w045573,w084108,w030718",
+    "question_id": "2hop__512773_346751",
+    "hop": 2,
+    "question": "For \"Aroostook County, Maine, United States\", identify the following: shares border with.",
+    "passages": [
+      {
+        "title": "List of counties in Maine",
+        "text": "This is a list of the sixteen counties in the U.S. state of Maine. Before statehood, Maine was officially part of the state of Massachusetts and was called the District of Maine. Maine was granted statehood on March 15, 1820 as part of the Missouri Compromise. Nine of the sixteen counties had their borders defined while Maine was still part of Massachusetts, and hence are older than the state itself. Even after 1820, the exact location of the northern border of Maine was disputed with Britain, until the question was settled and the northern counties signed their final official form, the Webster - Ashburton Treaty, signed in 1842. Almost all of Aroostook County was disputed land until the treaty was signed."
+      },
+      {
+        "title": "E Township, Maine",
+        "text": "E is an unincorporated township located in Aroostook County, Maine, United States. It is part of the Central Aroostook Unorganized Territory and borders the towns of Blaine to the east and Westfield to the north. As of the 1990 census, when it was still organized as a plantation, E\u00a0Plantation had 64\u00a0residents. However, in 1990 its residents decided to disorganize the community and give up control to the state in an effort to reduce taxes. K\u201312 education for the community is provided by Maine School Administrative District 42, which also serves neighboring Blaine and Mars Hill. However, because E\u00a0Plantation withdrew from the school district following its disorganization, its students are tuitioned."
+      },
+      {
+        "title": "Durham, Maine",
+        "text": "Durham is a town in Androscoggin County, Maine, United States. The population was 3,848 at the 2010 census. It is included in both the Lewiston-Auburn, Maine Metropolitan Statistical Area and the Lewiston-Auburn, Maine Metropolitan New England City and Town Area."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__512773_346751||2||For \"Aroostook County, Maine, United States\", identify the following: shares border with.||w022705,w084108,w074281",
+    "question_id": "2hop__512773_346751",
+    "hop": 2,
+    "question": "For \"Aroostook County, Maine, United States\", identify the following: shares border with.",
+    "passages": [
+      {
+        "title": "Bancroft, Maine",
+        "text": "Bancroft was a town in Aroostook County, Maine, United States. The population was 68 at the 2010 census. As of 2013, the population of the town was 60. On July 1, 2015 the town voted to deorganize and become part of the unorganized territory of South Aroostook."
+      },
+      {
+        "title": "E Township, Maine",
+        "text": "E is an unincorporated township located in Aroostook County, Maine, United States. It is part of the Central Aroostook Unorganized Territory and borders the towns of Blaine to the east and Westfield to the north. As of the 1990 census, when it was still organized as a plantation, E\u00a0Plantation had 64\u00a0residents. However, in 1990 its residents decided to disorganize the community and give up control to the state in an effort to reduce taxes. K\u201312 education for the community is provided by Maine School Administrative District 42, which also serves neighboring Blaine and Mars Hill. However, because E\u00a0Plantation withdrew from the school district following its disorganization, its students are tuitioned."
+      },
+      {
+        "title": "North Branch Birch River",
+        "text": "The North Branch Birch River is a river in Aroostook County, Maine, in the United States. From the outlet of a small pond () in Maine Township\u00a016, Range\u00a08, WELS, it runs about east and about south to its confluence with the South Branch in the town of Eagle Lake to form the Birch River. It is part of the Fish River watershed, draining north to the Saint John River and ultimately southeast to the Bay of Fundy in New Brunswick, Canada."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__42578_55840||1||monarch at the end of world war 2||w078341,w094755,w024451",
+    "question_id": "2hop__42578_55840",
+    "hop": 1,
+    "question": "monarch at the end of world war 2",
+    "passages": [
+      {
+        "title": "Allied leaders of World War I",
+        "text": "Nicholas II -- last Czar of Russia, titular King of Poland, and Grand Duke of Finland. His rule ended with the Russian Revolution. Nicholas was killed on 17 July 1918."
+      },
+      {
+        "title": "Elizabeth II",
+        "text": "In September 1939, Britain entered the Second World War, which lasted until 1945. During the war, many of London's children were evacuated to avoid the frequent aerial bombing. The suggestion by senior politician Lord Hailsham that the two princesses should be evacuated to Canada was rejected by Elizabeth's mother, who declared, \"The children won't go without me. I won't leave without the King. And the King will never leave.\" Princesses Elizabeth and Margaret stayed at Balmoral Castle, Scotland, until Christmas 1939, when they moved to Sandringham House, Norfolk. From February to May 1940, they lived at Royal Lodge, Windsor, until moving to Windsor Castle, where they lived for most of the next five years. At Windsor, the princesses staged pantomimes at Christmas in aid of the Queen's Wool Fund, which bought yarn to knit into military garments. In 1940, the 14-year-old Elizabeth made her first radio broadcast during the BBC's Children's Hour, addressing other children who had been evacuated from the cities. She stated: \"We are trying to do all we can to help our gallant sailors, soldiers and airmen, and we are trying, too, to bear our share of the danger and sadness of war. We know, every one of us, that in the end all will be well.\""
+      },
+      {
+        "title": "Buckingham Palace",
+        "text": "During World War II, the palace was bombed nine times, the most serious and publicised of which resulted in the destruction of the palace chapel in 1940. Coverage of this event was played in cinemas all over the UK to show the common suffering of rich and poor. One bomb fell in the palace quadrangle while King George VI and Queen Elizabeth were in residence, and many windows were blown in and the chapel destroyed. War-time coverage of such incidents was severely restricted, however. The King and Queen were filmed inspecting their bombed home, the smiling Queen, as always, immaculately dressed in a hat and matching coat seemingly unbothered by the damage around her. It was at this time the Queen famously declared: \"I'm glad we have been bombed. Now I can look the East End in the face\". The royal family were seen as sharing their subjects' hardship, as The Sunday Graphic reported:"
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__42578_55840||2||who played king Elizabeth II in the king's speech||w011075,w086937,w086581",
+    "question_id": "2hop__42578_55840",
+    "hop": 2,
+    "question": "who played king Elizabeth II in the king's speech",
+    "passages": [
+      {
+        "title": "The King's Speech",
+        "text": "Colin Firth as King George VI Geoffrey Rush as Lionel Logue Helena Bonham Carter as Queen Elizabeth Guy Pearce as King Edward VIII Timothy Spall as Winston Churchill Derek Jacobi as Cosmo Gordon Lang Jennifer Ehle as Myrtle Logue Michael Gambon as King George V Freya Wilson as Princess Elizabeth Ramona Marquez as Princess Margaret Patrick Ryecart as Clive Wigram, 1st Baron Wigram Simon Chandler as Bertrand Dawson, 1st Viscount Dawson of Penn Claire Bloom as Queen Mary Orlando Wells as Prince George, Duke of Kent Eve Best as Wallis Simpson Anthony Andrews as Stanley Baldwin"
+      },
+      {
+        "title": "The King's Speech",
+        "text": "The King's Speech is a 2010 British historical drama film directed by Tom Hooper and written by David Seidler. Colin Firth plays the future King George VI who, to cope with a stammer, sees Lionel Logue, an Australian speech and language therapist played by Geoffrey Rush. The men become friends as they work together, and after his brother abdicates the throne, the new king relies on Logue to help him make his first wartime radio broadcast on Britain's declaration of war on Germany in 1939."
+      },
+      {
+        "title": "The King's Speech",
+        "text": "At the 83rd Academy Awards, \"The King's Speech\" won the Academy Award for Best Picture, Best Director (Hooper), Best Actor (Firth), and Best Original Screenplay (Seidler). The film had received 12 Oscar nominations, more than any other film in that year. Besides the four categories it won, the film received nominations for Best Cinematography (Danny Cohen) and two for the supporting actors (Bonham Carter and Rush), as well as two for its mise-en-sc\u00e8ne: Art Direction and Costumes."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__42578_55840||2||who played king Elizabeth II in the king's speech||w011075,w086581,w086937",
+    "question_id": "2hop__42578_55840",
+    "hop": 2,
+    "question": "who played king Elizabeth II in the king's speech",
+    "passages": [
+      {
+        "title": "The King's Speech",
+        "text": "Colin Firth as King George VI Geoffrey Rush as Lionel Logue Helena Bonham Carter as Queen Elizabeth Guy Pearce as King Edward VIII Timothy Spall as Winston Churchill Derek Jacobi as Cosmo Gordon Lang Jennifer Ehle as Myrtle Logue Michael Gambon as King George V Freya Wilson as Princess Elizabeth Ramona Marquez as Princess Margaret Patrick Ryecart as Clive Wigram, 1st Baron Wigram Simon Chandler as Bertrand Dawson, 1st Viscount Dawson of Penn Claire Bloom as Queen Mary Orlando Wells as Prince George, Duke of Kent Eve Best as Wallis Simpson Anthony Andrews as Stanley Baldwin"
+      },
+      {
+        "title": "The King's Speech",
+        "text": "At the 83rd Academy Awards, \"The King's Speech\" won the Academy Award for Best Picture, Best Director (Hooper), Best Actor (Firth), and Best Original Screenplay (Seidler). The film had received 12 Oscar nominations, more than any other film in that year. Besides the four categories it won, the film received nominations for Best Cinematography (Danny Cohen) and two for the supporting actors (Bonham Carter and Rush), as well as two for its mise-en-sc\u00e8ne: Art Direction and Costumes."
+      },
+      {
+        "title": "The King's Speech",
+        "text": "The King's Speech is a 2010 British historical drama film directed by Tom Hooper and written by David Seidler. Colin Firth plays the future King George VI who, to cope with a stammer, sees Lionel Logue, an Australian speech and language therapist played by Geoffrey Rush. The men become friends as they work together, and after his brother abdicates the throne, the new king relies on Logue to help him make his first wartime radio broadcast on Britain's declaration of war on Germany in 1939."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__44522_58556||1||who has the authority to decide if a drug is marketed as an otc or prescription-only product||w001355,w088471,w088435",
+    "question_id": "2hop__44522_58556",
+    "hop": 1,
+    "question": "who has the authority to decide if a drug is marketed as an otc or prescription-only product",
+    "passages": [
+      {
+        "title": "Pharmacy",
+        "text": "Of particular concern with Internet pharmacies is the ease with which people, youth in particular, can obtain controlled substances (e.g., Vicodin, generically known as hydrocodone) via the Internet without a prescription issued by a doctor/practitioner who has an established doctor-patient relationship. There are many instances where a practitioner issues a prescription, brokered by an Internet server, for a controlled substance to a \"patient\" s/he has never met.[citation needed] In the United States, in order for a prescription for a controlled substance to be valid, it must be issued for a legitimate medical purpose by a licensed practitioner acting in the course of legitimate doctor-patient relationship. The filling pharmacy has a corresponding responsibility to ensure that the prescription is valid. Often, individual state laws outline what defines a valid patient-doctor relationship."
+      },
+      {
+        "title": "Pharmacy",
+        "text": "In most jurisdictions (such as the United States), pharmacists are regulated separately from physicians. These jurisdictions also usually specify that only pharmacists may supply scheduled pharmaceuticals to the public, and that pharmacists cannot form business partnerships with physicians or give them \"kickback\" payments. However, the American Medical Association (AMA) Code of Ethics provides that physicians may dispense drugs within their office practices as long as there is no patient exploitation and patients have the right to a written prescription that can be filled elsewhere. 7 to 10 percent of American physicians practices reportedly dispense drugs on their own."
+      },
+      {
+        "title": "Pharmaceutical industry",
+        "text": "Advertising is common in healthcare journals as well as through more mainstream media routes. In some countries, notably the US, they are allowed to advertise directly to the general public. Pharmaceutical companies generally employ sales people (often called 'drug reps' or, an older term, 'detail men') to market directly and personally to physicians and other healthcare providers. In some countries, notably the US, pharmaceutical companies also employ lobbyists to influence politicians. Marketing of prescription drugs in the US is regulated by the federal Prescription Drug Marketing Act of 1987."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__44522_58556||1||who has the authority to decide if a drug is marketed as an otc or prescription-only product||w088471,w093912,w039226",
+    "question_id": "2hop__44522_58556",
+    "hop": 1,
+    "question": "who has the authority to decide if a drug is marketed as an otc or prescription-only product",
+    "passages": [
+      {
+        "title": "Pharmacy",
+        "text": "In most jurisdictions (such as the United States), pharmacists are regulated separately from physicians. These jurisdictions also usually specify that only pharmacists may supply scheduled pharmaceuticals to the public, and that pharmacists cannot form business partnerships with physicians or give them \"kickback\" payments. However, the American Medical Association (AMA) Code of Ethics provides that physicians may dispense drugs within their office practices as long as there is no patient exploitation and patients have the right to a written prescription that can be filled elsewhere. 7 to 10 percent of American physicians practices reportedly dispense drugs on their own."
+      },
+      {
+        "title": "Pharmaceutical industry",
+        "text": "Patents have been criticized in the developing world, as they are thought to reduce access to existing medicines. Reconciling patents and universal access to medicine would require an efficient international policy of price discrimination. Moreover, under the TRIPS agreement of the World Trade Organization, countries must allow pharmaceutical products to be patented. In 2001, the WTO adopted the Doha Declaration, which indicates that the TRIPS agreement should be read with the goals of public health in mind, and allows some methods for circumventing pharmaceutical monopolies: via compulsory licensing or parallel imports, even before patent expiration."
+      },
+      {
+        "title": "Food and Drug Administration",
+        "text": "In June 1906, President Theodore Roosevelt signed into law the Pure Food and Drug Act, also known as the ``Wiley Act ''after its chief advocate. The Act prohibited, under penalty of seizure of goods, the interstate transport of food that had been`` adulterated''. The act applied similar penalties to the interstate marketing of ``adulterated ''drugs, in which the`` standard of strength, quality, or purity'' of the active ingredient was not either stated clearly on the label or listed in the United States Pharmacopoeia or the National Formulary."
+      }
+    ],
+    "reason": "p5_hop1_recovery"
+  },
+  {
+    "context_key": "2hop__44522_58556||2||the Food and Drug Administration 's food safety system is known as||w088437,w088442,w071752",
+    "question_id": "2hop__44522_58556",
+    "hop": 2,
+    "question": "the Food and Drug Administration 's food safety system is known as",
+    "passages": [
+      {
+        "title": "FDA Food Safety Modernization Act",
+        "text": "The Food Safety Modernization Act (FSMA) was signed into law by President Barack Obama on January 4, 2011. The FSMA has given the Food and Drug Administration (FDA) new authorities to regulate the way foods are grown, harvested and processed. The law grants the FDA a number of new powers, including mandatory recall authority, which the agency has sought for many years. The FSMA requires the FDA to undertake more than a dozen rulemakings and issue at least 10 guidance documents, as well as a host of reports, plans, strategies, standards, notices, and other tasks."
+      },
+      {
+        "title": "Federal Food, Drug, and Cosmetic Act",
+        "text": "The United States Federal Food, Drug, and Cosmetic Act (abbreviated as FFDCA, FDCA, or FD&C), is a set of laws passed by Congress in 1938 giving authority to the U.S. Food and Drug Administration (FDA) to oversee the safety of food, drugs, medical devices, and cosmetics. A principal author of this law was Royal S. Copeland, a three - term U.S. Senator from New York. In 1968, the Electronic Product Radiation Control provisions were added to the FD&C. Also in that year the FDA formed the Drug Efficacy Study Implementation (DESI) to incorporate into FD&C regulations the recommendations from a National Academy of Sciences investigation of effectiveness of previously marketed drugs. The act has been amended many times, most recently to add requirements about bioterrorism preparations."
+      },
+      {
+        "title": "Pure Food and Drug Act",
+        "text": "The Pure Food and Drug Act of 1906 was a key piece of Progressive Era legislation, signed by President Theodore Roosevelt on the same day as the Federal Meat Inspection Act. Enforcement of the Pure Food and Drug Act was assigned to the Bureau of Chemistry in the U.S. Department of Agriculture which was renamed the U.S. Food and Drug Administration (FDA) in 1930. The Meat Inspection Act was assigned to what is now known as the Food Safety and Inspection Service, which remains in the U.S. Department of Agriculture. The first federal law regulating foods and drugs, the 1906 Act's reach was limited to foods and drugs moving in interstate commerce. Although the law drew upon many precedents, provisions, and legal experiments pioneered in individual states, the federal law defined ``misbranding ''and`` adulteration'' for the first time and prescribed penalties for each. The law recognized the U.S. Pharmacopeia and the National Formulary as standards authorities for drugs, but made no similar provision for federal food standards. The law was principally a ``truth in labeling ''law designed to raise standards in the food and drug industries and protect the reputations and pocketbooks of honest businessmen."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__44522_58556||2||the Food and Drug Administration 's food safety system is known as||w071752,w088442,w088437",
+    "question_id": "2hop__44522_58556",
+    "hop": 2,
+    "question": "the Food and Drug Administration 's food safety system is known as",
+    "passages": [
+      {
+        "title": "Pure Food and Drug Act",
+        "text": "The Pure Food and Drug Act of 1906 was a key piece of Progressive Era legislation, signed by President Theodore Roosevelt on the same day as the Federal Meat Inspection Act. Enforcement of the Pure Food and Drug Act was assigned to the Bureau of Chemistry in the U.S. Department of Agriculture which was renamed the U.S. Food and Drug Administration (FDA) in 1930. The Meat Inspection Act was assigned to what is now known as the Food Safety and Inspection Service, which remains in the U.S. Department of Agriculture. The first federal law regulating foods and drugs, the 1906 Act's reach was limited to foods and drugs moving in interstate commerce. Although the law drew upon many precedents, provisions, and legal experiments pioneered in individual states, the federal law defined ``misbranding ''and`` adulteration'' for the first time and prescribed penalties for each. The law recognized the U.S. Pharmacopeia and the National Formulary as standards authorities for drugs, but made no similar provision for federal food standards. The law was principally a ``truth in labeling ''law designed to raise standards in the food and drug industries and protect the reputations and pocketbooks of honest businessmen."
+      },
+      {
+        "title": "Federal Food, Drug, and Cosmetic Act",
+        "text": "The United States Federal Food, Drug, and Cosmetic Act (abbreviated as FFDCA, FDCA, or FD&C), is a set of laws passed by Congress in 1938 giving authority to the U.S. Food and Drug Administration (FDA) to oversee the safety of food, drugs, medical devices, and cosmetics. A principal author of this law was Royal S. Copeland, a three - term U.S. Senator from New York. In 1968, the Electronic Product Radiation Control provisions were added to the FD&C. Also in that year the FDA formed the Drug Efficacy Study Implementation (DESI) to incorporate into FD&C regulations the recommendations from a National Academy of Sciences investigation of effectiveness of previously marketed drugs. The act has been amended many times, most recently to add requirements about bioterrorism preparations."
+      },
+      {
+        "title": "FDA Food Safety Modernization Act",
+        "text": "The Food Safety Modernization Act (FSMA) was signed into law by President Barack Obama on January 4, 2011. The FSMA has given the Food and Drug Administration (FDA) new authorities to regulate the way foods are grown, harvested and processed. The law grants the FDA a number of new powers, including mandatory recall authority, which the agency has sought for many years. The FSMA requires the FDA to undertake more than a dozen rulemakings and issue at least 10 guidance documents, as well as a host of reports, plans, strategies, standards, notices, and other tasks."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__275891_55984||1||For \"Rhapsody Originals\", identify the following: performer.||w089130,w006472,w032473",
+    "question_id": "2hop__275891_55984",
+    "hop": 1,
+    "question": "For \"Rhapsody Originals\", identify the following: performer.",
+    "passages": [
+      {
+        "title": "Rhapsody Originals (Brandi Carlile EP)",
+        "text": "Rhapsody Originals is an exclusive EP by Brandi Carlile recorded in 2007 for Rhapsody featuring live version of four songs from her previous full-length album The Story."
+      },
+      {
+        "title": "Madonna (entertainer)",
+        "text": "Madonna Louise Ciccone (/t\u0283\u026a\u02c8ko\u028ani/; Italian: [t\u0283ik\u02c8ko\u02d0ne]; born August 16, 1958) is an American singer, songwriter, actress, and businesswoman. She achieved popularity by pushing the boundaries of lyrical content in mainstream popular music and imagery in her music videos, which became a fixture on MTV. Madonna is known for reinventing both her music and image, and for maintaining her autonomy within the recording industry. Music critics have acclaimed her musical productions, which have generated some controversy. Often referred to as the \"Queen of Pop\", she is often cited as an influence by other artists."
+      },
+      {
+        "title": "Brian Doherty (drummer)",
+        "text": "Brian Doherty is an American drummer, singer-songwriter, composer, music producer, and educator based in New York City. After starting his career as a member of the rock bands The Silos and They Might Be Giants, he has also worked with artists such as XTC, Freedy Johnston, and Ben Folds and contributed to movie soundtracks. As of 2014 he has released three albums of royalty-free drum tracks for songwriters, and in 2012 released his debut solo project, \"Treat + Release.\""
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__275891_55984||2||who wrote the song the story sung by Brandi Carlile||w000473,w089135,w089130",
+    "question_id": "2hop__275891_55984",
+    "hop": 2,
+    "question": "who wrote the song the story sung by Brandi Carlile",
+    "passages": [
+      {
+        "title": "The Story (song)",
+        "text": "``The Story ''is a song released as a single by American folk rock singer Brandi Carlile, written by Phil Hanseroth, from her 2007 album The Story. It was featured in Grey's Anatomy in 2007 and is on Grey's Anatomy Soundtrack album 3 (released September 11)."
+      },
+      {
+        "title": "The Story (Brandi Carlile album)",
+        "text": "The Story is the second album by folk rock singer Brandi Carlile, and was released on April 3, 2007. The album peaked at #58 in the \"Billboard\" 200 on May 5, 2007."
+      },
+      {
+        "title": "Rhapsody Originals (Brandi Carlile EP)",
+        "text": "Rhapsody Originals is an exclusive EP by Brandi Carlile recorded in 2007 for Rhapsody featuring live version of four songs from her previous full-length album The Story."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__135822_46621||1||What is Solgr\u00e4nd named after?||w087346,w093153,w020937",
+    "question_id": "2hop__135822_46621",
+    "hop": 1,
+    "question": "What is Solgr\u00e4nd named after?",
+    "passages": [
+      {
+        "title": "Solgr\u00e4nd",
+        "text": "Solgr\u00e4nd (Swedish: \"Sun Alley\") is an alley in Gamla stan, the old town of Stockholm, Sweden. It connects the Stortorget square to the street Pr\u00e4stgatan. It is a parallel street to Storkyrkobrinken, Ankargr\u00e4nd, Spektens gr\u00e4nd, and K\u00e5kbrinken."
+      },
+      {
+        "title": "Ignace-Michel-Louis-Antoine d'Irumberry de Salaberry",
+        "text": "Ignace-Michel-Louis-Antoine d'Irumberry de Salaberry (4 July 1752 \u2013 22 March 1828) was the son of Michel de Sallaberry and he was the first member of the family to develop permanent roots in Canada. He had stayed on when his parents returned to France and, as an adult, became part of the seigneurial gentry of Lower Canada. He was the father of Charles de Salaberry."
+      },
+      {
+        "title": "Ignatius",
+        "text": "Ignatius is a male given name of presumed Latin or Etruscan origin, believed to mean \"fiery one\" (compare the word \"ignite\")."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__135822_46621||2||when was the Sun Alley discovered to be the center of the solar system||w096470,w087380,w067161",
+    "question_id": "2hop__135822_46621",
+    "hop": 2,
+    "question": "when was the Sun Alley discovered to be the center of the solar system",
+    "passages": [
+      {
+        "title": "2997 Cabrera",
+        "text": "It was discovered by the Felix Aguilar Observatory at Leoncito Astronomical Complex, Argentina, on 17 June 1974. It orbits the Sun in the central main-belt at a distance of 2.0\u20133.1\u00a0AU once every 4 years and 1 month (1,492 days). Its orbit has an eccentricity of 0.20 and an inclination of 7\u00b0 with respect to the ecliptic."
+      },
+      {
+        "title": "Discovery and exploration of the Solar System",
+        "text": "For many thousands of years, astronomers maintained a geocentric world view and did not recognize the existence of a Solar System. Most believed Earth was stationary at the center of the Universe and categorically different from the divine or ethereal objects that moved through the sky. Although the Greek philosopher Aristarchus of Samos had speculated on a heliocentric reordering of the cosmos, Nicolaus Copernicus in the 16th century developed a mathematically predictive heliocentric system. His 17th - century successors, Galileo Galilei, Johannes Kepler, and Isaac Newton, developed a modern understanding of physics that led to the gradual acceptance of the idea that Earth moves around the Sun and that the planets are governed by the same physical laws that govern Earth. In more recent times, this led to the investigation of geological phenomena such as mountains and craters and seasonal meteorological phenomena such as clouds, dust storms, and ice caps on the other planets."
+      },
+      {
+        "title": "741 Botolphia",
+        "text": "741 Botolphia is a minor planet orbiting the Sun, discovered by Joel Hastings Metcalf on 10 February 1913 from Winchester. It is named after Saint Botolph, the semi-legendary founder of a 7th-century monastery that would become the town of Boston, Lincolnshire, England."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__135822_46621||2||when was the Sun Alley discovered to be the center of the solar system||w004398,w087328,w087380",
+    "question_id": "2hop__135822_46621",
+    "hop": 2,
+    "question": "when was the Sun Alley discovered to be the center of the solar system",
+    "passages": [
+      {
+        "title": "Neptune",
+        "text": "On 11 July 2011, Neptune completed its first full barycentric orbit since its discovery in 1846, although it did not appear at its exact discovery position in the sky, because Earth was in a different location in its 365.26-day orbit. Because of the motion of the Sun in relation to the barycentre of the Solar System, on 11 July Neptune was also not at its exact discovery position in relation to the Sun; if the more common heliocentric coordinate system is used, the discovery longitude was reached on 12 July 2011."
+      },
+      {
+        "title": "Heliocentrism",
+        "text": "Heliocentrism is the astronomical model in which the Earth and planets revolve around the Sun at the center of the Solar System. Historically, Heliocentrism was opposed to geocentrism, which placed the Earth at the center. The notion that the Earth revolves around the Sun had been proposed as early as the 3rd century BC by Aristarchus of Samos, but at least in the medieval world, Aristarchus's Heliocentrism attracted little attention -- possibly because of the loss of scientific works of the Hellenistic Era."
+      },
+      {
+        "title": "Discovery and exploration of the Solar System",
+        "text": "For many thousands of years, astronomers maintained a geocentric world view and did not recognize the existence of a Solar System. Most believed Earth was stationary at the center of the Universe and categorically different from the divine or ethereal objects that moved through the sky. Although the Greek philosopher Aristarchus of Samos had speculated on a heliocentric reordering of the cosmos, Nicolaus Copernicus in the 16th century developed a mathematically predictive heliocentric system. His 17th - century successors, Galileo Galilei, Johannes Kepler, and Isaac Newton, developed a modern understanding of physics that led to the gradual acceptance of the idea that Earth moves around the Sun and that the planets are governed by the same physical laws that govern Earth. In more recent times, this led to the investigation of geological phenomena such as mountains and craters and seasonal meteorological phenomena such as clouds, dust storms, and ice caps on the other planets."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__44259_747874||1||who won men's us open tennis 2012||w091071,w008657,w090881",
+    "question_id": "2hop__44259_747874",
+    "hop": 1,
+    "question": "who won men's us open tennis 2012",
+    "passages": [
+      {
+        "title": "2012 US Open \u2013 Men's singles final",
+        "text": "The 2012 US Open Men's Singles final was the championship tennis match of the Men's Singles tournament at the 2012 US Open. In the final, Andy Murray defeated defending champion Novak Djokovic 7 -- 6, 7 -- 5, 2 -- 6, 3 -- 6, 6 -- 2 to win the match. It was the equal - longest US Open men's final in history, lasting 4 hours and 54 minutes (equalling the 1988 US Open final played by Ivan Lendl and Mats Wilander), and the equal second - longest men's final in the Open era, only behind the 2012 Australian Open final. By winning the 2012 US Open, Murray became the first British man since Fred Perry in 1936 to win a Grand Slam singles title, and the first British man in the Open Era to do so. The match is a significant part of the rivalry between the two players. This match also marked a milestone for Murray, as it was his 100th match win at a grand slam tournament."
+      },
+      {
+        "title": "2016 US Open \u2013 Men's Singles",
+        "text": "Novak Djokovic was the defending champion, but lost in the final to Stan Wawrinka, 7 -- 6, 4 -- 6, 5 -- 7, 3 -- 6. This was the first time the men's singles champion at the US Open won the match after losing the first set since Juan Mart\u00edn del Potro in 2009. This was also the first time the men's singles champion at the US Open won the title after being a match point down since Djokovic in 2011, with Wawrinka having saved a match point against Dan Evans in the 3rd round. As he had done in his 2 previous grand slam titles, Wawrinka again defeated the world No. 1 in the final."
+      },
+      {
+        "title": "2018 US Open \u2013 Men's Singles",
+        "text": "Men's Singles 2018 US Open Champion Novak Djokovic Runner - up Juan Mart\u00edn del Potro Final score 6 -- 3, 7 -- 6, 6 -- 3 Details Draw 128 (16 Q / 8 WC) Seeds 32 Events Singles men women boys girls Doubles men women mixed boys girls Legends men women mixed WC Singles men women quad WC Doubles men women quad \u2190 2017 US Open 2019 \u2192"
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__44259_747874||2||For \"Andy Murray\", identify the following: sibling.||w092860,w087900,w028435",
+    "question_id": "2hop__44259_747874",
+    "hop": 2,
+    "question": "For \"Andy Murray\", identify the following: sibling.",
+    "passages": [
+      {
+        "title": "Mohammed Abbas (squash player)",
+        "text": "Mohammed Abbas, (born December 24, 1980 in Giza) is a professional squash player who represented Egypt. He reached a career-high international ranking of World No. 13 in April 2007."
+      },
+      {
+        "title": "McMillan (surname)",
+        "text": "MacMillan, Macmillan, McMillen or McMillan are variants of a Scottish surname. The origin of the name is said to derive from the origin of the Scottish Clan MacMillan. The progenitor of the Clan was said to be Airbertach, Hebridean prince of the old royal house of Moray. Airbertach had a son named Cormac, who was a Bishop, and Cormac's own son Gilchrist or, in Gaelic, Gille Chriosd, the progenitor of the Clann an Mhaoil, was a religious man like his father; and it was because of this that he wore the tonsure which gave him the nickname Maolan or Gillemaol. As a Columban priest, his head would have been shaved over the front of his head in the style of Saint John the Evangelist, rather than at the vertex of head (the dominant style in The Church of Rome). This distinctive tonsure is described in Gaelic as' Mhaoillan '. The name MacMillan thus literally means, ``son of the tonsure ''."
+      },
+      {
+        "title": "Ryan McLaughlin",
+        "text": "Ryan McLaughlin (born 30 September 1994) is a Northern Irish footballer who plays for Rochdale as a defender, and the Northern Ireland national football team. He is the younger brother of Sunderland AFC right back, Conor McLaughlin."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__44259_747874||2||For \"Andy Murray\", identify the following: sibling.||w091071,w091012,w004215",
+    "question_id": "2hop__44259_747874",
+    "hop": 2,
+    "question": "For \"Andy Murray\", identify the following: sibling.",
+    "passages": [
+      {
+        "title": "2012 US Open \u2013 Men's singles final",
+        "text": "The 2012 US Open Men's Singles final was the championship tennis match of the Men's Singles tournament at the 2012 US Open. In the final, Andy Murray defeated defending champion Novak Djokovic 7 -- 6, 7 -- 5, 2 -- 6, 3 -- 6, 6 -- 2 to win the match. It was the equal - longest US Open men's final in history, lasting 4 hours and 54 minutes (equalling the 1988 US Open final played by Ivan Lendl and Mats Wilander), and the equal second - longest men's final in the Open era, only behind the 2012 Australian Open final. By winning the 2012 US Open, Murray became the first British man since Fred Perry in 1936 to win a Grand Slam singles title, and the first British man in the Open Era to do so. The match is a significant part of the rivalry between the two players. This match also marked a milestone for Murray, as it was his 100th match win at a grand slam tournament."
+      },
+      {
+        "title": "2011 Valencia Open 500 \u2013 Doubles",
+        "text": "Andy Murray and Jamie Murray were the defending champions but decided to participate at Basel instead. The brothers Bob and Mike Bryan became the new champions, defeating Eric Butorac and Jean-Julien Rojer in the final."
+      },
+      {
+        "title": "Adolescence",
+        "text": "During childhood, siblings are a source of conflict and frustration as well as a support system. Adolescence may affect this relationship differently, depending on sibling gender. In same-sex sibling pairs, intimacy increases during early adolescence, then remains stable. Mixed-sex siblings pairs act differently; siblings drift apart during early adolescent years, but experience an increase in intimacy starting at middle adolescence. Sibling interactions are children's first relational experiences, the ones that shape their social and self-understanding for life. Sustaining positive sibling relations can assist adolescents in a number of ways. Siblings are able to act as peers, and may increase one another's sociability and feelings of self-worth. Older siblings can give guidance to younger siblings, although the impact of this can be either positive or negative depending on the activity of the older sibling."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__29339_40482||1||Besides Georgia, what other state primary did Edwards win?||w076841,w061860,w089096",
+    "question_id": "2hop__29339_40482",
+    "hop": 1,
+    "question": "Besides Georgia, what other state primary did Edwards win?",
+    "passages": [
+      {
+        "title": "2004 United States presidential election",
+        "text": "In March's Super Tuesday, Kerry won decisive victories in the California, Connecticut, Georgia, Maryland, Massachusetts, New York, Ohio, and Rhode Island primaries and the Minnesota caucuses. Dean, despite having withdrawn from the race two weeks earlier, won his home state of Vermont. Edwards finished only slightly behind Kerry in Georgia, but, failing to win a single state other than South Carolina, chose to withdraw from the presidential race. Sharpton followed suit a couple weeks later. Kuninch did not leave the race officially until July."
+      },
+      {
+        "title": "Georgia (U.S. state)",
+        "text": "Georgia is a state in the Southeastern United States. It began as a British colony in 1733, the last and furthest south of the original Thirteen Colonies. Named after King George II of Great Britain, the Province of Georgia covered the area from South Carolina down to Spanish Florida and New France along Louisiana (New France), also bordering to the west towards the Mississippi River. Georgia was the fourth state to ratify the United States Constitution, on January 2, 1788. In 1802 -- 1804, western Georgia was split to the Mississippi Territory, which later split to form Alabama with part of former West Florida in 1819. Georgia declared its secession from the Union on January 19, 1861, and was one of the original seven Confederate states. It was the last state to be restored to the Union, on July 15, 1870. Georgia is the 24th largest and the 8th most populous of the 50 United States. From 2007 to 2008, 14 of Georgia's counties ranked among the nation's 100 fastest - growing, second only to Texas. Georgia is known as the Peach State and the Empire State of the South. Atlanta, the state's capital and most populous city, has been named a global city."
+      },
+      {
+        "title": "2018 Georgia gubernatorial election",
+        "text": "The 2018 Georgia gubernatorial election will take place on November 6, 2018, concurrently with other statewide and local elections to elect the next Governor of the U.S. state of Georgia. Incumbent Republican Governor Nathan Deal is term - limited and thus can not seek reelection to a third consecutive term. The primary elections were held on May 22, 2018, and a primary runoff was held on July 24, 2018, between Republican candidates Casey Cagle and Brian Kemp. The Democratic nominee is Stacey Abrams, the Republican nominee is Brian Kemp, and the Libertarian nominee is Ted Metz."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__29339_40482||2||From whom did the Huguenots in South Carolina purchase land from?||w077141,w101105,w081717",
+    "question_id": "2hop__29339_40482",
+    "hop": 2,
+    "question": "From whom did the Huguenots in South Carolina purchase land from?",
+    "passages": [
+      {
+        "title": "Huguenots",
+        "text": "In the early years, many Huguenots also settled in the area of present-day Charleston, South Carolina. In 1685, Rev. Elie Prioleau from the town of Pons in France, was among the first to settle there. He became pastor of the first Huguenot church in North America in that city. After the Revocation of the Edict of Nantes in 1685, several Huguenot families of Norman and Carolingian nobility and descent, including Edmund Bohun of Suffolk England from the Humphrey de Bohun line of French royalty descended from Charlemagne, Jean Postell of Dieppe France, Alexander Pepin, Antoine Poitevin of Orsement France, and Jacques de Bordeaux of Grenoble, immigrated to the Charleston Orange district. They were very successful at marriage and property speculation. After petitioning the British Crown in 1697 for the right to own land in the Baronies, they prospered as slave owners on the Cooper, Ashepoo, Ashley and Santee River plantations they purchased from the British Landgrave Edmund Bellinger. Some of their descendants moved into the Deep South and Texas, where they developed new plantations."
+      },
+      {
+        "title": "Huguenots",
+        "text": "In 1700 several hundred French Huguenots migrated from England to the colony of Virginia, where the English Crown had promised them land grants in Lower Norfolk County. When they arrived, colonial authorities offered them instead land 20 miles above the falls of the James River, at the abandoned Monacan village known as Manakin Town, now in Powhatan County. Some settlers landed in present-day Chesterfield County. On 12 May 1705, the Virginia General Assembly passed an act to naturalise the 148 Huguenots still resident at Manakintown. Of the original 390 settlers in the isolated settlement, many had died; others lived outside town on farms in the English style; and others moved to different areas. Gradually they intermarried with their English neighbors. Through the 18th and 19th centuries, descendants of the French migrated west into the Piedmont, and across the Appalachian Mountains into the West of what became Kentucky, Tennessee, Missouri, and other states. In the Manakintown area, the Huguenot Memorial Bridge across the James River and Huguenot Road were named in their honor, as were many local features, including several schools, including Huguenot High School."
+      },
+      {
+        "title": "Huguenots",
+        "text": "Paul Revere was descended from Huguenot refugees, as was Henry Laurens, who signed the Articles of Confederation for South Carolina; Jack Jouett, who made the ride from Cuckoo Tavern to warn Thomas Jefferson and others that Tarleton and his men were on their way to arrest him for crimes against the king; Francis Marion, and a number of other leaders of the American Revolution and later statesmen. The last active Huguenot congregation in North America worships in Charleston, South Carolina, at a church that dates to 1844. The Huguenot Society of America maintains Manakin Episcopal Church in Virginia as an historic shrine with occasional services. The Society has chapters in numerous states, with the one in Texas being the largest."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__29339_40482||1||Besides Georgia, what other state primary did Edwards win?||w076841,w076822,w076827",
+    "question_id": "2hop__29339_40482",
+    "hop": 1,
+    "question": "Besides Georgia, what other state primary did Edwards win?",
+    "passages": [
+      {
+        "title": "2004 United States presidential election",
+        "text": "In March's Super Tuesday, Kerry won decisive victories in the California, Connecticut, Georgia, Maryland, Massachusetts, New York, Ohio, and Rhode Island primaries and the Minnesota caucuses. Dean, despite having withdrawn from the race two weeks earlier, won his home state of Vermont. Edwards finished only slightly behind Kerry in Georgia, but, failing to win a single state other than South Carolina, chose to withdraw from the presidential race. Sharpton followed suit a couple weeks later. Kuninch did not leave the race officially until July."
+      },
+      {
+        "title": "2004 United States presidential election",
+        "text": "The following week, John Edwards won the South Carolina primary and finished a strong second in Oklahoma to Clark. Lieberman dropped out of the campaign the following day. Kerry dominated throughout February and his support quickly snowballed as he won caucuses and primaries, taking in a string of wins in Michigan, Washington, Maine, Tennessee, Washington, D.C., Nevada, Wisconsin, Utah, Hawaii, and Idaho. Clark and Dean dropped out during this time, leaving Edwards as the only real threat to Kerry. Kucinich and Sharpton continued to run despite poor results at the polls."
+      },
+      {
+        "title": "John Kerry",
+        "text": "In the 2004 Democratic presidential primaries, John Kerry defeated several Democratic rivals, including Sen. John Edwards (D-North Carolina.), former Vermont Governor Howard Dean and retired Army General Wesley Clark. His victory in the Iowa caucuses is widely believed to be the tipping point where Kerry revived his sagging campaign in New Hampshire and the February 3, 2004, primary states like Arizona, South Carolina and New Mexico. Kerry then went on to win landslide victories in Nevada and Wisconsin. Kerry thus won the Democratic nomination to run for President of the United States against incumbent George W. Bush. On July 6, 2004, he announced his selection of John Edwards as his running mate. Democratic strategist Bob Shrum, who was Kerry's 2004 campaign adviser, wrote an article in Time magazine claiming that after the election, Kerry had said that he wished he'd never picked Edwards, and that the two have since stopped speaking to each other. In a subsequent appearance on ABC's This Week, Kerry refused to respond to Shrum's allegation, calling it a \"ridiculous waste of time.\""
+      }
+    ],
+    "reason": "p5_hop1_recovery"
+  },
+  {
+    "context_key": "2hop__703493_162341||1||For \"Jack Goes Boating\", identify the following: director.||w086601,w015946,w033804",
+    "question_id": "2hop__703493_162341",
+    "hop": 1,
+    "question": "For \"Jack Goes Boating\", identify the following: director.",
+    "passages": [
+      {
+        "title": "Jack Goes Boating (film)",
+        "text": "Jack Goes Boating is a 2010 American romantic comedy film directed by Philip Seymour Hoffman (in his only career directorial effort) and stars Hoffman in the title role, as well as Amy Ryan, John Ortiz and Daphne Rubin-Vega. The film's script was written by Robert Glaudini, based on his 2007 play \"Jack Goes Boating\". The film's cast was mostly the same as the cast of the play's premiere at The Public Theater, although Amy Ryan replaced Beth Cole. The film was produced by Overture Films and Relativity Media. It premiered at the 26th Sundance Film Festival and was later released in the United States on September 17, 2010."
+      },
+      {
+        "title": "Pirates of the Caribbean (film series)",
+        "text": "Directors of the series include Gore Verbinski (1 -- 3), Rob Marshall (4) and Joachim R\u00f8nning and Espen Sandberg (5). The series is primarily written by Ted Elliott and Terry Rossio (1 -- 4); other writers include Stuart Beattie (1), Jay Wolpert (1) and Jeff Nathanson (5). The stories follow the adventures of Captain Jack Sparrow (Johnny Depp), Will Turner (Orlando Bloom) and Elizabeth Swann (Keira Knightley). Characters such as Hector Barbossa (Geoffrey Rush) and Joshamee Gibbs (Kevin McNally) follow Jack, Will and Elizabeth in the course of the films. The fourth film features Blackbeard (Ian McShane) and Angelica (Pen\u00e9lope Cruz), while the fifth film features Armando Salazar (Javier Bardem), Henry Turner (Brenton Thwaites) and Carina Smyth (Kaya Scodelario). The films take place in a fictional historical setting; a world ruled by the British Empire, the East India Trading Company (based on the real East India Company) and the Spanish Empire, with pirates representing freedom from the ruling powers."
+      },
+      {
+        "title": "Academy Award for Best Director",
+        "text": "Wins Director John Ford Frank Capra William Wyler Frank Borzage Clint Eastwood Milo\u0161 Forman Alejandro G. I\u00f1\u00e1rritu Elia Kazan David Lean Ang Lee Frank Lloyd Joseph L. Mankiewicz Leo McCarey Lewis Milestone Steven Spielberg George Stevens Oliver Stone Billy Wilder Robert Wise Fred Zinnemann"
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__703493_162341||2||Philip Seymour Hoffman received what recognition?||w056614,w086553,w086557",
+    "question_id": "2hop__703493_162341",
+    "hop": 2,
+    "question": "Philip Seymour Hoffman received what recognition?",
+    "passages": [
+      {
+        "title": "Philip Seymour Hoffman",
+        "text": "Philip Seymour Hoffman (July 23, 1967 -- February 2, 2014) was an American actor, director, and producer. Best known for his distinctive supporting and character roles -- typically lowlifes, eccentrics, bullies, and misfits -- Hoffman acted in many films from the early 1990s until his death at age 46."
+      },
+      {
+        "title": "Capote (film)",
+        "text": "Capote is a 2005 biographical film about Truman Capote, following the events during the writing of Capote's non-fiction book In Cold Blood. Philip Seymour Hoffman won several awards, including the Academy Award for Best Actor, for his critically acclaimed portrayal of the title character. The film was based on Gerald Clarke's biography Capote and was directed by Bennett Miller. It was filmed mostly in Manitoba in the autumn of 2004. It was released September 30, 2005, to coincide with Truman Capote's birthday."
+      },
+      {
+        "title": "Charlie Wilson's War (film)",
+        "text": "The film was directed by Mike Nichols (his final film) and written by Aaron Sorkin, who adapted George Crile III's 2003 book Charlie Wilson's War: The Extraordinary Story of the Largest Covert Operation in History. Tom Hanks, Julia Roberts, and Philip Seymour Hoffman starred, with Amy Adams and Ned Beatty in supporting roles. It was nominated for five Golden Globe Awards, including Best Motion Picture \u2013 Musical or Comedy, but did not win in any category. Hoffman was nominated for an Academy Award for Best Supporting Actor."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__414193_176917||1||For \"Carolina Moon\", identify the following: cast member.||w089192,w059140,w028828",
+    "question_id": "2hop__414193_176917",
+    "hop": 1,
+    "question": "For \"Carolina Moon\", identify the following: cast member.",
+    "passages": [
+      {
+        "title": "Carolina Moon (2007 film)",
+        "text": "Carolina Moon is a 2007 American television film directed by Stephen Tolkin and starring Claire Forlani and Oliver Hudson. Based on the Nora Roberts novel \"Carolina Moon\", the film is about a woman with psychic visions who returns to her hometown to exorcise her demons and finds both danger and love. \"Carolina Moon\" is part of the Nora Roberts 2007 movie collection, which also includes \"Angels Fall\", \"Blue Smoke\", and \"Montana Sky\". The movie debuted February 19, 2007 on Lifetime Television."
+      },
+      {
+        "title": "China Moon",
+        "text": "China Moon is a 1994 American neo-noir film directed by John Bailey and starring Ed Harris, Madeleine Stowe and Benicio del Toro. It was written by Roy Carlson. It was filmed in 1991 but \"shelved\" for three years before its release."
+      },
+      {
+        "title": "The Moon and the Stars",
+        "text": "The Moon and the Stars is a 2007 romantic drama film starring Jonathan Pryce, Alfred Molina, Catherine McCormack and directed by John Irvin."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__414193_176917||2||For \"Claire Forlani\", identify the following: spouse.||w001656,w030898,w018076",
+    "question_id": "2hop__414193_176917",
+    "hop": 2,
+    "question": "For \"Claire Forlani\", identify the following: spouse.",
+    "passages": [
+      {
+        "title": "Remo Forlani",
+        "text": "Remo Forlani (1927\u20132009) was a French writer and screenwriter born in Paris to a French mother and an Italian immigrant father."
+      },
+      {
+        "title": "Claire Littleton",
+        "text": "Claire Littleton is a fictional character played by Emilie de Ravin on the ABC drama television series \"Lost\", which chronicles the lives of the survivors of a plane crash in the South Pacific. Claire is introduced in the pilot episode as a pregnant crash survivor. She is a series regular until her mysterious disappearance in the fourth season finale. The character returned as a regular in the sixth season."
+      },
+      {
+        "title": "Grace and Frankie",
+        "text": "Jane Fonda as Grace Hanson, a retired cosmetics mogul Lily Tomlin as Frances ``Frankie ''Bergstein (n\u00e9e Mengela), a hippie art teacher Martin Sheen as Robert Hanson, a successful divorce lawyer and Grace's former husband who later becomes Sol's husband Sam Waterston as Sol Bergstein, a successful divorce lawyer and Frankie's former husband who later becomes Robert's husband June Diane Raphael as Brianna Hanson, older daughter of Grace and Robert, head of the company founded and once run by Grace Baron Vaughn as Nwabudike`` Bud'' Bergstein, son of Frankie and Sol, and also a lawyer at Robert & Sol's firm Brooklyn Decker as Mallory Hanson, younger daughter of Grace and Robert, a wife and mother of four children Ethan Embry as Coyote Bergstein, son of Frankie and Sol, a substitute teacher and recovering addict"
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__414193_176917||2||For \"Claire Forlani\", identify the following: spouse.||w081228,w089192,w018076",
+    "question_id": "2hop__414193_176917",
+    "hop": 2,
+    "question": "For \"Claire Forlani\", identify the following: spouse.",
+    "passages": [
+      {
+        "title": "Love's Kitchen",
+        "text": "Love's Kitchen (originally titled No Ordinary Trifle) is a 2011 British romantic comedy film directed by James Hacking and starring Dougray Scott, Claire Forlani, Michelle Ryan, and featured celebrity chef Gordon Ramsay in his first acting role. Hacking also wrote the script for the film, and it was the director's first feature-length film. It received a limited theatrical release in the UK, taking \u00a3121 on its opening weekend from five screens. It was released direct to DVD in the United States. Film critics gave it mostly negative reviews, and the film received a score of 19% on Rotten Tomatoes."
+      },
+      {
+        "title": "Carolina Moon (2007 film)",
+        "text": "Carolina Moon is a 2007 American television film directed by Stephen Tolkin and starring Claire Forlani and Oliver Hudson. Based on the Nora Roberts novel \"Carolina Moon\", the film is about a woman with psychic visions who returns to her hometown to exorcise her demons and finds both danger and love. \"Carolina Moon\" is part of the Nora Roberts 2007 movie collection, which also includes \"Angels Fall\", \"Blue Smoke\", and \"Montana Sky\". The movie debuted February 19, 2007 on Lifetime Television."
+      },
+      {
+        "title": "Grace and Frankie",
+        "text": "Jane Fonda as Grace Hanson, a retired cosmetics mogul Lily Tomlin as Frances ``Frankie ''Bergstein (n\u00e9e Mengela), a hippie art teacher Martin Sheen as Robert Hanson, a successful divorce lawyer and Grace's former husband who later becomes Sol's husband Sam Waterston as Sol Bergstein, a successful divorce lawyer and Frankie's former husband who later becomes Robert's husband June Diane Raphael as Brianna Hanson, older daughter of Grace and Robert, head of the company founded and once run by Grace Baron Vaughn as Nwabudike`` Bud'' Bergstein, son of Frankie and Sol, and also a lawyer at Robert & Sol's firm Brooklyn Decker as Mallory Hanson, younger daughter of Grace and Robert, a wife and mother of four children Ethan Embry as Coyote Bergstein, son of Frankie and Sol, a substitute teacher and recovering addict"
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__701895_752697||1||For \"Ciudad Deportiva\", identify the following: owned by.||w084469,w050379,w101420",
+    "question_id": "2hop__701895_752697",
+    "hop": 1,
+    "question": "For \"Ciudad Deportiva\", identify the following: owned by.",
+    "passages": [
+      {
+        "title": "Ciudad Deportiva (Nuevo Laredo)",
+        "text": "The Ciudad Deportiva (\"Sports City\") is a sports complex in Nuevo Laredo, Mexico. It is home to the Tecolotes de Nuevo Laredo Mexican Baseball League team and the Toros de Nuevo Laredo Mexican professional basketball team from the Liga Nacional de Baloncesto Profesional. The Ciudad Deportiva's Estadio Nuevo Laredo (baseball park) can seat up to 12,000 fans at a baseball game and the Nuevo Laredo Multidisciplinary Gymnasium can seat 4,000 fans at a basketball game."
+      },
+      {
+        "title": "Jes\u00fas Samper",
+        "text": "Jes\u00fas Samper Vidal (28 August 1950 \u2013 18 December 2015) was a Spanish businessman and lawyer with holdings in many cities, as well as being the owner of the football team Real Murcia. He was born in Madrid and died there."
+      },
+      {
+        "title": "San Miguel de Allende",
+        "text": "San Miguel de Allende (Spanish pronunciation: (san mi'\u0263el de a'\u028eende)) is a city and municipality located in the far eastern part of the state of Guanajuato in central Mexico. It is part of the macroregion of Baj\u00edo. It is 274 km (170 mi) from Mexico City, 86 km (53 mi) from Queretaro, and 97 km (60 mi) from the state capital of Guanajuato. Historically, the town is important as being the birthplace of Mexican General Ignacio Allende, whose surname was added to the town's name in 1826, as well as the first municipality declared independent of Spanish rule by the nascent insurgent army during the Mexican War of Independence. San Miguel de Allende was also a critical epicenter during the historic Chichimeca War (1540 - 1590) where the Chichimeca Confederation defeated the Spanish Empire in the initial colonization war. Today, the town is a proclaimed World Heritage Site, attracting thousands of tourists and new residents from abroad every year."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__701895_752697||1||For \"Ciudad Deportiva\", identify the following: owned by.||w084462,w024122,w084469",
+    "question_id": "2hop__701895_752697",
+    "hop": 1,
+    "question": "For \"Ciudad Deportiva\", identify the following: owned by.",
+    "passages": [
+      {
+        "title": "1969 Mexican Grand Prix",
+        "text": "The 1969 Gran Premio de Mexico (Mexican Grand Prix) was a Formula One motor race held at the Ciudad Deportiva Magdalena Mixhuca, Mexico City on October 19, 1969, two weeks after the United States Grand Prix at Watkins Glen. It was race 11 of 11 in both the 1969 World Championship of Drivers and the 1969 International Cup for Formula One Manufacturers. The 65-lap race was won by McLaren driver Denny Hulme after he started from fourth position. Jacky Ickx finished second for the Brabham team and his teammate Jack Brabham came in third."
+      },
+      {
+        "title": "University of Deusto",
+        "text": "The University of Deusto (; ) is a Spanish private university owned by the Society of Jesus, with campuses in Bilbao and San Sebasti\u00e1n, and the Deusto Business School branch in Madrid. The University of Deusto is the oldest private university in Spain."
+      },
+      {
+        "title": "Ciudad Deportiva (Nuevo Laredo)",
+        "text": "The Ciudad Deportiva (\"Sports City\") is a sports complex in Nuevo Laredo, Mexico. It is home to the Tecolotes de Nuevo Laredo Mexican Baseball League team and the Toros de Nuevo Laredo Mexican professional basketball team from the Liga Nacional de Baloncesto Profesional. The Ciudad Deportiva's Estadio Nuevo Laredo (baseball park) can seat up to 12,000 fans at a baseball game and the Nuevo Laredo Multidisciplinary Gymnasium can seat 4,000 fans at a basketball game."
+      }
+    ],
+    "reason": "p5_hop1_recovery"
+  },
+  {
+    "context_key": "2hop__59612_42352||1||where does the london broil cut come from||w095578,w003687,w032615",
+    "question_id": "2hop__59612_42352",
+    "hop": 1,
+    "question": "where does the london broil cut come from",
+    "passages": [
+      {
+        "title": "London broil",
+        "text": "London broil is a beef dish made by broiling marinated beef, then cutting it across the grain into thin strips. Despite its name, the dish and the terminology are North American, not British."
+      },
+      {
+        "title": "Avoca Handweavers",
+        "text": "Avoca Handweavers, now mostly known simply as Avoca, is a clothing manufacturing, retail and food business in Ireland. The company began in Avoca, County Wicklow and is the oldest working woollen mill in Ireland and one of the world's oldest manufacturing companies. It is also Ireland's oldest surviving business. Although commonly believed to have come from Wicklow, the family are from Sligo."
+      },
+      {
+        "title": "London (1926 film)",
+        "text": "London (1926) is a British silent film, directed by Herbert Wilcox and starring Dorothy Gish. The film was adapted by Wilcox from a short story by popular author Thomas Burke. The British Film Institute considers this to be a lost film."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__59612_42352||2||How many people were in British North America Colonies?||w101640,w022786,w055677",
+    "question_id": "2hop__59612_42352",
+    "hop": 2,
+    "question": "How many people were in British North America Colonies?",
+    "passages": [
+      {
+        "title": "British America",
+        "text": "English America (later British America) refers to the English territories in North America (including Bermuda), Central America, the Caribbean, and Guyana from 1607 to 1783. Formally, the British colonies in North America were known as British America and the British West Indies until 1776, when the Thirteen Colonies located along the Atlantic seaboard declared their independence and formed the United States of America. After that, the term British North America was used to describe the remainder of Britain's continental North American possessions. That term was first used informally in 1783, but it was uncommon before the Report on the Affairs of British North America (1839), called the Durham Report."
+      },
+      {
+        "title": "Thirteen Colonies",
+        "text": "The Thirteen Colonies were a group of British colonies on the east coast of North America founded in the 17th and 18th centuries that declared independence in 1776 and formed the United States of America. The Thirteen Colonies had very similar political, constitutional, and legal systems and were dominated by Protestant English - speakers. They were part of Britain's possessions in the New World, which also included colonies in Canada and the Caribbean, as well as East and West Florida."
+      },
+      {
+        "title": "British America",
+        "text": "British America gained large amounts of new territory following the Treaty of Paris (1763) which ended British involvement in the Seven Years' War. At the start of the American War of Independence in 1775, the British Empire included twenty colonies north and east of New Spain (present - day areas of Mexico and the Western United States). East and West Florida were ceded to Spain in the Treaty of Paris (1783) which ended the American Revolution, and then ceded by Spain to the United States in 1819. The remaining continental colonies of British North America formed the Dominion of Canada by uniting between 1867 and 1873. The Dominion of Newfoundland joined Canada in 1949."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__59612_42352||2||How many people were in British North America Colonies?||w055677,w095577,w061452",
+    "question_id": "2hop__59612_42352",
+    "hop": 2,
+    "question": "How many people were in British North America Colonies?",
+    "passages": [
+      {
+        "title": "British America",
+        "text": "British America gained large amounts of new territory following the Treaty of Paris (1763) which ended British involvement in the Seven Years' War. At the start of the American War of Independence in 1775, the British Empire included twenty colonies north and east of New Spain (present - day areas of Mexico and the Western United States). East and West Florida were ceded to Spain in the Treaty of Paris (1783) which ended the American Revolution, and then ceded by Spain to the United States in 1819. The remaining continental colonies of British North America formed the Dominion of Canada by uniting between 1867 and 1873. The Dominion of Newfoundland joined Canada in 1949."
+      },
+      {
+        "title": "French and Indian War",
+        "text": "The French and Indian War (1754 -- 63) comprised the North American theater of the worldwide Seven Years' War of 1756 -- 63. It pitted the colonies of British America against those of New France. Both sides were supported by military units from their parent countries of Great Britain and France, as well as by American Indian allies. At the start of the war, the French North American colonies had a population of roughly 60,000 settlers, compared with 2 million in the British North American colonies. The outnumbered French particularly depended on the Indians. The European nations declared war on one another in 1756 following months of localized conflict, escalating the war from a regional affair into an intercontinental conflict."
+      },
+      {
+        "title": "British Empire",
+        "text": "Most former British colonies and protectorates are among the 53 member states of the Commonwealth of Nations, a non-political, voluntary association of equal members, comprising a population of around 2.2 billion people. Sixteen Commonwealth realms voluntarily continue to share the British monarch, Queen Elizabeth II, as their head of state. These sixteen nations are distinct and equal legal entities \u2013 the United Kingdom, Australia, Canada, New Zealand, Papua New Guinea, Antigua and Barbuda, The Bahamas, Barbados, Belize, Grenada, Jamaica, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, Solomon Islands and Tuvalu."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__35418_22458||1||What organization has said that there is no historical connection to association football with any other game outside of Europe?||w072460,w000765,w001102",
+    "question_id": "2hop__35418_22458",
+    "hop": 1,
+    "question": "What organization has said that there is no historical connection to association football with any other game outside of Europe?",
+    "passages": [
+      {
+        "title": "Association football",
+        "text": "Association football in itself does not have a classical history. Notwithstanding any similarities to other ball games played around the world FIFA have recognised that no historical connection exists with any game played in antiquity outside Europe. The modern rules of association football are based on the mid-19th century efforts to standardise the widely varying forms of football played in the public schools of England. The history of football in England dates back to at least the eighth century AD."
+      },
+      {
+        "title": "Association football",
+        "text": "The major international competition in football is the World Cup, organised by FIFA. This competition takes place every four years since 1930 with the exception of 1942 and 1946 tournaments, which were cancelled due to World War II. Approximately 190\u2013200 national teams compete in qualifying tournaments within the scope of continental confederations for a place in the finals. The finals tournament, which is held every four years, involves 32 national teams competing over a four-week period. The World Cup is the most prestigious association football tournament in the world as well as the most widely viewed and followed sporting event in the world, exceeding even the Olympic Games; the cumulative audience of all matches of the 2006 FIFA World Cup was estimated to be 26.29 billion with an estimated 715.1 million people watching the final match, a ninth of the entire population of the planet. The current champion is France, which won its second title at the 2018 tournament in Russia. FIFA Women's World Cup has been held every four years since 1991. Under the tournament's current format, national teams vie for 23 slots in a three-year qualification phase. (The host nation's team is automatically entered as the 24th slot.) The current champion is the United States, after winning their third title in the 2015 FIFA Women's World Cup."
+      },
+      {
+        "title": "Association football",
+        "text": "The growth in women's football has seen major competitions being launched at both national and international level mirroring the male competitions. Women's football has faced many struggles. It had a \"golden age\" in the United Kingdom in the early 1920s when crowds reached 50,000 at some matches; this was stopped on 5 December 1921 when England's Football Association voted to ban the game from grounds used by its member clubs. The FA's ban was rescinded in December 1969 with UEFA voting to officially recognise women's football in 1971. The FIFA Women's World Cup was inaugurated in 1991 and has been held every four years since, while women's football has been an Olympic event since 1996."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__35418_22458||2||What does FIFA stand for?||w001137,w001122,w096786",
+    "question_id": "2hop__35418_22458",
+    "hop": 2,
+    "question": "What does FIFA stand for?",
+    "passages": [
+      {
+        "title": "FIFA World Cup",
+        "text": "The FIFA World Cup, often simply called the World Cup, is an international association football competition contested by the senior men's national teams of the members of the F\u00e9d\u00e9ration Internationale de Football Association (FIFA), the sport's global governing body. The championship has been awarded every four years since the inaugural tournament in 1930, except in 1942 and 1946 when it was not held because of the Second World War. The current champion is France, which won its second title at the 2018 tournament in Russia."
+      },
+      {
+        "title": "Association football",
+        "text": "The laws of the game are determined by the International Football Association Board (IFAB). The Board was formed in 1886 after a meeting in Manchester of The Football Association, the Scottish Football Association, the Football Association of Wales, and the Irish Football Association. FIFA, the international football body, was formed in Paris in 1904 and declared that they would adhere to Laws of the Game of the Football Association. The growing popularity of the international game led to the admittance of FIFA representatives to the International Football Association Board in 1913. The board consists of four representatives from FIFA and one representative from each of the four British associations."
+      },
+      {
+        "title": "Association football",
+        "text": "The goalkeepers are the only players allowed to touch the ball with their hands or arms while it is in play and only in their penalty area. Outfield players mostly use their feet to strike or pass the ball, but may also use their head or torso to do so instead. The team that scores the most goals by the end of the match wins. If the score is level at the end of the game, either a draw is declared or the game goes into extra time and/or a penalty shootout depending on the format of the competition. The Laws of the Game were originally codified in England by The Football Association in 1863. Association football is governed internationally by the International Federation of Association Football (FIFA; French: F\u00e9d\u00e9ration Internationale de Football Association), which organises World Cups for both men and women every four years."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__511296_2684||1||For \"Terminator\", identify the following: performer.||w094229,w084319,w076400",
+    "question_id": "2hop__511296_2684",
+    "hop": 1,
+    "question": "For \"Terminator\", identify the following: performer.",
+    "passages": [
+      {
+        "title": "Terminator (character)",
+        "text": "Cyberdyne Systems Series T-800 / T-850 Model 101, or \"The Terminator\", is a fictional character from the \"Terminator\" franchise portrayed by both Arnold Schwarzenegger and numerous actor stand-ins digitally overlaid with Schwarzenegger's likeness. The Terminator itself is part of a series of machines created by Skynet for infiltration-based assassination missions, and while an android for its appearance resembling a human, it is described as a cybernetic organism consisting of living tissue over a robotic endoskeleton."
+      },
+      {
+        "title": "Edward Furlong",
+        "text": "Edward Walter Furlong (born August 2, 1977) is an American actor and musician. Furlong won Saturn and MTV Movie Awards for his breakthrough performance as John Connor in Terminator 2: Judgment Day (1991). The following year he gave an Independent Spirit Award - nominated turn opposite Jeff Bridges in American Heart, and earned a second Saturn Award nomination for his work in Pet Sematary Two. He won a Young Artist Award for his performance alongside Kathy Bates in A Home of Our Own (1993), and shared a further ensemble nomination with the cast of the film."
+      },
+      {
+        "title": "Arnold Schwarzenegger",
+        "text": "Schwarzenegger's commercial peak was his return as the title character in 1991's Terminator 2: Judgment Day, which was the highest-grossing film of 1991. In 1993, the National Association of Theatre Owners named him the \"International Star of the Decade\". His next film project, the 1993 self-aware action comedy spoof Last Action Hero, was released opposite Jurassic Park, and did not do well at the box office. His next film, the comedy drama True Lies (1994), was a popular spy film, and saw Schwarzenegger reunited with James Cameron."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__511296_2684||2||What was the name of the law passed by Arnold Schwarzenegger ?||w034696,w034698,w081184",
+    "question_id": "2hop__511296_2684",
+    "hop": 2,
+    "question": "What was the name of the law passed by Arnold Schwarzenegger ?",
+    "passages": [
+      {
+        "title": "Arnold Schwarzenegger",
+        "text": "Arnold Alois Schwarzenegger (/ \u02c8\u0283v\u0251\u02d0rts\u0259n\u025b\u0261\u0259r /; German: (\u02c8a\u0250\u032fn\u0254lt \u02c8\u0283va\u0250\u032ftsn\u0329\u02cc\u0294\u025b\u0261\u0250); born July 30, 1947) is an Austrian - American actor, filmmaker, businessman, investor, author, philanthropist, activist, politician, and former professional bodybuilder. He served two terms as the 38th Governor of California from 2003 to 2011."
+      },
+      {
+        "title": "Arnold Schwarzenegger",
+        "text": "Arnold Alois Schwarzenegger (/\u02c8\u0283w\u0254\u02d0rts\u0259n\u02cc\u025b\u0261\u0259r/; German: [\u02c8a\u0250\u032fn\u0254lt \u02c8al\u0254\u028fs \u02c8\u0283va\u0250\u032ftsn\u0329\u02cc\u025b\u0261\u0250]; born July 30, 1947) is an Austrian-American actor, filmmaker, businessman, investor, author, philanthropist, activist, former professional bodybuilder and politician. He served two terms as the 38th Governor of California from 2003 until 2011."
+      },
+      {
+        "title": "Arnold Schwarzenegger",
+        "text": "Schwarzenegger became a naturalized U.S. citizen on September 17, 1983. Shortly before he gained his citizenship, he asked the Austrian authorities for the right to keep his Austrian citizenship, as Austria does not usually allow dual citizenship. His request was granted, and he retained his Austrian citizenship. In 2005, Peter Pilz, a member of the Austrian Parliament from the Austrian Green Party, demanded that Parliament revoke Schwarzenegger's Austrian citizenship due to his decision not to prevent the executions of Donald Beardslee and Stanley Williams, causing damage of reputation to Austria, where the death penalty has been abolished since 1968. This demand was based on Article 33 of the Austrian Citizenship Act that states: \"A citizen, who is in the public service of a foreign country, shall be deprived of his citizenship, if he heavily damages the reputation or the interests of the Austrian Republic.\" Pilz claimed that Schwarzenegger's actions in support of the death penalty (prohibited in Austria under Protocol 13 of the European Convention on Human Rights) had indeed done damage to Austria's reputation. Schwarzenegger explained his actions by referring to the fact that his only duty as Governor of California was to prevent an error in the judicial system."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__511296_2684||2||What was the name of the law passed by Arnold Schwarzenegger ?||w034698,w034696,w030289",
+    "question_id": "2hop__511296_2684",
+    "hop": 2,
+    "question": "What was the name of the law passed by Arnold Schwarzenegger ?",
+    "passages": [
+      {
+        "title": "Arnold Schwarzenegger",
+        "text": "Arnold Alois Schwarzenegger (/\u02c8\u0283w\u0254\u02d0rts\u0259n\u02cc\u025b\u0261\u0259r/; German: [\u02c8a\u0250\u032fn\u0254lt \u02c8al\u0254\u028fs \u02c8\u0283va\u0250\u032ftsn\u0329\u02cc\u025b\u0261\u0250]; born July 30, 1947) is an Austrian-American actor, filmmaker, businessman, investor, author, philanthropist, activist, former professional bodybuilder and politician. He served two terms as the 38th Governor of California from 2003 until 2011."
+      },
+      {
+        "title": "Arnold Schwarzenegger",
+        "text": "Arnold Alois Schwarzenegger (/ \u02c8\u0283v\u0251\u02d0rts\u0259n\u025b\u0261\u0259r /; German: (\u02c8a\u0250\u032fn\u0254lt \u02c8\u0283va\u0250\u032ftsn\u0329\u02cc\u0294\u025b\u0261\u0250); born July 30, 1947) is an Austrian - American actor, filmmaker, businessman, investor, author, philanthropist, activist, politician, and former professional bodybuilder. He served two terms as the 38th Governor of California from 2003 to 2011."
+      },
+      {
+        "title": "Kanye West",
+        "text": "California governor Arnold Schwarzenegger signed the \"Donda West Law\", legislation which makes it mandatory for patients to provide medical clearance for elective cosmetic surgery."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__147212_60904||1||Where did Hank Moonjean live when he died?||w093233,w004971,w024083",
+    "question_id": "2hop__147212_60904",
+    "hop": 1,
+    "question": "Where did Hank Moonjean live when he died?",
+    "passages": [
+      {
+        "title": "Hank Moonjean",
+        "text": "Hank Moonjean died from pancreatic cancer at his Hollywood Hills residence on October 7, 2012, at the age of 82. He was survived by his partner of 53 years, Bradley Bennett."
+      },
+      {
+        "title": "Jean Grosjean",
+        "text": "Jean Grosjean (born in Paris on 21 December 1912, died at Versailles on 10 April 2006) was a French poet, writer and translator."
+      },
+      {
+        "title": "Frank M. Byrne",
+        "text": "A rheumatic condition forced Byrne to walk with a cane; and, he moved to the milder climates of Oregon and then California. Frank M. Byrne died in San Francisco, California and is interred at Halcyon Cemetery, Halcyon, California."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__147212_60904||2||rehabilitation center at Hollywood Hills who owns it||w087854,w067317,w024457",
+    "question_id": "2hop__147212_60904",
+    "hop": 2,
+    "question": "rehabilitation center at Hollywood Hills who owns it",
+    "passages": [
+      {
+        "title": "The Rehabilitation Center at Hollywood Hills",
+        "text": "The Rehabilitation Center at Hollywood Hills was a private nursing home located in Hollywood, Florida, United States with 152 beds. It was owned by Jack Michel and affiliated with Larkin Community Hospital. It was acquired by Hollywood Property Investments in 2015."
+      },
+      {
+        "title": "Celebrity Rehab with Dr. Drew",
+        "text": "Celebrity Rehab with Dr. Drew, later called simply Rehab with Dr. Drew, is a reality television show that aired on the cable network VH1 in which many of the episodes chronicle a group of well-known people as they are treated for alcohol and drug addiction by Dr. Drew Pinsky and his staff at the Pasadena Recovery Center in Pasadena, California. The first five seasons of the series, on which Pinsky also serves as executive producer, cast celebrities struggling with addiction, with the first season premiering on January 10, 2008, and the fifth airing in 2011."
+      },
+      {
+        "title": "Hollywood Sign",
+        "text": "Real estate developers Woodruff and Shoults called their development \"Hollywoodland\" and advertised it as a \"superb environment without excessive cost on the Hollywood side of the hills.\"They contracted the Crescent Sign Company to erect thirteen south-facing letters on the hillside. The sign company owner, Thomas Fisk Goff (1890\u20131984), designed the sign. Each letter was 30 feet (9.1 m) wide and 50 feet (15.2 m) high, and the whole sign was studded with around 4,000 light bulbs. The sign flashed in segments: \"HOLLY,\" \"WOOD,\" and \"LAND\" lit up individually, and then the whole. Below the Hollywoodland sign was a searchlight to attract more attention. The poles that supported the sign were hauled to the site by mules. Cost of the project was $21,000, equivalent to $310,000 in 2018."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__276637_126089||1||For \"Pavillion Welgelegen\", identify the following: occupant.||w048244,w028985,w051238",
+    "question_id": "2hop__276637_126089",
+    "hop": 1,
+    "question": "For \"Pavillion Welgelegen\", identify the following: occupant.",
+    "passages": [
+      {
+        "title": "Villa Welgelegen",
+        "text": "Villa Welgelegen is a historical building in Haarlem, the Netherlands, which currently houses the offices of the provincial executives of North Holland. Located at the north end of a public park in the city, it is an example of neoclassical architecture, unusual for its style in the Netherlands."
+      },
+      {
+        "title": "Unit\u00e9 d'habitation",
+        "text": "The Unit\u00e9 d'habitation (, \"Housing Unit\") is a modernist residential housing design principle developed by Le Corbusier, with the collaboration of painter-architect Nadir Afonso. The concept formed the basis of several housing developments designed by him throughout Europe with this name. The most famous of these developments is located in south Marseille."
+      },
+      {
+        "title": "Welden",
+        "text": "Welden is a community in the Augsburg district of Bavaria, Germany, and is the seat of the commune of Welden. Since the local government reform in 1978 it comprises Welden, Reutern and Ehgatten."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__133241_33564||1||Which company is known as the manufacturer of Agni-V?||w085374,w085375,w085364",
+    "question_id": "2hop__133241_33564",
+    "hop": 1,
+    "question": "Which company is known as the manufacturer of Agni-V?",
+    "passages": [
+      {
+        "title": "Agni-V",
+        "text": "Agni-V is an intercontinental ballistic missile developed by the Defence Research and Development Organisation (DRDO) of India. Agni V is part of the Agni series of missiles, one of the missile systems under the original Integrated Guided Missile Development Program."
+      },
+      {
+        "title": "Agni (1978 film)",
+        "text": "Agni is a 1978 Indian Malayalam film, directed by C. Radhakrishnan and produced by Hassan and P. M. K. Bapu. The film stars Madhu, Vidhubala, Sankaradi and Aboobacker in the lead roles. The film's musical score is by A. T. Ummer."
+      },
+      {
+        "title": "Agni-I",
+        "text": "Agni-I (Agn\u012b \"\"Fire\"\") is a short-range ballistic missile developed by DRDO of India under the Integrated Guided Missile Development Program. It is a single-stage missile developed after the Kargil War to fill the gap between 250\u00a0km range of Prithvi-II and 2,500\u00a0km range of Agni-II. It was first launched on 25 January 2002 from a road mobile launcher at Integrated Test Range (ITR), Wheeler Island. Less than 75 launchers are deployed."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__133241_33564||2||During what era was Defence Research and Development Organisation (DRDO) founded?||w081622,w029516,w085374",
+    "question_id": "2hop__133241_33564",
+    "hop": 2,
+    "question": "During what era was Defence Research and Development Organisation (DRDO) founded?",
+    "passages": [
+      {
+        "title": "United States Department of the Air Force",
+        "text": "The Department of the Air Force (DAF) is one of the three Military Departments within the Department of Defense of the United States of America. The Department of the Air Force was formed on September 18, 1947, per the National Security Act of 1947 and it includes all elements and units of the United States Air Force (USAF)."
+      },
+      {
+        "title": "Reichswehr",
+        "text": "The Reichswehr (English: Realm Defence) formed the military organisation of Germany from 1919 until 1935, when it was united with the new \"Wehrmacht\" (Defence Force)."
+      },
+      {
+        "title": "Agni-V",
+        "text": "Agni-V is an intercontinental ballistic missile developed by the Defence Research and Development Organisation (DRDO) of India. Agni V is part of the Agni series of missiles, one of the missile systems under the original Integrated Guided Missile Development Program."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__133241_33564||2||During what era was Defence Research and Development Organisation (DRDO) founded?||w086509,w085374,w050004",
+    "question_id": "2hop__133241_33564",
+    "hop": 2,
+    "question": "During what era was Defence Research and Development Organisation (DRDO) founded?",
+    "passages": [
+      {
+        "title": "A. P. J. Abdul Kalam",
+        "text": "Avul Pakir Jainulabdeen Abdul Kalam ( (listen); 15 October 1931 \u2013 27 July 2015) was an aerospace scientist who served as the 11th President of India from 2002 to 2007. He was born and raised in Rameswaram, Tamil Nadu and studied physics and aerospace engineering. He spent the next four decades as a scientist and science administrator, mainly at the Defence Research and Development Organisation (DRDO) and Indian Space Research Organisation (ISRO) and was intimately involved in India's civilian space programme and military missile development efforts. He thus came to be known as the Missile Man of India for his work on the development of ballistic missile and launch vehicle technology. He also played a pivotal organisational, technical, and political role in India's Pokhran-II nuclear tests in 1998, the first since the original nuclear test by India in 1974.Kalam was elected as the 11th President of India in 2002 with the support of both the ruling Bharatiya Janata Party and the then-opposition Indian National Congress. Widely referred to as the \"People's President\", he returned to his civilian life of education, writing and public service after a single term. He was a recipient of several prestigious awards, including the Bharat Ratna, India's highest civilian honour."
+      },
+      {
+        "title": "Agni-V",
+        "text": "Agni-V is an intercontinental ballistic missile developed by the Defence Research and Development Organisation (DRDO) of India. Agni V is part of the Agni series of missiles, one of the missile systems under the original Integrated Guided Missile Development Program."
+      },
+      {
+        "title": "Ministry of Defence (India)",
+        "text": "Senior officials in the Ministry of Defence hide Name Designation Sanjay Mitra, IAS Defence Secretary Dr. Ajay Kumar, IAS Secretary (Defence Production) Sanjeevanee Kutty, IAS Secretary (Ex-servicemen Welfare) Dr. G. Satheesh Reddy Secretary (Defence Research and Development) and chairman, DRDO Madhulika P. Sukul, IDAS Financial Adviser (Defence Services) Apurva Chandra, IAS Director General (Acquisition) and Additional Secretary Subhash Chandra, IAS Additional Secretary Jiwesh Nandan, IAS Additional Secretary (JN) Barun Mitra, IAS Additional Secretary (Defence Production) Mala Dutt, IES Additional Secretary and Financial Adviser (Acquisition) Major General V.D. Vogra Director General (Resettlement) Major General Ashok Kumar Managing Director, Ex-servicemen Contributory Health Scheme Major General H.S. Shanbhag Technical Manager (Land Systems) Rear Admiral R. Sreenivas Technical Manager (Maritime and Systems) Air Vice Marshal Vishwas Gaur, VM Technical Manager (Air) Vacant Scientific Adviser to Defence Minister"
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__57209_67668||1||who plays barney from how i met your mother||w090170,w015124,w027019",
+    "question_id": "2hop__57209_67668",
+    "hop": 1,
+    "question": "who plays barney from how i met your mother",
+    "passages": [
+      {
+        "title": "How I Met Your Mother",
+        "text": "The series concerns the adventures of Ted Mosby (played by Josh Radnor) narrating the story of how he met the mother of his children. The story goes into a flashback and starts in 2005 with a 27-year-old Ted Mosby living in New York City and working as an architect; the narrative deals primarily with his best friends, including the long-lasting couple Marshall Eriksen (Jason Segel) and Lily Aldrin (Alyson Hannigan), womanizing-playboy Barney Stinson (Neil Patrick Harris), and news reporter Robin Scherbatsky (Cobie Smulders). The lives of all characters are entwined in each others. The series explores many storylines, including a \"will they or won't they\" relationship between Robin and each of the two single male friends, Marshall and Lily's relationship, and the ups and downs of the characters' careers."
+      },
+      {
+        "title": "How I Met Your Mother (season 1)",
+        "text": "The season introduces Ted Mosby (voiced by Bob Saget) in the year 2030 as he sits his daughter and son down to tell them the story of how he met their mother. The story begins in 2005 with Ted (Josh Radnor) as a single, 27 - year - old architect living in Manhattan with his two best friends from college: Marshall Eriksen (Jason Segel), a law student, and Lily Aldrin (Alyson Hannigan), a kindergarten teacher, who have been dating for almost nine years when Marshall proposes. Their engagement causes Ted to think about marriage and finding his soul mate, much to the disgust of his self - appointed best friend Barney Stinson (Neil Patrick Harris). Ted begins his search for his perfect mate and meets an ambitious young reporter, Robin Scherbatsky (Cobie Smulders), whom he quickly falls in love with. Robin, however, does n't want to rush into a relationship and the two decide to be friends. Ted begins dating a baker, Victoria, but when she moves to Germany for a culinary fellowship, Ted leads Robin to believe that she broke up with him. As a result, Victoria breaks up with Ted and Robin begins to distance herself from him, though they eventually reconcile. As her wedding date approaches, Lily begins to wonder if she's missed any opportunities because of her relationship with Marshall and decides to pursue an art fellowship in San Francisco, breaking her engagement in the process. At the end of the season, Marshall is seen looking desolate and miserable, while Ted and Robin agree to pursue a relationship."
+      },
+      {
+        "title": "How I Met Your Mother",
+        "text": "The series concerns the adventures of Ted Mosby (played by Josh Radnor) narrating the story of how he met the mother of his children. The story goes into a flashback and starts in 2005 with a 27 - year - old Ted Mosby living in New York City and working as an architect; the narrative deals primarily with his best friends, including the long - lasting couple Marshall Eriksen (Jason Segel) and Lily Aldrin (Alyson Hannigan); the eccentric, womanizing - playboy Barney Stinson (Neil Patrick Harris); and news reporter Robin Scherbatsky (Cobie Smulders). The lives of all characters are entwined in each others. The series explores many storylines, including a ``will they or wo n't they ''relationship between Robin and each of the two single male friends, Marshall and Lily's relationship, and the ups and downs of the characters' careers."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__57209_67668||2||who does Neil Patrick Harris play in batman under the red hood||w002973,w090123,w090165",
+    "question_id": "2hop__57209_67668",
+    "hop": 2,
+    "question": "who does Neil Patrick Harris play in batman under the red hood",
+    "passages": [
+      {
+        "title": "Batman: Under the Red Hood",
+        "text": "Batman: Under the Red Hood is a 2010 American animated superhero direct - to - video film produced by Warner Bros. Animation and released by Warner Home Video. It is the eighth feature in the DC Universe Animated Original Movies series. It was released on July 27, 2010. The film stars Bruce Greenwood as Bruce Wayne / Batman, Jensen Ackles as the Red Hood / Jason Todd, John DiMaggio as the Joker, Neil Patrick Harris as Nightwing / Dick Grayson, Jason Isaacs as Ra's al Ghul, and Wade Williams as Black Mask. The screenplay was written by Judd Winick, who also wrote the ``Under the Hood ''run in the monthly Batman comic.As in the comic, it focuses on Batman dealing with the return of his former apprentice, the second Robin, Jason Todd, who now goes by the moniker of Red Hood, a murderous vigilante and the former alias of Batman's archenemy, The Joker, on whom Jason is trying to exact revenge."
+      },
+      {
+        "title": "Batman: Under the Red Hood",
+        "text": "Batman: Under the Red Hood is a 2010 American animated superhero direct - to - video film produced by Warner Bros. Animation and released by Warner Home Video. It is the eighth feature in the DC Universe Animated Original Movies series. It was released on July 27, 2010. The film stars Bruce Greenwood as Bruce Wayne / Batman, Jensen Ackles as the Red Hood / Jason Todd, John DiMaggio as the Joker, Neil Patrick Harris as Nightwing / Dick Grayson, Jason Isaacs as Ra's al Ghul, and Wade Williams as Black Mask. The screenplay was written by Judd Winick, who also wrote the ``Under the Hood ''run in the monthly Batman comic."
+      },
+      {
+        "title": "Neil Patrick Harris",
+        "text": "Neil Patrick Harris (born June 15, 1973) is an American actor, writer, producer, comedian, magician, and singer. He is known primarily for his comedy roles on television and his dramatic and musical stage roles. On television, he is known for playing the title character on Doogie Howser, M.D. (1989 -- 1993), Barney Stinson on How I Met Your Mother (2005 -- 2014, for which he was nominated for four Emmy Awards), and Count Olaf in A Series of Unfortunate Events (2017 -- present)."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__85931_108632||1||what was the full name of the godfather||w019127,w041510,w019176",
+    "question_id": "2hop__85931_108632",
+    "hop": 1,
+    "question": "what was the full name of the godfather",
+    "passages": [
+      {
+        "title": "The Godfather (novel)",
+        "text": "The Godfather is a crime novel written by Italian American author Mario Puzo. Originally published in 1969 by G.P. Putnam's Sons, the novel details the story of a fictional Mafia family based in New York City (and Long Beach, New York), headed by Vito Corleone. The novel covers the years 1945 to 1955, and also provides the back story of Vito Corleone from early childhood to adulthood."
+      },
+      {
+        "title": "The Godfather",
+        "text": "In 1945, at his daughter Connie's wedding, Vito Corleone hears requests in his role as the Godfather, the Don of a New York crime family. Vito's youngest son, Michael, who was a Marine during World War II, introduces his girlfriend, Kay Adams, to his family at the reception. Johnny Fontane, a famous singer and Vito's godson, seeks Vito's help in securing a movie role; Vito dispatches his consigliere, Tom Hagen, to Los Angeles to persuade studio head Jack Woltz to give Johnny the part. Woltz refuses until he wakes up in bed with the severed head of his prized stallion."
+      },
+      {
+        "title": "Vito Corleone",
+        "text": "Vito Andolini Corleone (December 7, 1891 -- July 29, 1955) is a fictional character in Mario Puzo's novel The Godfather and in the first two of Francis Ford Coppola's three Godfather films, in which, in later life, he is portrayed by Marlon Brando in The Godfather and then, as a young man, by Robert De Niro in The Godfather Part II. He is an orphaned Sicilian immigrant who builds an American Mafia empire. Upon his death, Michael, his youngest son, succeeds him as the don of the Corleone crime family."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__85931_108632||2||What artist was responsible for the creation of Vito Corleone ?||w082124,w019176,w063350",
+    "question_id": "2hop__85931_108632",
+    "hop": 2,
+    "question": "What artist was responsible for the creation of Vito Corleone ?",
+    "passages": [
+      {
+        "title": "Vito Corleone",
+        "text": "Vito Andolini Corleone is a fictional character in Mario Puzo's novel \"The Godfather\" and in the first two of Francis Ford Coppola's film trilogy. He is portrayed by Marlon Brando in \"The Godfather\" and then, as a young man, by Robert De Niro in \"The Godfather Part II\". He is an orphaned Sicilian immigrant who builds a Mafia empire. Upon his death, Michael, his youngest son, succeeds him as the don of the Corleone crime family."
+      },
+      {
+        "title": "Vito Corleone",
+        "text": "Vito Andolini Corleone (December 7, 1891 -- July 29, 1955) is a fictional character in Mario Puzo's novel The Godfather and in the first two of Francis Ford Coppola's three Godfather films, in which, in later life, he is portrayed by Marlon Brando in The Godfather and then, as a young man, by Robert De Niro in The Godfather Part II. He is an orphaned Sicilian immigrant who builds an American Mafia empire. Upon his death, Michael, his youngest son, succeeds him as the don of the Corleone crime family."
+      },
+      {
+        "title": "Adriano Buergo",
+        "text": "Adriano Buergo (born Jos\u00e9 Adriano Buergo y Ortiz March 5, 1964), is a Cuban artist specializing in painting, drawing and installations."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__85931_108632||2||What artist was responsible for the creation of Vito Corleone ?||w019176,w082124,w082127",
+    "question_id": "2hop__85931_108632",
+    "hop": 2,
+    "question": "What artist was responsible for the creation of Vito Corleone ?",
+    "passages": [
+      {
+        "title": "Vito Corleone",
+        "text": "Vito Andolini Corleone (December 7, 1891 -- July 29, 1955) is a fictional character in Mario Puzo's novel The Godfather and in the first two of Francis Ford Coppola's three Godfather films, in which, in later life, he is portrayed by Marlon Brando in The Godfather and then, as a young man, by Robert De Niro in The Godfather Part II. He is an orphaned Sicilian immigrant who builds an American Mafia empire. Upon his death, Michael, his youngest son, succeeds him as the don of the Corleone crime family."
+      },
+      {
+        "title": "Vito Corleone",
+        "text": "Vito Andolini Corleone is a fictional character in Mario Puzo's novel \"The Godfather\" and in the first two of Francis Ford Coppola's film trilogy. He is portrayed by Marlon Brando in \"The Godfather\" and then, as a young man, by Robert De Niro in \"The Godfather Part II\". He is an orphaned Sicilian immigrant who builds a Mafia empire. Upon his death, Michael, his youngest son, succeeds him as the don of the Corleone crime family."
+      },
+      {
+        "title": "Mary Corleone",
+        "text": "Mary Corleone Sofia Coppola portraying Mary Corleone First appearance The Godfather Part II Last appearance The Godfather Part III Created by Mario Puzo Portrayed by Sofia Coppola Information Gender Female Family Corleone family Relatives Michael Corleone (father) Kay Adams - Corleone (mother) Vito Corleone (paternal grandfather; deceased) Anthony Corleone (brother) Sonny Corleone (paternal uncle; deceased) Fredo Corleone (paternal uncle; deceased) Vincent Mancini - Corleone (paternal cousin and lover) Connie Corleone (paternal aunt) Carmela Corleone (paternal grandmother; deceased) Carlo Rizzi (uncle; deceased)"
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  }
+]

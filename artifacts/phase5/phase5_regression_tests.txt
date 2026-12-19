@@ -1,0 +1,40 @@
+Phase 5 preflight
+Held-out inference was not started by this check.
+
+PASS split_sizes: 300/100/400
+PASS splits_disjoint: calibration, development, and held-out ids are disjoint
+PASS splits_fingerprint: 4c9d8b7c3a673e2fa59e02e00577c33a8bc83825b42e4f2aa1ccdd9c78338c3f
+PASS corpus_id: 20e30986060724f3
+PASS n_unique: 101788
+PASS model_spec_fingerprint: 9c4c34e9495008d69533f5d85a352be4e8a01c68689bfbd0a9a6f8781852f034
+PASS policy_spec_fingerprint: 1c25ee599f9305ba70d7dd0a292933b840df617d7ec0bdddd36d94bc85de1478
+PASS hop2_delta: -0.9392949771033211
+PASS threshold: 0.5
+PASS reader_revision: cdbee75f17c01a7cc42f958dc650907174af0554
+PASS dense_revision: 5c38ec7c405ec4b44b94cc5a9bb96e735b38267a
+PASS reranker_revision: 2cfc18c9415c912f9d8155881c133215df768a70
+PASS truncated_bridge_rejected: truncated output is malformed
+PASS abstention_bridge_rejected: abstention is not a bridge
+PASS alias_exact_match: official alias NOR matches
+PASS non_alias_rejected: Voyager 2 is not an official alias
+PASS random_budget_n400: {"n": 400, "q1": 0.125, "q2": 0.24105461393596986, "expected_reach": 331.875, "q2_capped": false, "uncapped_q2": 0.24105461393596986}
+PASS ordinary_context_decision: R10
+PASS evaluation_source: validation
+PASS held_out_ids_in_validation: 400 / 400
+PASS regression_tests: 11 passed
+
+...........                                                              [100%]
+============================== warnings summary ===============================
+tests/test_phase3b.py::test_s0_prevalence_comes_from_the_training_fold_only
+  D:\text_mining_cache\venv\Lib\site-packages\sklearn\model_selection\_split.py:1024: UserWarning: The least populated class in y has only 3 members, which is less than n_splits=5.
+    warnings.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+
+Kaggle development smoke, 2 questions, 8 trajectories: SMOKE_OK
+Hop-2 queries matched the generated bridge. reader_v2, corpus 20e30986060724f3, reader and tokenizer revision cdbee75f17c01a7cc42f958dc650907174af0554.
+Held-out questions were not executed during the smoke check.
+
+Implementation note: the first held-out launch loaded evaluation ids from the training file and stopped before any held-out question ran. splits_v1.json records the evaluation source as validation. The runner now loads held-out questions from musique_ans_v1.0_dev.jsonl. The frozen methodology was not changed.
+
+Held-out verification after the Kaggle run: HELDOUT_VERIFY_OK. 1600 trajectory records, 400 evaluation ids, no duplicates. Hop-2 queries matched each trajectory's generated bridge. Truncated hop-1 outputs were rejected as bridges.

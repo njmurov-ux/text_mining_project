@@ -1,0 +1,683 @@
+[
+  {
+    "answer_id": "2hop__76402_653666::Lucy Mack Smith",
+    "question_id": "2hop__76402_653666",
+    "question": "Who is the mother of the founder of Mormonism?",
+    "final_answer": "Lucy Mack Smith",
+    "reference_answer": "Lucy Mack Smith",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__591435_51329::insufficient evidence",
+    "question_id": "2hop__591435_51329",
+    "question": "What movie won the Knock on Any Door cast member his only Oscar?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "The African Queen",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__73615_16848::insufficient evidence",
+    "question_id": "2hop__73615_16848",
+    "question": "What happened to the assets of the agency that abolished the dual system of government in bengal after it was removed from power?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "formally incorporated into the British Empire",
+    "answer_aliases": [
+      "British Empire"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__269659_722575::News Corp.",
+    "question_id": "2hop__269659_722575",
+    "question": "What company owns the owner of National Observer?",
+    "final_answer": "News Corp.",
+    "reference_answer": "News Corp",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__418941_429437::insufficient evidence",
+    "question_id": "2hop__418941_429437",
+    "question": "What is the mouth of the river which serves as the mouth of the Bumping River?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Yakima River",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__418941_429437::Bumping River",
+    "question_id": "2hop__418941_429437",
+    "question": "What is the mouth of the river which serves as the mouth of the Bumping River?",
+    "final_answer": "Bumping River",
+    "reference_answer": "Yakima River",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__418941_429437::The passage does not specify the exact location or name of the mouth of the Little Naches River. It only states that the Little Naches River joins the B",
+    "question_id": "2hop__418941_429437",
+    "question": "What is the mouth of the river which serves as the mouth of the Bumping River?",
+    "final_answer": "The passage does not specify the exact location or name of the mouth of the Little Naches River. It only states that the Little Naches River joins the B",
+    "reference_answer": "Yakima River",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__128342_375952::Santa Barbara County, California",
+    "question_id": "2hop__128342_375952",
+    "question": "In which county is the city of KABG located?",
+    "final_answer": "Santa Barbara County, California",
+    "reference_answer": "Santa Barbara County",
+    "answer_aliases": [
+      "Santa Barbara County, California"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__15258_54866::insufficient evidence",
+    "question_id": "2hop__15258_54866",
+    "question": "What actress plays the princess who England proposed to affiliate with Wales to quell a rebellion?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Jodie Comer",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__77601_814677::Khenti-Amentiu",
+    "question_id": "2hop__77601_814677",
+    "question": "What pantheon is the God of the underworld in ancient Egypt a part of?",
+    "final_answer": "Khenti-Amentiu",
+    "reference_answer": "ancient Egyptian religion",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__77601_814677::Westerners",
+    "question_id": "2hop__77601_814677",
+    "question": "What pantheon is the God of the underworld in ancient Egypt a part of?",
+    "final_answer": "Westerners",
+    "reference_answer": "ancient Egyptian religion",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__36747_18974::Chen Zheng and Chen Yuanguang",
+    "question_id": "2hop__36747_18974",
+    "question": "Who led the military expedition in the place where the fight between Ming loyalists and Manchus occurred?",
+    "final_answer": "Chen Zheng and Chen Yuanguang",
+    "reference_answer": "Chen Zheng",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__216959_204037::insufficient evidence",
+    "question_id": "2hop__216959_204037",
+    "question": "Who is part of the band which performed Cherchez le Gar\u00e7on?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Daniel Darc",
+    "answer_aliases": [
+      "Daniel Rozoum"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__64372_83289::insufficient evidence",
+    "question_id": "2hop__64372_83289",
+    "question": "Who is the guy in the One Last Time music video by the singer of a new version of Somewhere Over the Rainbow?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Matt Bennett",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__64372_83289::Matt Bennett",
+    "question_id": "2hop__64372_83289",
+    "question": "Who is the guy in the One Last Time music video by the singer of a new version of Somewhere Over the Rainbow?",
+    "final_answer": "Matt Bennett",
+    "reference_answer": "Matt Bennett",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__64372_83289::Ariana Grande",
+    "question_id": "2hop__64372_83289",
+    "question": "Who is the guy in the One Last Time music video by the singer of a new version of Somewhere Over the Rainbow?",
+    "final_answer": "Ariana Grande",
+    "reference_answer": "Matt Bennett",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__68590_27619::Frankfurt, Germany",
+    "question_id": "2hop__68590_27619",
+    "question": "Where is the mission for the agency that controls the monetary policy of the EU found?",
+    "final_answer": "Frankfurt, Germany",
+    "reference_answer": "Article 2 of the Statute of the ECB",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__166824_185403::Lega Pro Prima Divisione",
+    "question_id": "2hop__166824_185403",
+    "question": "What league does the team that plays in Stadio Ciro Vigorito play for?",
+    "final_answer": "Lega Pro Prima Divisione",
+    "reference_answer": "Lega Pro Prima Divisione",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__166824_185403::insufficient evidence",
+    "question_id": "2hop__166824_185403",
+    "question": "What league does the team that plays in Stadio Ciro Vigorito play for?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Lega Pro Prima Divisione",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__42027_42004::Edinburgh",
+    "question_id": "2hop__42027_42004",
+    "question": "Since 2004, what is the location of the body to which, if a matter is not specifically reserved, it is devolved?",
+    "final_answer": "Edinburgh",
+    "reference_answer": "Scottish Parliament Building",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__42027_42004::Holyrood area of Edinburgh",
+    "question_id": "2hop__42027_42004",
+    "question": "Since 2004, what is the location of the body to which, if a matter is not specifically reserved, it is devolved?",
+    "final_answer": "Holyrood area of Edinburgh",
+    "reference_answer": "Scottish Parliament Building",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__574496_123283::insufficient evidence",
+    "question_id": "2hop__574496_123283",
+    "question": "Where did the founder of the Acting Company study?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Clifton College",
+    "answer_aliases": [],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__53175_548781::insufficient evidence",
+    "question_id": "2hop__53175_548781",
+    "question": "What is the birth place of the US president with whose election the republican ascendancy of the 1920's began?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Plymouth Notch",
+    "answer_aliases": [],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__48784_70131::insufficient evidence",
+    "question_id": "2hop__48784_70131",
+    "question": "Who constituted the free crops in the location where the democratic government set up in Germany in 1919?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "consisting largely of World War I veterans",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__605207_135019::insufficient evidence",
+    "question_id": "2hop__605207_135019",
+    "question": "Who is the mother of Andreogeus' father?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Europa",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__259267_22402::insufficient evidence",
+    "question_id": "2hop__259267_22402",
+    "question": "How many students attend where Rudolf Wolf was educated?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "nearly 25,000",
+    "answer_aliases": [
+      "University of Zurich"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__66167_615257::insufficient evidence",
+    "question_id": "2hop__66167_615257",
+    "question": "What team does the player with the most points in a NBA season play for?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Oklahoma City Thunder",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__66167_615257::Philadelphia 76ers",
+    "question_id": "2hop__66167_615257",
+    "question": "What team does the player with the most points in a NBA season play for?",
+    "final_answer": "Philadelphia 76ers",
+    "reference_answer": "Oklahoma City Thunder",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__423874_128023::Major League Soccer (MLS)",
+    "question_id": "2hop__423874_128023",
+    "question": "In which league was Ilsinho's team?",
+    "final_answer": "Major League Soccer (MLS)",
+    "reference_answer": "Major League Soccer",
+    "answer_aliases": [
+      "MLS"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__56270_68396::insufficient evidence",
+    "question_id": "2hop__56270_68396",
+    "question": "What percentage of the nation's population lives in the state that includes the 951 area code?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "more than 12 percent",
+    "answer_aliases": [],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__56270_68396::12 percent",
+    "question_id": "2hop__56270_68396",
+    "question": "What percentage of the nation's population lives in the state that includes the 951 area code?",
+    "final_answer": "12 percent",
+    "reference_answer": "more than 12 percent",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__115515_779396::insufficient evidence",
+    "question_id": "2hop__115515_779396",
+    "question": "Where was the creator of the Lap Engine educated?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "University of Glasgow",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__58168_38663::insufficient evidence",
+    "question_id": "2hop__58168_38663",
+    "question": "What was the percentage that the Dow Jones fell when the US had the highest unemployment rate?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "54.7%",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__58168_38663::54.7%",
+    "question_id": "2hop__58168_38663",
+    "question": "What was the percentage that the Dow Jones fell when the US had the highest unemployment rate?",
+    "final_answer": "54.7%",
+    "reference_answer": "54.7%",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__67956_463572::insufficient evidence",
+    "question_id": "2hop__67956_463572",
+    "question": "What record label does the artist who sang you belong to me belong to?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "MGM Records",
+    "answer_aliases": [
+      "MGM"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__289517_139339::Academy Award for Best Live Action Short Film",
+    "question_id": "2hop__289517_139339",
+    "question": "What was the cast member in After Hours nominated for?",
+    "final_answer": "Academy Award for Best Live Action Short Film",
+    "reference_answer": "Academy Award for Best Live Action Short Film",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__50068_494136::insufficient evidence",
+    "question_id": "2hop__50068_494136",
+    "question": "Who is the spouse of the person who played Father in I Can Only Imagine?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Meg Ryan",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__109131_343058::insufficient evidence",
+    "question_id": "2hop__109131_343058",
+    "question": "Who is the spouse of the creator of Absolutely Fabulous?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Adrian Edmondson",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__200391_44187::Wilson",
+    "question_id": "2hop__200391_44187",
+    "question": "In the Tom Hanks movie Castaway, what is the object with the same name as Vance Page's place of death?",
+    "final_answer": "Wilson",
+    "reference_answer": "a Wilson volleyball",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__200391_44187::insufficient evidence",
+    "question_id": "2hop__200391_44187",
+    "question": "In the Tom Hanks movie Castaway, what is the object with the same name as Vance Page's place of death?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "a Wilson volleyball",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__132854_417697::insufficient evidence",
+    "question_id": "2hop__132854_417697",
+    "question": "Mohammed Atta has what kind of model of the company that makes Datsun Type 12?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Nissan Altima",
+    "answer_aliases": [
+      "ALTIMA"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__132854_417697::1N4DL01D81C212547",
+    "question_id": "2hop__132854_417697",
+    "question": "Mohammed Atta has what kind of model of the company that makes Datsun Type 12?",
+    "final_answer": "1N4DL01D81C212547",
+    "reference_answer": "Nissan Altima",
+    "answer_aliases": [
+      "ALTIMA"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__95687_577502::Maria Shriver",
+    "question_id": "2hop__95687_577502",
+    "question": "Who is the spouse of the leading actor in the film The 6th Day?",
+    "final_answer": "Maria Shriver",
+    "reference_answer": "Maria Shriver",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__95687_577502::insufficient evidence",
+    "question_id": "2hop__95687_577502",
+    "question": "Who is the spouse of the leading actor in the film The 6th Day?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Maria Shriver",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__754021_20057::insufficient evidence",
+    "question_id": "2hop__754021_20057",
+    "question": "Who started the organization that founded Defective by Design?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Richard Stallman",
+    "answer_aliases": [
+      "rms"
+    ],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__94507_654855::Kate Brown",
+    "question_id": "2hop__94507_654855",
+    "question": "What political party does the person that Adversary in the House is based on a member of?",
+    "final_answer": "Kate Brown",
+    "reference_answer": "Socialist Party of America",
+    "answer_aliases": [
+      "Democrat",
+      "Democratic Party"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__94507_654855::insufficient evidence",
+    "question_id": "2hop__94507_654855",
+    "question": "What political party does the person that Adversary in the House is based on a member of?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Socialist Party of America",
+    "answer_aliases": [
+      "Democrat",
+      "Democratic Party"
+    ],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__94507_654855::Socialist Party of America",
+    "question_id": "2hop__94507_654855",
+    "question": "What political party does the person that Adversary in the House is based on a member of?",
+    "final_answer": "Socialist Party of America",
+    "reference_answer": "Socialist Party of America",
+    "answer_aliases": [
+      "Democrat",
+      "Democratic Party"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__207476_625987::Marie de' Medici",
+    "question_id": "2hop__207476_625987",
+    "question": "Who is the grandmother of Philippe, Duke of Orl\u00e9ans?",
+    "final_answer": "Marie de' Medici",
+    "reference_answer": "Marie de' Medici",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__82713_84616::The 1954 Tony Award for Best Performance by a Leading Actress in a Play in Ondine",
+    "question_id": "2hop__82713_84616",
+    "question": "What did the actress in My Fair Lady win a Tony for?",
+    "final_answer": "The 1954 Tony Award for Best Performance by a Leading Actress in a Play in Ondine",
+    "reference_answer": "for Best Performance by a Leading Actress in a Play in Ondine",
+    "answer_aliases": [
+      "leading role",
+      "star",
+      "leading actress",
+      "lead"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__82713_84616::Audrey Hepburn won a Tony Award for Best Performance by a Leading Actress in a Play for her performance in Ondine.",
+    "question_id": "2hop__82713_84616",
+    "question": "What did the actress in My Fair Lady win a Tony for?",
+    "final_answer": "Audrey Hepburn won a Tony Award for Best Performance by a Leading Actress in a Play for her performance in Ondine.",
+    "reference_answer": "for Best Performance by a Leading Actress in a Play in Ondine",
+    "answer_aliases": [
+      "leading role",
+      "star",
+      "leading actress",
+      "lead"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__31124_31093::insufficient evidence",
+    "question_id": "2hop__31124_31093",
+    "question": "What nationality was the notable subjective idealist?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Irish",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__31124_31093::Irish",
+    "question_id": "2hop__31124_31093",
+    "question": "What nationality was the notable subjective idealist?",
+    "final_answer": "Irish",
+    "reference_answer": "Irish",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__502852_75487::Andrew Scheer",
+    "question_id": "2hop__502852_75487",
+    "question": "Who is the federal leader of John Lynch-Staunton's political party?",
+    "final_answer": "Andrew Scheer",
+    "reference_answer": "Andrew Scheer",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__502852_75487::insufficient evidence",
+    "question_id": "2hop__502852_75487",
+    "question": "Who is the federal leader of John Lynch-Staunton's political party?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Andrew Scheer",
+    "answer_aliases": [],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__83785_461854::Herbert Leigh Holman",
+    "question_id": "2hop__83785_461854",
+    "question": "Who was the spouse of the leading lady in Gone With the wind?",
+    "final_answer": "Herbert Leigh Holman",
+    "reference_answer": "Laurence Olivier",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__83785_461854::insufficient evidence",
+    "question_id": "2hop__83785_461854",
+    "question": "Who was the spouse of the leading lady in Gone With the wind?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Laurence Olivier",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__63483_786853::insufficient evidence",
+    "question_id": "2hop__63483_786853",
+    "question": "Who is the spouse of the person who plays Batman in the Lego Batman Movie?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Amy Poehler",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__66_59409::three different relationships he had in the past",
+    "question_id": "2hop__66_59409",
+    "question": "Who was the artist that was featured in Beyonce's first solo album's lead single talking about in the song \"Cry\"?",
+    "final_answer": "three different relationships he had in the past",
+    "reference_answer": "three different relationships he had in the past",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__71871_494136::insufficient evidence",
+    "question_id": "2hop__71871_494136",
+    "question": "Who is the spouse of the actor playing Bart's father in I can only imagine?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Meg Ryan",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__40270_11402::insufficient evidence",
+    "question_id": "2hop__40270_11402",
+    "question": "According to the agency that considers if Los Angeles County is to be a separate metropolitan area, what is the total area in square miles?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "17.037 square miles",
+    "answer_aliases": [],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__31585_61048::Robert Oppenheimer",
+    "question_id": "2hop__31585_61048",
+    "question": "Who was the US physicist who directed the project that developed the first atomic bomb at the same place where Feynman worked on Water Boiler?",
+    "final_answer": "Robert Oppenheimer",
+    "reference_answer": "Robert Oppenheimer",
+    "answer_aliases": [
+      "J. Robert Oppenheimer"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__128608_82341::Northern Florida",
+    "question_id": "2hop__128608_82341",
+    "question": "The city where WOCA is located is in which part of Florida?",
+    "final_answer": "Northern Florida",
+    "reference_answer": "in Northern Florida",
+    "answer_aliases": [
+      "Northern Florida"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__559273_152023::Real World label (from passage [1]) and Telarc record label (from passage [3]) \u2014 but the question asks for \"the label\", implying one",
+    "question_id": "2hop__559273_152023",
+    "question": "What label was responsible for the performer of Delta Hardware?",
+    "final_answer": "Real World label (from passage [1]) and Telarc record label (from passage [3]) \u2014 but the question asks for \"the label\", implying one",
+    "reference_answer": "Kicking Mule Records",
+    "answer_aliases": [
+      "Real World Records"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__559273_152023::Telarc record label",
+    "question_id": "2hop__559273_152023",
+    "question": "What label was responsible for the performer of Delta Hardware?",
+    "final_answer": "Telarc record label",
+    "reference_answer": "Kicking Mule Records",
+    "answer_aliases": [
+      "Real World Records"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__130508_32379::College of Charles Towne",
+    "question_id": "2hop__130508_32379",
+    "question": "What is the oldest college in the state that contains Borough House Plantation?",
+    "final_answer": "College of Charles Towne",
+    "reference_answer": "College of Charles Towne",
+    "answer_aliases": [
+      "Charles Towne"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__547045_131879::insufficient evidence",
+    "question_id": "2hop__547045_131879",
+    "question": "What body of water is by the headquarters location of Wipac?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "River Great Ouse",
+    "answer_aliases": [
+      "Great Ouse"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__144658_599630::Wenzhou",
+    "question_id": "2hop__144658_599630",
+    "question": "What county was Ye Rongguang born in?",
+    "final_answer": "Wenzhou",
+    "reference_answer": "Yongjia County",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__72487_510545::insufficient evidence",
+    "question_id": "2hop__72487_510545",
+    "question": "Who is the spouse of the actor that plays vision in avengers age of ultron?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Jennifer Connelly",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__233551_746883::The question asks to identify what \"follows\" for Robert Curthose. However, none of the passages provide a clear sequence or event that directly follows Robert Cur",
+    "question_id": "2hop__233551_746883",
+    "question": "Who does William Clito's father follow?",
+    "final_answer": "The question asks to identify what \"follows\" for Robert Curthose. However, none of the passages provide a clear sequence or event that directly follows Robert Cur",
+    "reference_answer": "William the Conqueror",
+    "answer_aliases": [
+      "William I"
+    ],
+    "terminated": false
+  }
+]

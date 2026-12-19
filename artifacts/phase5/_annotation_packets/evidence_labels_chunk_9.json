@@ -1,0 +1,466 @@
+[
+  {
+    "context_key": "2hop__861157_135481||1||For \"1972 Federation Cup\", identify the following: instance of.||w085781,w092719,w085772",
+    "question_id": "2hop__861157_135481",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The 1972 Federation Cup passage states that it was the tenth edition of the most important competition between national teams in women's tennis, which states what kind of event it is. The other passages concern a football final and a different Federation Cup year.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__861157_135481||2||What is 1972 Federation Cup named after?||w085781,w085772,w092719",
+    "question_id": "2hop__861157_135481",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The 1972 and 1965 Federation Cup passages describe those tournaments, and the remaining passage is about the 1872 FA Cup Final. None of them states what the Federation Cup is named after.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__861157_135481||2||What is 1972 Federation Cup named after?||w085781,w085778,w085760",
+    "question_id": "2hop__861157_135481",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The Fed Cup passage says the competition was launched in 1963 to celebrate the 50th anniversary of the International Tennis Federation and was known as the Federation Cup until 1995. It does not state what the competition is named after.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__263638_69048||1||For \"Tebesa Nemine\", identify the following: place of birth.||w093032,w082953,w051592",
+    "question_id": "2hop__263638_69048",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Tebesa Nemine passage states that he was born on 8 February 1986 in Delta State, Nigeria. The other passages concern a different person and Tete, Mozambique.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__263638_69048||2||who is the chief judge of Delta State, Nigeria||w053205,w093009,w093021",
+    "question_id": "2hop__263638_69048",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The Rosaline Bozimo passage says she was appointed Chief Justice of Delta State in 2003, retired in 2011, and was succeeded by Abiodun Smith, but it does not state who currently holds the office. The other passages concern Rivers State and a Delta State senator.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__631139_75487||1||For \"John Lynch-Staunton\", identify the following: position held.||w093315,w094249,w090916",
+    "question_id": "2hop__631139_75487",
+    "hop": 1,
+    "label": "ambiguous",
+    "justification": "The John Lynch-Staunton passage states that he was a Canadian senator and that he served as interim leader of the Conservative Party of Canada. Both positions are stated, and the question does not pick one.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__631139_75487||2||federal leader of Canadian senator||w054813,w046748,w093309",
+    "question_id": "2hop__631139_75487",
+    "hop": 2,
+    "label": "ambiguous",
+    "justification": "The question does not identify a single target. The passages name Peter Harder as Representative of the Government in the Senate and Andrew Scheer as Leader of the Official Opposition, without tying either role to a specified senator.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__631139_75487||2||federal leader of Canadian senator||w093315,w054813,w093287",
+    "question_id": "2hop__631139_75487",
+    "hop": 2,
+    "label": "ambiguous",
+    "justification": "The question does not identify a single target. Lynch-Staunton is described as a senator and interim Conservative leader, Peter Harder as Representative of the Government in the Senate, and Pierre-Hugues Boisvenu as a senator appointed on Stephen Harper's advice.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__333020_69048||1||For \"Orezi\", identify the following: place of birth.||w093046,w030133,w083762",
+    "question_id": "2hop__333020_69048",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The Orezi passage gives his birth date and says he is a Nigerian musician from Delta State, but it does not state a place of birth. The other passages give birthplaces for different people.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__696442_51329||1||For \"Lauren Bacall\", identify the following: spouse.||w006038,w084515,w057728",
+    "question_id": "2hop__696442_51329",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The passages list television roles, Daniel Bremer Juell's marriage, and Catherine Lowe's marriage to Sean Lowe. None of them mentions Lauren Bacall or a spouse of hers.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__696442_51329||1||For \"Lauren Bacall\", identify the following: spouse.||w008386,w088520,w088220",
+    "question_id": "2hop__696442_51329",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The passages mention Lauren Bacall as an actress and singer in films, including To Have and Have Not and Howl's Moving Castle. None of them names a spouse.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__88906_55840||1||who was the king of england in 1950||w012111,w076397,w077040",
+    "question_id": "2hop__88906_55840",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The George VI passage states that he was King of the United Kingdom from 11 December 1936 until his death in 1952, which covers 1950. Edward VII died in 1910 and Edward VIII abdicated in 1936.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__88906_55840||2||who played king George VI in the king's speech||w011075,w086937,w086581",
+    "question_id": "2hop__88906_55840",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The King's Speech cast list states Colin Firth as King George VI, and another passage says Colin Firth plays the future King George VI. No other actor is named in that role.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__61318_362941||1||who submitted the first version of the equal rights amendment to congress in 1923||w085473,w030426,w085481",
+    "question_id": "2hop__61318_362941",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The Equal Rights Amendment passage says Alice Paul revised the proposed amendment in 1923, but it does not say that she or anyone else submitted the first version to Congress. The Bill of Rights passages concern 1789 amendments.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__55966_162341||1||who played the game maker in hunger games||w086570,w007230,w015782",
+    "question_id": "2hop__55966_162341",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The passages name Willow Shields as Primrose Everdeen, Jennifer Lawrence as Katniss Everdeen, and Sam Claflin as Finnick Odair. None of them names the actor who played the Game Maker.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__55966_162341||1||who played the game maker in hunger games||w086576,w007230,w086565",
+    "question_id": "2hop__55966_162341",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The Mockingjay Part 2 passage lists ensemble cast members without roles, and the other passages discuss Katniss Everdeen and the film series. No passage names who played the Game Maker.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__96812_130869||1||What is the name of the place where Small Cowper Madonna can be found?||w091746,w011451,w091743",
+    "question_id": "2hop__96812_130869",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The Small Cowper Madonna passage says the National Gallery of Art loaned the painting to the Worcester Art Museum in 2015, but it never states where the painting is held. The other passages locate different Madonna works.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__89632_40480||1||where did they film the movie the patriot||w034562,w100918,w003113",
+    "question_id": "2hop__89632_40480",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Patriot (2000 film) passage states that the film was shot entirely on location in South Carolina and lists several South Carolina sites. The other passages concern a 1957 orientation film and Patriots Day, and they do not give a competing filming location for The Patriot.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__89632_40480||2||Where in South Carolina did Huguenot nobility settle?||w077141,w101105,w081717",
+    "question_id": "2hop__89632_40480",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The first Huguenots passage states that several Huguenot families of Norman and Carolingian nobility immigrated to the Charleston Orange district. The other passages discuss Virginia settlement and later Huguenot descendants.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__107238_64918||1||Which was the country for Glumpers?||w101061,w058478,w100133",
+    "question_id": "2hop__107238_64918",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Glumpers passage states that the series is by Motion Pictures, S.A. (Spain), co-produced with Televisió de Catalunya. The Georgia and Greece passages are unrelated country articles.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__329591_91104||1||For \"INSAT-4CR\", identify the following: manufacturer.||w093679,w093702,w098571",
+    "question_id": "2hop__329591_91104",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The INSAT-4CR passages say the satellite is operated by ISRO and was launched on a GSLV, but they do not name a manufacturer. The Intrall passage is about an unrelated automotive company.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__329591_91104||1||For \"INSAT-4CR\", identify the following: manufacturer.||w093679,w093702,w017770",
+    "question_id": "2hop__329591_91104",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The INSAT-4CR passages identify the operator and launcher but not a manufacturer. The Dassault Aviation passage describes a French aircraft manufacturer and does not connect that company to INSAT-4CR.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__80860_510545||1||who voices jarvis in avengers age of ultron||w034559,w092651,w073070",
+    "question_id": "2hop__80860_510545",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Paul Bettany passage states that he is known for his voice role as J.A.R.V.I.S. and the Vision in Marvel films including Avengers: Age of Ultron (2015). The other passages do not name a JARVIS voice actor.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__80860_510545||2||For \"Paul Bettany\", identify the following: spouse.||w073070,w076054,w000385",
+    "question_id": "2hop__80860_510545",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The two Paul Bettany passages list his birth date and film roles and do not name a spouse. The Paul Mactire passage concerns a different person.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__80860_510545||2||For \"Paul Bettany\", identify the following: spouse.||w073070,w076054,w092644",
+    "question_id": "2hop__80860_510545",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The Paul Bettany passages do not name a spouse. The soundtrack passage lists Jennifer Connelly as a co-star in A Beautiful Mind, which does not establish a marriage.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__51261_87295||1||who played mary poppins in the 1964 film||w096634,w096639,w002543",
+    "question_id": "2hop__51261_87295",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Mary Poppins (film) passage states that the 1964 film stars Julie Andrews as Mary Poppins. The Mary Poppins Returns passages name Emily Blunt in the later sequel.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__51261_87295||2||who does Julie Andrews play in princess diaries||w007239,w015884,w096645",
+    "question_id": "2hop__51261_87295",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Princess Diaries cast list states Julie Andrews as Queen Clarisse Renaldi, and the film summary identifies her as Queen Clarisse Renaldi. The sequel passage only notes that she returned.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__460091_405771||1||For \"Ommatidae\", identify the following: parent taxon.||w092167,w049252,w092173",
+    "question_id": "2hop__460091_405771",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Ommatidae passage states that the Ommatidae are a family of beetles in the suborder Archostemata. The other passages concern predation and Acari.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__460091_405771||2||For \"Archostemata\", identify the following: parent taxon.||w042739,w092167,w092174",
+    "question_id": "2hop__460091_405771",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Myxophaga passage states that Myxophaga is the second smallest suborder of the Coleoptera after Archostemata, which places Archostemata as a suborder of Coleoptera. The Ommatidae passage names Archostemata as a suborder but does not give its parent.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__316374_82341||1||For \"Bob Steele\", identify the following: place of death.||w096620,w090504,w038172",
+    "question_id": "2hop__316374_82341",
+    "hop": 1,
+    "label": "ambiguous",
+    "justification": "The baseball passage states that Bob Steele died in Ocala, Florida, while another passage names a different Bob Steele who starred in Near the Rainbow's End. The question and passages do not identify a single Bob Steele.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__316374_82341||2||where is Ocala, Florida in the state of florida||w096531,w011133,w060606",
+    "question_id": "2hop__316374_82341",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Ocala, Florida passage states that Ocala is a city located in Northern Florida. The other passages describe the state of Florida and a highway that passes through Ocala.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__504464_708278||1||For \"Metalmark Capital\", identify the following: follows.||w095914,w089575,w033815",
+    "question_id": "2hop__504464_708278",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Metalmark Capital passage states that the firm was formerly Morgan Stanley Capital Partners. The other passages are about works titled The Following and Following.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__30032_46621||1||What transforms nuclear potential energy to other forms of energy?||w087337,w091544,w029740",
+    "question_id": "2hop__30032_46621",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The first Energy passage states that our Sun transforms nuclear potential energy to other forms of energy. The other passages define nuclear potential energy and describe fusion power without naming a different transformer of that energy.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__30032_46621||2||when was the Our Sun discovered to be the center of the solar system||w087380,w087328,w027528",
+    "question_id": "2hop__30032_46621",
+    "hop": 2,
+    "label": "ambiguous",
+    "justification": "The passages credit Aristarchus of Samos in the 3rd century BC with proposing that Earth revolves around the Sun, and they also credit Nicolaus Copernicus in the 16th century, with the Copernican model published in 1543. More than one discovery date is stated.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__30032_46621||2||when was the Our Sun discovered to be the center of the solar system||w027528,w087380,w087328",
+    "question_id": "2hop__30032_46621",
+    "hop": 2,
+    "label": "ambiguous",
+    "justification": "The same three passages state both Aristarchus of Samos in the 3rd century BC and Nicolaus Copernicus in the 16th century, including publication in 1543. The passages therefore support more than one date.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__463884_807572||1||For \"Ira C. Allen Mansion\", identify the following: located in the administrative territorial entity.||w095034,w099517,w031790",
+    "question_id": "2hop__463884_807572",
+    "hop": 1,
+    "label": "ambiguous",
+    "justification": "The Ira C. Allen Mansion passage states that the property is on the Green in Fair Haven, Vermont, United States. Fair Haven, Vermont, and the United States are all named as containing entities, and the question does not specify a level.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__463884_807572||2||For \"Fair Haven, Vermont, United States\", identify the following: located in the administrative territorial entity.||w048455,w095034,w053521",
+    "question_id": "2hop__463884_807572",
+    "hop": 2,
+    "label": "ambiguous",
+    "justification": "The Fair Haven Municipal Airport passage states that Fair Haven is a town in Rutland County, Vermont, United States. County, state, and country are all named as containing entities, and the question does not specify a level.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__153573_109006||1||What series is Mickey's Safari in Letterland from?||w086626,w029774,w015418",
+    "question_id": "2hop__153573_109006",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The Mickey's Safari in Letterland passage describes a 1993 NES game starring Mickey Mouse, but it does not name a series. The other passages concern unrelated series and McDonaldland.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__691455_64006||1||For \"Bâton à feu\", identify the following: country of origin.||w090461,w073136,w046385",
+    "question_id": "2hop__691455_64006",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The Bâton à feu passage says the weapon was developed in the 14th century in Western Europe, which is a region rather than a country. The other passages do not discuss this weapon.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__691455_64006||2||as a result of the black death it is estimated that the population of Western Europe was reduced by||w081363,w075310,w075281",
+    "question_id": "2hop__691455_64006",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages estimate deaths of 30% to 65% or 30–60% of Europe's population, and they do not give a figure for Western Europe. The question asks specifically about Western Europe.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__567471_123283||1||For \"On Dangerous Ground\", identify the following: producer.||w086771,w086774,w057412",
+    "question_id": "2hop__567471_123283",
+    "hop": 1,
+    "label": "ambiguous",
+    "justification": "The 1951 film passage states that On Dangerous Ground was produced by John Houseman, while another passage describes a 1915 film with the same title and does not name a producer. The question does not identify which film is the target.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__567471_123283||2||Where did John Houseman study or work?||w086740,w020321,w075516",
+    "question_id": "2hop__567471_123283",
+    "hop": 2,
+    "label": "ambiguous",
+    "justification": "The John Houseman passage states that he was educated at Clifton College in England and worked in the grain trade in London. Both a study place and a work place are stated, and the question accepts either.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__754826_7292||1||For \"Saxophonic\", identify the following: performer.||w091354,w021800,w063718",
+    "question_id": "2hop__754826_7292",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Saxophonic passage states that Saxophonic is the seventh studio album by saxophone player Dave Koz. The other passages concern different saxophonists.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__754826_7292||2||Along with Kenny G and Dave Koz , what artist was featured on smooth jazz stations?||w091349,w091342,w091358",
+    "question_id": "2hop__754826_7292",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Adult contemporary music passage states that artists like George Benson, Kenny G and Dave Koz had crossover hits played on both smooth jazz and soft AC stations. The Dave Koz album passages do not name a different third artist for that station claim.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__75714_148696||1||who was the first govenor general of india||w055931,w068322,w035052",
+    "question_id": "2hop__75714_148696",
+    "hop": 1,
+    "label": "ambiguous",
+    "justification": "The Governor-General of India passage states that the first Governor-General of British India was Warren Hastings and the first Governor-General of independent India was Louis Mountbatten. The question does not specify which first holder is meant.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__75714_148696||2||What is the position of Warren Hastings ?||w020652,w019604,w095066",
+    "question_id": "2hop__75714_148696",
+    "hop": 2,
+    "label": "ambiguous",
+    "justification": "The Warren Hastings passage states that he was the first Governor of the Presidency of Fort William, head of the Supreme Council of Bengal, the first de facto Governor-General of India, and later a Privy Counsellor. Several positions are stated, and the question does not pick one.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__599396_19320||1||For \"Javier Barros Sierra\", identify the following: employer.||w087580,w087581,w087576",
+    "question_id": "2hop__599396_19320",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Javier Barros Sierra passages state that he was Rector of the National Autonomous University of Mexico and that he taught at UNAM schools. The Juan José Barros passage is about a different person.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__599396_19320||2||What worldwide ranking does National Autonomous University of Mexico hold?||w087531,w080632,w089315",
+    "question_id": "2hop__599396_19320",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The first Mexico City passage states that UNAM ranked 74th in the Top 200 World University Ranking published by Times Higher Education in 2006. The other passages list other institutions and do not give a competing UNAM ranking.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__599396_19320||1||For \"Javier Barros Sierra\", identify the following: employer.||w087580,w087581,w018086",
+    "question_id": "2hop__599396_19320",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Javier Barros Sierra passages state that he was Rector of the National Autonomous University of Mexico and taught at UNAM. The Tucson passage is unrelated.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__66167_88526||1||who has the most points in a nba season||w023489,w087134,w095282",
+    "question_id": "2hop__66167_88526",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The scoring-leaders passage states that Wilt Chamberlain holds the all-time record for total points scored in a season, 4,029 in 1961–62. The other passages discuss later scoring leaders and a high-scoring game.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__66167_88526||2||who was picked before Wilt Chamberlain in the nba draft||w029764,w023862,w029769",
+    "question_id": "2hop__66167_88526",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages describe the 1984 draft, early high-school draftees, and the 2007 draft. None of them mentions Wilt Chamberlain or who was picked before him.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__66167_88526||2||who was picked before Wilt Chamberlain in the nba draft||w022338,w095179,w000549",
+    "question_id": "2hop__66167_88526",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages list first overall picks, describe the 2008 draft, and mention Wilt Chamberlain as a 76ers player. None of them states who was picked before Chamberlain in the draft.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__315246_88622||1||For \"Simon\", identify the following: developer.||w088989,w100002,w024179",
+    "question_id": "2hop__315246_88622",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The Simon cipher passage says the algorithm was publicly released by the NSA, but it does not state a developer. The other passages concern people named Simon and do not identify a developer.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__315246_88622||2||who is the head of National Security Agency (NSA)||w023900,w079781,w088970",
+    "question_id": "2hop__315246_88622",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Director of the National Security Agency passage lists ADM Michael S. Rogers as director from April 2, 2014 to present. The other passages concern the National Security Advisor and the Director of National Intelligence.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__6750_6733||1||What form is innovative?||w097037,w093447,w045564",
+    "question_id": "2hop__6750_6733",
+    "hop": 1,
+    "label": "ambiguous",
+    "justification": "The question does not identify a single target. The avant-garde passage mentions aesthetic innovation, while the intellectual-property passage defines a patent as a form of right, and neither states one innovative form as the answer.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__6750_6733||2||To what division does avant-garde belong?||w093447,w064603,w022879",
+    "question_id": "2hop__6750_6733",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The avant-garde passage describes experimental people or works in art, culture, or society, but it does not name a division that avant-garde belongs to. The Russian avant-garde and post-punk passages likewise do not state that division.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__6750_6733||2||To what division does avant-garde belong?||w093447,w064603,w087111",
+    "question_id": "2hop__6750_6733",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "None of the passages states a division to which avant-garde belongs. The Ellahy Amen Records passage only describes an avant-garde record label.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__671664_646310||1||For \"Red Cross\", identify the following: located in the administrative territorial entity.||w088360,w091979,w084070",
+    "question_id": "2hop__671664_646310",
+    "hop": 1,
+    "label": "ambiguous",
+    "justification": "The Red Cross, North Carolina passage states that Red Cross is a town in Stanly County, North Carolina, United States. County, state, and country are all named as containing entities, and the question does not specify a level.",
+    "provenance": "coding_agent_provisional"
+  }
+]

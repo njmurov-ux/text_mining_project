@@ -1,0 +1,466 @@
+[
+  {
+    "context_key": "2hop__152027_141308||1||What was the record label of Cold Turkey?||w010497,w002715,w084330",
+    "question_id": "2hop__152027_141308",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Cold Turkey passage states the 1969 single was released by the Plastic Ono Band on Apple Records. The other passages concern an unrelated label and Turkish government history.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__65576_80026||1||who is the spoilt character in charlie and the chocolate factory||w095773,w095767,w095763",
+    "question_id": "2hop__65576_80026",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The passages describe Charlie Bucket, an unnamed Grandpa Joe role, and Violet Beauregarde, but none of them is identified as spoilt. Related character pages without that trait do not establish the answer.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__65576_80026||1||who is the spoilt character in charlie and the chocolate factory||w095777,w095776,w095767",
+    "question_id": "2hop__65576_80026",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The film passages name Charlie Bucket and Willy Wonka, and the remaining passage discusses Grandpa Joe, but no passage states which character is spoilt. The needed trait is not in the text.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__778212_22458||1||For \"Scottish Football Association\", identify the following: member of.||w031328,w001122,w001123",
+    "question_id": "2hop__778212_22458",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Association football passage states that the International Football Association Board was formed by The Football Association, the Scottish Football Association, the Football Association of Wales, and the Irish Football Association, and that the board includes one representative from each of the four British associations. That establishes IFAB membership.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__778212_22458||2||What does International Football Association Board stand for?||w001122,w096725,w096786",
+    "question_id": "2hop__778212_22458",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Association football passages write International Football Association Board (IFAB), stating the acronym. The remaining passage expands FIFA, which is a different body.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__37765_85990||1||What political group has a disproportionately large number of Protestants?||w092393,w021597,w020873",
+    "question_id": "2hop__37765_85990",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The passages give worldwide Protestant numbers and Alaska religious membership, but they do not name any political group. No political affiliation of Protestants is stated.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__37765_85990||1||What political group has a disproportionately large number of Protestants?||w035612,w021597,w091530",
+    "question_id": "2hop__37765_85990",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The passages discuss a Tolstoy story, Protestant population totals, and religion in Europe, but they never identify a political group with a disproportionate number of Protestants. The needed political entity is absent.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__82858_654855||1||who ran as the socialist candidate for president in 1912||w086258,w086256,w086249",
+    "question_id": "2hop__82858_654855",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The 1912 United States presidential election passage states that the Socialist Party renominated Eugene V. Debs. The 1920 election passage also refers to Debs's 1912 vote share as a Socialist candidate.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__82858_654855||2||For \"Eugene V. Debs\", identify the following: member of political party.||w086240,w097770,w086249",
+    "question_id": "2hop__82858_654855",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Eugene V. Debs passage states he was five times the candidate of the Socialist Party of America, and the 1920 election passage calls him the Socialist Party candidate. Those statements identify the party.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__506035_325512||1||For \"Larkin I. Smith\", identify the following: place of birth.||w087853,w005761,w087856",
+    "question_id": "2hop__506035_325512",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Larkin I. Smith passage states that Smith was born in Poplarville, Mississippi. The other passages concern Joseph Smith and a Maryland house.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__506035_325512||2||For \"Poplarville, Mississippi\", identify the following: located in the administrative territorial entity.||w087850,w061255,w041422",
+    "question_id": "2hop__506035_325512",
+    "hop": 2,
+    "label": "ambiguous",
+    "justification": "The Poplarville passage states the city is in Pearl River County, Mississippi, United States, so county, state, and country are all named as containing entities. The question does not specify which administrative level is the target.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__827940_277334||1||For \"One More Time\", identify the following: author.||w091303,w090570,w090541",
+    "question_id": "2hop__827940_277334",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The One More Time (book) passage states that One More Time is a memoir by Carol Burnett. The other passages concern unrelated songs with similar titles.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__827940_277334||2||For \"Carol Burnett\", identify the following: child.||w086102,w008679,w024994",
+    "question_id": "2hop__827940_277334",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages discuss a television film, The Carol Burnett Show, and a Forrest Gump role, but they do not name any child of Carol Burnett. No parent-child relation is stated.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__827940_277334||2||For \"Carol Burnett\", identify the following: child.||w039277,w039991,w008679",
+    "question_id": "2hop__827940_277334",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages mention Carol Burnett in Annie and in a Glee guest role as Sue Sylvester's mother, and they describe The Carol Burnett Show, but they do not name a child of Carol Burnett. A fictional character relationship is not her child.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__623501_297043||1||For \"Lostock Dam\", identify the following: located on terrain feature.||w087474,w087473,w020684",
+    "question_id": "2hop__623501_297043",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Lostock Dam passage states the dam is across the Paterson River. The other passages describe different dams and do not concern Lostock Dam.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__623501_297043||2||For \"Paterson River\", identify the following: mouth of the watercourse.||w087479,w001157,w078210",
+    "question_id": "2hop__623501_297043",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The Paterson River passage says the river is part of the Hunter River catchment, but it does not name the mouth. Catchment membership is not the mouth of the watercourse.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__623501_297043||2||For \"Paterson River\", identify the following: mouth of the watercourse.||w087479,w087470,w087465",
+    "question_id": "2hop__623501_297043",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The Paterson River passage again places the river in the Hunter River catchment and does not state where it meets another water body. The other passages describe unrelated Sydney creeks.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__463353_80420||1||For \"Swayze Field\", identify the following: owned by.||w091719,w041173,w052727",
+    "question_id": "2hop__463353_80420",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The Swayze Field passage says the stadium is the home of the University of Mississippi Rebels and is named for Tom Swayze, but it does not state an owner. Home use and naming are not ownership.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__463353_80420||1||For \"Swayze Field\", identify the following: owned by.||w091719,w010140,w052727",
+    "question_id": "2hop__463353_80420",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The Swayze Field passage still does not name an owner. Ownership statements in the other passages concern Stan Kroenke's teams and Ford Field, not Swayze Field.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__821368_14251||1||For \"Doing His Bit\", identify the following: cast member.||w089498,w085878,w038685",
+    "question_id": "2hop__821368_14251",
+    "hop": 1,
+    "label": "ambiguous",
+    "justification": "The Doing His Bit passage states the film starred George Robey, Marjorie Hume, and Howard Boddey. The question asks for a cast member without identifying which of those equally named actors is the target.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__821368_14251||2||What George Robey line is believed to have started the archie nickname?||w002261,w096803,w052447",
+    "question_id": "2hop__821368_14251",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Anti-aircraft warfare passage states that the nickname archie is believed to derive from George Robey's line \"Archibald, certainly not!\" The other passages are about footballers named Archie.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__151750_141308||1||What was the record label of Magic Christian Music?||w090288,w095535,w080944",
+    "question_id": "2hop__151750_141308",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Magic Christian Music passage states the Badfinger album was released in early 1970 on Apple Records. The other passages concern a different album and an unrelated label.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__151750_141308||2||What company is Apple Records part of?||w005986,w013775,w090284",
+    "question_id": "2hop__151750_141308",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Apple Records passage states the label was founded by the Beatles in 1968 as a division of Apple Corps Ltd. The other passages concern Apple Inc. and MCA Records.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__35137_22896||1||Who wrote The Canon of Medicine?||w092980,w092939,w093974",
+    "question_id": "2hop__35137_22896",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The History of science passage states that Ibn Sina's two most notable medical works include The Canon of Medicine. The Avicenna passage also attributes the Canon of Medicine to Avicenna.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__35137_22896||2||What is the name of one library that Ibn Sīnā had access to?||w050216,w092924,w000117",
+    "question_id": "2hop__35137_22896",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages describe Ibn Sina's travels, writings, and teaching, but they do not name any library he could access. No library entity is stated.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__35137_22896||2||What is the name of one library that Ibn Sīnā had access to?||w092980,w092939,w028504",
+    "question_id": "2hop__35137_22896",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages discuss Ibn Sina's medical reputation, his books, and his comments on maktab schools, but they do not name a library. Schooling and authorship do not establish library access.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__145220_58439||1||Where was Camille Cottin born?||w101208,w101209,w013107",
+    "question_id": "2hop__145220_58439",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The second Camille Cottin passage states that she was born in Paris. The first Cottin passage gives only a birth date, and the remaining passage is about a company.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__145220_58439||2||what part of Paris is notre dame in||w070960,w035812,w045335",
+    "question_id": "2hop__145220_58439",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Paris passage states that the centre of Paris contains Notre Dame Cathedral. The other passages concern the University of Notre Dame and a French canton, not the Paris cathedral.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__149710_108549||1||What show is Hawkgirl from?||w030093,w090112,w080497",
+    "question_id": "2hop__149710_108549",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The Hawkgirl passage describes props and cameo appearances on Smallville, but it does not state that Hawkgirl is from that show. Appearance on a related series is not enough to establish origin.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__149710_108549||2||Who is Smallville by?||w090028,w071276,w095790",
+    "question_id": "2hop__149710_108549",
+    "hop": 2,
+    "label": "ambiguous",
+    "justification": "The Smallville passage says the series was developed by Alfred Gough and Miles Millar and is based on Superman created by Jerry Siegel and Joe Shuster. The question \"Who is Smallville by?\" does not identify a single creator target.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__108158_83769||1||The artwork Push, Nevada was by who?||w090322,w090328,w006466",
+    "question_id": "2hop__108158_83769",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Push, Nevada passage states the series was created by Ben Affleck and Sean Bailey. The other Push, Nevada passage identifies it as a television series, and the remaining passage is unrelated.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__108158_83769||1||The artwork Push, Nevada was by who?||w090322,w090328,w056928",
+    "question_id": "2hop__108158_83769",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Push, Nevada passage states the series was created by Ben Affleck and Sean Bailey. The Nevada state passage does not name a creator of the work.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__693157_131890||1||For \"Athlete\", identify the following: location of formation.||w087304,w045196,w041791",
+    "question_id": "2hop__693157_131890",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Athlete (band) passage states the band was formed in Deptford, London. The other passages concern individual athletes rather than the band.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__693157_131890||2||Which is the body of water by Deptford, London ?||w087306,w049370,w098013",
+    "question_id": "2hop__693157_131890",
+    "hop": 2,
+    "label": "ambiguous",
+    "justification": "The Deptford passage names Deptford Creek and the River Thames as bordering the area, and the River Ravensbourne passage says that river flows into the Thames at Deptford as Deptford Creek. More than one body of water by Deptford is stated, and the question does not pick one.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__130984_55721||1||What state is Sandy High School located?||w029068,w065509,w051814",
+    "question_id": "2hop__130984_55721",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Sandy High School passage states the school is in Sandy, Oregon, United States. The other passages concern schools or places with similar names in Georgia and West Virginia.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__130984_55721||2||where does it rain the most in Oregon||w044501,w065317,w090771",
+    "question_id": "2hop__130984_55721",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Climate of Oregon passage states that the heaviest precipitation in the state occurs at 2,000 to 4,000 feet in the coastal mountains. That location is given in the text.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__846921_160249||1||For \"Aeacides of Epirus\", identify the following: child.||w092499,w093345,w028455",
+    "question_id": "2hop__846921_160249",
+    "hop": 1,
+    "label": "ambiguous",
+    "justification": "The Phthia of Epirus passage states that Aeacides was the father of Pyrrhus and of two daughters, Deidamia and Troias. The question asks for a child without identifying which of those equally named children is the target.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__846921_160249||2||In which years did the war with Pyrrhus occur?||w092479,w014641,w092461",
+    "question_id": "2hop__846921_160249",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages give battle years in 280, 279, and 275 BC and a historian's coverage span of 323-272 BC, but they do not state the years of the war as a whole. Inferring a war interval from those dates goes beyond the stated text.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__286_574195||1||Who said Beyoncé is the heir-apparent diva of the United States?||w090935,w015536,w088784",
+    "question_id": "2hop__286_574195",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The three Beyoncé passages are biographical introductions and do not contain the heir-apparent diva statement or name a speaker. The needed quotation is absent.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__286_574195||1||Who said Beyoncé is the heir-apparent diva of the United States?||w052522,w052524,w009808",
+    "question_id": "2hop__286_574195",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The first Beyoncé passage states that Baz Luhrmann wrote, for the Time 100 list, that she is the heir-apparent diva of the USA. The other passages discuss her influences and do not attribute that line.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__286_574195||2||For \"Baz Luhrmann\", identify the following: educated at.||w006878,w012279,w037403",
+    "question_id": "2hop__286_574195",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages describe the education of Liselotte Herrmann, Lilli Jahn, and Karl Friedrich Gottlob Wetzel. None of them mentions Baz Luhrmann or where he was educated.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__286_574195||2||For \"Baz Luhrmann\", identify the following: educated at.||w034748,w060555,w060552",
+    "question_id": "2hop__286_574195",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages identify Baz Luhrmann as director of Romeo + Juliet and The Great Gatsby, but they do not name any school or university he attended. Directing credits do not establish education.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__17192_77606||1||Who secured southern Lebanon?||w100422,w101234,w057207",
+    "question_id": "2hop__17192_77606",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Israel passage states that Israel invaded southern Lebanon and was able to secure southern Lebanon until a UN force and the Lebanese army could take over. The other passages concern a later battle and the South Governorate.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__17192_77606||2||the geographical location of Israel was strategic in ancient times because||w045294,w100404,w016382",
+    "question_id": "2hop__17192_77606",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages give a biblical site, Israel's modern borders, and the religious idea of the Land of Israel, but they do not state why Israel's location was strategic in ancient times. The needed reason is not in the text.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__80834_148696||1||who was the first viceroy of the british empire in india||w035052,w068322,w094726",
+    "question_id": "2hop__80834_148696",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The Governor-General passages date the Viceroy title from 1858 and list Warren Hastings as first holder of the older Governor-General office, while also naming Mountbatten as last Viceroy. They do not state who the first viceroy was.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__80834_148696||2||What is the position of Warren Hastings ?||w020652,w019604,w095066",
+    "question_id": "2hop__80834_148696",
+    "hop": 2,
+    "label": "ambiguous",
+    "justification": "The Warren Hastings passage names him first Governor of the Presidency of Fort William, head of the Supreme Council of Bengal, first de facto Governor-General of India, and later a Privy Counsellor. The question does not identify a single position among those stated offices.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__80834_148696||1||who was the first viceroy of the british empire in india||w095111,w014871,w020652",
+    "question_id": "2hop__80834_148696",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The passages name Lord Wavell as a later Viceroy of India, Francisco de Almeida as first viceroy of Portuguese India, and Warren Hastings as first de facto Governor-General. None of them states the first British viceroy.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__89764_827343||1||who played the little girl in miracle on 34th street 1947||w077234,w085874,w005221",
+    "question_id": "2hop__89764_827343",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The 1947 Miracle on 34th Street passages identify the daughter Susan as Natalie Wood and list Natalie Wood among the stars. The 1994 film passage names Mara Wilson for a different production.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__89764_827343||2||For \"Natalie Wood\", identify the following: sibling.||w072969,w044788,w063918",
+    "question_id": "2hop__89764_827343",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The Natasha Gregson Wagner passage names Natalie Wood as that actress's mother, which is a child relation rather than a sibling. The other passages do not mention Natalie Wood's siblings.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__81379_84616||1||who sang the original version of moon river||w091849,w000340,w033690",
+    "question_id": "2hop__81379_84616",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Moon River passage states the song was originally performed by Audrey Hepburn in Breakfast at Tiffany's. The second Moon River passage likewise says it was written for Hepburn to sing in that film.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__81379_84616||2||what did Audrey Hepburn won a tony for||w084668,w091900,w096706",
+    "question_id": "2hop__81379_84616",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The awards passage states that Hepburn won the 1954 Tony Award for Best Performance by a Leading Actress in a Play in Ondine. The My Fair Lady passages discuss Academy Awards, not a Tony.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__412633_15781||1||For \"An Essay on the History of Civil Society\", identify the following: author.||w094300,w045989,w038543",
+    "question_id": "2hop__412633_15781",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The An Essay on the History of Civil Society passage states the book is by Adam Ferguson. The other passages concern unrelated writers.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__412633_15781||2||Who, along with Adam Ferguson , criticized the idea of social contract theorists?||w094291,w018385,w094295",
+    "question_id": "2hop__412633_15781",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Age of Enlightenment passage states that both David Hume and Adam Ferguson criticized social contract theorists. The other passages define the social contract and Rousseau's book without naming that co-critic.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__89403_602275||1||who developed an explanation for the photoelectric effect||w096077,w096082,w091561",
+    "question_id": "2hop__89403_602275",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Photoelectric effect passage states that in 1905 Albert Einstein published a paper using quantized light packets to explain the photoelectric effect. The Planck constant passage likewise cites Einstein's 1905 paper on the effect.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__89403_602275||2||For \"Einstein\", identify the following: child.||w084678,w087016,w037952",
+    "question_id": "2hop__89403_602275",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Hans Albert Einstein passage states that he was the second child and first son of Albert Einstein and Mileva Marić. Evelyn Einstein is identified as Hans Albert's adopted daughter, not as Albert Einstein's child.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__754682_730690||1||For \"Vibullia Alcia Agrippina\", identify the following: child.||w087912,w087914,w029144",
+    "question_id": "2hop__754682_730690",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The Vibullia Alcia Agrippina passage discusses a statue and a nymphaeum and does not name any child. The other passages concern different people and pasta.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__497191_129669||1||For \"Alhandra\", identify the following: place of birth.||w085610,w009416,w047716",
+    "question_id": "2hop__497191_129669",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Alhandra (footballer) passage states that Luís Miguel Assunção Joaquim, known as Alhandra, was born in Vila Franca de Xira, Lisbon. The other passages give birthplaces of unrelated people.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__497191_129669||2||In which state is Vila Franca de Xira, Lisbon located?||w085599,w041778,w085636",
+    "question_id": "2hop__497191_129669",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The Vila Franca de Xira passage states the municipality is in the Lisbon District in Portugal. No state is named, and treating Portugal or the district as a state would go beyond the stated text.",
+    "provenance": "coding_agent_provisional"
+  }
+]

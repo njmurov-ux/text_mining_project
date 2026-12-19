@@ -1,0 +1,466 @@
+[
+  {
+    "context_key": "2hop__497191_129669||2||In which state is Vila Franca de Xira, Lisbon located?||w085599,w085610,w047852",
+    "question_id": "2hop__497191_129669",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The Vila Franca de Xira passage states the municipality is in the Lisbon District in Portugal, and the Portugal passage describes a country. No state is named.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__13353_17738||1||Where does the Prunus spinosa leaf much sooner?||w001208,w091971,w043060",
+    "question_id": "2hop__13353_17738",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Biodiversity passage states that in Belgium, Prunus spinosa from Eastern Europe leafs much sooner than its West European counterparts. The other passages concern unrelated plants.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__13353_17738||2||What area that abuts Belgium still has some older people who speak West Flemish?||w093614,w054079,w039529",
+    "question_id": "2hop__13353_17738",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Dutch language passage states that West Flemish is spoken by older people in French Flanders, a small area that borders Belgium. The Belgium passages do not name that bordering area.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__247353_55227||1||For \"Here Comes the Boom\", identify the following: screenwriter.||w095981,w019379,w081335",
+    "question_id": "2hop__247353_55227",
+    "hop": 1,
+    "label": "ambiguous",
+    "justification": "The Here Comes the Boom passage states the film was co-written by Kevin James and also written by Allan Loeb and Rock Reuben. The question asks for a screenwriter without identifying which of those equally named writers is the target.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__247353_55227||2||who plays Allan Loeb wife in the movie grown ups||w095979,w087611,w092646",
+    "question_id": "2hop__247353_55227",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The Grown Ups passages name wives of Lenny, Eric, Kurt, and Rob, but they do not mention Allan Loeb or anyone playing his wife. The Cleveland Show passage is unrelated.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__91021_19033||1||who has held the intercontinental championship the most times||w078738,w090762,w053580",
+    "question_id": "2hop__91021_19033",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "Both List of WWE Intercontinental Champions passages state that Chris Jericho holds the record for the most reigns with nine. The Club World Championship passage concerns a different Intercontinental Cup.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__91021_19033||2||Where did Chris Jericho win in 2008?||w010973,w090701,w057990",
+    "question_id": "2hop__91021_19033",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Professional wrestling passage states that at the Great American Bash in 2008, Chris Jericho was declared the winner of a match against Shawn Michaels. The other passages concern a different 2008 wrestler and a 1979 film.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__95172_456836||1||Who acted in Signora Enrica?||w093207,w006923,w091852",
+    "question_id": "2hop__95172_456836",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Signora Enrica passage states the film is starring Claudia Cardinale. The other passages name unrelated actresses and do not mention the film.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__95172_456836||2||For \"Claudia Cardinale\", identify the following: place of birth.||w093198,w093186,w076099",
+    "question_id": "2hop__95172_456836",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Claudia Cardinale passage states that she was born in La Goulette, a neighborhood of Tunis. The other passages mention La Goulette or a different Claudia and do not give another birthplace for Cardinale.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__57638_90991||1||who has the highest point average in nba history||w023489,w023472,w095176",
+    "question_id": "2hop__57638_90991",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The passages give Wilt Chamberlain's single-season points-per-game record and Kobe Bryant's career averages. They do not state who holds the highest career point average in NBA history.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__57638_90991||2||who was picked over Wilt Chamberlain in the draft||w029764,w007728,w087130",
+    "question_id": "2hop__57638_90991",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages cover the 1984 NBA draft and high school draftees. None of them mentions Wilt Chamberlain or who was selected ahead of him.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__57638_90991||1||who has the highest point average in nba history||w023489,w087134,w023298",
+    "question_id": "2hop__57638_90991",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Michael Jordan passage states that he holds the NBA record for highest career regular season scoring average, 30.12 points per game. Chamberlain's figure in the scoring-leaders passage is explicitly a single-season record.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__57638_90991||2||who was picked over Wilt Chamberlain in the draft||w016060,w030806,w095169",
+    "question_id": "2hop__57638_90991",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages mention Wilt Chamberlain's scoring and MVP records and describe the 2016 NBA draft. None states who was picked over Chamberlain in the draft.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__6870_16335||1||What is the second largest ethnic group in the city?||w069179,w100308,w064405",
+    "question_id": "2hop__6870_16335",
+    "hop": 1,
+    "label": "ambiguous",
+    "justification": "The hop question does not name the city. The Kathmandu passage ranks Matwali second, while the Philadelphia and Egypt passages discuss other places, so the passages do not identify a single target.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__6870_16335||2||Ashkenazi Jews and Matwali may be genetically similar due to what two factors?||w093045,w093043,w073479",
+    "question_id": "2hop__6870_16335",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "All three passages discuss Ashkenazi Jewish genetics, endogamy, or Levantine origins. None mentions Matwali or two factors linking the two groups.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__6870_16335||1||What is the second largest ethnic group in the city?||w068105,w069179,w027091",
+    "question_id": "2hop__6870_16335",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The hop question does not name the city. Philadelphia lists large ethnic groups without ranking a second largest overall, East Africa lists second-largest cities, and the Congo passage ranks ethnic groups of a country rather than a city.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__132909_33564||1||What company makes Nirbhay?||w021067,w094141,w063685",
+    "question_id": "2hop__132909_33564",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Nirbhay passage states that the missile was designed and developed in India by the Defence Research and Development Organisation. The other passages describe unrelated companies.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__132909_33564||2||During what era was Defence Research and Development Organisation founded?||w029516,w000377,w070472",
+    "question_id": "2hop__132909_33564",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages discuss the Reichswehr, the South African Defence Force, and anti-aircraft warfare. None mentions the Defence Research and Development Organisation or its founding era.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__132909_33564||2||During what era was Defence Research and Development Organisation founded?||w086509,w021067,w085374",
+    "question_id": "2hop__132909_33564",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages name the Defence Research and Development Organisation in connection with Abdul Kalam, Nirbhay, and Agni-V. None states when the organisation was founded or during what era.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__458672_20057||1||For \"Free Software Directory\", identify the following: developer.||w097066,w097064,w008109",
+    "question_id": "2hop__458672_20057",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The Free Software Directory passage states that FSD is a project of the Free Software Foundation and was formerly co-run by UNESCO. It does not state a developer, and treating project ownership as development would go beyond the stated text.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__458672_20057||2||Who founded Free Software Foundation (FSF) ?||w097066,w097064,w095005",
+    "question_id": "2hop__458672_20057",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Richard Stallman passage states that soon after the GNU Manifesto he started a nonprofit corporation called the Free Software Foundation. The other passages mention FSF without naming a founder.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__64323_55840||1||who was the king of england in 1951||w076397,w012111,w077032",
+    "question_id": "2hop__64323_55840",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The George VI passage states that he was King of the United Kingdom from 1936 until his death in 1952, and the Elizabeth II passage says she stood in for George VI in 1951 and acceded only in 1952. Edward VII died in 1910.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__64323_55840||2||who played king George VI in the king's speech||w011075,w086937,w086581",
+    "question_id": "2hop__64323_55840",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The King's Speech cast passage lists Colin Firth as King George VI, and the plot passage states that Colin Firth plays the future King George VI.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__152700_141308||1||Which was the record label for Oh Woman, Oh Why?||w002499,w090266,w005986",
+    "question_id": "2hop__152700_141308",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Oh Woman, Oh Why passage states the song was first released on the Apple Records label in February 1971. The Oh, Pretty Woman passage names Monument Records for a different song.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__152700_141308||2||What company is Apple Records part of?||w005986,w013775,w090284",
+    "question_id": "2hop__152700_141308",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Apple Records passage states that the label was founded by the Beatles in 1968 as a division of Apple Corps Ltd. The other passages concern Apple Inc. and MCA Records.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__607517_161450||1||For \"Bandar-e Gaz County\", identify the following: located in the administrative territorial entity.||w093587,w093580,w093582",
+    "question_id": "2hop__607517_161450",
+    "hop": 1,
+    "label": "ambiguous",
+    "justification": "The Bandar-e Gaz County passage states the county is in Golestan Province in Iran, so both the province and the country are named as containing entities. The question does not specify which administrative level is the target.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__607517_161450||2||Where is Golestan Province located?||w076479,w093584,w093606",
+    "question_id": "2hop__607517_161450",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The first Golestan Province passage states that it is one of the 31 provinces of Iran, located in the north-east of the country south of the Caspian Sea. The other passages add county lists or a different county and do not give a conflicting location.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__63982_768138||1||who played joey on gimme a break||w088593,w088597,w034783",
+    "question_id": "2hop__63982_768138",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The Gimme a Break! passage names Nell Carter and Dolph Sweet but does not mention Joey or who played the role. The other passages concern Joey Potter and Chandler Bing.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__63982_768138||1||who played joey on gimme a break||w088591,w029775,w088593",
+    "question_id": "2hop__63982_768138",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The first Gimme a Break! passage states that a foster son, Joey (Joey Lawrence), was added to the Kanisky household in Season 3. Rosetta LeNoire is named only for a regular role on the series, not as Joey.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__63982_768138||2||For \"Joey Lawrence\", identify the following: sibling.||w088597,w007649,w088585",
+    "question_id": "2hop__63982_768138",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages discuss Joey Potter, a Family Guy episode, and Melissa & Joey. None names a sibling of Joey Lawrence.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__63982_768138||2||For \"Joey Lawrence\", identify the following: sibling.||w088591,w088585,w093094",
+    "question_id": "2hop__63982_768138",
+    "hop": 2,
+    "label": "ambiguous",
+    "justification": "The Jumping Ship passage states that the film stars brothers Joey Lawrence, Matthew Lawrence, and Andy Lawrence. The question asks for a sibling without identifying which of those two brothers is the target.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__689472_52835||1||For \"Feelin' the Same Way\", identify the following: performer.||w094517,w008268,w036137",
+    "question_id": "2hop__689472_52835",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Feelin' the Same Way passage states that it is a song by Norah Jones released on Come Away with Me. The other passages concern different songs and performers.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__689472_52835||2||who wrote turn me on by Norah Jones||w007083,w001737,w094500",
+    "question_id": "2hop__689472_52835",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Turn Me On single passage is for Norah Jones and lists Songwriter(s) John D. Loudermilk. The other passages describe Norah Jones albums without naming that song's writer.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__685045_19320||1||For \"Manuel Isaías López\", identify the following: educated at.||w087604,w030375,w087599",
+    "question_id": "2hop__685045_19320",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The Manuel Isaías López passage lists professional posts, including Director of Child and Adolescent Psychiatry at UNAM, but it does not state where he was educated. The other passages concern different people.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__685045_19320||1||For \"Manuel Isaías López\", identify the following: educated at.||w087604,w056402,w022059",
+    "question_id": "2hop__685045_19320",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The Manuel Isaías López passage names career roles, including work at UNAM, without stating an educational institution. The other passages concern Andrés Manuel López Obrador and the 2018 election.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__85455_158105||1||who has the biggest net worth in the world 2017||w089888,w089886,w016220",
+    "question_id": "2hop__85455_158105",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The 2017 billionaires passage says Bill Gates has topped the list 18 of the past 23 years, but it does not state who ranked first in 2017. The 2018 ranking table and Bezos first-time top ranking concern 2018.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__85455_158105||2||Which two features were played up by Bezos, Jeff||w072080,w012653,w081491",
+    "question_id": "2hop__85455_158105",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The Amazon passage is a company infobox naming Jeff Bezos as founder and CEO. None of the passages states two features played up by Bezos.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__85455_158105||2||Which two features were played up by Bezos, Jeff||w016220,w016221,w072080",
+    "question_id": "2hop__85455_158105",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages list Jeff Bezos's net worth and Amazon company facts. None states which two features Bezos played up.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__6956_192417||1||What league do the new England patriots belong to?||w003075,w003167,w093251",
+    "question_id": "2hop__6956_192417",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The New England Patriots passages state that the team competes in the National Football League (NFL). The AFC East is named as a division of that league, and the AFL is described as the original league before the 1970 merger.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__6956_192417||2||For \"National Football League (NFL)\", identify the following: instance of.||w016336,w029756,w087756",
+    "question_id": "2hop__6956_192417",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The History of the National Football League passage identifies the NFL as a professional football league that took its current name in 1922. The other passages discuss the draft and the Packers as an NFL club.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__6956_192417||2||For \"National Football League (NFL)\", identify the following: instance of.||w016336,w091364,w004154",
+    "question_id": "2hop__6956_192417",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The History of the National Football League passage identifies the NFL as a professional football league. The Dallas Cowboys passages describe a team that competes in that league.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__24976_25002||1||Who did the organizers want to arrest?||w024191,w073936,w067861",
+    "question_id": "2hop__24976_25002",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The hop question does not name the organizers or the event. The passages describe arrests of John Kerry, Egyptian protesters, and Soviet-era demonstrators, but none states whom organizers wanted to arrest.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__803903_78606||1||For \"Big Stan\", identify the following: director.||w096060,w044478,w033268",
+    "question_id": "2hop__803903_78606",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Big Stan passage states the film was directed and produced by Rob Schneider. The other passages concern Big Daddy and Big Dreamers.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__803903_78606||2||who plays Rob Schneider wife in grown ups||w095979,w087611,w041648",
+    "question_id": "2hop__803903_78606",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Grown Ups plot passage states that Rob (Rob Schneider) has a current wife, Gloria (Joyce Van Patten). The Real Rob passage names Patricia as Schneider's real-life wife, not the Grown Ups role.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__686395_141338||1||For \"Frederic Ewen\", identify the following: employer.||w093110,w023192,w089624",
+    "question_id": "2hop__686395_141338",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Frederic Ewen passage states that he was an English professor at Brooklyn College from 1930 to 1952. The other passages concern unrelated academics.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__686395_141338||2||What company is Brooklyn College part of?||w013187,w001949,w025346",
+    "question_id": "2hop__686395_141338",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Brooklyn College passage states that it is part of the City University of New York. The other passages concern a bank building and an LIU arena.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__370911_589237||1||For \"Redcap\", identify the following: cast member.||w094615,w008637,w014409",
+    "question_id": "2hop__370911_589237",
+    "hop": 1,
+    "label": "ambiguous",
+    "justification": "The Redcap passage states the series starred John Thaw and that other actors included Kenneth Colley, Keith Barron, Windsor Davies, David Battley and Allan Cuthbertson. The question asks for a cast member without identifying which of those equally named actors is the target.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__370911_589237||2||For \"John Thaw\", identify the following: spouse.||w094616,w045965,w022392",
+    "question_id": "2hop__370911_589237",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Two of Us passage states that Sheila Hancock wrote a biography of her husband John Thaw and their 28-year marriage. The Kavanagh QC passage mentions an unnamed fictional wife, and the Steinbeck passage lists another person's spouses.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__370911_589237||2||For \"John Thaw\", identify the following: spouse.||w094616,w077548,w022392",
+    "question_id": "2hop__370911_589237",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Two of Us passage states that Sheila Hancock is the wife of John Thaw and describes their 28-year marriage. The Sweeney and Kavanagh QC passages do not name Thaw's real-life spouse.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__155781_155922||1||What river does Darling Mills Creek turn into?||w087480,w091954,w015252",
+    "question_id": "2hop__155781_155922",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The Darling Mills Creek passage says the creek is part of the Parramatta River catchment, which does not state that the creek turns into that river. The other passages concern unrelated watercourses.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__589264_150107||1||For \"Zhengyou Zhang\", identify the following: member of.||w095272,w098940,w066324",
+    "question_id": "2hop__589264_150107",
+    "hop": 1,
+    "label": "ambiguous",
+    "justification": "The Zhengyou Zhang passage states that he is an IEEE and ACM Fellow. Two memberships are stated, and the question does not identify which organization is the target.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__589264_150107||2||Who published Communications of the IEEE and ACM Fellow ?||w095199,w019581,w095194",
+    "question_id": "2hop__589264_150107",
+    "hop": 2,
+    "label": "ambiguous",
+    "justification": "The question names both IEEE and ACM without identifying one publication. Communications of the ACM is the journal of the ACM, while IEEE Communications Letters is published by the IEEE Communications Society.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__589264_150107||2||Who published Communications of the IEEE and ACM Fellow ?||w095272,w095241,w000172",
+    "question_id": "2hop__589264_150107",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages state that Zhengyou Zhang and Deborah Estrin are IEEE and ACM fellows and mention ACM and IEEE codes of ethics. None names a publisher of a Communications journal.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__499577_617190||1||For \"Peter Andreas Heiberg\", identify the following: child.||w084951,w033279,w005362",
+    "question_id": "2hop__499577_617190",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Johan Ludvig Heiberg passage states that he was the son of the political writer Peter Andreas Heiberg. The other passages concern Mozart's child and a novel.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__499577_617190||2||For \"Johan Ludvig Heiberg\", identify the following: spouse.||w084951,w084946,w024995",
+    "question_id": "2hop__499577_617190",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Crisis passage states that Johanne Luise Heiberg is the wife of Johan Ludvig Heiberg. The poet biography names his parents but not a spouse.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__66708_573255||1||who was the first king of israel according to the bible||w019886,w018047,w017252",
+    "question_id": "2hop__66708_573255",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "Both Saul passages state that according to the Hebrew Bible he was the first king of the Kingdom of Israel and Judah. The David passage lists Saul as David's predecessor.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__66708_573255||2||For \"Saul\", identify the following: spouse.||w018050,w018047,w019886",
+    "question_id": "2hop__66708_573255",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The Saul passages identify him as the first king of Israel, and the Samuel passage says Samuel anointed Saul. None of the passages names Saul's spouse.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__66708_573255||2||For \"Saul\", identify the following: spouse.||w089033,w017257,w019886",
+    "question_id": "2hop__66708_573255",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Ahinoam passage states that references call a woman named Ahinoam Saul's wife. The Abigail passage names Ahinoam as a wife of David, but the Ahinoam passage is the one that states the Saul relation.",
+    "provenance": "coding_agent_provisional"
+  }
+]

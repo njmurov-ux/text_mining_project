@@ -1,0 +1,1220 @@
+[
+  {
+    "context_key": "2hop__132969_417697||2||For \"Mohamed Atta's Nissan\", identify the following: instance of.||w084506,w091424,w028213",
+    "question_id": "2hop__132969_417697",
+    "hop": 2,
+    "question": "For \"Mohamed Atta's Nissan\", identify the following: instance of.",
+    "passages": [
+      {
+        "title": "Datsun",
+        "text": "Datsun (, ) is an automobile brand owned by Nissan. Datsun's original production run began in 1931. From 1958 to 1986, only vehicles exported by Nissan were identified as Datsun. By 1986 Nissan had phased out the Datsun name, but re-launched it in June 2013 as the brand for low-cost vehicles manufactured for emerging markets."
+      },
+      {
+        "title": "Mohamed Atta's Nissan",
+        "text": "]A 2001 Nissan Altima, 1N4DL01D81C212547 is the VIN of a blue rental car belonging to Alamo Rent a Car, that was found in the Portland International Jetport parking lot, following the September 11, 2001 attacks. It was issued a Massachusetts license plate 3335 VI."
+      },
+      {
+        "title": "Dacia Duster",
+        "text": "The Dacia Duster (also the Renault Duster) is a compact sport utility vehicle (SUV) produced jointly by the French manufacturer Renault and its Romanian subsidiary Dacia since 2010. It is currently in its second generation, launched in the autumn of 2017. It is marketed as the Renault Duster in certain markets such as India, Iran, Kazakhstan, Russia, Mexico, Egypt, South Africa, Ukraine, the UAE and South America. The first generation was rebadged as the Nissan Terrano in Russia and India. It is the third model of the Dacia brand based on the Logan platform, after the Sandero."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__7906_78851||1||Where was Jim Foster when he came up with the idea for arena football?||w092027,w092030,w002190",
+    "question_id": "2hop__7906_78851",
+    "hop": 1,
+    "question": "Where was Jim Foster when he came up with the idea for arena football?",
+    "passages": [
+      {
+        "title": "Arena Football League",
+        "text": "Jim Foster, a promotions manager with the National Football League, conceived of indoor football while watching an indoor soccer match at Madison Square Garden in 1981. While at the game, he wrote his idea on a 9x12 envelope, with sketches of the field and notes on gameplay. He presented the idea to a few friends at the NFL offices, where he received praise and encouragement for his concept. After solidifying the rules and a business plan, and supplemented with sketches by a professional artist, Foster presented his idea to various television networks. He reached an agreement with NBC for a \"test game\"."
+      },
+      {
+        "title": "Arena Football League",
+        "text": "Plans for arena football were put on hold in 1982 as the United States Football League was launched. Foster left the NFL to accept a position in the USFL. He eventually became executive vice-president with the Chicago Blitz, where he returned to his concept of arena football. In 1983, he began organizing the test game in his spare time from his job with the Blitz. By 1985, the USFL had ceased football operations and he began devoting all his time to arena football, and on April 27, 1986, his concept was realized when the test game was played."
+      },
+      {
+        "title": "Arena Football League",
+        "text": "The Arena Football League (AFL) is the highest level of professional indoor American football in the United States. It was founded in 1987 by Jim Foster, making it the third longest-running professional football league in North America, after the Canadian Football League and the National Football League. It is played indoors on a 68-yard field (about half the distance of an NFL field), resulting in a faster-paced and higher-scoring game. The sport was invented in the early 1980s and patented by Foster, a former executive of the United States Football League and the National Football League."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__7906_78851||2||which professional sports team would you not see play a home game in Madison Square Garden||w082304,w025915,w003087",
+    "question_id": "2hop__7906_78851",
+    "hop": 2,
+    "question": "which professional sports team would you not see play a home game in Madison Square Garden",
+    "passages": [
+      {
+        "title": "New York City",
+        "text": "New York City is home to the headquarters of the National Football League, Major League Baseball, the National Basketball Association, the National Hockey League, and Major League Soccer. The New York metropolitan area hosts the most sports teams in these five professional leagues. Participation in professional sports in the city predates all professional leagues, and the city has been continuously hosting professional sports since the birth of the Brooklyn Dodgers in 1882. The city has played host to over forty major professional teams in the five sports and their respective competing leagues, both current and historic. Four of the ten most expensive stadiums ever built worldwide (MetLife Stadium, the new Yankee Stadium, Madison Square Garden, and Citi Field) are located in the New York metropolitan area. Madison Square Garden, its predecessor, as well as the original Yankee Stadium and Ebbets Field, are some of the most famous sporting venues in the world, the latter two having been commemorated on U.S. postage stamps."
+      },
+      {
+        "title": "Sports in the New York metropolitan area",
+        "text": "At Madison Square Garden, New Yorkers can watch the New York Knicks play NBA basketball, while the New York Liberty play in the WNBA. The Barclays Center in Brooklyn is home to the Brooklyn Nets NBA basketball team. The Nets began playing in Brooklyn in 2012, the first major professional sports team to play in the historic borough in half a century. Before the merger of the defunct American Basketball Association with the NBA during the 1976 -- 1977 season, the New York Nets, who shared the same home stadium (Nassau Veterans Memorial Coliseum) on Long Island with the NHL's New York Islanders, were a two - time champion in the ABA and starred the famous Hall of Fame forward Julius Erving. During the first season of the merger (1976 -- 77), the Nets continued to play on Long Island, although Erving's contract had by then been sold to the Philadelphia 76ers. The Nets transferred to New Jersey then next season and became known as the New Jersey Nets, and later moved to Brooklyn prior to the 2012 -- 2013 NBA season."
+      },
+      {
+        "title": "New York Knicks",
+        "text": "The New York Knickerbockers, commonly referred to as the Knicks, are an American professional basketball team based in the New York City borough of Manhattan. The Knicks compete in the National Basketball Association (NBA) as a member of the Atlantic Division of the Eastern Conference. The team plays its home games at Madison Square Garden, located in the borough of Manhattan. They are one of two NBA teams located in New York City; the other is the Brooklyn Nets. The team, established by Ned Irish in 1946, was one of the founding members of the Basketball Association of America (BAA), which became the NBA after merging with the rival National Basketball League (NBL) in 1949. Along with the Boston Celtics, the Knicks are one of only two original NBA teams still located in its original city."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__14121_15463||1||Who initiated a successful price war among PC manufacturers in 1994?||w085892,w006556,w085920",
+    "question_id": "2hop__14121_15463",
+    "hop": 1,
+    "question": "Who initiated a successful price war among PC manufacturers in 1994?",
+    "passages": [
+      {
+        "title": "Macintosh",
+        "text": "Compaq, who had previously held the third place spot among PC manufacturers during the 1980s and early-mid 1990s, initiated a successful price war in 1994 that vaulted them to the biggest by the year end, overtaking a struggling IBM and relegating Apple to third place. Apple's market share further struggled due to the release of the Windows 95 operating system, which unified Microsoft's formerly separate MS-DOS and Windows products. Windows 95 significantly enhanced the multimedia capability and performance of IBM PC compatible computers, and brought the capabilities of Windows to parity with the Mac OS GUI."
+      },
+      {
+        "title": "Dell",
+        "text": "From 1997 to 2004, Dell enjoyed steady growth and it gained market share from competitors even during industry slumps. During the same period, rival PC vendors such as Compaq, Gateway, IBM, Packard Bell, and AST Research struggled and eventually left the market or were bought out. Dell surpassed Compaq to become the largest PC manufacturer in 1999. Operating costs made up only 10 percent of Dell's $35 billion in revenue in 2002, compared with 21 percent of revenue at Hewlett-Packard, 25 percent at Gateway, and 46 percent at Cisco. In 2002, when Compaq merged with Hewlett Packard (the fourth-place PC maker), the newly combined Hewlett Packard took the top spot but struggled and Dell soon regained its lead. Dell grew the fastest in the early 2000s."
+      },
+      {
+        "title": "Dell",
+        "text": "In the shrinking PC industry, Dell continued to lose market share, as it dropped below Lenovo in 2011 to fall to number three in the world. Dell and fellow American contemporary Hewlett Packard came under pressure from Asian PC manufacturers Lenovo, Asus, and Acer, all of which had lower production costs and willing to accept lower profit margins. In addition, while the Asian PC vendors had been improving their quality and design, for instance Lenovo's ThinkPad series was winning corporate customers away from Dell's laptops, Dell's customer service and reputation had been slipping. Dell remained the second-most profitable PC vendor, as it took 13 percent of operating profits in the PC industry during Q4 2012, behind Apple Inc.'s Macintosh that took 45 percent, seven percent at Hewlett Packard, six percent at Lenovo and Asus, and one percent for Acer."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__14121_15463||2||What company did Compaq merge with in 2002?||w006556,w014791,w094986",
+    "question_id": "2hop__14121_15463",
+    "hop": 2,
+    "question": "What company did Compaq merge with in 2002?",
+    "passages": [
+      {
+        "title": "Dell",
+        "text": "From 1997 to 2004, Dell enjoyed steady growth and it gained market share from competitors even during industry slumps. During the same period, rival PC vendors such as Compaq, Gateway, IBM, Packard Bell, and AST Research struggled and eventually left the market or were bought out. Dell surpassed Compaq to become the largest PC manufacturer in 1999. Operating costs made up only 10 percent of Dell's $35 billion in revenue in 2002, compared with 21 percent of revenue at Hewlett-Packard, 25 percent at Gateway, and 46 percent at Cisco. In 2002, when Compaq merged with Hewlett Packard (the fourth-place PC maker), the newly combined Hewlett Packard took the top spot but struggled and Dell soon regained its lead. Dell grew the fastest in the early 2000s."
+      },
+      {
+        "title": "CEMM",
+        "text": "In 1986, Compaq was the first vendor to ship a PC compatible computer with a 386 CPU, the Deskpro 386, and it was natural for them to develop solutions leveraging the specific features of their new hardware and in this case allowing existing EMS-compatible DOS programs to access all the memory."
+      },
+      {
+        "title": "Dell",
+        "text": "In the mid-1990s, Dell expanded beyond desktop computers and laptops by selling servers, starting with low-end servers. The major three providers of servers at the time were IBM, Hewlett Packard, and Compaq, many of which were based on proprietary technology, such as IBM's Power4 microprocessors or various proprietary versions of the Unix operating system. Dell's new PowerEdge servers did not require a major investment in proprietary technologies, as they ran Microsoft Windows NT on Intel chips, and could be built cheaper than its competitors. Consequently, Dell's enterprise revenues, almost nonexistent in 1994, accounted for 13 percent of the company's total intake by 1998. Three years later, Dell passed Compaq as the top provider of Intel-based servers, with 31 percent of the market. Dell's first acquisition occurred in 1999 with the purchase of ConvergeNet Technologies for $332 million, after Dell had failed to develop an enterprise storage system in-house; ConvergeNet's elegant but complex technology did not fit in with Dell's commodity-producer business model, forcing Dell to write down the entire value of the acquisition."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__554167_451128||1||For \"Victim of Romance\", identify the following: performer.||w084793,w084228,w011120",
+    "question_id": "2hop__554167_451128",
+    "hop": 1,
+    "question": "For \"Victim of Romance\", identify the following: performer.",
+    "passages": [
+      {
+        "title": "Victim of Romance",
+        "text": "Victim of Romance is singer and songwriter Michelle Phillips' first and only solo album, and was released in February 1977 (see 1977 in music). The record was unsuccessful and Phillips (previously with The Mamas & the Papas) then favored her acting career. The front cover photography was by Terry O'Neill."
+      },
+      {
+        "title": "Aurora Teagarden",
+        "text": "Bruce Dawson as John Queensland, an active member of the Real Murders Club who shares Aurora's passion to solve murders and later starts dating Aurora's mother"
+      },
+      {
+        "title": "Jacques Damala",
+        "text": "Aristides Damalas (Greek: A\u03c1\u03b9\u03c3\u03c4\u03b5\u00ed\u03b4\u03b7\u03c2 \u0394\u03b1\u03bc\u03b1\u03bb\u03ac\u03c2, alternative spellings \"Aristidis\" or \"Aristide\"; 15 January 1855 \u2013 18 August 1889), known in France by the stage name Jacques Damala, was a Greek military officer-turned-actor, who is mostly remembered as being husband to Sarah Bernhardt for a number of years. Damala's characterization by modern researchers is far from positive. His handsomeness was as notable as his insolence and Don Juan quality. Writer Fredy Germanos describes him as an opportunistic and hedonistic person, whose marriage to the great diva would inevitably intensify and maximize his vices, namely, his vanity and obsession with women, alcohol, and drugs."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__554167_451128||2||For \"Michelle Phillips\", identify the following: child.||w084793,w084788,w088400",
+    "question_id": "2hop__554167_451128",
+    "hop": 2,
+    "question": "For \"Michelle Phillips\", identify the following: child.",
+    "passages": [
+      {
+        "title": "Victim of Romance",
+        "text": "Victim of Romance is singer and songwriter Michelle Phillips' first and only solo album, and was released in February 1977 (see 1977 in music). The record was unsuccessful and Phillips (previously with The Mamas & the Papas) then favored her acting career. The front cover photography was by Terry O'Neill."
+      },
+      {
+        "title": "Wilson Phillips",
+        "text": "Wilson Phillips is an American vocal group consisting of Carnie Wilson, Wendy Wilson, and Chynna Phillips, the daughters, respectively, of Brian Wilson of The Beach Boys and of John and Michelle Phillips of The Mamas & the Papas."
+      },
+      {
+        "title": "Michelle (song)",
+        "text": "``Michelle ''is a love ballad by the Beatles, composed principally by Paul McCartney, with the middle eight co-written with John Lennon. It is featured on their Rubber Soul album, released in December 1965. The song is unusual among Beatles recordings in that some of its lead vocals are in French, although`` Paperback Writer'' contains the backing vocals ``Fr\u00e8re Jacques ''.`` Michelle'' won the Grammy Award for Song of the Year in 1967 and has since become one of the best known and most often recorded of all Beatles songs."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__846388_19320||1||For \"Pedro Ram\u00edrez V\u00e1zquez\", identify the following: educated at.||w087517,w087529,w076423",
+    "question_id": "2hop__846388_19320",
+    "hop": 1,
+    "question": "For \"Pedro Ram\u00edrez V\u00e1zquez\", identify the following: educated at.",
+    "passages": [
+      {
+        "title": "Pedro Ram\u00edrez V\u00e1zquez",
+        "text": "He won several awards including the National Arts Award in 1973, Cemex Award in 2003 and IDSA's Special Award in 1969 for notable results, creative and innovative concepts and long-term benefits to the industrial design profession, its educational functions and society at large. He was minister of public infrastructure and human settlements during president's Jos\u00e9 L\u00f3pez Portillo government. He was founder and rector of the Universidad Aut\u00f3noma Metropolitana. He was part of the faculty of the UNAM and received various honorary degrees (doctor honoris causa) granted by several universities including the UNAM."
+      },
+      {
+        "title": "Francisco H. V\u00e1zquez",
+        "text": "Francisco H. V\u00e1zquez (born June 11, 1949 in Guadalajara, Jalisco, Mexico) is a Mexican-American scholar and public intellectual. V\u00e1zquez is currently a tenured professor of the history of ideas and director of the Hutchins Institute for Public Policy Studies and Community Action at the nationally known Hutchins School of Liberal Studies at Sonoma State University. He is also the director of the Hutchins Institute for Public Policy Studies and Community Action. He co-authored the prominent book \"Latino/a Thought: Culture, Politics, and Society\", (Rowman & Littlefield) with University of California Irvine professor Rodolfo D. Torres in 2003. A second edition by V\u00e1zquez alone was issued on December 2008."
+      },
+      {
+        "title": "Pedro V\u00e1zquez",
+        "text": "Pedro V\u00e1zquez Rivera (December 16, 1934 \u2013 June 23, 2011), served as Puerto Rico's eighth Secretary of State from 1979 to 1981 under Governor Carlos Romero Barcel\u00f3, Deputy Mayor of San Juan, Puerto Rico from 1984 to 1988 under Mayor Baltasar Corrada del Rio and Executive Director of the publicly owned Puerto Rico Electric Power Authority (PREPA) from 1977 to 1979. He was an attorney and engineer."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__846388_19320||1||For \"Pedro Ram\u00edrez V\u00e1zquez\", identify the following: educated at.||w087517,w076423,w087520",
+    "question_id": "2hop__846388_19320",
+    "hop": 1,
+    "question": "For \"Pedro Ram\u00edrez V\u00e1zquez\", identify the following: educated at.",
+    "passages": [
+      {
+        "title": "Pedro Ram\u00edrez V\u00e1zquez",
+        "text": "He won several awards including the National Arts Award in 1973, Cemex Award in 2003 and IDSA's Special Award in 1969 for notable results, creative and innovative concepts and long-term benefits to the industrial design profession, its educational functions and society at large. He was minister of public infrastructure and human settlements during president's Jos\u00e9 L\u00f3pez Portillo government. He was founder and rector of the Universidad Aut\u00f3noma Metropolitana. He was part of the faculty of the UNAM and received various honorary degrees (doctor honoris causa) granted by several universities including the UNAM."
+      },
+      {
+        "title": "Pedro V\u00e1zquez",
+        "text": "Pedro V\u00e1zquez Rivera (December 16, 1934 \u2013 June 23, 2011), served as Puerto Rico's eighth Secretary of State from 1979 to 1981 under Governor Carlos Romero Barcel\u00f3, Deputy Mayor of San Juan, Puerto Rico from 1984 to 1988 under Mayor Baltasar Corrada del Rio and Executive Director of the publicly owned Puerto Rico Electric Power Authority (PREPA) from 1977 to 1979. He was an attorney and engineer."
+      },
+      {
+        "title": "David Noel Ram\u00edrez Padilla",
+        "text": "David Noel Ram\u00edrez Padilla (born January 12, 1950) was the dean of the Monterrey Institute of Technology and Higher Education university system (ITESM) which has thirty one campuses in various parts of Mexico. Ramirez\u2019s education and career as both an educator and administrator have all been around this university system, culminating to his former position beginning in January 2011. In addition, he has authored eight books, numerous articles, served as keynote speaker at various conferences and advised outside institutions on matters regarding accounting, finance and human development."
+      }
+    ],
+    "reason": "p5_hop1_recovery"
+  },
+  {
+    "context_key": "2hop__32541_85460||1||What witness wrote that these people are staunch to the bone and won't quit?||w006972,w018254,w094342",
+    "question_id": "2hop__32541_85460",
+    "hop": 1,
+    "question": "What witness wrote that these people are staunch to the bone and won't quit?",
+    "passages": [
+      {
+        "title": "The Bone People",
+        "text": "The Bone People (styled by the writer and in some editions as the bone people) is a Booker Prize-winning 1984 novel by New Zealand writer Keri Hulme."
+      },
+      {
+        "title": "Jehovah's Witnesses",
+        "text": "The Watch Tower Society rejects accusations that it is a false prophet, stating that its teachings are not inspired or infallible, and that it has not claimed its predictions were \"the words of Jehovah.\" George D. Chryssides has suggested that with the exception of statements about 1914, 1925 and 1975, the changing views and dates of the Jehovah's Witnesses are largely attributable to changed understandings of biblical chronology than to failed predictions. Chryssides further states, \"it is therefore simplistic and na\u00efve to view the Witnesses as a group that continues to set a single end-date that fails and then devise a new one, as many counter-cultists do.\" However, sociologist Andrew Holden states that since the foundation of the movement around 140 years ago, \"Witnesses have maintained that we are living on the precipice of the end of time.\""
+      },
+      {
+        "title": "Jehovah's Witnesses",
+        "text": "Jehovah's Witnesses are perhaps best known for their efforts to spread their beliefs, most notably by visiting people from house to house, distributing literature published by the Watch Tower Society in 700 languages. The objective is to start a regular \"Bible study\" with any person who is not already a member, with the intention that the student be baptized as a member of the group; Witnesses are advised to consider discontinuing Bible studies with students who show no interest in becoming members. Witnesses are taught they are under a biblical command to engage in public preaching. They are instructed to devote as much time as possible to their ministry and are required to submit an individual monthly \"Field Service Report\". Baptized members who fail to report a month of preaching are termed \"irregular\" and may be counseled by elders; those who do not submit reports for six consecutive months are termed \"inactive\"."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__32541_85460||1||What witness wrote that these people are staunch to the bone and won't quit?||w094565,w071438,w097743",
+    "question_id": "2hop__32541_85460",
+    "hop": 1,
+    "question": "What witness wrote that these people are staunch to the bone and won't quit?",
+    "passages": [
+      {
+        "title": "The Blitz",
+        "text": "Although the intensity of the bombing was not as great as prewar expectations so an equal comparison is impossible, no psychiatric crisis occurred because of the Blitz even during the period of greatest bombing of September 1940. An American witness wrote \"By every test and measure I am able to apply, these people are staunch to the bone and won't quit ... the British are stronger and in a better position than they were at its beginning\". People referred to raids as if they were weather, stating that a day was \"very blitzy\".:75,261 However, another American who visited Britain, the publisher Ralph Ingersoll, wrote soon after the Blitz eased on 15 September that:"
+      },
+      {
+        "title": "Jehovah's Witnesses",
+        "text": "A central teaching of Jehovah's Witnesses is that the current world era, or \"system of things\", entered the \"last days\" in 1914 and faces imminent destruction through intervention by God and Jesus Christ, leading to deliverance for those who worship God acceptably. They consider all other present-day religions to be false, identifying them with \"Babylon the Great\", or the \"harlot\", of Revelation 17, and believe that they will soon be destroyed by the United Nations, which they believe is represented in scripture by the scarlet-colored wild beast of Revelation chapter 17. This development will mark the beginning of the \"great tribulation\". Satan will subsequently attack Jehovah's Witnesses, an action that will prompt God to begin the war of Armageddon, during which all forms of government and all people not counted as Christ's \"sheep\", or true followers, will be destroyed. After Armageddon, God will extend his heavenly kingdom to include earth, which will be transformed into a paradise similar to the Garden of Eden. After Armageddon, most of those who had died before God's intervention will gradually be resurrected during \"judgment day\" lasting for one thousand years. This judgment will be based on their actions after resurrection rather than past deeds. At the end of the thousand years, Christ will hand all authority back to God. Then a final test will take place when Satan is released to mislead perfect mankind. Those who fail will be destroyed, along with Satan and his demons. The end result will be a fully tested, glorified human race."
+      },
+      {
+        "title": "Red blood cell",
+        "text": "Erythropoiesis is the process by which new red blood cells are produced; it lasts about 7 days. Through this process red blood cells are continuously produced in the red bone marrow of large bones. (In the embryo, the liver is the main site of red blood cell production.) The production can be stimulated by the hormone erythropoietin (EPO), synthesised by the kidney. Just before and after leaving the bone marrow, the developing cells are known as reticulocytes; these comprise about 1% of circulating red blood cells."
+      }
+    ],
+    "reason": "p5_hop1_recovery"
+  },
+  {
+    "context_key": "2hop__32541_85460||2||what is the average salary of a working American witness||w068250,w094346,w072344",
+    "question_id": "2hop__32541_85460",
+    "hop": 2,
+    "question": "what is the average salary of a working American witness",
+    "passages": [
+      {
+        "title": "United States House of Representatives",
+        "text": "As of December 2014, the annual salary of each Representative is $174,000. The Speaker of the House and the Majority and Minority Leaders earn more: $223,500 for the Speaker and $193,400 for their party leaders (the same as Senate leaders). A cost - of - living - adjustment (COLA) increase takes effect annually unless Congress votes to not accept it. Congress sets members' salaries; however, the Twenty - seventh Amendment to the United States Constitution prohibits a change in salary (but not COLA) from taking effect until after the next election of the whole House. Representatives are eligible for retirement benefits after serving for five years. Outside pay is limited to 15% of congressional pay, and certain types of income involving a fiduciary responsibility or personal endorsement are prohibited."
+      },
+      {
+        "title": "Jehovah's Witnesses",
+        "text": "As of August 2015, Jehovah's Witnesses report an average of 8.2 million publishers\u2014the term they use for members actively involved in preaching\u2014in 118,016 congregations. In 2015, these reports indicated over 1.93 billion hours spent in preaching and \"Bible study\" activity. Since the mid-1990s, the number of peak publishers has increased from 4.5 million to 8.2 million. In the same year, they conducted \"Bible studies\" with over 9.7 million individuals, including those conducted by Witness parents with their children. Jehovah's Witnesses estimate their current worldwide growth rate to be 1.5% per year."
+      },
+      {
+        "title": "Construction",
+        "text": "In 2010 a salary survey revealed the differences in remuneration between different roles, sectors and locations in the construction and built environment industry. The results showed that areas of particularly strong growth in the construction industry, such as the Middle East, yield higher average salaries than in the UK for example. The average earning for a professional in the construction industry in the Middle East, across all sectors, job types and levels of experience, is \u00a342,090, compared to \u00a326,719 in the UK. This trend is not necessarily due to the fact that more affluent roles are available, however, as architects with 14 or more years experience working in the Middle East earn on average \u00a343,389 per annum, compared to \u00a340,000 in the UK. Some construction workers in the US/Canada have made more than $100,000 annually, depending on their trade."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__32541_85460||2||what is the average salary of a working American witness||w020961,w025909,w025910",
+    "question_id": "2hop__32541_85460",
+    "hop": 2,
+    "question": "what is the average salary of a working American witness",
+    "passages": [
+      {
+        "title": "Jehovah's Witnesses",
+        "text": "The religion's failure to report abuse allegations to authorities has also been criticized. The Watch Tower Society's policy is that elders inform authorities when required by law to do so, but otherwise leave that action up to the victim and his or her family. The Australian Royal Commission into Institutional Responses to Child Sexual Abuse found that of 1006 alleged perpetrators of child sexual abuse identified by the Jehovah's Witnesses within their organization since 1950, \"not one was reported by the church to secular authorities.\" William Bowen, a former Jehovah's Witness elder who established the Silentlambs organization to assist sex abuse victims within the religion, has claimed Witness leaders discourage followers from reporting incidents of sexual misconduct to authorities, and other critics claim the organization is reluctant to alert authorities in order to protect its \"crime-free\" reputation. In court cases in the United Kingdom and the United States the Watch Tower Society has been found to have been negligent in its failure to protect children from known sex offenders within the congregation and the Society has settled other child abuse lawsuits out of court, reportedly paying as much as $780,000 to one plaintiff without admitting wrongdoing."
+      },
+      {
+        "title": "AFL salary cap",
+        "text": "The cap was set at A $1.25 million for 1987 -- 1989 as per VFL agreement, with the salary floor set at 90% of the cap or $1.125 million; the salary floor was increased to 92.5% of the cap in 2001, and to 95% of the cap for 2013 onwards due to increased revenues. The salary cap, known officially as Total Player Payments, is A $12,600,000 for the 2018 season with a salary floor of $11,970,000."
+      },
+      {
+        "title": "NBA salary cap",
+        "text": "The NBA salary cap is the limit to the total amount of money that National Basketball Association teams are allowed to pay their players. Like many professional sports leagues, the NBA has a salary cap to control costs, defined by the league's collective bargaining agreement (CBA). This limit is subject to a complex system of rules and exceptions and as such is considered a soft cap and is calculated as a percentage of the league's revenue from the previous season. Under the CBA ratified in December 2011, the cap will continue to vary in future seasons based on league revenues. For the 2015 -- 16 season, the salary cap was $70 million and the luxury tax limit was $84.74 million. For the 2016 -- 17 season, the salary cap was set at $94.14 million and the luxury tax limit was $113.29 million. For the 2017 -- 18 season, the cap is set at $99 million for the salary cap and $119 million for the luxury tax."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__39954_80940||1||Where is it estimated that a hunter spends fifty to one hundred times that of the average ecotourist?||w055066,w029178,w014724",
+    "question_id": "2hop__39954_80940",
+    "hop": 1,
+    "question": "Where is it estimated that a hunter spends fifty to one hundred times that of the average ecotourist?",
+    "passages": [
+      {
+        "title": "Hunting",
+        "text": "A variety of industries benefit from hunting and support hunting on economic grounds. In Tanzania, it is estimated that a safari hunter spends fifty to one hundred times that of the average ecotourist. While the average photo tourist may seek luxury accommodation, the average safari hunter generally stays in tented camps. Safari hunters are also more likely to use remote areas, uninviting to the typical ecotourist. Advocates argue that these hunters allow for anti-poaching activities and revenue for local communities.[citation needed]"
+      },
+      {
+        "title": "Namibia",
+        "text": "There are many lodges and reserves to accommodate eco-tourists. Sport hunting is also a large, and growing component of the Namibian economy, accounting for 14% of total tourism in the year 2000, or $19.6 million US dollars, with Namibia boasting numerous species sought after by international sport hunters. In addition, extreme sports such as sandboarding, skydiving and 4x4ing have become popular, and many cities have companies that provide tours.[citation needed] The most visited places include the capital city of Windhoek, Caprivi Strip, Fish River Canyon, Sossusvlei, the Skeleton Coast Park, Sesriem, Etosha Pan and the coastal towns of Swakopmund, Walvis Bay and L\u00fcderitz."
+      },
+      {
+        "title": "Hunting",
+        "text": "Hunting also has a significant financial impact in the United States, with many companies specialising in hunting equipment or speciality tourism. Many different technologies have been created to assist hunters, even including iPhone applications. Today's hunters come from a broad range of economic, social, and cultural backgrounds. In 2001, over thirteen million hunters averaged eighteen days hunting, and spent over $20.5 billion on their sport.[citation needed] In the US, proceeds from hunting licenses contribute to state game management programs, including preservation of wildlife habitat."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__39954_80940||2||which is the largest national park in Tanzania||w079861,w088641,w084588",
+    "question_id": "2hop__39954_80940",
+    "hop": 2,
+    "question": "which is the largest national park in Tanzania",
+    "passages": [
+      {
+        "title": "Ruaha National Park",
+        "text": "Ruaha National Park is the largest national park in Tanzania. The addition of the Usangu Game Reserve and other important wetlands to the park in 2008 increased its size to about 20,226 square kilometres (7,809 sq mi), making it the largest park in Tanzania and East Africa."
+      },
+      {
+        "title": "Katavi National Park",
+        "text": "Katavi National Park is a Tanzanian national park created in 1974 and is located in Katavi Region, Tanzania. It is a very remote park that is less frequently visited than other Tanzanian national parks. The park is approximately in area, which makes it the third largest national park in Tanzania. The park encompasses the Katuma River and the seasonal Lake Katavi and Lake Chada floodplains."
+      },
+      {
+        "title": "Niassa Reserve",
+        "text": "Niassa Reserve is a nature reserve in Cabo Delgado Province and Niassa Province, Mozambique. Covering over , it is the largest protected area in the country. The reserve is part of the Trans-Frontier Conservation Area and links to the Tanzanian Lukwika-Lumesule Game Reserve. It will connect to the Lake Niassa Reserve when it is completed."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__62951_64006||1||who did the us help with the marshall plan||w045676,w045677,w081414",
+    "question_id": "2hop__62951_64006",
+    "hop": 1,
+    "question": "who did the us help with the marshall plan",
+    "passages": [
+      {
+        "title": "Marshall Plan",
+        "text": "The Marshall Plan (officially the European Recovery Program, ERP) was an American initiative to aid Western Europe, in which the United States gave over $12 billion (nearly $100 billion in 2016 US dollars) in economic assistance to help rebuild Western European economies after the end of World War II. The plan was in operation for four years beginning on April 3, 1948. The goals of the United States were to rebuild war - torn regions, remove trade barriers, modernize industry, improve European prosperity, and prevent the spread of Communism. The Marshall Plan required a lessening of interstate barriers, a dropping of many regulations, and encouraged an increase in productivity, trade union membership, as well as the adoption of modern business procedures."
+      },
+      {
+        "title": "Marshall Plan",
+        "text": "The Marshall Plan (officially the European Recovery Program, ERP) was an American initiative to aid Western Europe, in which the United States gave over $13 billion (nearly $140 billion in 2017 dollars) in economic assistance to help rebuild Western European economies after the end of World War II. The plan was in operation for four years beginning on April 8, 1948. The goals of the United States were to rebuild war - torn regions, remove trade barriers, modernise industry, improve European prosperity, and prevent the spread of Communism. The Marshall Plan required a lessening of interstate barriers, a dropping of many regulations, and encouraged an increase in productivity, trade union membership, as well as the adoption of modern business procedures."
+      },
+      {
+        "title": "Aftermath of World War II",
+        "text": "At the end of the war, millions of people were dead and millions homeless, the European economy had collapsed, and much of the European industrial infrastructure had been destroyed. The Soviet Union, too, had been heavily affected. In response, in 1947, U.S. Secretary of State George Marshall devised the ``European Recovery Program '', which became known as the Marshall Plan. Under the plan, during 1948 -- 1952 the United States government allocated US $13 billion (US $139 billion in 2016 dollars) for the reconstruction of Western Europe."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__62951_64006||2||as a result of the black death it is estimated that the population of Western Europe was reduced by||w081363,w075310,w075281",
+    "question_id": "2hop__62951_64006",
+    "hop": 2,
+    "question": "as a result of the black death it is estimated that the population of Western Europe was reduced by",
+    "passages": [
+      {
+        "title": "Consequences of the Black Death",
+        "text": "Consequences of the Black Death included a series of religious, social, and economic upheavals, which had profound effects on the course of European history. The Black Death was one of the most devastating pandemics in human history, peaking in Europe between 1347 and 1350 with 30% to 65% of the population killed. It reduced world population from an estimated 450 million to between 350 and 375 million. It took 80 and in some areas more than 150 years for Europe's population to recover."
+      },
+      {
+        "title": "Black Death",
+        "text": "The Black Death is thought to have originated in the arid plains of Central Asia, where it then travelled along the Silk Road, reaching Crimea by 1343. From there, it was most likely carried by Oriental rat fleas living on the black rats that were regular passengers on merchant ships. Spreading throughout the Mediterranean and Europe, the Black Death is estimated to have killed 30 -- 60% of Europe's total population. In total, the plague may have reduced the world population from an estimated 450 million down to 350 -- 375 million in the 14th century. The world population as a whole did not recover to pre-plague levels until the 17th century. The plague recurred occasionally in Europe until the 19th century."
+      },
+      {
+        "title": "Black Death",
+        "text": "The Black Death is thought to have originated in the arid plains of Central Asia, where it then travelled along the Silk Road, reaching Crimea by 1343. From there, it was most likely carried by Oriental rat fleas living on the black rats that were regular passengers on merchant ships. Spreading throughout the Mediterranean and Europe, the Black Death is estimated to have killed 30\u201360% of Europe's total population. In total, the plague reduced the world population from an estimated 450 million down to 350\u2013375 million in the 14th century. The world population as a whole did not recover to pre-plague levels until the 17th century. The plague recurred occasionally in Europe until the 19th century."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__620853_22458||1||For \"Haiti national football team\", identify the following: member of.||w096822,w039920,w085052",
+    "question_id": "2hop__620853_22458",
+    "hop": 1,
+    "question": "For \"Haiti national football team\", identify the following: member of.",
+    "passages": [
+      {
+        "title": "Alain Gustave",
+        "text": "Alain Gustave (born October 5, 1986) is a Haitian soccer player who currently plays for Sevilla FC Puerto Rico of the Puerto Rico Soccer League. He also plays for the Haiti national football team."
+      },
+      {
+        "title": "Remy Kalsrap",
+        "text": "Remy Kalsrap (born 20 January 1996) is a Vanuatuan footballer who plays as a defender for Erakor Golden Star in the Port Vila Football League and the Vanuatu national football team. He made his debut for the national team on November 7, 2015 in a 1\u20131 draw against Fiji."
+      },
+      {
+        "title": "Kylian Mbapp\u00e9",
+        "text": "Kylian Mbapp\u00e9 Mbapp\u00e9 with the Best Young Player Award at the 2018 FIFA World Cup Full name Kylian Mbapp\u00e9 Lottin Date of birth (1998 - 12 - 20) 20 December 1998 (age 19) Place of birth Paris, France Height 1.78 m (5 ft 10 in) Playing position Forward Club information Current team Paris Saint - Germain Number 7 Youth career 2004 -- 2013 AS Bondy 2013 -- 2015 Monaco Senior career * Years Team Apps (Gls) 2015 -- 2016 Monaco B 12 (4) 2015 -- 2018 Monaco 41 (16) 2017 -- 2018 \u2192 Paris Saint - Germain (loan) 27 (13) 2018 -- Paris Saint - Germain (3) National team 2014 France U17 (0) 2016 France U19 11 (7) 2017 -- France 22 (8) Honours (show) Men's football Representing France FIFA World Cup Winner 2018 Russia * Senior club appearances and goals counted for the domestic league only and correct as of 04: 25, 26 August 2018 (UTC) \u2021 National team caps and goals correct as of 17: 21, 18 August 2018 (UTC)"
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__620853_22458||2||What does Alain Gustave stand for?||w096822,w037851,w047872",
+    "question_id": "2hop__620853_22458",
+    "hop": 2,
+    "question": "What does Alain Gustave stand for?",
+    "passages": [
+      {
+        "title": "Alain Gustave",
+        "text": "Alain Gustave (born October 5, 1986) is a Haitian soccer player who currently plays for Sevilla FC Puerto Rico of the Puerto Rico Soccer League. He also plays for the Haiti national football team."
+      },
+      {
+        "title": "Gustave Kahn",
+        "text": "Gustave Kahn (21 December 1859, in Metz \u2013 5 September 1936, in Paris) was a French Symbolist poet and art critic. He was also active, via publishing and essay-writing, in defining Symbolism and distinguishing it from the Decadent Movement."
+      },
+      {
+        "title": "Gustave Kervern",
+        "text": "Gustave Kervern (born 27 August 1962), also known as Gustave de Kervern and Gustave K/Vern, is a French actor, director and screenwriter. He is best known for his collaboration with Beno\u00eet Del\u00e9pine."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__423972_540249||1||For \"Nannina de' Medici\", identify the following: mother.||w011680,w011691,w011684",
+    "question_id": "2hop__423972_540249",
+    "hop": 1,
+    "question": "For \"Nannina de' Medici\", identify the following: mother.",
+    "passages": [
+      {
+        "title": "Nannina de' Medici",
+        "text": "Nannina de' Medici (14 February 1448 \u2013 14 May 1493), born Lucrezia de' Medici, was the second daughter of Piero di Cosimo de' Medici and Lucrezia Tornabuoni. She was thus the elder sister of Lorenzo de' Medici. She married Bernardo Rucellai. Her father's name was Piero, so she is sometimes known as Lucrezia di Piero de' Medici."
+      },
+      {
+        "title": "Anna Maria Luisa de' Medici",
+        "text": "Anna Maria Luisa de' Medici (11 August 1667 \u2013 18 February 1743) was the last lineal descent of the main branch of the House of Medici. A patron of the arts, she bequeathed the Medici's large art collection, including the contents of the Uffizi, Palazzo Pitti and the Medicean villas, which she inherited upon her brother Gian Gastone's death in 1737, and her Palatine treasures to the Tuscan state, on the condition that no part of it could be removed from \"the Capital of the grand ducal State...[and from] the succession of His Serene Grand Duke.\""
+      },
+      {
+        "title": "Catherine de' Medici",
+        "text": "Catherine de' Medici (Italian: \"Caterina de Medici\", ; French: \"Catherine de M\u00e9dicis\", ; 13 April 1519\u00a0\u2013 5 January 1589), daughter of Lorenzo II de' Medici and Madeleine de La Tour d'Auvergne, was an Italian noblewoman who was queen of France from 1547 until 1559, by marriage to King Henry II. As the mother of kings Francis II, Charles IX and Henry III, she had extensive, if at times varying, influence in the political life of France. From 1560 to 1563, she ruled France as regent for her son Charles IX, King of France."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__423972_540249||2||For \"Lucrezia Tornabuoni\", identify the following: child.||w005362,w078322,w011680",
+    "question_id": "2hop__423972_540249",
+    "hop": 2,
+    "question": "For \"Lucrezia Tornabuoni\", identify the following: child.",
+    "passages": [
+      {
+        "title": "Child of a Dream",
+        "text": "Child of a Dream (original title: Il figlio del sogno) is the first part of Valerio Massimo Manfredi's Alexander trilogy, released in 1998. It narrates the childhood of Alexander the Great, son of king Philip II of Macedon and queen Olympias. He is tutored by the great Greek philosopher Aristotle until the age of 16 and, also thank to the friendship of Hephaiston and Ptolemy, he becomes a most charismatic and mighty warrior, ready to take on the challenge of expanding the Macedonian Empire following the assassination of his father."
+      },
+      {
+        "title": "Lucio",
+        "text": "Lucio is an Italian, Spanish, male given name derived from the Latin name \"Lucius\". In Portuguese, the given name is accented L\u00facio"
+      },
+      {
+        "title": "Nannina de' Medici",
+        "text": "Nannina de' Medici (14 February 1448 \u2013 14 May 1493), born Lucrezia de' Medici, was the second daughter of Piero di Cosimo de' Medici and Lucrezia Tornabuoni. She was thus the elder sister of Lorenzo de' Medici. She married Bernardo Rucellai. Her father's name was Piero, so she is sometimes known as Lucrezia di Piero de' Medici."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__46376_158105||1||who's the highest paid person in the world||w095152,w078143,w028579",
+    "question_id": "2hop__46376_158105",
+    "hop": 1,
+    "question": "who's the highest paid person in the world",
+    "passages": [
+      {
+        "title": "List of highest paid film actors",
+        "text": "Highest - earning actors in films Actor Film Year Salary Total income Ref Keanu Reeves The Matrix Reloaded The Matrix Revolutions 2003 $30,000,000 $156,000,000 Bruce Willis The Sixth Sense 1999 $14,000,000 $100,000,000 Tom Cruise Mission: Impossible 2 2000 $100,000,000 Tom Cruise War of the Worlds 2005 $100,000,000 Will Smith Men in Black 3 2012 $100,000,000 Sandra Bullock Gravity 2013 $20,000,000 $70,000,000 + Tom Hanks Forrest Gump $70,000,000 Tom Cruise Mission: Impossible $70,000,000 Harrison Ford Indiana Jones and the Kingdom of the Crystal Skull 2008 $65,000,000 Jack Nicholson Batman $6,000,000 $60,000,000 Leonardo DiCaprio Inception $59,000,000 Johnny Depp Pirates of the Caribbean: On Stranger Tides 2011 $35,000,000 $55,000,000 Robert Downey, Jr. The Avengers 2012 $50,000,000 Cameron Diaz Bad Teacher 2011 $42,000,000 Leonardo DiCaprio Titanic $40,000,000 Tom Hanks Saving Private Ryan 1998 $40,000,000 Johnny Depp Alice in Wonderland $40,000,000 Aamir Khan Dangal 2016 $37,000,000 + Neymar Jr Diver 2018 $37,500,000 Arnold Schwarzenegger Terminator 3: Rise of the Machines 2003 $29,250,000 $30,000,000 + Mel Gibson Lethal Weapon 4 1998 $30,000,000 $30,000,000 Brad Pitt Ocean's Eleven $10,000,000 $30,000,000"
+      },
+      {
+        "title": "List of highest paid film actors",
+        "text": "Highest - earning actors in films Actor Film Year Salary Total income Ref Keanu Reeves The Matrix Reloaded The Matrix Revolutions 2003 $30,000,000 $156,000,000 Bruce Willis The Sixth Sense 1999 $14,000,000 $100,000,000 Tom Cruise Mission: Impossible 2 2000 $100,000,000 Tom Cruise War of the Worlds 2005 $100,000,000 Will Smith Men in Black 3 2012 $100,000,000 Robert Downey, Jr. Iron Man 3 2013 $75,000,000 Sandra Bullock Gravity 2013 $20,000,000 $70,000,000 + Tom Hanks Forrest Gump $70,000,000 Tom Cruise Mission: Impossible $70,000,000 Harrison Ford Indiana Jones and the Kingdom of the Crystal Skull 2008 $65,000,000 Jack Nicholson Batman $6,000,000 $60,000,000 Leonardo DiCaprio Inception $59,000,000 Robert Downey, Jr. Captain America: Civil War 2014 $40,000,000 $40,000,000 + Robert Downey, Jr. Avengers: Age of Ultron 2014 $40,000,000 Johnny Depp Pirates of the Caribbean: On Stranger Tides 2011 $35,000,000 $55,000,000 Robert Downey, Jr. The Avengers 2012 $50,000,000 Cameron Diaz Bad Teacher 2011 $42,000,000 Leonardo DiCaprio Titanic $40,000,000 Tom Hanks Saving Private Ryan 1998 $40,000,000 Johnny Depp Alice in Wonderland $40,000,000 Aamir Khan Dangal 2016 $37,000,000 + Jim Carrey Yes Man 2008 $35,000,000 Arnold Schwarzenegger Terminator 3: Rise of the Machines 2003 $29,250,000 $30,000,000 + Mel Gibson Lethal Weapon 4 1998 $30,000,000 $30,000,000 Brad Pitt Ocean's Eleven $10,000,000 $30,000,000"
+      },
+      {
+        "title": "List of highest paid film actors",
+        "text": "Highest - earning actors in films Actor Film Year Salary Total income Ref Reeves, Keanu Keanu Reeves Matrix Reloaded, The The Matrix Reloaded The Matrix Revolutions 2003 $30,000,000 $156,000,000 Willis, Bruce Bruce Willis Sixth Sense, The The Sixth Sense 1999 $14,000,000 $100,000,000 Cruise, Tom Tom Cruise Mission Impossible 2Mission: Impossible 2 2000 $100,000,000 Cruise, Tom Tom Cruise War of the Worlds 2005 $100,000,000 Smith, Will Will Smith Men in Black 3 2012 $100,000,000 Bullock, Sandra Sandra Bullock Gravity 2013 $20,000,000 $70,000,000 + Hanks, Tom Tom Hanks Forrest Gump $70,000,000 Cruise, Tom Tom Cruise Mission Impossible 1Mission: Impossible $70,000,000 Ford, Harrison Harrison Ford Indiana Jones and the Kingdom of the Crystal Skull 2008 $65,000,000 Nicholson, Jack Jack Nicholson Batman $6,000,000 $60,000,000 DiCaprio, Leonardo Leonardo DiCaprio Inception $59,000,000 Depp, Johnny Johnny Depp Pirates of the Caribbean: On Stranger Tides 2011 $35,000,000 $55,000,000 Downey, Jr., Robert Robert Downey, Jr. Avengers, The The Avengers 2012 $50,000,000 Diaz, Cameron Cameron Diaz Bad Teacher 2011 $42,000,000 DiCaprio, Leonardo Leonardo DiCaprio Titanic $40,000,000 Hanks, Tom Tom Hanks Saving Private Ryan 1998 $40,000,000 Depp, Johnny Johnny Depp Alice in Wonderland $40,000,000 Khan, Aamir Aamir Khan Dangal 2016 $37,000,000 + Carrey, Jim Jim Carrey Yes Man 2008 $35,000,000 Schwarzenegger, Arnold Arnold Schwarzenegger Terminator 3: Rise of the Machines 2003 $29,250,000 $30,000,000 + Gibson, Mel Mel Gibson Lethal Weapon 4 1998 $30,000,000 $30,000,000 Pitt, Brad Brad Pitt Ocean's Eleven $10,000,000 $30,000,000"
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__46376_158105||1||who's the highest paid person in the world||w023301,w033863,w095152",
+    "question_id": "2hop__46376_158105",
+    "hop": 1,
+    "question": "who's the highest paid person in the world",
+    "passages": [
+      {
+        "title": "Forbes' list of the world's highest-paid athletes",
+        "text": "Rank Name Sport Nation Total Salary / Winnings Endorsements Cristiano Ronaldo Football Portugal $93 million $58 million $35 million LeBron James Basketball United States $86.2 million $31.2 million $55 million Lionel Messi Football Argentina $80 million $53 million $27 million Roger Federer Tennis Switzerland $64 million $6 million $58 million 5 Kevin Durant Basketball United States $60.6 million $26.6 million $34 million 6 Andrew Luck American football United States $50 million $47 million $3 million 6 Rory McIlroy Golf Northern Ireland $50 million $16 million $34 million 8 Stephen Curry Basketball United States $47.3 million $12.3 million $35 million 9 James Harden Basketball United States $46.6 million $26.6 million $20 million 10 Lewis Hamilton Auto racing England $46 million $38 million $8 million"
+      },
+      {
+        "title": "Forbes' list of the world's highest-paid athletes",
+        "text": "Rank Name Sport Nation Total Salary / Winnings Endorsements Cristiano Ronaldo Association football Portugal $93 million $58 million $35 million LeBron James Basketball United States $86.2 million $31.2 million $55 million Lionel Messi Association football Argentina $80 million $53 million $27 million Roger Federer Tennis Switzerland $64 million $6 million $58 million 5 Kevin Durant Basketball United States $60.6 million $26.6 million $34 million 6 Andrew Luck American football United States $50 million $47 million $3 million 6 Rory McIlroy Golf Northern Ireland $50 million $16 million $34 million 8 Stephen Curry Basketball United States $47.3 million $12.3 million $35 million 9 James Harden Basketball United States $46.6 million $26.6 million $20 million 10 Lewis Hamilton Auto racing England $46 million $38 million $8 million"
+      },
+      {
+        "title": "List of highest paid film actors",
+        "text": "Highest - earning actors in films Actor Film Year Salary Total income Ref Keanu Reeves The Matrix Reloaded The Matrix Revolutions 2003 $30,000,000 $156,000,000 Bruce Willis The Sixth Sense 1999 $14,000,000 $100,000,000 Tom Cruise Mission: Impossible 2 2000 $100,000,000 Tom Cruise War of the Worlds 2005 $100,000,000 Will Smith Men in Black 3 2012 $100,000,000 Sandra Bullock Gravity 2013 $20,000,000 $70,000,000 + Tom Hanks Forrest Gump $70,000,000 Tom Cruise Mission: Impossible $70,000,000 Harrison Ford Indiana Jones and the Kingdom of the Crystal Skull 2008 $65,000,000 Jack Nicholson Batman $6,000,000 $60,000,000 Leonardo DiCaprio Inception $59,000,000 Johnny Depp Pirates of the Caribbean: On Stranger Tides 2011 $35,000,000 $55,000,000 Robert Downey, Jr. The Avengers 2012 $50,000,000 Cameron Diaz Bad Teacher 2011 $42,000,000 Leonardo DiCaprio Titanic $40,000,000 Tom Hanks Saving Private Ryan 1998 $40,000,000 Johnny Depp Alice in Wonderland $40,000,000 Aamir Khan Dangal 2016 $37,000,000 + Neymar Jr Diver 2018 $37,500,000 Arnold Schwarzenegger Terminator 3: Rise of the Machines 2003 $29,250,000 $30,000,000 + Mel Gibson Lethal Weapon 4 1998 $30,000,000 $30,000,000 Brad Pitt Ocean's Eleven $10,000,000 $30,000,000"
+      }
+    ],
+    "reason": "p5_hop1_recovery"
+  },
+  {
+    "context_key": "2hop__46376_158105||2||Which two features were played up by Cristiano Ronaldo||w007010,w007031,w070288",
+    "question_id": "2hop__46376_158105",
+    "hop": 2,
+    "question": "Which two features were played up by Cristiano Ronaldo",
+    "passages": [
+      {
+        "title": "Cristiano Ronaldo",
+        "text": "Cristiano Ronaldo dos Santos Aveiro GOIH, ComM (Portuguese pronunciation: (k\u027ei\u0283\u02c8tj\u0250nu \u0281o\u02c8naldu); born 5 February 1985) is a Portuguese professional footballer who plays as a forward for Spanish club Real Madrid and the Portugal national team. Often considered the best player in the world and widely regarded as one of the greatest of all time, Ronaldo has five Ballon d'Or awards, the most for a European player and is tied for most all - time. He is the first player in history to win four European Golden Shoes. He has won 25 trophies in his career, including five league titles, four UEFA Champions League titles and one UEFA European Championship. A prolific goalscorer, Ronaldo holds the records for most official goals scored in the top five European leagues (373), the UEFA Champions League (114), the UEFA European Championship (29) and the FIFA Club World Cup (7), as well as most goals scored in a UEFA Champions League season (17). Cristiano also holds the record for most official assists provided in the UEFA Champions League (36). He has scored more than 600 senior career goals for club and country."
+      },
+      {
+        "title": "Cristiano Ronaldo",
+        "text": "Cristiano Ronaldo dos Santos Aveiro GOIH, ComM (Portuguese pronunciation: (k\u027ei\u0283'tj\u0250nu \u0281u\u02c8na\u026bdu); born 5 February 1985) is a Portuguese professional footballer who plays as a forward for Spanish club Real Madrid and the Portugal national team. Often considered the best player in the world and widely regarded as one of the greatest of all time, Ronaldo has four FIFA Ballon d'Or awards, the most for a European player, and is the first player in history to win four European Golden Shoes. He has won 24 trophies in his career, including five league titles, four UEFA Champions League titles and one UEFA European Championship. A prolific goalscorer, Ronaldo holds the records for most official goals scored in the top five European leagues (372), the UEFA Champions League (107) and the UEFA European Championship (29), as well as the most goals scored in a UEFA Champions League season (17). He has scored more than 600 senior career goals for club and country."
+      },
+      {
+        "title": "Cristiano Ronaldo",
+        "text": "Cristiano Ronaldo dos Santos Aveiro GOIH ComM (European Portuguese: (k\u027ei\u0283\u02c8tj\u0250nu \u0281o\u02c8na\u026bdu); born 5 February 1985) is a Portuguese professional footballer who plays as a forward for Spanish club Real Madrid and the Portugal national team. Often considered the best player in the world and widely regarded as one of the greatest of all time, Ronaldo has a record - tying five Ballon d'Or awards, the most for a European player, and is the first player to win four European Golden Shoes. He has won 26 trophies in his career, including five league titles, five UEFA Champions League titles and one UEFA European Championship. A prolific goalscorer, Ronaldo holds the records for most official goals scored in Europe's top - five leagues (395), the UEFA Champions League (120), the UEFA European Championship (9), as well as those for most assists in the UEFA Champions League (34) and the UEFA European Championship (6). He has scored over 670 senior career goals for club and country."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__46376_158105||2||Which two features were played up by Cristiano Ronaldo||w007031,w007010,w070288",
+    "question_id": "2hop__46376_158105",
+    "hop": 2,
+    "question": "Which two features were played up by Cristiano Ronaldo",
+    "passages": [
+      {
+        "title": "Cristiano Ronaldo",
+        "text": "Cristiano Ronaldo dos Santos Aveiro GOIH, ComM (Portuguese pronunciation: (k\u027ei\u0283'tj\u0250nu \u0281u\u02c8na\u026bdu); born 5 February 1985) is a Portuguese professional footballer who plays as a forward for Spanish club Real Madrid and the Portugal national team. Often considered the best player in the world and widely regarded as one of the greatest of all time, Ronaldo has four FIFA Ballon d'Or awards, the most for a European player, and is the first player in history to win four European Golden Shoes. He has won 24 trophies in his career, including five league titles, four UEFA Champions League titles and one UEFA European Championship. A prolific goalscorer, Ronaldo holds the records for most official goals scored in the top five European leagues (372), the UEFA Champions League (107) and the UEFA European Championship (29), as well as the most goals scored in a UEFA Champions League season (17). He has scored more than 600 senior career goals for club and country."
+      },
+      {
+        "title": "Cristiano Ronaldo",
+        "text": "Cristiano Ronaldo dos Santos Aveiro GOIH, ComM (Portuguese pronunciation: (k\u027ei\u0283\u02c8tj\u0250nu \u0281o\u02c8naldu); born 5 February 1985) is a Portuguese professional footballer who plays as a forward for Spanish club Real Madrid and the Portugal national team. Often considered the best player in the world and widely regarded as one of the greatest of all time, Ronaldo has five Ballon d'Or awards, the most for a European player and is tied for most all - time. He is the first player in history to win four European Golden Shoes. He has won 25 trophies in his career, including five league titles, four UEFA Champions League titles and one UEFA European Championship. A prolific goalscorer, Ronaldo holds the records for most official goals scored in the top five European leagues (373), the UEFA Champions League (114), the UEFA European Championship (29) and the FIFA Club World Cup (7), as well as most goals scored in a UEFA Champions League season (17). Cristiano also holds the record for most official assists provided in the UEFA Champions League (36). He has scored more than 600 senior career goals for club and country."
+      },
+      {
+        "title": "Cristiano Ronaldo",
+        "text": "Cristiano Ronaldo dos Santos Aveiro GOIH ComM (European Portuguese: (k\u027ei\u0283\u02c8tj\u0250nu \u0281o\u02c8na\u026bdu); born 5 February 1985) is a Portuguese professional footballer who plays as a forward for Spanish club Real Madrid and the Portugal national team. Often considered the best player in the world and widely regarded as one of the greatest of all time, Ronaldo has a record - tying five Ballon d'Or awards, the most for a European player, and is the first player to win four European Golden Shoes. He has won 26 trophies in his career, including five league titles, five UEFA Champions League titles and one UEFA European Championship. A prolific goalscorer, Ronaldo holds the records for most official goals scored in Europe's top - five leagues (395), the UEFA Champions League (120), the UEFA European Championship (9), as well as those for most assists in the UEFA Champions League (34) and the UEFA European Championship (6). He has scored over 670 senior career goals for club and country."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__857585_14251||1||For \"Southern Roses\", identify the following: cast member.||w089506,w039386,w033399",
+    "question_id": "2hop__857585_14251",
+    "hop": 1,
+    "question": "For \"Southern Roses\", identify the following: cast member.",
+    "passages": [
+      {
+        "title": "Southern Roses",
+        "text": "Southern Roses is a 1936 British musical comedy film directed by Frederic Zelnik and starring George Robey, Gina Malo and Chili Bouchier. It was shot at Denham Studios. The film's sets were designed by the art director Frederick Pusey."
+      },
+      {
+        "title": "South Sea Rose",
+        "text": "South Sea Rose is a 1929 American comedy-drama film distributed by the Fox Film Corporation and produced and directed by Allan Dwan. This picture was Dwan's second collaboration with star Lenore Ulric, their first being \"Frozen Justice\". Much of the cast and crew on \"Frozen Justice\" returned for this film."
+      },
+      {
+        "title": "The Southerner (film)",
+        "text": "The Southerner is a 1945 American drama film directed by Jean Renoir and based on the 1941 novel \"Hold Autumn in Your Hand\" by George Sessions Perry. The film received Oscar nominations for Best Director, Original Music Score, and Sound. Renoir was named Best Director by the National Board of Review, which also named the film the third best of 1945. The film, now in the public domain, portrays the hardships of a poor family struggling to establish a cotton farm in Texas in the early 1940s."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__857585_14251||2||What George Robey line is believed to have started the archie nickname?||w002261,w096803,w052447",
+    "question_id": "2hop__857585_14251",
+    "hop": 2,
+    "question": "What George Robey line is believed to have started the archie nickname?",
+    "passages": [
+      {
+        "title": "Anti-aircraft warfare",
+        "text": "The term air defence was probably first used by Britain when Air Defence of Great Britain (ADGB) was created as a Royal Air Force command in 1925. However, arrangements in the UK were also called 'anti-aircraft', abbreviated as AA, a term that remained in general use into the 1950s. After the First World War it was sometimes prefixed by 'Light' or 'Heavy' (LAA or HAA) to classify a type of gun or unit. Nicknames for anti-aircraft guns include AA, AAA or triple-A, an abbreviation of anti-aircraft artillery; \"ack-ack\" (from the spelling alphabet used by the British for voice transmission of \"AA\"); and archie (a World War I British term probably coined by Amyas Borton and believed to derive via the Royal Flying Corps from the music-hall comedian George Robey's line \"Archibald, certainly not!\")."
+      },
+      {
+        "title": "Archie Shaw",
+        "text": "Archie Shaw (7 August 1922 \u2013 1985) was a Scottish footballer who played for Motherwell. He also represented the Scottish League twice."
+      },
+      {
+        "title": "Archie Styles",
+        "text": "Arthur Styles (born 3 September 1949), known as Archie Styles, is an English former professional footballer who played as a left back. He made more than 150 appearances in the Football League for several clubs."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__434218_29898||1||For \"Don Newman\", identify the following: employer.||w028393,w096198,w003337",
+    "question_id": "2hop__434218_29898",
+    "hop": 1,
+    "question": "For \"Don Newman\", identify the following: employer.",
+    "passages": [
+      {
+        "title": "Newman, California",
+        "text": "Newman is a city in Stanislaus County, California, United States. The population was 10,224 at the 2010 census, up from 7,093 at the 2000 census. It is part of the Modesto Metropolitan Statistical Area. Founded by Simon Newman in 1888, the City of Newman is part of the west side of California's Central Valley. Known for its annual Fall Festival and small-town charm, the City of Newman retains its rural flavor while keeping up with larger and more urbanized communities. The city is under a mandate from the county's Local Agency Formation Commission to adopt an agricultural land preservation strategy. The city could approve an urban growth limit policy that would establish the sphere of influence boundary lasting for 25 years."
+      },
+      {
+        "title": "Don Newman (broadcaster)",
+        "text": "During major political events in the United States, he anchored coverage of it from the Canadian Embassy in Washington. The only events he did not anchor from Washington were the State of the Union addresses and the state funeral of Reagan. He anchored coverage of both those events from the CBC Ottawa bureau, where his daily politics program is based."
+      },
+      {
+        "title": "Frederic G. Donner",
+        "text": "He graduated from the University of Michigan with a degree in economics, worked briefly for a Chicago accounting firm, and then joined General Motors's New York staff as an accountant in 1926, and worked there for 32 years."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__434218_29898||2||Which affiliate left CBC Ottawa bureau due to an agreement with CHBC?||w025062,w060417,w092686",
+    "question_id": "2hop__434218_29898",
+    "hop": 2,
+    "question": "Which affiliate left CBC Ottawa bureau due to an agreement with CHBC?",
+    "passages": [
+      {
+        "title": "CBC Television",
+        "text": "Private CBC affiliates are not as common as they were in the past, as many such stations have been purchased either by the CBC itself or by Canwest Global or CHUM Limited, respectively becoming E! or A-Channel (later A, now CTV Two) stations. One private CBC affiliate, CHBC-TV in Kelowna, joined E! (then known as CH) on February 27, 2006. When a private CBC affiliate reaffiliates with another network, the CBC has normally added a retransmitter of its nearest O&O station to ensure that CBC service is continued. However, due to an agreement between CHBC and CFJC-TV in Kamloops, CFJC also disaffiliated from the CBC on February 27, 2006, but no retransmitters were installed in the licence area. Former private CBC affiliates CKPG-TV Prince George and CHAT-TV Medicine Hat disaffiliated on August 31, 2008 and joined E!, but the CBC announced it will not add new retransmitters to these areas. Incidentally, CFJC, CKPG and CHAT are all owned by an independent media company, Jim Pattison Group. With the closure of E! and other changes in the media landscape, several former CBC affiliates have since joined City or Global, or closed altogether."
+      },
+      {
+        "title": "CBC Television",
+        "text": "On July 17, 2012, the CRTC approved the shut down of CBC's analogue transmitters, noting that \"while the Commission has the discretion to refuse to revoke broadcasting licences, even on application from a licensee, it cannot direct the CBC or any other broadcaster to continue to operate its stations and transmitters.\" On July 31, 2012, at around 11:59 p.m. in each time zone, the remaining 620 analogue transmitters were shut down, leaving the network with 27 digital television transmitters across the country, and some transmitters operated by some affiliated stations."
+      },
+      {
+        "title": "CBC Television",
+        "text": "On November 30, 2010, CBC's senior director of regulatory affairs issued a letter to the CRTC regarding CBC's plans for transitioning to digital. The letter states, \"CBC/Radio-Canada will not be converting its analogue retransmitters in mandatory markets to digital after August 31, 2011.\"  On December 16, 2010, some months after the CRTC issued a bulletin reminding broadcasters that analog transmitters had to be shut off by the deadline in mandatory markets, the CBC revised the documents accompanying its August 6, 2010 news release to state that it had the money for and is striving to transition all 27 transmitters by August 31, 2011."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__434218_29898||1||For \"Don Newman\", identify the following: employer.||w096198,w007789,w034923",
+    "question_id": "2hop__434218_29898",
+    "hop": 1,
+    "question": "For \"Don Newman\", identify the following: employer.",
+    "passages": [
+      {
+        "title": "Don Newman (broadcaster)",
+        "text": "During major political events in the United States, he anchored coverage of it from the Canadian Embassy in Washington. The only events he did not anchor from Washington were the State of the Union addresses and the state funeral of Reagan. He anchored coverage of both those events from the CBC Ottawa bureau, where his daily politics program is based."
+      },
+      {
+        "title": "Employer Identification Number",
+        "text": "The Employer Identification Number (EIN), also known as the Federal Employer Identification Number (FEIN) or the Federal Tax Identification Number, is a unique nine - digit number assigned by the Internal Revenue Service (IRS) to business entities operating in the United States for the purposes of identification. When the number is used for identification rather than employment tax reporting, it is usually referred to as a Taxpayer Identification Number (TIN), and when used for the purposes of reporting employment taxes, it is usually referred to as an EIN. These numbers are used for tax administration and must be not used for any other purpose. For example, the EIN should not be used in tax lien auction or sales, lotteries, etc."
+      },
+      {
+        "title": "Brad Carlton",
+        "text": "Brad Carlton is a fictional character from the CBS soap opera The Young and the Restless, portrayed by Don Diamont. The character became a mainstay on the series for over ten years. He was known for his relationships with Traci Abbott, Ashley Abbott and Victoria Newman, as well as his business rivalries with Jack Abbott and Victor Newman. In 2009, the character drowned in a frozen lake."
+      }
+    ],
+    "reason": "p5_hop1_recovery"
+  },
+  {
+    "context_key": "2hop__78756_198548||1||who does the voice of smokey the bear||w088260,w088271,w037470",
+    "question_id": "2hop__78756_198548",
+    "hop": 1,
+    "question": "who does the voice of smokey the bear",
+    "passages": [
+      {
+        "title": "Smokey Bear",
+        "text": "Washington, D.C., radio station WMAL personality Jackson Weaver served as the primary voice representing Smokey until Weaver's death in October 1992. Others who have provided a voice to Smokey include Jim Cummings, Roger C. Carmel, Jack Angel, Los Angeles radio station KNX's George Walsh, and Gene Moss. In June 2008, the Forest Service launched a new series of public service announcements voiced by actor Sam Elliott, simultaneously giving Smokey a new visual design intended to appeal to young adults. Patrick Warburton provides the voice of an anonymous park ranger."
+      },
+      {
+        "title": "Smokey Bear",
+        "text": "Smokey Bear is an American advertising mascot created by the Ad Council with artist Albert Staehle, possibly in collaboration with writer and art critic Harold Rosenberg. It is administered by the Ad Council, the United States Forest Service, and the National Association of State Foresters to educate the public about the dangers of wildfires. A campaign featuring Smokey and the slogan ``Smokey Says -- Care Will Prevent 9 out of 10 Forest Fires ''began in 1944. His later slogan,`` Remember... Only YOU Can Prevent Forest Fires'' was created in 1947. In April 2001, the message was updated to ``Only You Can Prevent Wildfires. ''According to the Ad Council, he and his message are recognized in the United States by 95% of adults and 77% of children."
+      },
+      {
+        "title": "Yogi Bear",
+        "text": "From the time of the character's debut until 1988, Yogi was voiced by voice actor Daws Butler. Butler died in 1988; his last performance as Yogi was in the television film Yogi and the Invasion of the Space Bears."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__78756_198548||2||For \"Sam Elliott\", identify the following: spouse.||w088298,w085802,w030770",
+    "question_id": "2hop__78756_198548",
+    "hop": 2,
+    "question": "For \"Sam Elliott\", identify the following: spouse.",
+    "passages": [
+      {
+        "title": "Sam Elliott",
+        "text": "Samuel Pack Elliott (born August 9, 1944) is an American actor. His lanky physique, thick moustache, deep and resonant voice, and Western drawl have led to frequent roles as cowboys and ranchers. His other credits over the years have included playing The Stranger in The Big Lebowski (1998), Gar in Mask (1985), General John Buford in Gettysburg (1993), Virgil Earp in Tombstone (1993), Sergeant Major Basil L. Plumley in We Were Soldiers (2002) and Marvel Comics characters Thunderbolt Ross in Hulk (2003) and The Caretaker in Ghost Rider (2007)."
+      },
+      {
+        "title": "Jack McFarland",
+        "text": "In season three, Jack undertakes a search for his biological father, which ends when he discovers that his father died several years back. Jack does, however, meet Elliot (Michael Angarano), his own biological son, whom he fathered by depositing at a sperm bank as a teenager so that he could buy a leather jacket. He later discovers that the boy's mother Bonnie (Rosie O'Donnell) is a lesbian; she was a nurse at the sperm bank who stole Jack's deposit and was inseminated with it."
+      },
+      {
+        "title": "Sam Bennett (Private Practice)",
+        "text": "During the season 4 opener Sam and Addison's relationship seem to have not work out, but at the end of the episode they are sharing a bathtub, showing that they are a couple indeed. In the second episode they debate over whether or not they want to go public with their newfound romance, mainly because of Naomi and how she would react. Sam urges Addison to tell Naomi about them, which she does, and she does n't take the news well. But Naomi tries to deal with the fact that her best friend and ex-husband are together and maintained a friendship with Addison. Addison and Sam's relationship, which Addison dubbed ``AddiSam ''is shown to be a healthy and steady relationship, as Addison says that Sam is the perfect guy`` with no flaws''. Although Addison wants to have children, Sam tells her he's not ready to have more children, as he wants to take time in their romance. Addison's mother Bizzy returns seeking Addison's help in treating her partner Susan, ill with a tumor. After Addison and Dr. Rodriguez seem to have cured her cancer, Addison plans Bizzy and Susan's wedding. After Naomi spots Dr. Rodriguez flirting with Addison, she tells Addison that her and Sam's relationship is becoming serious and real, and that's when Addison usually screws up. Addison assures Naomi that she does n't want to ruin it with Sam. Out of panic, she proposes to Sam. He talks to Amelia, telling her that although he did n't want to rule out marriage, it was too early in the relationship, and he knew it did n't feel right."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__78756_198548||2||For \"Sam Elliott\", identify the following: spouse.||w088298,w088268,w088291",
+    "question_id": "2hop__78756_198548",
+    "hop": 2,
+    "question": "For \"Sam Elliott\", identify the following: spouse.",
+    "passages": [
+      {
+        "title": "Sam Elliott",
+        "text": "Samuel Pack Elliott (born August 9, 1944) is an American actor. His lanky physique, thick moustache, deep and resonant voice, and Western drawl have led to frequent roles as cowboys and ranchers. His other credits over the years have included playing The Stranger in The Big Lebowski (1998), Gar in Mask (1985), General John Buford in Gettysburg (1993), Virgil Earp in Tombstone (1993), Sergeant Major Basil L. Plumley in We Were Soldiers (2002) and Marvel Comics characters Thunderbolt Ross in Hulk (2003) and The Caretaker in Ghost Rider (2007)."
+      },
+      {
+        "title": "Murder in Texas",
+        "text": "Murder in Texas is a 1981 television film starring Katharine Ross, Sam Elliott, Farrah Fawcett, and Andy Griffith. The film was directed by William Hale, and was based on a true story; that was written for the TV screen by John McGreevey. It first aired on television in two parts on Sunday and Monday May 3-4, 1981."
+      },
+      {
+        "title": "Basil L. Plumley",
+        "text": "Plumley was a prominent and central figure in the 1992 book We Were Soldiers Once... and Young by Lt. Gen Hal Moore and Joseph L. Galloway about the Battle of Ia Drang and was portrayed by actor Sam Elliott in the 2002 film adaption."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__636597_480615||1||For \"Qiantong\", identify the following: located in the administrative territorial entity.||w085388,w053137,w087723",
+    "question_id": "2hop__636597_480615",
+    "hop": 1,
+    "question": "For \"Qiantong\", identify the following: located in the administrative territorial entity.",
+    "passages": [
+      {
+        "title": "Qiantong, Zhejiang",
+        "text": "Qiantong () is a town in southwestern Ninghai County in eastern Zhejiang province, China, situated along G15 Shenyang\u2013Haikou Expressway around southwest of the county seat as the crow flies. , it has 29 villages under its administration. The town was established in the last years of the Song Dynasty, though much of its architecture dates from the Ming or Qing; a large proportion of its residents are surnamed Tong ()."
+      },
+      {
+        "title": "List of administrative divisions of Fujian",
+        "text": "Fujian is a province of China, with the vast majority administered by the People's Republic of China (PRC), and the offshore islands of Kinmen (Jinmen/Quemoy) and Matsu (Mazu) administered by the Republic of China (ROC) on Taiwan."
+      },
+      {
+        "title": "Zhejiang",
+        "text": "Zhejiang (help\u00b7info), formerly romanized as Chekiang, is an eastern coastal province of China. Zhejiang is bordered by Jiangsu province and Shanghai municipality to the north, Anhui province to the northwest, Jiangxi province to the west, and Fujian province to the south; to the east is the East China Sea, beyond which lie the Ryukyu Islands of Japan."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__636597_480615||2||For \"Ninghai County\", identify the following: located in the administrative territorial entity.||w002132,w022007,w100187",
+    "question_id": "2hop__636597_480615",
+    "hop": 2,
+    "question": "For \"Ninghai County\", identify the following: located in the administrative territorial entity.",
+    "passages": [
+      {
+        "title": "Cangxi County",
+        "text": "Cangxi County () is a county of northeastern Sichuan Province, China, located along the upper reaches of the Jialing River. It is under the administration of Guangyuan City."
+      },
+      {
+        "title": "Nanjiang County",
+        "text": "Nanjiang County () is a county in the northeast of Sichuan Province, China, bordering Shaanxi province to the north. It is under the administration of Bazhong city."
+      },
+      {
+        "title": "Piang Luang",
+        "text": "Piang Luang () is a \"tambon\" (subdistrict) of Wiang Haeng District, in Chiang Mai Province, Thailand. In 2005 it had a total population of 16,757 people. The \"tambon\" contains 9 villages. The town lies near the border with Shan State, Burma."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__636597_480615||2||For \"Ninghai County\", identify the following: located in the administrative territorial entity.||w000740,w000732,w085389",
+    "question_id": "2hop__636597_480615",
+    "hop": 2,
+    "question": "For \"Ninghai County\", identify the following: located in the administrative territorial entity.",
+    "passages": [
+      {
+        "title": "Bogot\u00e1",
+        "text": "Bogot\u00e1 (/ \u02c8bo\u028a\u0261\u0259t\u0251\u02d0 /, / \u02ccb\u0252\u0261\u0259\u02c8t\u0251\u02d0 /, / \u02ccbo\u028a - /; Spanish pronunciation: (bo\u0263o\u02c8ta) (listen)), officially Bogot\u00e1, Distrito Capital, abbreviated Bogot\u00e1, D.C., and formerly known as Santaf\u00e9 de Bogot\u00e1 between 1991 and 2000, is the capital and largest city of Colombia, administered as the Capital District, although often thought of as part of Cundinamarca. Bogot\u00e1 is a territorial entity of the first order, with the same administrative status as the departments of Colombia. It is the political, economic, administrative, industrial, artistic, cultural, and sports center of the country."
+      },
+      {
+        "title": "Vilnius County",
+        "text": "Vilnius County () is the largest of the 10 counties of Lithuania, located in the east of the country around the city Vilnius. On 1 July 2010, the county administration was abolished, and since that date, Vilnius County remains as the territorial and statistical unit."
+      },
+      {
+        "title": "Hu Sanxing",
+        "text": "Hu was born in Ninghai (current Ninghai County of Ningbo, Zhejiang Province). He was a mid-level official under the prime minister Jia Sidao during the 1250s. After the fall of Song, he hid himself in the country, and he spent the next few years, until the end of his life, writing his influential corrections and commentaries for the \"Zizhi Tongjian\". Hu's commentaries are considered highly valuable for readers of the work."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__557284_160249||1||For \"Antigone\", identify the following: spouse.||w086936,w050832,w009422",
+    "question_id": "2hop__557284_160249",
+    "hop": 1,
+    "question": "For \"Antigone\", identify the following: spouse.",
+    "passages": [
+      {
+        "title": "Civil disobedience",
+        "text": "One of the oldest depictions of civil disobedience is in Sophocles' play Antigone, in which Antigone, one of the daughters of former King of Thebes, Oedipus, defies Creon, the current King of Thebes, who is trying to stop her from giving her brother Polynices a proper burial. She gives a stirring speech in which she tells him that she must obey her conscience rather than human law. She is not at all afraid of the death he threatens her with (and eventually carries out), but she is afraid of how her conscience will smite her if she does not do this."
+      },
+      {
+        "title": "Antigone (Honegger)",
+        "text": "Antigone is an opera (\"trag\u00e9die musicale\") in three acts by Arthur Honegger to a French libretto by Jean Cocteau based on the tragedy \"Antigone\" by Sophocles. Honegger composed the opera between 1924 and 1927. It premiered on 28 December 1927 at the Th\u00e9\u00e2tre Royal de la Monnaie with sets designed by Pablo Picasso and costumes by Coco Chanel."
+      },
+      {
+        "title": "Basemath",
+        "text": "Before Esau married his third wife, he had named one of his Canaanite wives after Basemath, probably because he knew of her since they were cousins. The wife whom Esau named as Basemath, was Adah the Hittite, his first wife. So after he married his third wife, Esau changed Basemath the Ishmaelite's name to Mahalath. Esau sought this union with a non Canaanite, in an effort to reconcile his relationship with his parents, namely with his father Isaac whose blessing he sought (). However, there is no record of his parents' approval for the union of Esau and Basemath (Mahalath). She bore a son, Reuel, to Esau. ()"
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__557284_160249||1||For \"Antigone\", identify the following: spouse.||w092523,w075223,w086936",
+    "question_id": "2hop__557284_160249",
+    "hop": 1,
+    "question": "For \"Antigone\", identify the following: spouse.",
+    "passages": [
+      {
+        "title": "Ptolemy (son of Pyrrhus)",
+        "text": "Ptolemy (295\u2013272 BC) was the oldest son of king Pyrrhus of Epirus and his first wife Antigone, who probably died in childbirth. He was named in honour of his mother's stepfather, king Ptolemy I Soter of Egypt, who was a benefactor to Pyrrhus in his youth."
+      },
+      {
+        "title": "True Detective (season 2)",
+        "text": "The season's story takes place in California and follows the interweaving stories of officers from three cooperating police departments; when California Highway Patrol officer and war veteran Paul Woodrugh (Kitsch) discovers the body of corrupt city manager Ben Caspere on the side of a highway, Vinci Police Department detective Raymond ``Ray ''Velcoro (Farrell) and Ventura County Sheriff's Office Criminal Investigation Division Sergeant Antigone`` Ani'' Bezzerides (McAdams) are called to assist in the following investigation. Career criminal Francis ``Frank ''Semyon (Vaughn) attempts to legitimize his business with his wife Jordan (Reilly) by investing in a rail project overseen by Caspere, but loses his money when Caspere is killed, prompting him to start his own investigation."
+      },
+      {
+        "title": "Civil disobedience",
+        "text": "One of the oldest depictions of civil disobedience is in Sophocles' play Antigone, in which Antigone, one of the daughters of former King of Thebes, Oedipus, defies Creon, the current King of Thebes, who is trying to stop her from giving her brother Polynices a proper burial. She gives a stirring speech in which she tells him that she must obey her conscience rather than human law. She is not at all afraid of the death he threatens her with (and eventually carries out), but she is afraid of how her conscience will smite her if she does not do this."
+      }
+    ],
+    "reason": "p5_hop1_recovery"
+  },
+  {
+    "context_key": "2hop__62369_84616||1||who sang moon river in the movie breakfast at tiffany||w091849,w000340,w086548",
+    "question_id": "2hop__62369_84616",
+    "hop": 1,
+    "question": "who sang moon river in the movie breakfast at tiffany",
+    "passages": [
+      {
+        "title": "Moon River",
+        "text": "``Moon River ''is a song composed by Henry Mancini with lyrics by Johnny Mercer. It was originally performed by Audrey Hepburn in the 1961 movie Breakfast at Tiffany's, winning an Academy Award for Best Original Song. The song also won the 1962 Grammy Awards for Record of the Year and Song of the Year."
+      },
+      {
+        "title": "Moon River",
+        "text": "Mercer and Mancini wrote the song for Audrey Hepburn to sing in the film Breakfast at Tiffany's. The lyrics, written by Mercer, are reminiscent of his childhood in Savannah, Georgia, including its waterways. As a child, he had picked huckleberries in summer, and connected them with a carefree childhood and Mark Twain's Huckleberry Finn. Although an instrumental version is played over the film's opening titles, the lyrics are first heard in a scene where Paul ``Fred ''Varjak (George Peppard) discovers Holly Golightly (Hepburn) singing the song, and accompanying herself on the guitar, while sitting on the fire escape outside their apartments."
+      },
+      {
+        "title": "Breakfast at Tiffany's (film)",
+        "text": "Breakfast at Tiffany's is a 1961 American romantic comedy film directed by Blake Edwards and written by George Axelrod, loosely based on Truman Capote's 1958 novella of the same name. Starring Audrey Hepburn and George Peppard, and featuring Patricia Neal, Buddy Ebsen, Martin Balsam, and Mickey Rooney, the film was initially released on October 5, 1961 by Paramount Pictures."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__62369_84616||2||what did Audrey Hepburn won a tony for||w084668,w091900,w096706",
+    "question_id": "2hop__62369_84616",
+    "hop": 2,
+    "question": "what did Audrey Hepburn won a tony for",
+    "passages": [
+      {
+        "title": "List of awards and honours received by Audrey Hepburn",
+        "text": "Audrey Hepburn received numerous awards and honors during her career. Hepburn won, or was nominated for, awards for her work in motion pictures, television, spoken - word recording, on stage, and humanitarian work. She was five - times nominated for an Academy Award, and was awarded the 1954 Academy Award for Best Actress for her performance in Roman Holiday and the Jean Hersholt Humanitarian Award in 1993, post-humously, for her humanitarian work. She won a record three BAFTA Awards for Best British Actress in a Leading Role, from five nominations, and received a Lifetime Achievement Award in 1992. Hepburn received 10 Golden Globe Award nominations, winning two, and was the recipient of the Cecil B. DeMille Award in 1990. She also won the 1954 Tony Award for Best Performance by a Leading Actress in a Play in Ondine, and received a Special Tony Award in 1968."
+      },
+      {
+        "title": "My Fair Lady (film)",
+        "text": "The film stars Audrey Hepburn as Eliza Doolittle and Rex Harrison as Henry Higgins, with Stanley Holloway, Gladys Cooper and Wilfrid Hyde - White in supporting roles. A critical and commercial success, it won eight Academy Awards, including Best Picture, Best Actor, and Best Director. In 1998, the American Film Institute named it the 91st greatest American film of all time."
+      },
+      {
+        "title": "My Fair Lady (film)",
+        "text": "The film stars Audrey Hepburn and Rex Harrison as Eliza Doolittle and Henry Higgins respectively, with Stanley Holloway, Gladys Cooper and Wilfrid Hyde - White in supporting roles. A critical and commercial success, it won eight Academy Awards, including Best Picture, Best Actor, and Best Director. In 1998, the American Film Institute named it the 91st greatest American film of all time."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__32887_235620||1||What dynasty can the oldest wooden buildings in China be dated to?||w092541,w092575,w098876",
+    "question_id": "2hop__32887_235620",
+    "hop": 1,
+    "question": "What dynasty can the oldest wooden buildings in China be dated to?",
+    "passages": [
+      {
+        "title": "Han dynasty",
+        "text": "Timber was the chief building material during the Han dynasty; it was used to build palace halls, multi-story residential towers and halls and single-story houses. Because wood decays rapidly, the only remaining evidence of Han wooden architecture is a collection of scattered ceramic roof tiles. The oldest surviving wooden halls in China date to the Tang dynasty (618\u2013907 AD). Architectural historian Robert L. Thorp points out the scarcity of Han-era archaeological remains, and claims that often unreliable Han-era literary and artistic sources are used by historians for clues about lost Han architecture."
+      },
+      {
+        "title": "History of China",
+        "text": "The earliest known written records of the history of China date from as early as 1250 BC, from the Shang dynasty (c. 1600 -- 1046 BC). Ancient historical texts such as the Records of the Grand Historian (c. 100 BC) and the Bamboo Annals (296 BC) describe a Xia dynasty (c. 2070 -- 1600 BC) before the Shang, but no writing is known from the period, and Shang writings do not indicate the existence of the Xia. The Shang ruled in the Yellow River valley, which is commonly held to be the cradle of Chinese civilization. However, Neolithic civilizations originated at various cultural centers along both the Yellow River and Yangtze River. These Yellow River and Yangtze civilizations arose millennia before the Shang. With thousands of years of continuous history, China is one of the world's oldest civilizations, and is regarded as one of the cradles of civilization."
+      },
+      {
+        "title": "Nanjing",
+        "text": "The first emperor of the Ming dynasty, Zhu Yuanzhang (the Hongwu Emperor), who overthrew the Yuan dynasty, renamed the city Yingtian, rebuilt it, and made it the dynastic capital in 1368. He constructed a 48 km (30 mi) long city wall around Yingtian, as well as a new Ming Palace complex, and government halls. It took 200,000 laborers 21 years to finish the project. The present-day City Wall of Nanjing was mainly built during that time and today it remains in good condition and has been well preserved. It is among the longest surviving city walls in China. The Jianwen Emperor ruled from 1398 to 1402."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__32887_235620||2||For \"Emperor Ai of Tang dynasty\", identify the following: father.||w092546,w086089,w092542",
+    "question_id": "2hop__32887_235620",
+    "hop": 2,
+    "question": "For \"Emperor Ai of Tang dynasty\", identify the following: father.",
+    "passages": [
+      {
+        "title": "Empress He (Tang dynasty)",
+        "text": "Empress He (\u4f55\u7687\u540e, personal name unknown) (d. January 22, 906), formally Empress Xuanmu (\u5ba3\u7a46\u7687\u540e) as honored by Later Tang, semi-formally known as Empress Jishan (\u7a4d\u5584\u7687\u540e) (after the palace she resided in, Jishan Palace), was the wife of Emperor Zhaozong of Tang (Li Jie/Li Ye) near the end of the Chinese dynasty Tang Dynasty, and the mother of two of his sons, Li You/Li Yu and Emperor Ai of Tang (Li Zuo/Li Zhu). Her husband, she, and her sons would all die at the hands of the warlord Zhu Quanzhong, who would eventually take over the Tang throne and establish his own Later Liang."
+      },
+      {
+        "title": "Wang Shen'ai",
+        "text": "Wang Shen'ai was the daughter of the official Wang Xianzhi, the son of the famed official and calligrapher Wang Xizhi. Her mother Princess Xin'an was the daughter of Emperor Jianwen, making her and her husband cousins. In 396, while he was still crown prince under his father Emperor Xiaowu, they married, and she became crown empress. She was 12, and he was 14. As he was described to be so developmentally disabled that he could not speak or dress himself, or express whether he was full or hungry, it was unlikely that their marriage was consummated; in any case, they had no children. Later that year, after Emperor Xiaowu was killed by his concubine Honoured Lady Zhang after humiliating her, Emperor An became emperor. In 397, she was created empress."
+      },
+      {
+        "title": "Emperor Fei of Jin",
+        "text": "Emperor Fei of Jin (; 342 \u2013 November 23, 386), personal name Sima Yi (\u53f8\u99ac\u5955), courtesy name Yanling (\u5ef6\u9f61), was an emperor of the Eastern Jin Dynasty (265-420) in China. He was the younger brother (from the same mother) of Emperor Ai and later deposed by military leader Huan Wen. The title that he is normally referred to, \"Emperor Fei\", is not a posthumous name as is usually the case with imperial common titles, but rather signified that he was deposed (with \"Fei\" (\u5ee2) meaning \"depose\"). He is also commonly known by the title he was given after his removal, Duke of Haixi (\u6d77\u897f\u516c)."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__32887_235620||1||What dynasty can the oldest wooden buildings in China be dated to?||w092541,w053643,w092575",
+    "question_id": "2hop__32887_235620",
+    "hop": 1,
+    "question": "What dynasty can the oldest wooden buildings in China be dated to?",
+    "passages": [
+      {
+        "title": "Han dynasty",
+        "text": "Timber was the chief building material during the Han dynasty; it was used to build palace halls, multi-story residential towers and halls and single-story houses. Because wood decays rapidly, the only remaining evidence of Han wooden architecture is a collection of scattered ceramic roof tiles. The oldest surviving wooden halls in China date to the Tang dynasty (618\u2013907 AD). Architectural historian Robert L. Thorp points out the scarcity of Han-era archaeological remains, and claims that often unreliable Han-era literary and artistic sources are used by historians for clues about lost Han architecture."
+      },
+      {
+        "title": "Wood",
+        "text": "A 2011 discovery in the Canadian province of New Brunswick uncovered the earliest known plants to have grown wood, approximately 395 to 400 million years ago. Wood can be dated by carbon dating and in some species by dendrochronology to make inferences about when a wooden object was created."
+      },
+      {
+        "title": "History of China",
+        "text": "The earliest known written records of the history of China date from as early as 1250 BC, from the Shang dynasty (c. 1600 -- 1046 BC). Ancient historical texts such as the Records of the Grand Historian (c. 100 BC) and the Bamboo Annals (296 BC) describe a Xia dynasty (c. 2070 -- 1600 BC) before the Shang, but no writing is known from the period, and Shang writings do not indicate the existence of the Xia. The Shang ruled in the Yellow River valley, which is commonly held to be the cradle of Chinese civilization. However, Neolithic civilizations originated at various cultural centers along both the Yellow River and Yangtze River. These Yellow River and Yangtze civilizations arose millennia before the Shang. With thousands of years of continuous history, China is one of the world's oldest civilizations, and is regarded as one of the cradles of civilization."
+      }
+    ],
+    "reason": "p5_hop1_recovery"
+  },
+  {
+    "context_key": "2hop__57638_88526||1||who has the highest point average in nba history||w023489,w023472,w095176",
+    "question_id": "2hop__57638_88526",
+    "hop": 1,
+    "question": "who has the highest point average in nba history",
+    "passages": [
+      {
+        "title": "List of National Basketball Association annual scoring leaders",
+        "text": "Wilt Chamberlain holds the all - time records for total points scored (4,029) and points per game (50.4) in a season; both records were achieved in the 1961 -- 62 season. He also holds the rookie records for points per game when he averaged 37.6 points in the 1959 -- 60 season. Among active players, Kevin Durant has the highest point total (2,593) and the highest scoring average (32.0) in a season; both were achieved in the 2013 -- 14 season."
+      },
+      {
+        "title": "Wilt Chamberlain's 100-point game",
+        "text": "Wilt Chamberlain set the single - game scoring record in the National Basketball Association (NBA) by scoring 100 points for the Philadelphia Warriors in a 169 -- 147 win over the New York Knicks on March 2, 1962, at Hershey Sports Arena in Hershey, Pennsylvania. It is widely considered one of the greatest records in basketball. Chamberlain set five other league records that game including most free throws made, a notable achievement, as he was regarded as a poor free throw shooter. The teams broke the record for most combined points in a game (316). That season, Chamberlain averaged a record 50.4 points per game, and he had broken the NBA single - game scoring record (71) earlier in the season in December with 78 points. The third - year center had already set season scoring records in his first two seasons. In the fourth quarter, the Knicks began fouling other players to keep the ball away from Chamberlain, and they also became deliberate on offense to reduce the number of possessions for Philadelphia. The Warriors countered by committing fouls of their own to get the ball back."
+      },
+      {
+        "title": "Kobe Bryant",
+        "text": "With career averages of 25.0 points, 5.2 rebounds, 4.7 assists, and 1.4 steals per game, he is considered one of the most complete players in NBA history. He was the first player in NBA history to have at least 30,000 career points and 6,000 career assists, and is one of only four players with 25,000 points, 6,000 rebounds and 6,000 assists. Bryant led the NBA in scoring during the 2005 -- 06 and 2006 -- 07 seasons. His 81 - point performance against Toronto in 2006 was the second - highest in NBA history, behind only Chamberlain's 100. He has scored at least 50 points 24 times in his career, which is third in league history behind Jordan (31) and Chamberlain (118); six times Bryant scored at least 60. He was just the third player in NBA history to average 40 points in a calendar month, which he has accomplished four times. Bryant was voted the league MVP in 2008 and led his team to the 2008 NBA Finals as the first seed in the Western Conference. In the 2008 Summer Olympics, he won a gold medal as a member of the U.S. men's basketball team, occasionally referred to as ``The Redeem Team ''. He won another gold medal at the 2012 Summer Olympics. He led the Lakers to two more championships in 2009 and 2010, winning the Finals MVP award on both occasions."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__57638_88526||2||who was picked before Wilt Chamberlain in the nba draft||w029764,w023862,w029769",
+    "question_id": "2hop__57638_88526",
+    "hop": 2,
+    "question": "who was picked before Wilt Chamberlain in the nba draft",
+    "passages": [
+      {
+        "title": "1984 NBA draft",
+        "text": "The Houston Rockets used their first pick to draft Akeem Olajuwon, a junior center from the University of Houston. The Nigerian - born Olajuwon became the second foreign - born player to be drafted first overall, after Mychal Thompson from the Bahamas in 1978. The Portland Trail Blazers used the second overall pick to draft Sam Bowie from the University of Kentucky. The Chicago Bulls used the third pick to draft Naismith and Wooden College Player of the Year Michael Jordan from the University of North Carolina. Jordan went on to win the Rookie of the Year Award and was also selected to the All - NBA Second Team in his rookie season. Jordan's teammate at North Carolina, Sam Perkins, was drafted fourth by the Dallas Mavericks. Charles Barkley, a junior forward from Auburn University, was drafted fifth by the Philadelphia 76ers."
+      },
+      {
+        "title": "NBA high school draftees",
+        "text": "In the early years of the NBA draft, a player had to finish his four - year college eligibility to be eligible for selection. Reggie Harding, who had graduated from high school but did not enroll in a college, became the first player drafted out of high school when the Detroit Pistons selected him in the fourth round of the 1962 draft. However, the NBA rules at that time prohibited a high school player to play in the league until one year after his high school class graduated. Thus, he spent a year playing in a minor basketball league before he was drafted again in the 1963 draft by the Pistons. He finally entered the league in the 1963 -- 64 season and played four seasons in the NBA and American Basketball Association (ABA)."
+      },
+      {
+        "title": "2007 NBA draft",
+        "text": "Freshman Greg Oden from Ohio State University was drafted first overall by the Portland Trail Blazers, who won the draft lottery. However, he missed the 2007 -- 08 season due to microfracture surgery on his right knee during the pre-season. Another freshman, Kevin Durant, was drafted second overall from the University of Texas by the Seattle SuperSonics, and went on to win the Rookie of the Year Award for the 2007 -- 08 season. Oden and Durant became the first freshmen to be selected with the top two picks in the draft. Al Horford, the son of former NBA player Tito Horford, was drafted third by the Atlanta Hawks. Of the three top picks, Durant and Horford were able to enjoy solid All - Star careers, while Oden was beset by numerous microfracture surgeries on both knees that limited him to only 82 games from 2008 to 2010."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__57638_88526||1||who has the highest point average in nba history||w023489,w087134,w023298",
+    "question_id": "2hop__57638_88526",
+    "hop": 1,
+    "question": "who has the highest point average in nba history",
+    "passages": [
+      {
+        "title": "List of National Basketball Association annual scoring leaders",
+        "text": "Wilt Chamberlain holds the all - time records for total points scored (4,029) and points per game (50.4) in a season; both records were achieved in the 1961 -- 62 season. He also holds the rookie records for points per game when he averaged 37.6 points in the 1959 -- 60 season. Among active players, Kevin Durant has the highest point total (2,593) and the highest scoring average (32.0) in a season; both were achieved in the 2013 -- 14 season."
+      },
+      {
+        "title": "List of National Basketball Association annual scoring leaders",
+        "text": "At 21 years and 197 days, Durant is the youngest scoring leader in NBA history, averaging 30.1 points in the 2009 -- 10 season. Russell Westbrook led the league with an average of 31.6 points in the 2016 -- 17 season, when he also became the second NBA player to average a triple - double in a season. The most recent champion is James Harden."
+      },
+      {
+        "title": "Michael Jordan",
+        "text": "Jordan's individual accolades and accomplishments include six NBA Finals Most Valuable Player (MVP) Awards, ten scoring titles (both all - time records), five MVP Awards, ten All - NBA First Team designations, nine All - Defensive First Team honors, fourteen NBA All - Star Game selections, three All - Star Game MVP Awards, three steals titles, and the 1988 NBA Defensive Player of the Year Award. He holds the NBA records for highest career regular season scoring average (30.12 points per game) and highest career playoff scoring average (33.45 points per game). In 1999, he was named the greatest North American athlete of the 20th century by ESPN, and was second to Babe Ruth on the Associated Press' list of athletes of the century. Jordan is a two - time inductee into the Naismith Memorial Basketball Hall of Fame, having been enshrined in 2009 for his individual career, and again in 2010 as part of the group induction of the 1992 United States men's Olympic basketball team (``The Dream Team ''). He became a member of the FIBA Hall of Fame in 2015."
+      }
+    ],
+    "reason": "p5_hop1_recovery"
+  },
+  {
+    "context_key": "2hop__57638_88526||2||who was picked before Wilt Chamberlain in the nba draft||w022338,w095179,w000549",
+    "question_id": "2hop__57638_88526",
+    "hop": 2,
+    "question": "who was picked before Wilt Chamberlain in the nba draft",
+    "passages": [
+      {
+        "title": "List of first overall NBA draft picks",
+        "text": "China's Yao Ming (2002) and Italy's Andrea Bargnani (2006) are the only two players without competitive experience in the United States to be drafted first overall. Eleven other international players with U.S. college experience have been drafted first overall -- Mychal Thompson (Bahamas) in 1978, Hakeem Olajuwon (Nigeria) in 1984, Patrick Ewing (Jamaica) in 1985, Tim Duncan (U.S. Virgin Islands) in 1997, Michael Olowokandi (Nigeria) in 1998, Andrew Bogut (Australia) in 2005, Kyrie Irving (Australia) in 2011, Anthony Bennett (Canada) in 2013, Andrew Wiggins (Canada) in 2014, Ben Simmons (Australia) in 2016, and Deandre Ayton (Bahamas) in 2018. Duncan is an American citizen, but is considered an ``international ''player by the NBA because he was not born in one of the fifty states or the District of Columbia. Ewing had dual Jamaican - American citizenship when he was drafted and Irving and Simmons had dual Australian - American citizenship when they were drafted."
+      },
+      {
+        "title": "2008 NBA draft",
+        "text": "For the first time in draft history the first three draft picks were all freshmen. The Chicago Bulls used the first overall pick to draft Chicago native Derrick Rose from the University of Memphis, who later went on to win the NBA Rookie of the Year Award, making him the first player to be drafted first overall and to win Rookie of the Year since LeBron James in 2003. The Miami Heat used the second pick to draft Michael Beasley from Kansas State University, and the Minnesota Timberwolves used the third pick to draft O. J. Mayo from University of Southern California. With five players taken in the draft, the University of Kansas tied University of Connecticut (2006) and University of Florida (2007) for the record with the most players selected in the first two rounds of an NBA draft. Another record was set when twelve freshmen were drafted, ten of whom were drafted in the first round. Of the players drafted, 29 are forwards, 19 are guards, and 12 are centers."
+      },
+      {
+        "title": "Philadelphia 76ers",
+        "text": "The 76ers have had a rich history, with many of the greatest players in NBA history having played for the organization, including Wilt Chamberlain, Hal Greer, Billy Cunningham, Julius Erving, Moses Malone, Charles Barkley, and Allen Iverson. They have won three NBA championships, with their first coming as the Syracuse Nationals in 1955. The second title came in the 1966 -- 67 season, a team which was led by Chamberlain. The third title came in the 1982 -- 83 season, won by a team led by Erving and Malone. The 76ers have only been back to the NBA Finals once since then: in 2001, when they lost to the Los Angeles Lakers 4 games to 1."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__88372_83837||1||who sings you can crash my party anytime||w094451,w095571,w017324",
+    "question_id": "2hop__88372_83837",
+    "hop": 1,
+    "question": "who sings you can crash my party anytime",
+    "passages": [
+      {
+        "title": "Crash My Party",
+        "text": "Crash My Party is the fourth studio album by American country music artist Luke Bryan. It was released on August 13, 2013 by Capitol Nashville. Its first single, the title track, reached number one on the Billboard Country Airplay chart. The album was produced by Jeff Stevens. A deluxe edition with four bonus tracks is available exclusively at Target and Walmart."
+      },
+      {
+        "title": "So Cal Loco (Party Like a Rockstar)",
+        "text": "\"So Cal Loco (Party Like a Rockstar)\" is a song by American band Sprung Monkey. The song uses the bassline of The Joker. The song appeared on the motion picture \"Dude, Where's My Car?\". It was also later re-recorded for the group's \"Get A Taste\" album."
+      },
+      {
+        "title": "Crash Vegas",
+        "text": "Crash Vegas was a Canadian folk rock band which formed in 1988, and achieved moderate success in the early 1990s."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__88372_83837||2||who sings home alone tonight with Luke Bryan||w021893,w094479,w023163",
+    "question_id": "2hop__88372_83837",
+    "hop": 2,
+    "question": "who sings home alone tonight with Luke Bryan",
+    "passages": [
+      {
+        "title": "Home Alone Tonight",
+        "text": "``Home Alone Tonight ''is a song recorded by American country music artist Luke Bryan as a duet with Karen Fairchild of American country music group Little Big Town for his fifth studio album, Kill the Lights (2015). Upon the release of the album, the song entered the Billboard Hot Country Songs chart at number 33 on the strength of digital downloads. It was serviced to American country radio on November 23, 2015 as the album's third official single."
+      },
+      {
+        "title": "I Don't Want This Night to End",
+        "text": "\"I Don't Want This Night to End\" is a song co-written and recorded by American country music artist Luke Bryan. It was released in September 2011 as the second single from his album \"Tailgates & Tanlines\". The song, written by Bryan, Rhett Akins, Dallas Davidson and Ben Hayslip, is a \"guy meets girl\" love story."
+      },
+      {
+        "title": "Home Alone",
+        "text": "Home Alone is a 1990 American comedy film written and produced by John Hughes and directed by Chris Columbus. The film stars Macaulay Culkin as Kevin McCallister, a boy who is mistakenly left behind when his family flies to Paris for their Christmas vacation. Kevin initially relishes being home alone, but soon has to contend with two would - be burglars played by Joe Pesci and Daniel Stern. The film also features Catherine O'Hara and John Heard as Kevin's parents."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__195917_575657||1||For \"William W. Blair\", identify the following: place of birth.||w084655,w017760,w010609",
+    "question_id": "2hop__195917_575657",
+    "hop": 1,
+    "question": "For \"William W. Blair\", identify the following: place of birth.",
+    "passages": [
+      {
+        "title": "William W. Blair",
+        "text": "Blair was born in Holley, New York. In 1839, his family moved to LaSalle County, Illinois. In 1851, Blair encountered missionaries from the Latter Day Saint movement. On October 8, 1851, Blair was baptized by William Smith, the younger brother of Joseph Smith, the founder of the Latter Day Saint movement."
+      },
+      {
+        "title": "John Blair Scribner",
+        "text": "John Blair Scribner was born on June 4, 1850 to Charles Scribner I and Emma Elizabeth Blair (1827-1869). His grandfather and namesake was John Insley Blair. He attended Princeton College, but did not graduate, but instead he came to work at Charles Scribner Company with his father. At the death of his father in 1871, he took over as president of the company."
+      },
+      {
+        "title": "Eugene Blair",
+        "text": "Chief Machinist's Mate Eugene Blair (Tremont, Virginia, April 26, 1908\u2013Darwin, Australia, February 19, 1942) was a United States Navy sailor of World War II who had a ship named for him."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__195917_575657||2||For \"Holley, New York\", identify the following: located in the administrative territorial entity.||w084657,w056842,w012380",
+    "question_id": "2hop__195917_575657",
+    "hop": 2,
+    "question": "For \"Holley, New York\", identify the following: located in the administrative territorial entity.",
+    "passages": [
+      {
+        "title": "Holley, New York",
+        "text": "Holley is a village in the town of Murray in Orleans County, New York, United States. The population was 1,811 at the 2010 census. It is part of the Rochester Metropolitan Statistical Area."
+      },
+      {
+        "title": "The Bronx",
+        "text": "The Bronx /\u02c8br\u0252\u014bks/ is the northernmost of the five boroughs (counties) of New York City in the state of New York, located south of Westchester County. Many bridges and tunnels link the Bronx to the island and borough of Manhattan to the west over and under the narrow Harlem River, as well as three longer bridges south over the East River to the borough of Queens. Of the five boroughs, the Bronx is the only one on the U.S. mainland and, with a land area of 42 square miles (109 km2) and a population of 1,438,159 in 2014, has the fourth largest land area, the fourth highest population, and the third-highest population density."
+      },
+      {
+        "title": "Brunswick, New York",
+        "text": "Brunswick is a town in Rensselaer County, New York, in the United States. The municipality was originally settled in the early 18th century. During its history, it had been part of Albany County, Rensselaerswyck, and Troy, before its incorporation in 1807. It is bordered on the west by the city of Troy; on the north by Schaghticoke and Pittstown; on the east by Grafton; and on the south by Poestenkill and North Greenbush. The population was 11,941 at the 2010 census. The source of the town's name is not certain, though some claim it comes from the source of its first inhabitants from the province of Brunswick-L\u00fcneburg in Germany."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__310456_846599||1||For \"Tihomir of Serbia\", identify the following: followed by.||w085019,w093756,w053059",
+    "question_id": "2hop__310456_846599",
+    "hop": 1,
+    "question": "For \"Tihomir of Serbia\", identify the following: followed by.",
+    "passages": [
+      {
+        "title": "Stracimir Zavidovi\u0107",
+        "text": "In 1166 Stefan Nemanja overthrew Tihomir in a coup and had him and his brothers, Stracimir and Miroslav, expelled to Byzantium in 1167/1168. Stefan Nemanja defeated Tihomir and his Byzantine army. Tihomir drowned in a river and the other brothers were stripped of their titles, with Nemanja becoming ruler of All Serbia. He pardoned his brothers and Stracimir continued to rule his lands. When Stefan Nemanja besieged and retook control of Duklja in the 1180s, Stracimir and Miroslav attacked the forces of Doclean ruler and kinsman Mihailo."
+      },
+      {
+        "title": "Serbian Empire",
+        "text": "The Serbian Empire ( / , ) is a historiographical term for the empire in the Balkan peninsula that emerged from the medieval Serbian Kingdom. It was established in 1346 by King Stefan Du\u0161an, known as \"the Mighty\", who significantly expanded the state. Under Du\u0161an's rule Serbia was the major power in the Balkans, and a multi-lingual empire that stretched from the Danube to the Gulf of Corinth, with its capital in Skopje. He also promoted the Serbian Archbishopric to the Serbian Patriarchate. His son and successor, Uro\u0161 the Weak, lost most of the territory conquered by Du\u0161an, hence his epithet. The Serbian Empire effectively ended with the death of Uro\u0161 V in 1371 and the break-up of the Serbian state. Some successors of Stefan V claimed the title of Emperor in parts of Serbia until 1402, but the territory in Greece was never recovered."
+      },
+      {
+        "title": "Mrve\u0161",
+        "text": "Mrves (Mrvesh) is a little village in southern Serbia (Serbia and Montenegro), with about 200 inhabitants (all Serbians). The nearest big town is Leskovac. As many other villages in Serbia, Mrves has a problem with the constant migration of its inhabitants to larger cities and to foreign countries. People in Mrve\u0161 use a modified version of Serbian language."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__310456_846599||2||For \"Stracimir and Miroslav\", identify the following: child.||w005362,w085019,w042157",
+    "question_id": "2hop__310456_846599",
+    "hop": 2,
+    "question": "For \"Stracimir and Miroslav\", identify the following: child.",
+    "passages": [
+      {
+        "title": "Child of a Dream",
+        "text": "Child of a Dream (original title: Il figlio del sogno) is the first part of Valerio Massimo Manfredi's Alexander trilogy, released in 1998. It narrates the childhood of Alexander the Great, son of king Philip II of Macedon and queen Olympias. He is tutored by the great Greek philosopher Aristotle until the age of 16 and, also thank to the friendship of Hephaiston and Ptolemy, he becomes a most charismatic and mighty warrior, ready to take on the challenge of expanding the Macedonian Empire following the assassination of his father."
+      },
+      {
+        "title": "Stracimir Zavidovi\u0107",
+        "text": "In 1166 Stefan Nemanja overthrew Tihomir in a coup and had him and his brothers, Stracimir and Miroslav, expelled to Byzantium in 1167/1168. Stefan Nemanja defeated Tihomir and his Byzantine army. Tihomir drowned in a river and the other brothers were stripped of their titles, with Nemanja becoming ruler of All Serbia. He pardoned his brothers and Stracimir continued to rule his lands. When Stefan Nemanja besieged and retook control of Duklja in the 1180s, Stracimir and Miroslav attacked the forces of Doclean ruler and kinsman Mihailo."
+      },
+      {
+        "title": "The Boy in the Striped Pyjamas",
+        "text": "Bruno is a 9 - year - old boy growing up during World War II in Berlin. He lives with his parents, his 12 - year - old sister Gretel and maids, one of whom is called Maria. After a visit by Adolf Hitler, Bruno's father is promoted to Commandant, and the family has to move to 'Out - With' because of the orders of ``The Fury ''(Bruno's na\u00efve interpretation of the word 'F\u00fchrer'). Bruno is initially upset about moving to Out - With (never identified, but cf. Auschwitz) and leaving his friends, Daniel, Karl, and Martin. From the house at Out - With, Bruno sees a camp. One day, Bruno decides to explore the strange wire fence. As he walks along the fence, he meets a Jewish boy named Shmuel, who he learns shares his birthday. Shmuel says that his father, grandfather, and brother are with him on this side of the fence, but he is separated from his mother. Bruno and Shmuel talk and become very good friends, although Bruno still does not understand very much about Shmuel and his side of the fence. Nearly every day, unless it's raining Bruno goes to see Shmuel and sneaks him food. As the meetings go on, and Shmuel gets more and more skinny, Bruno's na\u00efvet\u00e9 means he never realizes he is living beside a death camp."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__310456_846599||1||For \"Tihomir of Serbia\", identify the following: followed by.||w085024,w093756,w085019",
+    "question_id": "2hop__310456_846599",
+    "hop": 1,
+    "question": "For \"Tihomir of Serbia\", identify the following: followed by.",
+    "passages": [
+      {
+        "title": "Boris Tadi\u0107",
+        "text": "Boris Tadi\u0107 (, ; born 15 January 1958) is a Serbian politician who served as President of Serbia from 2004 to 2012. He was elected to his first term on 27 June 2004, when Serbia was part of Serbia and Montenegro, and re-elected for a second term on 3 February 2008, this time as president of independent Serbia. He resigned on 5 April 2012 in order to trigger an early election. Prior to his presidency, Tadi\u0107 served as the last Minister of Telecommunications of the Federal Republic of Yugoslavia and as the first Minister of Defence of Serbia and Montenegro. He is a psychologist by profession."
+      },
+      {
+        "title": "Serbian Empire",
+        "text": "The Serbian Empire ( / , ) is a historiographical term for the empire in the Balkan peninsula that emerged from the medieval Serbian Kingdom. It was established in 1346 by King Stefan Du\u0161an, known as \"the Mighty\", who significantly expanded the state. Under Du\u0161an's rule Serbia was the major power in the Balkans, and a multi-lingual empire that stretched from the Danube to the Gulf of Corinth, with its capital in Skopje. He also promoted the Serbian Archbishopric to the Serbian Patriarchate. His son and successor, Uro\u0161 the Weak, lost most of the territory conquered by Du\u0161an, hence his epithet. The Serbian Empire effectively ended with the death of Uro\u0161 V in 1371 and the break-up of the Serbian state. Some successors of Stefan V claimed the title of Emperor in parts of Serbia until 1402, but the territory in Greece was never recovered."
+      },
+      {
+        "title": "Stracimir Zavidovi\u0107",
+        "text": "In 1166 Stefan Nemanja overthrew Tihomir in a coup and had him and his brothers, Stracimir and Miroslav, expelled to Byzantium in 1167/1168. Stefan Nemanja defeated Tihomir and his Byzantine army. Tihomir drowned in a river and the other brothers were stripped of their titles, with Nemanja becoming ruler of All Serbia. He pardoned his brothers and Stracimir continued to rule his lands. When Stefan Nemanja besieged and retook control of Duklja in the 1180s, Stracimir and Miroslav attacked the forces of Doclean ruler and kinsman Mihailo."
+      }
+    ],
+    "reason": "p5_hop1_recovery"
+  },
+  {
+    "context_key": "2hop__310456_846599||2||For \"Stracimir\", identify the following: child.||w048553,w099514,w009646",
+    "question_id": "2hop__310456_846599",
+    "hop": 2,
+    "question": "For \"Stracimir\", identify the following: child.",
+    "passages": [
+      {
+        "title": "Shervin",
+        "text": "Shervin (), also spelled Sherveen or Sherwin, is a Persian given name. Although predominantly a boys name, the name is occasionally given to girls in the form of \"Shervineh\" or \"Shervin Dokht\". The name is understood to mean both \"eternal soul\" and 'like a lion'."
+      },
+      {
+        "title": "Molitor Stradivarius",
+        "text": "The Molitor Stradivarius is an antique violin made by Italian luthier Antonio Stradivari of Cremona in 1697, the very beginning of the maker's celebrated \"Golden\" period. It bears the label \"Antonius Stradivarius Cremonensis / Faciebat Anno 1697\" and is branded to the lower rib, \"Curtis Phila.\""
+      },
+      {
+        "title": "\u015eonqar",
+        "text": "\u015eonqar (also, Shongar and Zagyar) is a settlement in Baku, Azerbaijan. The settlement forms part of the municipality of Q\u0131z\u0131lda\u015f in Qarada\u011f raion."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__310456_846599||2||For \"Stracimir\", identify the following: child.||w085019,w042157,w092996",
+    "question_id": "2hop__310456_846599",
+    "hop": 2,
+    "question": "For \"Stracimir\", identify the following: child.",
+    "passages": [
+      {
+        "title": "Stracimir Zavidovi\u0107",
+        "text": "In 1166 Stefan Nemanja overthrew Tihomir in a coup and had him and his brothers, Stracimir and Miroslav, expelled to Byzantium in 1167/1168. Stefan Nemanja defeated Tihomir and his Byzantine army. Tihomir drowned in a river and the other brothers were stripped of their titles, with Nemanja becoming ruler of All Serbia. He pardoned his brothers and Stracimir continued to rule his lands. When Stefan Nemanja besieged and retook control of Duklja in the 1180s, Stracimir and Miroslav attacked the forces of Doclean ruler and kinsman Mihailo."
+      },
+      {
+        "title": "The Boy in the Striped Pyjamas",
+        "text": "Bruno is a 9 - year - old boy growing up during World War II in Berlin. He lives with his parents, his 12 - year - old sister Gretel and maids, one of whom is called Maria. After a visit by Adolf Hitler, Bruno's father is promoted to Commandant, and the family has to move to 'Out - With' because of the orders of ``The Fury ''(Bruno's na\u00efve interpretation of the word 'F\u00fchrer'). Bruno is initially upset about moving to Out - With (never identified, but cf. Auschwitz) and leaving his friends, Daniel, Karl, and Martin. From the house at Out - With, Bruno sees a camp. One day, Bruno decides to explore the strange wire fence. As he walks along the fence, he meets a Jewish boy named Shmuel, who he learns shares his birthday. Shmuel says that his father, grandfather, and brother are with him on this side of the fence, but he is separated from his mother. Bruno and Shmuel talk and become very good friends, although Bruno still does not understand very much about Shmuel and his side of the fence. Nearly every day, unless it's raining Bruno goes to see Shmuel and sneaks him food. As the meetings go on, and Shmuel gets more and more skinny, Bruno's na\u00efvet\u00e9 means he never realizes he is living beside a death camp."
+      },
+      {
+        "title": "Ebenezer Child",
+        "text": "Child was an American composer and compiler of sacred music in the early nineteenth century. He was also a farmer and town official in Vermont."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__611538_152907||1||For \"Three Strangers in Rome\", identify the following: cast member.||w093222,w066246,w042955",
+    "question_id": "2hop__611538_152907",
+    "hop": 1,
+    "question": "For \"Three Strangers in Rome\", identify the following: cast member.",
+    "passages": [
+      {
+        "title": "Three Strangers in Rome",
+        "text": "Tre straniere a Roma, also known as \"Three Strangers in Rome\", is a 1958 Italian romantic comedy film directed by Claudio Gora starring Claudia Cardinale. The film was one of the very first movies with Claudia Cardinale in a leading role."
+      },
+      {
+        "title": "Three Bewildered People in the Night",
+        "text": "Three Bewildered People in the Night is a 1987 American drama film directed by Gregg Araki and starring Darcy Marta, John Lacques, and Mark Howell. The film follows three characters through the dissolution of a heterosexual relationship and the possible beginning of a gay one."
+      },
+      {
+        "title": "Clint the Stranger",
+        "text": "Clint the Stranger, also known as \"Clint the Nevada's Loner\", \"Nevada Clint\" and \"Clint, the Lonely Nevadan\" (in original Italian, \"Clint il solitario\"), is a 1967 Italian spaghetti western starring George Martin. A sequel entitled \"The Return of Clint the Stranger\" would follow in 1972."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__611538_152907||2||What city is Claudia Cardinale from?||w093198,w093186,w076099",
+    "question_id": "2hop__611538_152907",
+    "hop": 2,
+    "question": "What city is Claudia Cardinale from?",
+    "passages": [
+      {
+        "title": "Claudia Cardinale",
+        "text": "Claudia Cardinale was born Claude Jos\u00e9phine Rose Cardinale in La Goulette, a neighborhood of Tunis, French protectorate of Tunisia, on 15 April 1938. Her mother, Yolande Greco, was born in Tunisia to Sicilian emigrants from Trapani. Her maternal grandparents had a small shipbuilding firm in Trapani, but later settled in La Goulette, where a large Italian community existed. Her father, Francesco Cardinale, was a railway worker, born in Gela, Sicily. Her native languages were French, Tunisian Arabic, and the Sicilian language of her parents. She did not learn to speak Italian until she had already begun to be cast for Italian films."
+      },
+      {
+        "title": "A Summer in La Goulette",
+        "text": "The film also features La Goulette native Claudia Cardinale as herself. The film was entered into the 46th Berlin International Film Festival."
+      },
+      {
+        "title": "Claudia Ferraris",
+        "text": "Claudia Ferraris (born 5 October 1988 in Bergamo, Lombardia, Italy) is the winner of the Miss Universo Italia 2008 pageant that was held at the Palazzo dei Congressi in Riccione, Emilia-Romagna on 31 May 2008. She represented Italy at the Miss Universe 2008 pageant in Nha Trang, Vietnam on 14 July. She placed in the top 10, ranking 9th at the end of the competition. In 2006, she had entered the Miss Italia pageant as Miss Lombardia and had placed among the top 10 there as well."
+      }
+    ],
+    "reason": "r00_calibration"
+  }
+]

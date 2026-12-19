@@ -1,0 +1,989 @@
+[
+  {
+    "context_key": "2hop__84103_345851||1||who plays the girl in spider man homecoming||w087089,w087090,w087092",
+    "question_id": "2hop__84103_345851",
+    "hop": 1,
+    "question": "who plays the girl in spider man homecoming",
+    "passages": [
+      {
+        "title": "Spider-Man: Homecoming",
+        "text": "Spider - Man: Homecoming is a 2017 American superhero film based on the Marvel Comics character Spider - Man, co-produced by Columbia Pictures and Marvel Studios, and distributed by Sony Pictures Releasing. It is the second Spider - Man film reboot and the sixteenth film in the Marvel Cinematic Universe (MCU). The film is directed by Jon Watts, from a screenplay by the writing teams of Jonathan Goldstein and John Francis Daley, Watts and Christopher Ford, and Chris McKenna and Erik Sommers. Tom Holland stars as Peter Parker / Spider - Man, alongside Michael Keaton, Jon Favreau, Zendaya, Donald Glover, Tyne Daly, Marisa Tomei, and Robert Downey Jr. In Spider - Man: Homecoming, Peter Parker tries to balance high school life with being Spider - Man, while facing the Vulture."
+      },
+      {
+        "title": "Spider-Man: Homecoming",
+        "text": "Spider - Man: Homecoming is a 2017 American superhero film based on the Marvel Comics character Spider - Man, co-produced by Columbia Pictures and Marvel Studios, and distributed by Sony Pictures Releasing. It is the second Spider - Man film reboot and the sixteenth film of the Marvel Cinematic Universe (MCU). The film is directed by Jon Watts, with a screenplay by the writing teams of Jonathan Goldstein and John Francis Daley, Watts and Christopher Ford, and Chris McKenna and Erik Sommers. Tom Holland stars as Spider - Man, alongside Michael Keaton, Jon Favreau, Zendaya, Donald Glover, Tyne Daly, Marisa Tomei and Robert Downey Jr. In Spider - Man: Homecoming, Peter Parker tries to balance high school life with being Spider - Man, while facing the Vulture."
+      },
+      {
+        "title": "Spider-Man: Homecoming",
+        "text": "Spider - Man: Homecoming Theatrical release poster Directed by Jon Watts Produced by Kevin Feige Amy Pascal Screenplay by Jonathan Goldstein John Francis Daley Jon Watts Christopher Ford Chris McKenna Erik Sommers Story by Jonathan Goldstein John Francis Daley Based on Spider - Man by Stan Lee Steve Ditko Starring Tom Holland Michael Keaton Jon Favreau Zendaya Donald Glover Tyne Daly Marisa Tomei Robert Downey Jr. Music by Michael Giacchino Cinematography Salvatore Totino Edited by Dan Lebental Debbie Berman Production companies Columbia Pictures Marvel Studios Pascal Pictures Distributed by Sony Pictures Releasing Release date June 28, 2017 (2017 - 06 - 28) (TCL Chinese Theatre) July 7, 2017 (2017 - 07 - 07) (United States) Running time 133 minutes Country United States Language English Budget $175 million Box office $880.1 million"
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__84103_345851||2||For \"Zendaya\", identify the following: record label.||w087099,w056701,w013921",
+    "question_id": "2hop__84103_345851",
+    "hop": 2,
+    "question": "For \"Zendaya\", identify the following: record label.",
+    "passages": [
+      {
+        "title": "Zendaya (album)",
+        "text": "Zendaya is the eponymous debut studio album by American singer and actress Zendaya, released on September 17, 2013 by Hollywood Records. After acting in the Disney Channel series \"Shake It Up\", Zendaya signed a recording contract with Hollywood Records, in which she began recording her debut in late 2012. \"Zendaya\" consists of 12 songs; musically, the album is a electropop album that incorporates urban pop, R&B and dubstep. Lyrically, the album discusses issues of heartbreak and love. Zendaya co-wrote all the songs on the album."
+      },
+      {
+        "title": "Replay (Zendaya song)",
+        "text": "\"Replay\" is a song by American singer Zendaya from her self-titled debut studio album, \"Zendaya\" (2013). The song was released on July 16, 2013, as the lead single from the album through Hollywood Records after being premiered on July 12, 2013. The song was written by Zendaya in collaboration with Mick Schultz, Tiffany Fred and Paul Phamous while the songs production was handled by Mick Schultz. Musically, \"Replay\" is an electro-R&B song."
+      },
+      {
+        "title": "Zen Arcade",
+        "text": "Zen Arcade is the second studio album by American rock band H\u00fcsker D\u00fc, released in July 1984 on SST Records. Originally released as a double album on two vinyl LPs, \"Zen Arcade\" tells the story of a young boy who runs away from an unfulfilling home life, only to find the world outside is even worse. The album incorporates elements of jazz, psychedelia, folk, and pop, and also features piano interludes, all of which are rarely touched on in the world of hardcore punk."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__711946_269414||1||For \"All Your Faded Things\", identify the following: performer.||w095136,w007842,w093414",
+    "question_id": "2hop__711946_269414",
+    "hop": 1,
+    "question": "For \"All Your Faded Things\", identify the following: performer.",
+    "passages": [
+      {
+        "title": "All Your Faded Things",
+        "text": "All Your Faded Things is an album released by Anna Oxygen on July 22, 2003 under the Cold Crush Records label. It was produced by Justin Trosper."
+      },
+      {
+        "title": "All Kinds of Everything",
+        "text": "``All Kinds of Everything ''is a song written by Derry Lindsay and Jackie Smith; as performed by Dana, it won the Eurovision Song Contest 1970.`` All Kinds of Everything'' represented a return to the ballad form from the more energetic performances which had dominated Eurovision the previous years. Dana sings about all the things which remind her of her sweetheart (such as wishing - wells, wedding bells and an early morning Dew) with the admission at the end of every verse that ``all kinds of everything remind me of you ''. The recording by Dana became an international hit."
+      },
+      {
+        "title": "Faded (Alan Walker song)",
+        "text": "``Faded ''Single by Alan Walker Released 3 December 2015 Format CD vinyl digital download Recorded 2015 Genre Progressive house Length 3: 32 Label Mer Musikk Songwriter (s) Alan Walker Jesper Borgen Mood Melodies Gunnar Greve Producer (s) Alan Walker Jesper Borgen Mood Melodies Alan Walker singles chronology`` Force'' (2015) ``Faded ''(2015)`` Sing Me to Sleep'' (2016) ``Force ''(2015)`` Faded'' (2015) ``Sing Me to Sleep ''(2016) Music video`` Faded'' on YouTube"
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__711946_269414||2||For \"Anna Oxygen\", identify the following: record label.||w095137,w095136,w085539",
+    "question_id": "2hop__711946_269414",
+    "hop": 2,
+    "question": "For \"Anna Oxygen\", identify the following: record label.",
+    "passages": [
+      {
+        "title": "This Is an Exercise",
+        "text": "This Is an Exercise is an album by experimental electropop artist Anna Oxygen, released in 2006 on Kill Rock Stars. Allmusic described the album as \"just as fascinating as it is chilly and alienating. In her songs, Oxygen explores some of the same issues of authenticity, creation, and consumption that Tracy + the Plastics do, but with a sci-fi/fantasy bent.\""
+      },
+      {
+        "title": "All Your Faded Things",
+        "text": "All Your Faded Things is an album released by Anna Oxygen on July 22, 2003 under the Cold Crush Records label. It was produced by Justin Trosper."
+      },
+      {
+        "title": "Necessary Records",
+        "text": "Necessary Records is a record label based in the UK, founded by Warren Clarke, a former A&R executive at London Records and Edel, in 2003. Clarke describes that the label was born out of a creative necessity. \"It's an outlet for records that should and must be heard. An outlet for artists that deserve to and will, touch the widest possible audience.\""
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__808562_72813||1||For \"Don't Be Cruel\", identify the following: performer.||w092064,w092070,w048806",
+    "question_id": "2hop__808562_72813",
+    "hop": 1,
+    "question": "For \"Don't Be Cruel\", identify the following: performer.",
+    "passages": [
+      {
+        "title": "Don't Be Cruel (Bobby Brown song)",
+        "text": "\"Don't Be Cruel\" is a song recorded by American singer Bobby Brown. Taken from his second and most successful album as its title track, the song was written and produced by the songwriting and production duo Kenneth \"Babyface\" Edmonds and Antonio \"L.A.\" Reid, with additional writing by Daryl Simmons."
+      },
+      {
+        "title": "Don't Be Cruel (album)",
+        "text": "Don't Be Cruel is the second studio album by American singer Bobby Brown. It was released in the United States on June 20, 1988 by MCA Records."
+      },
+      {
+        "title": "Cruel to Be Kind",
+        "text": "``Cruel to Be Kind ''is a 1979 single by Nick Lowe, co-written by Lowe and his former Brinsley Schwarz bandmate Ian Gomm, that peaked at No. 12 in both the UK and U.S. charts that summer. It also peaked at No. 12 in both Canada and New Zealand. In the U.S., where it is one of Lowe's most well - known works, it remains his only single to hit the top 40, whereas in the UK`` I Love the Sound of Breaking Glass'' remains his biggest hit after reaching No. 7 a year earlier."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__808562_72813||2||who does Bobby Brown play in the wire||w092061,w087077,w019895",
+    "question_id": "2hop__808562_72813",
+    "hop": 2,
+    "question": "who does Bobby Brown play in the wire",
+    "passages": [
+      {
+        "title": "Police of The Wire",
+        "text": "Bobby Brown is a Western District uniformed officer. He was the first officer on scene at the shooting of William Gant. He was also at the Brandon Wright crime scene. Detective Jimmy McNulty later enlisted Brown to help watch the home of Wallace. In season 3 when Major Colvin institutes the Hamsterdam initiative Brown is one of the officers freed up to be assigned to investigate complaints rather than perform radio car patrols and he solves a church burglary case."
+      },
+      {
+        "title": "Clancy Brown",
+        "text": "Clarence J. ``Clancy ''Brown III (born January 5, 1959) is an American actor and voice actor known for his roles as the Kurgan in the fantasy film Highlander (1986), Captain Byron Hadley in the prison drama film The Shawshank Redemption (1994) and Brother Justin Crowe in the television series Carniv\u00e0le (2003 -- 2005). Brown has also provided his voice to many films, television series, and video games, including Lex Luthor in various media, Doctor Neo Cortex in the Crash Bandicoot video game series, and Mr. Krabs in the animated series SpongeBob SquarePants."
+      },
+      {
+        "title": "Alan Autry",
+        "text": "Carlos Alan Autry Jr. (also known for a period of time as Carlos Brown; born July 31, 1952), is an American actor, politician, and former National Football League player. During his brief football career, he was known as Carlos Brown. He played the role of Captain Bubba Skinner on the NBC television series, In the Heat of the Night, starring Carroll O'Connor. He has also appeared in films and other television shows. In November 2000, he was elected mayor of Fresno, California, and served for two four - year terms through January 2009. In 2008, Autry was hosting a radio news talk show on KYNO AM 940 in Fresno, but left the station in 2011."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__2299_1783||1||In what historical era does the book take place?||w013912,w071092,w096428",
+    "question_id": "2hop__2299_1783",
+    "hop": 1,
+    "question": "In what historical era does the book take place?",
+    "passages": [
+      {
+        "title": "The Door in the Wall (novel)",
+        "text": "The story, illustrated by the author, is set in England during the Middle Ages, as the Black Death (bubonic plague) is sweeping across the country. Young Robin is sent away to become a knight like his father, but his dreams are endangered when he loses the use of his legs. A doctor reassures Robin that the weakness in his legs is not caused by the plague and the doctor is supposed to come and help him but does not. His parents are away, serving the king and queen during war, and the servants abandon the house, fearing the plague. Robin is saved by Brother Luke, a friar, who finds him and takes him to a monastery and cares for him."
+      },
+      {
+        "title": "A Place in England",
+        "text": "A Place in England is a novel by Melvyn Bragg, first published in 1970. It is the second part of Bragg's Cumbrian Trilogy."
+      },
+      {
+        "title": "The Burning Land",
+        "text": "The Burning Land is the fifth historical novel in The Saxon Stories by Bernard Cornwell, published in 2009. The story is set in the 9th-century Anglo-Saxon kingdoms Wessex, Northumbria and Mercia. The first half of Season 3 of the \"The Last Kingdom (TV series))\" is based on this novel."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__2299_1783||2||Who was mayor of New York during Middle Ages ?||w088276,w058968,w089511",
+    "question_id": "2hop__2299_1783",
+    "hop": 2,
+    "question": "Who was mayor of New York during Middle Ages ?",
+    "passages": [
+      {
+        "title": "William Russell Grace",
+        "text": "William Russell Grace (May 10, 1832 \u2013 March 21, 1904) was an Irish-American politician, the first Roman Catholic mayor of New York City, and the founder of W. R. Grace and Company."
+      },
+      {
+        "title": "John Doherty (New York politician)",
+        "text": "John Doherty (January 16, 1826 in New York City \u2013 April 20, 1859 in Albany, New York) was an American politician from New York."
+      },
+      {
+        "title": "Sy Schulman",
+        "text": "Seymour Jerome Schulman (May 31, 1926 \u2013 September 1, 2012) was an American civil engineer, planner, politician and academic. Schulman served as the Mayor of White Plains, New York, from 1993 to 1997."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__2299_1783||2||Who was mayor of New York during Middle Ages ?||w089519,w092212,w089512",
+    "question_id": "2hop__2299_1783",
+    "hop": 2,
+    "question": "Who was mayor of New York during Middle Ages ?",
+    "passages": [
+      {
+        "title": "William O'Dwyer",
+        "text": "William O'Dwyer (July 11, 1890November 24, 1964) was an Irish-American politician and diplomat who served as the 100th Mayor of New York City, holding that office from 1946 to 1950."
+      },
+      {
+        "title": "List of Blue Bloods characters",
+        "text": "Ascended to the position of interim Mayor of New York City in 2017, succeeding Carter Poole as Mayor after his resignation. As Mayor she is aided by Carlton Miller who is portrayed by Mark Linn - Baker."
+      },
+      {
+        "title": "William Lafayette Strong",
+        "text": "William Lafayette Strong (March 22, 1827 -- November 2, 1900) was the 90th Mayor of New York City from 1895 to 1897. He was the last mayor of New York City before the Consolidation of the City of Greater New York on January 1, 1898."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__14092_8311||1||Who was John's eldest son?||w028410,w016785,w016667",
+    "question_id": "2hop__14092_8311",
+    "hop": 1,
+    "question": "Who was John's eldest son?",
+    "passages": [
+      {
+        "title": "Prince John of the United Kingdom",
+        "text": "Prince John of the United Kingdom (John Charles Francis; 12 July 1905 \u2013 18 January 1919) was the fifth son and youngest of the six children born to King George V and his wife, Queen Mary. At the time of John's birth, his father was the Prince of Wales and heir apparent to the reigning monarch of the United Kingdom, King Edward VII. In 1910, George succeeded to the throne upon Edward's death and John became fifth in the line of succession to the British throne."
+      },
+      {
+        "title": "John, King of England",
+        "text": "John, the youngest of five sons of King Henry II of England and Eleanor of Aquitaine, was at first not expected to inherit significant lands. Following the failed rebellion of his elder brothers between 1173 and 1174, however, John became Henry's favourite child. He was appointed the Lord of Ireland in 1177 and given lands in England and on the continent. John's elder brothers William, Henry and Geoffrey died young; by the time Richard I became king in 1189, John was a potential heir to the throne. John unsuccessfully attempted a rebellion against Richard's royal administrators whilst his brother was participating in the Third Crusade. Despite this, after Richard died in 1199, John was proclaimed King of England, and came to an agreement with Philip II of France to recognise John's possession of the continental Angevin lands at the peace treaty of Le Goulet in 1200."
+      },
+      {
+        "title": "John, King of England",
+        "text": "After Richard's death on 6 April 1199 there were two potential claimants to the Angevin throne: John, whose claim rested on being the sole surviving son of Henry II, and young Arthur I of Brittany, who held a claim as the son of John's elder brother Geoffrey. Richard appears to have started to recognise John as his heir presumptive in the final years before his death, but the matter was not clear-cut and medieval law gave little guidance as to how the competing claims should be decided. With Norman law favouring John as the only surviving son of Henry II and Angevin law favouring Arthur as the only son of Henry's elder son, the matter rapidly became an open conflict. John was supported by the bulk of the English and Norman nobility and was crowned at Westminster, backed by his mother, Eleanor. Arthur was supported by the majority of the Breton, Maine and Anjou nobles and received the support of Philip II, who remained committed to breaking up the Angevin territories on the continent. With Arthur's army pressing up the Loire valley towards Angers and Philip's forces moving down the valley towards Tours, John's continental empire was in danger of being cut in two."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__14092_8311||1||Who was John's eldest son?||w086856,w016785,w016667",
+    "question_id": "2hop__14092_8311",
+    "hop": 1,
+    "question": "Who was John's eldest son?",
+    "passages": [
+      {
+        "title": "John, King of England",
+        "text": "John's first wife, Isabel, Countess of Gloucester, was released from imprisonment in 1214; she remarried twice, and died in 1217. John's second wife, Isabella of Angoul\u00eame, left England for Angoul\u00eame soon after the king's death; she became a powerful regional leader, but largely abandoned the children she had had by John. John had five legitimate children, all by Isabella. His eldest son, Henry III, ruled as king for the majority of the 13th century. Richard became a noted European leader and ultimately the King of the Romans in the Holy Roman Empire. Joan married Alexander II of Scotland to become his queen consort. Isabella married the Holy Roman Emperor Frederick II. His youngest daughter, Eleanor, married William Marshal's son, also called William, and later the famous English rebel Simon de Montfort. John had a number of illegitimate children by various mistresses, including nine sons \u2013 Richard, Oliver, John, Geoffrey, Henry, Osbert Gifford, Eudes, Bartholomew and probably Philip \u2013 and three daughters \u2013 Joan, Maud and probably Isabel. Of these, Joan became the most famous, marrying Prince Llywelyn the Great of Wales."
+      },
+      {
+        "title": "John, King of England",
+        "text": "John, the youngest of five sons of King Henry II of England and Eleanor of Aquitaine, was at first not expected to inherit significant lands. Following the failed rebellion of his elder brothers between 1173 and 1174, however, John became Henry's favourite child. He was appointed the Lord of Ireland in 1177 and given lands in England and on the continent. John's elder brothers William, Henry and Geoffrey died young; by the time Richard I became king in 1189, John was a potential heir to the throne. John unsuccessfully attempted a rebellion against Richard's royal administrators whilst his brother was participating in the Third Crusade. Despite this, after Richard died in 1199, John was proclaimed King of England, and came to an agreement with Philip II of France to recognise John's possession of the continental Angevin lands at the peace treaty of Le Goulet in 1200."
+      },
+      {
+        "title": "John, King of England",
+        "text": "After Richard's death on 6 April 1199 there were two potential claimants to the Angevin throne: John, whose claim rested on being the sole surviving son of Henry II, and young Arthur I of Brittany, who held a claim as the son of John's elder brother Geoffrey. Richard appears to have started to recognise John as his heir presumptive in the final years before his death, but the matter was not clear-cut and medieval law gave little guidance as to how the competing claims should be decided. With Norman law favouring John as the only surviving son of Henry II and Angevin law favouring Arthur as the only son of Henry's elder son, the matter rapidly became an open conflict. John was supported by the bulk of the English and Norman nobility and was crowned at Westminster, backed by his mother, Eleanor. Arthur was supported by the majority of the Breton, Maine and Anjou nobles and received the support of Philip II, who remained committed to breaking up the Angevin territories on the continent. With Arthur's army pressing up the Loire valley towards Angers and Philip's forces moving down the valley towards Tours, John's continental empire was in danger of being cut in two."
+      }
+    ],
+    "reason": "p5_hop1_recovery"
+  },
+  {
+    "context_key": "2hop__83405_158262||1||who was the president of confederate states of america||w089551,w089548,w089524",
+    "question_id": "2hop__83405_158262",
+    "hop": 1,
+    "question": "who was the president of confederate states of america",
+    "passages": [
+      {
+        "title": "Jefferson Davis",
+        "text": "Jefferson Finis Davis (June 3, 1808 -- December 6, 1889) was an American politician who served as the only President of the Confederate States from 1861 to 1865. As a member of the Democratic Party, he represented Mississippi in the United States Senate and the House of Representatives prior to switching allegiance to the Confederacy. He was appointed as the United States Secretary of War, serving from 1853 to 1857, under President Franklin Pierce."
+      },
+      {
+        "title": "President of the Confederate States of America",
+        "text": "President of the Confederate States of America Seal of the Confederate States Jefferson Davis Style His Excellency Residence Executive Mansion, Montgomery, Alabama (1861) Executive Mansion, Richmond, Virginia (1861 -- 1865) Seat Alabama State Capitol, Montgomery, Alabama (1861) President's Office, Custom House, Richmond, Virginia (1861 -- 1865) Sutherlin House, Danville, Virginia (1865) Appointer Congress (provisional) Electoral College (permanent) Term length One year (provisional) Six years (permanent) Formation February 18, 1861 (provisional) February 22, 1862 (permanent) First holder Jefferson Davis Final holder Jefferson Davis Abolished May 10, 1865 Deputy Vice-President of the Confederate States Salary CS $25,000 per annum"
+      },
+      {
+        "title": "Military leadership in the American Civil War",
+        "text": "Jefferson Davis was named provisional president on February 9, 1861, and assumed similar commander - in - chief responsibilities as would Lincoln; on November 6, 1861 Davis was elected President of the Confederate States of America under the Confederate Constitution. Alexander H. Stephens was appointed as Vice President of the Confederate States of America on February 18, 1861, and later assumed identical vice presidential responsibilities as Hannibal Hamlin did. Several men served the Confederacy as Secretary of War, including Leroy Pope Walker, Judah P. Benjamin, George W. Randolph, James Seddon, and John C. Breckinridge. Stephen Mallory was Confederate Secretary of the Navy throughout the conflict."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__83405_158262||2||When did Jefferson Davis end his fight in the Mexican-American war?||w032378,w089568,w083472",
+    "question_id": "2hop__83405_158262",
+    "hop": 2,
+    "question": "When did Jefferson Davis end his fight in the Mexican-American war?",
+    "passages": [
+      {
+        "title": "Jefferson Davis",
+        "text": "Davis was born in Fairview, Kentucky, to a moderately prosperous farmer, the youngest of ten children. He grew up in Wilkinson County, Mississippi, and also lived in Louisiana. His eldest brother Joseph Emory Davis secured the younger Davis's appointment to the United States Military Academy. After graduating, Jefferson Davis served six years as a lieutenant in the United States Army. He fought in the Mexican\u2013American War (1846\u20131848), as the colonel of a volunteer regiment. Before the American Civil War, he operated a large cotton plantation in Mississippi, which his brother Joseph gave him, and owned as many as 113 slaves. Although Davis argued against secession in 1858, he believed that states had an unquestionable right to leave the Union."
+      },
+      {
+        "title": "Mexican\u2013American War",
+        "text": "The Mexican -- American War, also known as the Mexican War in the United States and in Mexico as the American intervention in Mexico, was an armed conflict between the United States of America and the United Mexican States (Mexico) from 1846 to 1848. It followed in the wake of the 1845 American annexation of the independent Republic of Texas. Mexico had considerable instability under the caudillo leadership of President / General Antonio L\u00f3pez de Santa Anna, with many constitutional changes leading up to the conflict. Mexico still considered Texas to be its northeastern province and a part of its territory, and did not recognize the Republic of Texas, which had seceded from Mexico in the 1836 Texas Revolution a decade earlier. In 1845, newly elected U.S. President James K. Polk sent troops to the disputed area, and a diplomatic mission to Mexico. After Mexican forces attacked American forces, Polk cited this in his request that Congress declare war."
+      },
+      {
+        "title": "Conclusion of the American Civil War",
+        "text": "The Army of Northern Virginia surrendered on April 9 around noon followed by General St. John Richardson Liddell's troops some six hours later. Mosby's Raiders disbanded on April 21, General Joseph E. Johnston and his various armies surrendered on April 26, the Confederate departments of Alabama, Mississippi and East Louisiana surrendered on May 4, and the Confederate District of the Gulf, commanded by Major General Dabney Herndon Maury, surrendered on May 5. Confederate President Jefferson Davis was captured on May 10, along with the Confederate Departments of Florida and South Georgia, commanded by Confederate Major General Samuel Jones. Also on May 10, U.S. President Andrew Johnson declared the rebellion's armed resistance virtually ended. Thompson's Brigade surrendered on May 11, Confederate forces of North Georgia surrendered on May 12, and Kirby Smith surrendered on May 26 (officially signed June 2). The last battle of the American Civil War was the Battle of Palmito Ranch in Texas on May 12 and 13. The last significant Confederate active force to surrender was the Confederate allied Cherokee Brigadier General Stand Watie and his Indian soldiers on June 23. The last Confederate surrender occurred on November 6, 1865, when the Confederate warship CSS Shenandoah surrendered at Liverpool, England. President Johnson formally declared the end of the war on August 20, 1866."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__83405_158262||2||When did Jefferson Davis end his fight in the Mexican-American war?||w032378,w013378,w089551",
+    "question_id": "2hop__83405_158262",
+    "hop": 2,
+    "question": "When did Jefferson Davis end his fight in the Mexican-American war?",
+    "passages": [
+      {
+        "title": "Jefferson Davis",
+        "text": "Davis was born in Fairview, Kentucky, to a moderately prosperous farmer, the youngest of ten children. He grew up in Wilkinson County, Mississippi, and also lived in Louisiana. His eldest brother Joseph Emory Davis secured the younger Davis's appointment to the United States Military Academy. After graduating, Jefferson Davis served six years as a lieutenant in the United States Army. He fought in the Mexican\u2013American War (1846\u20131848), as the colonel of a volunteer regiment. Before the American Civil War, he operated a large cotton plantation in Mississippi, which his brother Joseph gave him, and owned as many as 113 slaves. Although Davis argued against secession in 1858, he believed that states had an unquestionable right to leave the Union."
+      },
+      {
+        "title": "Mexican\u2013American War",
+        "text": "The Mexican -- American War, also known as the Mexican War and in Mexico the American intervention in Mexico, was an armed conflict between the United States of America and the United Mexican States (Mexico) from 1846 to 1848. It followed in the wake of the 1845 American annexation of the independent Republic of Texas, which Mexico still considered its northeastern province and a part of its territory after its de facto secession in the 1836 Texas Revolution a decade earlier."
+      },
+      {
+        "title": "Jefferson Davis",
+        "text": "Jefferson Finis Davis (June 3, 1808 -- December 6, 1889) was an American politician who served as the only President of the Confederate States from 1861 to 1865. As a member of the Democratic Party, he represented Mississippi in the United States Senate and the House of Representatives prior to switching allegiance to the Confederacy. He was appointed as the United States Secretary of War, serving from 1853 to 1857, under President Franklin Pierce."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__62020_158262||1||who was the president of the confederacy states||w089551,w089548,w089524",
+    "question_id": "2hop__62020_158262",
+    "hop": 1,
+    "question": "who was the president of the confederacy states",
+    "passages": [
+      {
+        "title": "Jefferson Davis",
+        "text": "Jefferson Finis Davis (June 3, 1808 -- December 6, 1889) was an American politician who served as the only President of the Confederate States from 1861 to 1865. As a member of the Democratic Party, he represented Mississippi in the United States Senate and the House of Representatives prior to switching allegiance to the Confederacy. He was appointed as the United States Secretary of War, serving from 1853 to 1857, under President Franklin Pierce."
+      },
+      {
+        "title": "President of the Confederate States of America",
+        "text": "President of the Confederate States of America Seal of the Confederate States Jefferson Davis Style His Excellency Residence Executive Mansion, Montgomery, Alabama (1861) Executive Mansion, Richmond, Virginia (1861 -- 1865) Seat Alabama State Capitol, Montgomery, Alabama (1861) President's Office, Custom House, Richmond, Virginia (1861 -- 1865) Sutherlin House, Danville, Virginia (1865) Appointer Congress (provisional) Electoral College (permanent) Term length One year (provisional) Six years (permanent) Formation February 18, 1861 (provisional) February 22, 1862 (permanent) First holder Jefferson Davis Final holder Jefferson Davis Abolished May 10, 1865 Deputy Vice-President of the Confederate States Salary CS $25,000 per annum"
+      },
+      {
+        "title": "Military leadership in the American Civil War",
+        "text": "Jefferson Davis was named provisional president on February 9, 1861, and assumed similar commander - in - chief responsibilities as would Lincoln; on November 6, 1861 Davis was elected President of the Confederate States of America under the Confederate Constitution. Alexander H. Stephens was appointed as Vice President of the Confederate States of America on February 18, 1861, and later assumed identical vice presidential responsibilities as Hannibal Hamlin did. Several men served the Confederacy as Secretary of War, including Leroy Pope Walker, Judah P. Benjamin, George W. Randolph, James Seddon, and John C. Breckinridge. Stephen Mallory was Confederate Secretary of the Navy throughout the conflict."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__62020_158262||2||When did Jefferson Davis end his fight in the Mexican-American war?||w032378,w089568,w083472",
+    "question_id": "2hop__62020_158262",
+    "hop": 2,
+    "question": "When did Jefferson Davis end his fight in the Mexican-American war?",
+    "passages": [
+      {
+        "title": "Jefferson Davis",
+        "text": "Davis was born in Fairview, Kentucky, to a moderately prosperous farmer, the youngest of ten children. He grew up in Wilkinson County, Mississippi, and also lived in Louisiana. His eldest brother Joseph Emory Davis secured the younger Davis's appointment to the United States Military Academy. After graduating, Jefferson Davis served six years as a lieutenant in the United States Army. He fought in the Mexican\u2013American War (1846\u20131848), as the colonel of a volunteer regiment. Before the American Civil War, he operated a large cotton plantation in Mississippi, which his brother Joseph gave him, and owned as many as 113 slaves. Although Davis argued against secession in 1858, he believed that states had an unquestionable right to leave the Union."
+      },
+      {
+        "title": "Mexican\u2013American War",
+        "text": "The Mexican -- American War, also known as the Mexican War in the United States and in Mexico as the American intervention in Mexico, was an armed conflict between the United States of America and the United Mexican States (Mexico) from 1846 to 1848. It followed in the wake of the 1845 American annexation of the independent Republic of Texas. Mexico had considerable instability under the caudillo leadership of President / General Antonio L\u00f3pez de Santa Anna, with many constitutional changes leading up to the conflict. Mexico still considered Texas to be its northeastern province and a part of its territory, and did not recognize the Republic of Texas, which had seceded from Mexico in the 1836 Texas Revolution a decade earlier. In 1845, newly elected U.S. President James K. Polk sent troops to the disputed area, and a diplomatic mission to Mexico. After Mexican forces attacked American forces, Polk cited this in his request that Congress declare war."
+      },
+      {
+        "title": "Conclusion of the American Civil War",
+        "text": "The Army of Northern Virginia surrendered on April 9 around noon followed by General St. John Richardson Liddell's troops some six hours later. Mosby's Raiders disbanded on April 21, General Joseph E. Johnston and his various armies surrendered on April 26, the Confederate departments of Alabama, Mississippi and East Louisiana surrendered on May 4, and the Confederate District of the Gulf, commanded by Major General Dabney Herndon Maury, surrendered on May 5. Confederate President Jefferson Davis was captured on May 10, along with the Confederate Departments of Florida and South Georgia, commanded by Confederate Major General Samuel Jones. Also on May 10, U.S. President Andrew Johnson declared the rebellion's armed resistance virtually ended. Thompson's Brigade surrendered on May 11, Confederate forces of North Georgia surrendered on May 12, and Kirby Smith surrendered on May 26 (officially signed June 2). The last battle of the American Civil War was the Battle of Palmito Ranch in Texas on May 12 and 13. The last significant Confederate active force to surrender was the Confederate allied Cherokee Brigadier General Stand Watie and his Indian soldiers on June 23. The last Confederate surrender occurred on November 6, 1865, when the Confederate warship CSS Shenandoah surrendered at Liverpool, England. President Johnson formally declared the end of the war on August 20, 1866."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__62020_158262||2||When did Jefferson Davis end his fight in the Mexican-American war?||w032378,w013378,w089551",
+    "question_id": "2hop__62020_158262",
+    "hop": 2,
+    "question": "When did Jefferson Davis end his fight in the Mexican-American war?",
+    "passages": [
+      {
+        "title": "Jefferson Davis",
+        "text": "Davis was born in Fairview, Kentucky, to a moderately prosperous farmer, the youngest of ten children. He grew up in Wilkinson County, Mississippi, and also lived in Louisiana. His eldest brother Joseph Emory Davis secured the younger Davis's appointment to the United States Military Academy. After graduating, Jefferson Davis served six years as a lieutenant in the United States Army. He fought in the Mexican\u2013American War (1846\u20131848), as the colonel of a volunteer regiment. Before the American Civil War, he operated a large cotton plantation in Mississippi, which his brother Joseph gave him, and owned as many as 113 slaves. Although Davis argued against secession in 1858, he believed that states had an unquestionable right to leave the Union."
+      },
+      {
+        "title": "Mexican\u2013American War",
+        "text": "The Mexican -- American War, also known as the Mexican War and in Mexico the American intervention in Mexico, was an armed conflict between the United States of America and the United Mexican States (Mexico) from 1846 to 1848. It followed in the wake of the 1845 American annexation of the independent Republic of Texas, which Mexico still considered its northeastern province and a part of its territory after its de facto secession in the 1836 Texas Revolution a decade earlier."
+      },
+      {
+        "title": "Jefferson Davis",
+        "text": "Jefferson Finis Davis (June 3, 1808 -- December 6, 1889) was an American politician who served as the only President of the Confederate States from 1861 to 1865. As a member of the Democratic Party, he represented Mississippi in the United States Senate and the House of Representatives prior to switching allegiance to the Confederacy. He was appointed as the United States Secretary of War, serving from 1853 to 1857, under President Franklin Pierce."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__8347_8311||1||Under whom was the chapter house built?||w086815,w077662,w061836",
+    "question_id": "2hop__8347_8311",
+    "hop": 1,
+    "question": "Under whom was the chapter house built?",
+    "passages": [
+      {
+        "title": "Westminster Abbey",
+        "text": "The chapter house was built concurrently with the east parts of the abbey under Henry III, between about 1245 and 1253. It was restored by Sir George Gilbert Scott in 1872. The entrance is approached from the east cloister walk and includes a double doorway with a large tympanum above."
+      },
+      {
+        "title": "Westminster Abbey",
+        "text": "The chapter house has an original mid-13th-century tiled pavement. A door within the vestibule dates from around 1050 and is believed to be the oldest in England.[citation needed] The exterior includes flying buttresses added in the 14th century and a leaded tent-lantern roof on an iron frame designed by Scott. The Chapter house was originally used in the 13th century by Benedictine monks for daily meetings. It later became a meeting place of the King's Great Council and the Commons, predecessors of Parliament."
+      },
+      {
+        "title": "Wedderburn Castle",
+        "text": "Wedderburn Castle is the historic family seat of the Home of Wedderburn family, cadets of the Home family (today Earls of Home). It was designed and constructed 1771\u20135 by the famous architect brothers Robert Adam and James Adam, with the work superintendent being James Nisbet, for Patrick Home of Billie, who had already completed Paxton House (using James Adam and Nisbet, with Robert Adam doing the interiors ). With battlemented three-storey elevations in the typical Adam Castle style, the apparent symmetry of Wedderburn Castle conceals a rectangular courtyard, originally filled by the 17th-century (or earlier) tower house, also known as Wedderburn Castle, of which only a heraldic panel remains. It was demolished in the early 19th century, leaving the courtyard accessed through an archway at the back."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__8347_8311||2||When was Henry III crowned?||w086806,w089001,w086898",
+    "question_id": "2hop__8347_8311",
+    "hop": 2,
+    "question": "When was Henry III crowned?",
+    "passages": [
+      {
+        "title": "Westminster Abbey",
+        "text": "Since the coronations in 1066 of both King Harold and William the Conqueror, coronations of English and British monarchs were held in the abbey. In 1216, Henry III was unable to be crowned in London when he first came to the throne, because the French prince Louis had taken control of the city, and so the king was crowned in Gloucester Cathedral. This coronation was deemed by the Pope to be improper, and a further coronation was held in the abbey on 17 May 1220. The Archbishop of Canterbury is the traditional cleric in the coronation ceremony.[citation needed]"
+      },
+      {
+        "title": "Napoleon",
+        "text": "Napoleon's coronation took place on December 2, 1804. Two separate crowns were brought for the ceremony: a golden laurel wreath recalling the Roman Empire and a replica of Charlemagne's crown. Napoleon entered the ceremony wearing the laurel wreath and kept it on his head throughout the proceedings. For the official coronation, he raised the Charlemagne crown over his own head in a symbolic gesture, but never placed it on top because he was already wearing the golden wreath. Instead he placed the crown on Josephine's head, the event commemorated in the officially sanctioned painting by Jacques-Louis David. Napoleon was also crowned King of Italy, with the Iron Crown of Lombardy, at the Cathedral of Milan on May 26, 1805. He created eighteen Marshals of the Empire from amongst his top generals to secure the allegiance of the army."
+      },
+      {
+        "title": "Coronation of the British monarch",
+        "text": "The Anglo-Saxon monarchs used various locations for their coronations, including Bath, Kingston upon Thames, London, and Winchester. The last Anglo-Saxon monarch, Harold II, was crowned at Westminster Abbey in 1066; the location was preserved for all future coronations. When London was under the control of rebels, Henry III was crowned at Gloucester in 1216; he later chose to have a second coronation at Westminster in 1220. Two hundred years later, Henry VI also had two coronations; as king of England in London in 1429, and as king of France in Paris in 1431."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__16632_110014||1||Who described the use of bitumen and pitch to tar ships?||w028589,w091054,w091056",
+    "question_id": "2hop__16632_110014",
+    "hop": 1,
+    "question": "Who described the use of bitumen and pitch to tar ships?",
+    "passages": [
+      {
+        "title": "Asphalt",
+        "text": "The terms asphalt and bitumen are often used interchangeably to mean both natural and manufactured forms of the substance. In American English, asphalt (or asphalt cement) is the carefully refined residue from the distillation process of selected crude oils. Outside the United States, the product is often called bitumen. Geologists often prefer the term bitumen. Common usage often refers to various forms of asphalt/bitumen as \"tar\", such as at the La Brea Tar Pits. Another archaic term for asphalt/bitumen is \"pitch\"."
+      },
+      {
+        "title": "Asphalt",
+        "text": "One hundred years after the fall of Constantinople in 1453, Pierre Belon described in his work Observations in 1553 that pissasphalto, a mixture of pitch and bitumen, was used in Dubrovnik for tarring of ships from where it was exported to a market place in Venice where it could be bought by anyone. An 1838 edition of Mechanics Magazine cites an early use of asphalt in France. A pamphlet dated 1621, by \"a certain Monsieur d'Eyrinys, states that he had discovered the existence (of asphaltum) in large quantities in the vicinity of Neufchatel\", and that he proposed to use it in a variety of ways \u2013 \"principally in the construction of air-proof granaries, and in protecting, by means of the arches, the water-courses in the city of Paris from the intrusion of dirt and filth\", which at that time made the water unusable. \"He expatiates also on the excellence of this material for forming level and durable terraces\" in palaces, \"the notion of forming such terraces in the streets not one likely to cross the brain of a Parisian of that generation\". But it was generally neglected in France until the revolution of 1830. Then, in the 1830s, there was a surge of interest, and asphalt became widely used \"for pavements, flat roofs, and the lining of cisterns, and in England, some use of it had been made of it for similar purposes\". Its rise in Europe was \"a sudden phenomenon\", after natural deposits were found \"in France at Osbann (BasRhin), the Parc (l'Ain) and the Puy-de-la-Poix (Puy-de-Dome)\", although it could also be made artificially. One of the earliest uses in France was the laying of about 24,000 square yards of Seyssel asphalt at the Place de la Concorde in 1835."
+      },
+      {
+        "title": "Asphalt",
+        "text": "The first British patent for the use of asphalt/bitumen was 'Cassell's patent asphalte or bitumen' in 1834. Then on 25 November 1837, Richard Tappin Claridge patented the use of Seyssel asphalt (patent #7849), for use in asphalte pavement, having seen it employed in France and Belgium when visiting with Frederick Walter Simms, who worked with him on the introduction of asphalt to Britain. Dr T. Lamb Phipson writes that his father, Samuel Ryland Phipson, a friend of Claridge, was also \"instrumental in introducing the asphalte pavement (in 1836)\". Indeed, mastic pavements had been previously employed at Vauxhall by a competitor of Claridge, but without success."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__16632_110014||2||The date of birth for Pierre Belon is what?||w091057,w057284,w086257",
+    "question_id": "2hop__16632_110014",
+    "hop": 2,
+    "question": "The date of birth for Pierre Belon is what?",
+    "passages": [
+      {
+        "title": "Pierre Belon",
+        "text": "Pierre Belon (1517\u20131564) was a French traveler, naturalist, writer and diplomat. Like many others of the Renaissance period, he studied and wrote on a range of topics including ichthyology, ornithology, botany, comparative anatomy, architecture and Egyptology. He is sometimes known as Pierre Belon du Mans, or, in the Latin in which his works appeared, as Petrus Bellonius Cenomanus. Ivan Pavlov called him the \"prophet of comparative anatomy\"."
+      },
+      {
+        "title": "Pierre Billon (director)",
+        "text": "Pierre Billon (born Saint-Hippolyte-du-Fort, 7 February 1901 \u2013 died Paris, 31 August 1981) was a French film director and screenwriter. In 1952 he served on the jury of the Cannes Festival."
+      },
+      {
+        "title": "Jean-Pierre Bel",
+        "text": "Jean-Pierre Bel (born 30 December 1951) is a French retired politician who served as President of the Senate from 2011 to 2014. From the Ari\u00e8ge department, Bel is a member of the Socialist Party; he was elected to the Senate in September 1998 and re-elected in September 2008. Bel was President of the Socialist Group in the Senate from 2004 to 2011."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__73615_42173||1||who abolished the dual system of government in bengal||w005148,w089901,w034467",
+    "question_id": "2hop__73615_42173",
+    "hop": 1,
+    "question": "who abolished the dual system of government in bengal",
+    "passages": [
+      {
+        "title": "Partition of Bengal (1905)",
+        "text": "Due to these political protests, the two parts of Bengal were reunited on 12 December 1911. A new partition which divided the province on linguistic, rather than religious grounds followed, with the Hindi, Oriya and Assamese areas separated to form separate administrative units: Bihar and Orissa Province was created to the west, and Assam Province to the east. The administrative capital of British India was moved from Calcutta to New Delhi as well."
+      },
+      {
+        "title": "Nawabs of Bengal and Murshidabad",
+        "text": "The break - up of the centralised Mughal empire by 1750, led to the creation of numerous semi-independent kingdoms (all provinces of the former Mughal empire). Nawab Siraj ud - Daulah was defeated by the British forces of Sir Robert Clive in the Battle of Plassey in 1757. Thereafter the Nawab of Bengal became a ``puppet ruler ''depending on military support from British East India company to secure their throne. Siraj - ud - Daulah was replaced by Mir Jaffer. He was personally led to the throne by Robert Clive, after triumph of the British in the battle. He briefly tried to re-assert his power by allying with the Dutch, but this plan was ended by the Battle of Chinsurah. After the defeat at Battle of Buxar and grant of the Diwani (revenue collection) of Bengal by the then Mughal Emperor Shah Alam II, to the British East India Company in August 1765 and the appointment of Warren Hastings by the East India Company as their first Governor General of Bengal in 1773, the Nawabs authority became restricted. By 1773, British East India company asserted much authority and formed the Bengal Presidency over areas ruled by the Nawabs i.e. the Bengal subah, along with some other regions and abolished the system of Dual Government. In 1793 (during Nawab Mubarak ud - Daulah's reign), the Nizamat (military power, civil and criminal justice) was abolished, British East India company thus annexed this former Mughal province as part of their empire and took complete control of the region, and the Nawabs of Bengal became mere pensioners of the British East India Company. All the Diwan offices except the Diwan Ton were also abolished."
+      },
+      {
+        "title": "History of Bangladesh",
+        "text": "Following the decline of the Mughal Empire in the early 1700s, Bengal became a semi-independent state under the Nawabs of Bengal, before it was conquered by the British East India Company at the Battle of Plassey in 1757, directly contributing to the Industrial Revolution in Britain and to deindustrialization and famines in Bengal. The Bengali city of Calcutta served as the capital city of British India up until the early 20th century."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__73615_42173||2||When was Warren Hastings established?||w020652,w095066,w030301",
+    "question_id": "2hop__73615_42173",
+    "hop": 2,
+    "question": "When was Warren Hastings established?",
+    "passages": [
+      {
+        "title": "Warren Hastings",
+        "text": "Warren Hastings (6 December 1732\u00a0\u2013 22 August 1818), an English statesman, was the first Governor of the Presidency of Fort William (Bengal), the head of the Supreme Council of Bengal, and thereby the first \"de facto\" Governor-General of India from 1774 to 1785. In 1787, he was accused of corruption and impeached, but after a long trial, he was acquitted in 1795. He was made a Privy Counsellor in 1814."
+      },
+      {
+        "title": "Impeachment of Warren Hastings",
+        "text": "The impeachment of Warren Hastings was a failed attempt between 1788 and 1795 to impeach the first Governor - General of India in the Parliament of Great Britain. Hastings was accused of misconduct during his time in Calcutta particularly relating to mismanagement and personal corruption. The prosecution was led by Edmund Burke and became a wider debate about the role of the East India Company and the expanding empire in India."
+      },
+      {
+        "title": "Warren H. Hayes",
+        "text": "Warren Howard Hayes (1847\u20131899) was a leading designer of churches in the United States and Canada during the late 19th century. Hayes' work holds a significant place in its association with the \"Social Gospel\" movement. He is credited with some of the earliest use of the \"diagonal auditorium\" plan and the vast majority of his churches uncovered to date are centered on the diagonal auditorium design with fan shaped pew arrangements and, to assure excellent acoustics, the seating sloping toward the pulpit and domed ceilings. As noted at the opening of the Rockville Ct. Congregational Church:"
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__73615_42173||2||When was Warren Hastings established?||w020652,w089913,w027462",
+    "question_id": "2hop__73615_42173",
+    "hop": 2,
+    "question": "When was Warren Hastings established?",
+    "passages": [
+      {
+        "title": "Warren Hastings",
+        "text": "Warren Hastings (6 December 1732\u00a0\u2013 22 August 1818), an English statesman, was the first Governor of the Presidency of Fort William (Bengal), the head of the Supreme Council of Bengal, and thereby the first \"de facto\" Governor-General of India from 1774 to 1785. In 1787, he was accused of corruption and impeached, but after a long trial, he was acquitted in 1795. He was made a Privy Counsellor in 1814."
+      },
+      {
+        "title": "Modern history",
+        "text": "The development of New Imperialism saw the conquest of nearly all eastern hemisphere territories by colonial powers. The commercial colonization of India commenced in 1757, after the Battle of Plassey, when the Nawab of Bengal surrendered his dominions to the British East India Company, in 1765, when the Company was granted the diwani, or the right to collect revenue, in Bengal and Bihar, or in 1772, when the Company established a capital in Calcutta, appointed its first Governor-General, Warren Hastings, and became directly involved in governance."
+      },
+      {
+        "title": "History of the rupee",
+        "text": "Sher Shah Suri, during his five - year rule from 1540 to 1545, set up a new civic and military administration and issued a coin of silver, weighing 178 grains, which was termed the Rupiya. The silver coin remained in use during the Mughal period, Maratha era as well as in British India. Among the earliest issues of paper rupees include the Bank of Hindostan (1770 -- 1832), the General Bank of Bengal and Bihar (1773 -- 75, established by Warren Hastings), and the Bengal Bank (1784 -- 91)."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__799936_20273||1||For \"The First Blast of the Trumpet Against the Monstruous Regiment of Women\", identify the following: author.||w087197,w099313,w101468",
+    "question_id": "2hop__799936_20273",
+    "hop": 1,
+    "question": "For \"The First Blast of the Trumpet Against the Monstruous Regiment of Women\", identify the following: author.",
+    "passages": [
+      {
+        "title": "The First Blast of the Trumpet Against the Monstruous Regiment of Women",
+        "text": "The First Blast of the Trumpet Against the Monstruous Regiment of Women is a polemical work by the Scottish reformer John Knox, published in 1558. It attacks female monarchs, arguing that rule by females is contrary to the Bible."
+      },
+      {
+        "title": "Harriet Arbuthnot",
+        "text": "Born into the periphery of the British aristocracy and married to a politician and member of the establishment, she was perfectly placed to meet all the key figures of the Regency and late Napoleonic eras. Recording meetings and conversations often verbatim, she has today become the \"Mrs. Arbuthnot\" quoted in many biographies and histories of the era. Her observations and memories of life within the British establishment are not confined to individuals but document politics, great events and daily life with an equal attention to detail, providing historians with a clear picture of the events described. Her diaries were themselves finally published in 1950 as The Journal of Mrs Arbuthnot."
+      },
+      {
+        "title": "In Dubious Battle",
+        "text": "In Dubious Battle is a novel by John Steinbeck, written in 1936. The central figure of the story is an activist attempting to organize abused laborers in order to gain fair wages and working conditions."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__799936_20273||2||What year did John Knox past away?||w083084,w054604,w087215",
+    "question_id": "2hop__799936_20273",
+    "hop": 2,
+    "question": "What year did John Knox past away?",
+    "passages": [
+      {
+        "title": "John Knox (British Army officer)",
+        "text": "John Knox (died 8 February 1778) was an officer in the British Army who took part in the Austrian War of Succession and the Seven Years' War. He served in North America between 1757 and 1760 and is notable for providing historians with the most complete account of these campaigns. Knox narrowly avoided being killed in 1759 when a French soldier's musket twice misfired, and he went on to fight in the Battle of the Plains of Abraham, where he performed in one of the most devastating volleys in military history. Knox also took part in the Battle of Sainte Foy and was present when Montreal surrendered on the 8 September 1760."
+      },
+      {
+        "title": "John Knox House",
+        "text": "John Knox House, popularly known as \"John Knox's House\", is a historic house in Edinburgh, Scotland, reputed to have been owned and lived in by Protestant reformer John Knox during the 16th century. Although his name became associated with the house, he appears to have lived in Warriston Close where a plaque indicates the approximate site of his actual residence."
+      },
+      {
+        "title": "Margaret Knox",
+        "text": "Margaret Knox (n\u00e9e Stewart; 1547 \u2013 after 1612) was a Scottish noblewoman and the second wife of Scottish reformer John Knox, whom she married when she was 17 years old and he 54. The marriage caused consternation from Mary, Queen of Scots, as the couple had married without having obtained royal consent."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__500379_126537||1||For \"Burroughs Corporation\", identify the following: followed by.||w077273,w038270,w077270",
+    "question_id": "2hop__500379_126537",
+    "hop": 1,
+    "question": "For \"Burroughs Corporation\", identify the following: followed by.",
+    "passages": [
+      {
+        "title": "Burroughs: The Movie",
+        "text": "Burroughs: The Movie is a 1983 documentary film directed by Howard Brookner about the beat generation writer William S. Burroughs."
+      },
+      {
+        "title": "H. T. Hackney Company",
+        "text": "The H. T. Hackney Company is an American wholesale grocery distribution firm headquartered in Knoxville, Tennessee. Founded in 1891, the company has grown over the years to become one of the largest grocery wholesalers in the nation, with operations covering much of the Eastern United States. H. T. Hackney employs over 3,400 people, and distributes over 30,000 different items to over 20,000 locations in 21 states. Its current Chairman and CEO is William B. Sansom."
+      },
+      {
+        "title": "Running with Scissors (memoir)",
+        "text": "Running with Scissors is a 2002 memoir by American writer Augusten Burroughs. The book tells the story of Burroughs's bizarre childhood life after his mother, a chain-smoking aspiring poet, sent him to live with her psychiatrist. \"Running with Scissors\" spent eight weeks on the \"New York Times\" bestseller list."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__500379_126537||1||For \"Burroughs Corporation\", identify the following: followed by.||w095820,w077271,w089575",
+    "question_id": "2hop__500379_126537",
+    "hop": 1,
+    "question": "For \"Burroughs Corporation\", identify the following: followed by.",
+    "passages": [
+      {
+        "title": "Robert Smallwood",
+        "text": "Smallwood moved to New Orleans where he worked for Burroughs Corporation (later Unisys after a merger with Sperry) implementing mainframe computer and document management systems for commercial banks and the Federal Reserve Bank branch in New Orleans. Later he worked for Wang Laboratories where he implemented some of the first commercially available document imaging systems, and law firm software."
+      },
+      {
+        "title": "Unisys",
+        "text": "Unisys was formed in 1986 through the merger of mainframe corporations Sperry and Burroughs, with Burroughs buying Sperry for $4.8 billion. The name was chosen from over 31,000 submissions in an internal competition when Christian L Machen submitted the word \"Unisys\" which was composed of parts of the words \"united\", \"information\" and \"systems\"."
+      },
+      {
+        "title": "The Following",
+        "text": "The Following is an American crime thriller television series created by Kevin Williamson, and jointly produced by Outerbanks Entertainment and Warner Bros. Television."
+      }
+    ],
+    "reason": "p5_hop1_recovery"
+  },
+  {
+    "context_key": "2hop__39420_39345||1||Who was the president of Notre Dame in 2012?||w094406,w094409,w094407",
+    "question_id": "2hop__39420_39345",
+    "hop": 1,
+    "question": "Who was the president of Notre Dame in 2012?",
+    "passages": [
+      {
+        "title": "Edward Malloy",
+        "text": "The Rev. Edward Aloysius Malloy, C.S.C. (born May 3, 1941), nicknamed \"Monk\", served from 1987 to 2005 as the 16th president of the University of Notre Dame."
+      },
+      {
+        "title": "University of Notre Dame",
+        "text": "Since 2005, Notre Dame has been led by John I. Jenkins, C.S.C., the 17th president of the university. Jenkins took over the position from Malloy on July 1, 2005. In his inaugural address, Jenkins described his goals of making the university a leader in research that recognizes ethics and building the connection between faith and studies. During his tenure, Notre Dame has increased its endowment, enlarged its student body, and undergone many construction projects on campus, including Compton Family Ice Arena, a new architecture hall, additional residence halls, and the Campus Crossroads, a $400m enhancement and expansion of Notre Dame Stadium."
+      },
+      {
+        "title": "University of Notre Dame",
+        "text": "The Rev. John J. Cavanaugh, C.S.C. served as president from 1946 to 1952. Cavanaugh's legacy at Notre Dame in the post-war years was devoted to raising academic standards and reshaping the university administration to suit it to an enlarged educational mission and an expanded student body and stressing advanced studies and research at a time when Notre Dame quadrupled in student census, undergraduate enrollment increased by more than half, and graduate student enrollment grew fivefold. Cavanaugh also established the Lobund Institute for Animal Studies and Notre Dame's Medieval Institute. Cavanaugh also presided over the construction of the Nieuwland Science Hall, Fisher Hall, and the Morris Inn, as well as the Hall of Liberal Arts (now O'Shaughnessy Hall), made possible by a donation from I.A. O'Shaughnessy, at the time the largest ever made to an American Catholic university. Cavanaugh also established a system of advisory councils at the university, which continue today and are vital to the university's governance and development"
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__39420_39345||2||When did John I. Jenkins become the president of Notre Dame?||w094409,w094407,w064346",
+    "question_id": "2hop__39420_39345",
+    "hop": 2,
+    "question": "When did John I. Jenkins become the president of Notre Dame?",
+    "passages": [
+      {
+        "title": "University of Notre Dame",
+        "text": "Since 2005, Notre Dame has been led by John I. Jenkins, C.S.C., the 17th president of the university. Jenkins took over the position from Malloy on July 1, 2005. In his inaugural address, Jenkins described his goals of making the university a leader in research that recognizes ethics and building the connection between faith and studies. During his tenure, Notre Dame has increased its endowment, enlarged its student body, and undergone many construction projects on campus, including Compton Family Ice Arena, a new architecture hall, additional residence halls, and the Campus Crossroads, a $400m enhancement and expansion of Notre Dame Stadium."
+      },
+      {
+        "title": "University of Notre Dame",
+        "text": "The Rev. John J. Cavanaugh, C.S.C. served as president from 1946 to 1952. Cavanaugh's legacy at Notre Dame in the post-war years was devoted to raising academic standards and reshaping the university administration to suit it to an enlarged educational mission and an expanded student body and stressing advanced studies and research at a time when Notre Dame quadrupled in student census, undergraduate enrollment increased by more than half, and graduate student enrollment grew fivefold. Cavanaugh also established the Lobund Institute for Animal Studies and Notre Dame's Medieval Institute. Cavanaugh also presided over the construction of the Nieuwland Science Hall, Fisher Hall, and the Morris Inn, as well as the Hall of Liberal Arts (now O'Shaughnessy Hall), made possible by a donation from I.A. O'Shaughnessy, at the time the largest ever made to an American Catholic university. Cavanaugh also established a system of advisory councils at the university, which continue today and are vital to the university's governance and development"
+      },
+      {
+        "title": "University of Notre Dame",
+        "text": "As of 2012[update] research continued in many fields. The university president, John Jenkins, described his hope that Notre Dame would become \"one of the pre\u2013eminent research institutions in the world\" in his inaugural address. The university has many multi-disciplinary institutes devoted to research in varying fields, including the Medieval Institute, the Kellogg Institute for International Studies, the Kroc Institute for International Peace studies, and the Center for Social Concerns. Recent research includes work on family conflict and child development, genome mapping, the increasing trade deficit of the United States with China, studies in fluid mechanics, computational science and engineering, and marketing trends on the Internet. As of 2013, the university is home to the Notre Dame Global Adaptation Index which ranks countries annually based on how vulnerable they are to climate change and how prepared they are to adapt."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__539184_119915||1||For \"Ibn Abbad al-Rundi\", identify the following: place of birth.||w088045,w068375,w018125",
+    "question_id": "2hop__539184_119915",
+    "hop": 1,
+    "question": "For \"Ibn Abbad al-Rundi\", identify the following: place of birth.",
+    "passages": [
+      {
+        "title": "Ibn Abbad al-Rundi",
+        "text": "Ibn Abbad al-Rundi (in full, Abu 'abd Allah Muhammad Ibn Abi Ishaq Ibrahim An-nafzi Al-himyari Ar-rundi) (1333\u20131390) was one of the leading Sufi theologians of his time who was born in Ronda. Attracted to Morocco by the famous madrasahs, Ibn Abbad emigrated there at an early age. He spent most of his life in Morocco, living in different cities (Sal\u00e9, Marrakesh, Fes...), and was buried in Bab al-Futuh (south-eastern gate) cemetery in Fes."
+      },
+      {
+        "title": "Ahmed al-Ghamdi",
+        "text": "Ghamdi was born in Saudi Arabia in 1979. He dropped out of school to fight in Chechnya and was probably sent to train in al-Qaeda camps in Afghanistan where he would be chosen by Osama bin Laden to participate in the terrorist attacks in America."
+      },
+      {
+        "title": "Kad Merad",
+        "text": "Kad Merad was born in Sidi Bel Abb\u00e8s, Algeria, on 27 March 1964 to an Algerian father and a French mother."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__539184_119915||2||In which year Taifa of Ronda ceased to exist?||w088030,w088022,w088029",
+    "question_id": "2hop__539184_119915",
+    "hop": 2,
+    "question": "In which year Taifa of Ronda ceased to exist?",
+    "passages": [
+      {
+        "title": "Taifa of Ronda",
+        "text": "The Taifa of Ronda was a medieval Berber taifa kingdom centered in Moorish al-Andalus in what is now southern Spain. It existed from 1039 to 1065. The taifa was ruled by a family from the Berber Banu Ifran tribe of North Africa. Its capital was the city of Ronda. From 1065 until 1091, the taifa was under the control of the Taifa of Seville, led by Abbad II al-Mu'tadid."
+      },
+      {
+        "title": "Taifa of Alpuente",
+        "text": "The Taifa of Alpuente was a medieval Berber taifa kingdom that existed from around 1009 to 1106 created following the end of the Caliphate of C\u00f3rdoba in the Iberian Peninsula in 1010. It was ruled by the Kutama Berber family of the Ban\u016b Q\u0101sim."
+      },
+      {
+        "title": "Taifa of M\u00e9rtola",
+        "text": "The Taifa of M\u00e9rtola was a medieval Moorish taifa that existed in what is now southeastern Portugal. It existed during three distinct periods: from 1033 to 1044, from 1144 to 1145, and from 1146 to 1151. From 1044 until 1091 it was under the forcible control of the Taifa of Seville, by Abbad II al-Mu'tadid. Its short-lived history ended in 1151, when it was finally conquered by the Almohad Caliphate."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__103889_86452||1||Where was Zaw Win Thet from?||w101194,w029419,w017937",
+    "question_id": "2hop__103889_86452",
+    "hop": 1,
+    "question": "Where was Zaw Win Thet from?",
+    "passages": [
+      {
+        "title": "Zaw Win Thet",
+        "text": "Zaw Win Thet (born 1 March 1991 in Kyonpyaw, Pathein District, Ayeyarwady Division, Myanmar) is a Burmese runner who competed in the 400 m event at the 2012 Summer Olympics. He was the flag bearer of Myanmar sports team at the opening ceremony."
+      },
+      {
+        "title": "Dewald Louw",
+        "text": "Dewald Louw (born 18 June 1986 in Bloemfontein) is the winner of the first season of The Afrikaans KykNET Idols in South Africa."
+      },
+      {
+        "title": "Aung Thet Mann",
+        "text": "Aung Thet Mann (, ; born 19 June 1977), also known as Shwe Mann Ko Ko (), is a Burmese businessman and currently CEO of Ayer Shwe Wah, a major Burmese company. Aung Thet Mann's father is Shwe Mann, a former military general and Speaker of the Pyithu Hluttaw. He graduated from the Yangon Institute of Economics. Aung Thet Mann is married to Khin Hnin Thandar."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__103889_86452||2||when did burma change its name to Kyonpyaw, Pathein District, Ayeyarwady Division, Myanmar||w045486,w099968,w066215",
+    "question_id": "2hop__103889_86452",
+    "hop": 2,
+    "question": "when did burma change its name to Kyonpyaw, Pathein District, Ayeyarwady Division, Myanmar",
+    "passages": [
+      {
+        "title": "Names of Myanmar",
+        "text": "The official English name was changed by the country's government from the ``Union of Burma ''to the`` Union of Myanmar'' in 1989, and still later to the ``Republic of the Union of Myanmar '', which since then has been the subject of controversies and mixed incidences of adoption."
+      },
+      {
+        "title": "Myanmar",
+        "text": "In 1988, unrest over economic mismanagement and political oppression by the government led to widespread pro-democracy demonstrations throughout the country known as the 8888 Uprising. Security forces killed thousands of demonstrators, and General Saw Maung staged a coup d'\u00e9tat and formed the State Law and Order Restoration Council (SLORC). In 1989, SLORC declared martial law after widespread protests. The military government finalised plans for People's Assembly elections on 31 May 1989. SLORC changed the country's official English name from the \"Socialist Republic of the Union of Burma\" to the \"Union of Myanmar\" in 1989."
+      },
+      {
+        "title": "Pathum Thani Province",
+        "text": "The city dates back to a settlement founded by Mon migrating from Mottama (Thai: \u0e40\u0e21\u0e32\u0e30\u0e15\u0e30\u0e21\u0e30) in Myanmar around 1650. The original name was \"Sam Khok\". In 1815 King Rama II visited the city and the citizens offered him many lotus flowers, which prompted the king to rename the city \"Pathum Thani\", meaning \"the lotus flower town\"."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__103889_86452||2||when did burma change its name to Kyonpyaw, Pathein District, Ayeyarwady Division, Myanmar||w045486,w099968,w001237",
+    "question_id": "2hop__103889_86452",
+    "hop": 2,
+    "question": "when did burma change its name to Kyonpyaw, Pathein District, Ayeyarwady Division, Myanmar",
+    "passages": [
+      {
+        "title": "Names of Myanmar",
+        "text": "The official English name was changed by the country's government from the ``Union of Burma ''to the`` Union of Myanmar'' in 1989, and still later to the ``Republic of the Union of Myanmar '', which since then has been the subject of controversies and mixed incidences of adoption."
+      },
+      {
+        "title": "Myanmar",
+        "text": "In 1988, unrest over economic mismanagement and political oppression by the government led to widespread pro-democracy demonstrations throughout the country known as the 8888 Uprising. Security forces killed thousands of demonstrators, and General Saw Maung staged a coup d'\u00e9tat and formed the State Law and Order Restoration Council (SLORC). In 1989, SLORC declared martial law after widespread protests. The military government finalised plans for People's Assembly elections on 31 May 1989. SLORC changed the country's official English name from the \"Socialist Republic of the Union of Burma\" to the \"Union of Myanmar\" in 1989."
+      },
+      {
+        "title": "Myanmar Airways International",
+        "text": "The airline was founded by the government before independence in 1946 as Union of Burma Airways. It initially operated domestic services only. International services were added in 1950. The name was changed to Burma Airways in December 1972, and then to Myanma Airways on April 1, 1989, following the renaming of the country from Burma to Myanmar. International services were transferred to Myanmar Airways International, which was set up in 1993."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__516918_126537||1||For \"Sperry Corporation\", identify the following: followed by.||w095815,w077271,w041705",
+    "question_id": "2hop__516918_126537",
+    "hop": 1,
+    "question": "For \"Sperry Corporation\", identify the following: followed by.",
+    "passages": [
+      {
+        "title": "Sperry Top-Sider",
+        "text": "Sperry or Sperry Top - Sider is the original American brand of boat shoe designed in 1935 by Paul A. Sperry, older brother of writer and illustrator Armstrong Sperry, whose books often featured a sailing theme. Sperrys, or Top - Siders, were the first boat shoes introduced into the boating and footwear markets. Today the Sperry brand is owned by Wolverine World Wide and is headquartered in Waltham, Massachusetts."
+      },
+      {
+        "title": "Unisys",
+        "text": "Unisys was formed in 1986 through the merger of mainframe corporations Sperry and Burroughs, with Burroughs buying Sperry for $4.8 billion. The name was chosen from over 31,000 submissions in an internal competition when Christian L Machen submitted the word \"Unisys\" which was composed of parts of the words \"united\", \"information\" and \"systems\"."
+      },
+      {
+        "title": "Unisys",
+        "text": "Unisys was formed in 1986 through the merger of mainframe corporations Sperry and Burroughs, with Burroughs buying Sperry for $4.8 billion. The name was chosen from over 31,000 submissions in an internal competition when Christian L Machen submitted the word \"Unisys\" which was composed of parts of the words united, information and systems.The merger was the largest in the computer industry at the time and made Unisys the second largest computer company with annual revenue of $10.5 billion. At the time of the merger, Unisys had approximately 120,000 employees. Michael Blumenthal became CEO and Chairman after the merger and resigned in 1990 after several years of losses. James Unruh (formerly of Memorex and Honeywell) became the new CEO and Chairman after Blumenthal's departure and continued in that role until 1997, when Larry Weinbach of Arthur Andersen became the new CEO. By 1997, layoffs had reduced world-wide employee count to approximately 30,000.In addition to hardware, both Burroughs and Sperry had a history of working on U.S. government contracts. Unisys continues to provide hardware, software, and services to various government agencies.Soon after the merger, the market for proprietary mainframe-class systems\u2014the mainstream product of Unisys and its competitors such as IBM\u2014began a long-term decline that continues, at a lesser rate, today.  In response, Unisys made the strategic decision to shift into high-end servers (e.g., 32 processor Windows Servers), as well as information technology (IT) services such as systems integration, outsourcing, and related technical services, while holding onto the profitable revenue stream from maintaining its installed base of proprietary mainframe hardware and applications."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__516918_126537||2||In what year did 1986 first exist?||w078344,w060873,w100087",
+    "question_id": "2hop__516918_126537",
+    "hop": 2,
+    "question": "In what year did 1986 first exist?",
+    "passages": [
+      {
+        "title": "Melbourne",
+        "text": "The decade began with the Melbourne International Exhibition in 1880, held in the large purpose-built Exhibition Building. In 1880 a telephone exchange was established and in the same year the foundations of St Paul's, were laid; in 1881 electric light was installed in the Eastern Market, and in the following year a generating station capable of supplying 2,000 incandescent lamps was in operation. In 1885 the first line of the Melbourne cable tramway system was built, becoming one of the worlds most extensive systems by 1890."
+      },
+      {
+        "title": "1986 FIFA World Cup",
+        "text": "The 1986 FIFA World Cup, the 13th FIFA World Cup, was held in Mexico from 31 May to 29 June 1986. The tournament was the second to feature a 24-team format. With European nations not allowed to host after the previous World Cup in Spain, Colombia had been originally chosen to host the competition by FIFA but, largely due to economic reasons, was not able to do so and officially resigned in 1982. Mexico was selected as the new host in May 1983, thus becoming the first country to host the World Cup more than once. This was the third FIFA World Cup tournament in succession that was hosted by a Spanish-speaking country, after Argentina 1978, and Spain 1982."
+      },
+      {
+        "title": "1986 FIFA World Cup",
+        "text": "The 1986 FIFA World Cup, the 13th FIFA World Cup, was held in Mexico from 31 May to 29 June 1986. The tournament was the second to feature a 24 - team format. With European nations not allowed to host after the previous World Cup in Spain, Colombia had been originally chosen to host the competition by FIFA but, largely due to economic reasons, was not able to do so and officially resigned in 1982. Mexico was selected as the new host in May 1983. This was the third FIFA World Cup tournament in succession that was hosted by a Hispanophonic country, after Spain in 1982, and Argentina in 1978."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__516918_126537||2||In what year did 1986 first exist?||w060873,w100087,w002781",
+    "question_id": "2hop__516918_126537",
+    "hop": 2,
+    "question": "In what year did 1986 first exist?",
+    "passages": [
+      {
+        "title": "1986 FIFA World Cup",
+        "text": "The 1986 FIFA World Cup, the 13th FIFA World Cup, was held in Mexico from 31 May to 29 June 1986. The tournament was the second to feature a 24-team format. With European nations not allowed to host after the previous World Cup in Spain, Colombia had been originally chosen to host the competition by FIFA but, largely due to economic reasons, was not able to do so and officially resigned in 1982. Mexico was selected as the new host in May 1983, thus becoming the first country to host the World Cup more than once. This was the third FIFA World Cup tournament in succession that was hosted by a Spanish-speaking country, after Argentina 1978, and Spain 1982."
+      },
+      {
+        "title": "1986 FIFA World Cup",
+        "text": "The 1986 FIFA World Cup, the 13th FIFA World Cup, was held in Mexico from 31 May to 29 June 1986. The tournament was the second to feature a 24 - team format. With European nations not allowed to host after the previous World Cup in Spain, Colombia had been originally chosen to host the competition by FIFA but, largely due to economic reasons, was not able to do so and officially resigned in 1982. Mexico was selected as the new host in May 1983. This was the third FIFA World Cup tournament in succession that was hosted by a Hispanophonic country, after Spain in 1982, and Argentina in 1978."
+      },
+      {
+        "title": "If She Knew What She Wants",
+        "text": "``If She Knew What She Wants ''Single by The Bangles from the album Different Light Released 1986 Format CD single Recorded 1985; Sunset Sound Factory Genre Pop rock Length 3: 49 Label Columbia Records Songwriter (s) Jules Shear Producer (s) David Kahne The Bangles singles chronology`` Manic Monday'' (1986) ``If She Knew What She Wants ''(1986)`` Walk Like an Egyptian'' (1986) ``Manic Monday ''(1986)`` If She Knew What She Wants'' (1986) ``Walk Like an Egyptian ''(1986) Alternative cover UK cover Music video`` If She Knew What She Wants'' on YouTube"
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__73615_20510||1||who abolished the dual system of government in bengal||w005148,w089901,w034467",
+    "question_id": "2hop__73615_20510",
+    "hop": 1,
+    "question": "who abolished the dual system of government in bengal",
+    "passages": [
+      {
+        "title": "Partition of Bengal (1905)",
+        "text": "Due to these political protests, the two parts of Bengal were reunited on 12 December 1911. A new partition which divided the province on linguistic, rather than religious grounds followed, with the Hindi, Oriya and Assamese areas separated to form separate administrative units: Bihar and Orissa Province was created to the west, and Assam Province to the east. The administrative capital of British India was moved from Calcutta to New Delhi as well."
+      },
+      {
+        "title": "Nawabs of Bengal and Murshidabad",
+        "text": "The break - up of the centralised Mughal empire by 1750, led to the creation of numerous semi-independent kingdoms (all provinces of the former Mughal empire). Nawab Siraj ud - Daulah was defeated by the British forces of Sir Robert Clive in the Battle of Plassey in 1757. Thereafter the Nawab of Bengal became a ``puppet ruler ''depending on military support from British East India company to secure their throne. Siraj - ud - Daulah was replaced by Mir Jaffer. He was personally led to the throne by Robert Clive, after triumph of the British in the battle. He briefly tried to re-assert his power by allying with the Dutch, but this plan was ended by the Battle of Chinsurah. After the defeat at Battle of Buxar and grant of the Diwani (revenue collection) of Bengal by the then Mughal Emperor Shah Alam II, to the British East India Company in August 1765 and the appointment of Warren Hastings by the East India Company as their first Governor General of Bengal in 1773, the Nawabs authority became restricted. By 1773, British East India company asserted much authority and formed the Bengal Presidency over areas ruled by the Nawabs i.e. the Bengal subah, along with some other regions and abolished the system of Dual Government. In 1793 (during Nawab Mubarak ud - Daulah's reign), the Nizamat (military power, civil and criminal justice) was abolished, British East India company thus annexed this former Mughal province as part of their empire and took complete control of the region, and the Nawabs of Bengal became mere pensioners of the British East India Company. All the Diwan offices except the Diwan Ton were also abolished."
+      },
+      {
+        "title": "History of Bangladesh",
+        "text": "Following the decline of the Mughal Empire in the early 1700s, Bengal became a semi-independent state under the Nawabs of Bengal, before it was conquered by the British East India Company at the Battle of Plassey in 1757, directly contributing to the Industrial Revolution in Britain and to deindustrialization and famines in Bengal. The Bengali city of Calcutta served as the capital city of British India up until the early 20th century."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__73615_20510||2||When was Warren Hastings chartered?||w020652,w019604,w095066",
+    "question_id": "2hop__73615_20510",
+    "hop": 2,
+    "question": "When was Warren Hastings chartered?",
+    "passages": [
+      {
+        "title": "Warren Hastings",
+        "text": "Warren Hastings (6 December 1732\u00a0\u2013 22 August 1818), an English statesman, was the first Governor of the Presidency of Fort William (Bengal), the head of the Supreme Council of Bengal, and thereby the first \"de facto\" Governor-General of India from 1774 to 1785. In 1787, he was accused of corruption and impeached, but after a long trial, he was acquitted in 1795. He was made a Privy Counsellor in 1814."
+      },
+      {
+        "title": "Kenneth Warren (politician)",
+        "text": "He was educated at Aldenham School, Midsomer Norton Grammar School, King's College London and the London School of Economics. He served as Conservative Member of Parliament for Hastings from 1970\u20131983, and as Conservative Member of Parliament for Hastings and Rye from 1983 until he retired in 1992."
+      },
+      {
+        "title": "Impeachment of Warren Hastings",
+        "text": "The impeachment of Warren Hastings was a failed attempt between 1788 and 1795 to impeach the first Governor - General of India in the Parliament of Great Britain. Hastings was accused of misconduct during his time in Calcutta particularly relating to mismanagement and personal corruption. The prosecution was led by Edmund Burke and became a wider debate about the role of the East India Company and the expanding empire in India."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__73615_20510||2||When was Warren Hastings chartered?||w020652,w089913,w095066",
+    "question_id": "2hop__73615_20510",
+    "hop": 2,
+    "question": "When was Warren Hastings chartered?",
+    "passages": [
+      {
+        "title": "Warren Hastings",
+        "text": "Warren Hastings (6 December 1732\u00a0\u2013 22 August 1818), an English statesman, was the first Governor of the Presidency of Fort William (Bengal), the head of the Supreme Council of Bengal, and thereby the first \"de facto\" Governor-General of India from 1774 to 1785. In 1787, he was accused of corruption and impeached, but after a long trial, he was acquitted in 1795. He was made a Privy Counsellor in 1814."
+      },
+      {
+        "title": "Modern history",
+        "text": "The development of New Imperialism saw the conquest of nearly all eastern hemisphere territories by colonial powers. The commercial colonization of India commenced in 1757, after the Battle of Plassey, when the Nawab of Bengal surrendered his dominions to the British East India Company, in 1765, when the Company was granted the diwani, or the right to collect revenue, in Bengal and Bihar, or in 1772, when the Company established a capital in Calcutta, appointed its first Governor-General, Warren Hastings, and became directly involved in governance."
+      },
+      {
+        "title": "Impeachment of Warren Hastings",
+        "text": "The impeachment of Warren Hastings was a failed attempt between 1788 and 1795 to impeach the first Governor - General of India in the Parliament of Great Britain. Hastings was accused of misconduct during his time in Calcutta particularly relating to mismanagement and personal corruption. The prosecution was led by Edmund Burke and became a wider debate about the role of the East India Company and the expanding empire in India."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__622637_120171||1||For \"Starship Command\", identify the following: publisher.||w095853,w031534,w097362",
+    "question_id": "2hop__622637_120171",
+    "hop": 1,
+    "question": "For \"Starship Command\", identify the following: publisher.",
+    "passages": [
+      {
+        "title": "Starship Command",
+        "text": "Acornsoft's Starship Command is a computer game released in 1983 for the BBC Micro and Acorn Electron. It was available on cassette as well as 5.25\" disc for the BBC and ROM cartridge for the Acorn Electron Plus 1 expansion module. The game was written by Peter Irvin who, along with Jeremy Smith, went on to create the complex arcade adventure \"Exile\"."
+      },
+      {
+        "title": "Master of Orion",
+        "text": "\"Master of Orion\" is a significantly expanded and refined version of the prototype/predecessor game \"Star Lords\" (not to be confused with \"Starlord\", also released by MicroProse in 1993). Steve Barcia's game development company Simtex demonstrated \"Star Lords\" to MicroProse and gaming journalist Alan Emrich who, along with Tom Hughes, assisted Barcia in refining the design to produce \"Master of Orion\"; and the game's manual thanks them for their contributions. Emrich and Hughes later wrote the strategy guide for the finished product. MicroProse published the final version of the game in 1994."
+      },
+      {
+        "title": "Star Voyager",
+        "text": "Star Voyager is an outer space shooter for the Nintendo Entertainment System. The gameplay is a first-person shooter from inside the cockpit of a spaceship. The player navigates \"sub spaces\" of a larger \"world map.\" Gameplay takes place between different subspaces."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__34734_92852||1||What nation initiated hostilities?||w074860,w049801,w017183",
+    "question_id": "2hop__34734_92852",
+    "hop": 1,
+    "question": "What nation initiated hostilities?",
+    "passages": [
+      {
+        "title": "Korean War",
+        "text": "The Korean War (in South Korean Hangul: \ud55c\uad6d\uc804\uc7c1; Hanja: \u97d3\u570b\u6230\u722d; RR: Hanguk Jeonjaeng, ``Korean War ''; in North Korean Chos\u014fn'g\u016dl: \uc870\uad6d\ud574\ubc29\uc804\uc7c1; Hancha: \u7956\u570b\u89e3\u653e\u6230\u722d; MR: Choguk haebang ch\u01d2njaeng,`` Fatherland Liberation War''; 25 June 1950 -- 27 July 1953) was a war between North Korea (with the support of China and the Soviet Union) and South Korea (with the principal support of the United States). The war began on 25 June 1950 when North Korea invaded South Korea following a series of clashes along the border. The United Nations, with the United States as the principal force, came to the aid of South Korea. China came to the aid of North Korea, and the Soviet Union also gave some assistance to the North."
+      },
+      {
+        "title": "Korean War",
+        "text": "The Korean War (in South Korean Hangul: \ud55c\uad6d\uc804\uc7c1, Hanja: \u97d3\u570b\u6230\u722d, Hanguk Jeonjaeng, \"Korean War\"; in North Korean Chosungul: \uc870\uad6d\ud574\ubc29\uc804\uc7c1, Joguk Haebang Jeonjaeng, \"Fatherland Liberation War\"; 25 June 1950 \u2013 27 July 1953)[a] was started when North Korea invaded South Korea. The United Nations, with United States as the principal force, came to aid of South Korea. China, along with assistance from Soviet Union, came to aid of North Korea. The war arose from the division of Korea at the end of World War II and from the global tensions of the Cold War that developed immediately afterwards."
+      },
+      {
+        "title": "Seven Years' War",
+        "text": "The Seven Years' War was a global conflict fought between 1756 and 1763. It involved every European great power of the time and spanned five continents, affecting Europe, the Americas, West Africa, India, and the Philippines. The conflict split Europe into two coalitions, led by the Kingdom of Great Britain (including Prussia, Portugal, Hanover, and other small German states) on one side and the Kingdom of France (including the Austrian - led Holy Roman Empire, the Russian Empire, Bourbon Spain, and Sweden) on the other. Meanwhile, in India, the Mughal Empire, with the support of the French, tried to crush a British attempt to conquer Bengal."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__34734_92852||2||when did the us stop trading with North Korea||w072534,w101065,w033967",
+    "question_id": "2hop__34734_92852",
+    "hop": 2,
+    "question": "when did the us stop trading with North Korea",
+    "passages": [
+      {
+        "title": "Economy of North Korea",
+        "text": "North Korea's foreign trade deteriorated in the 1990s. After hitting the bottom of $1.4 billion in 1998, it recovered slightly. North Korea's trade total in 2002 was $2.7 billion: only about 50% of $5.2 billion in 1988, even in nominal US dollars. These figures exclude intra-Korean trade, deemed internal, which rose in 2002 to $641 million. During the late 2000s trade grew strongly, almost tripling between 2007 and 2011 to $5.6 billion, with much of the growth being with China. By about 2010 external trade had returned to 1990 levels, and by 2014 was near double 1990 levels, alongside trade with China increasing from 50% of total trade in 2005 to near 90% in 2014."
+      },
+      {
+        "title": "Events leading to the attack on Pearl Harbor",
+        "text": "Beginning in 1938, the U.S. adopted a succession of increasingly restrictive trade restrictions with Japan. This included terminating its 1911 commercial treaty with Japan in 1939, further tightened by the Export Control Act of 1940. These efforts failed to deter Japan from continuing its war in China, or from signing the Tripartite Pact in 1940 with Nazi Germany and Fascist Italy, officially forming the Axis Powers."
+      },
+      {
+        "title": "United States Army",
+        "text": "During the Cold War, American troops and their allies fought Communist forces in Korea and Vietnam. The Korean War began in 1950, when the Soviets walked out of a U.N. Security meeting, removing their possible veto. Under a United Nations umbrella, hundreds of thousands of U.S. troops fought to prevent the takeover of South Korea by North Korea, and later, to invade the northern nation. After repeated advances and retreats by both sides, and the PRC People's Volunteer Army's entry into the war, the Korean Armistice Agreement returned the peninsula to the status quo in 1953."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__34734_92852||2||when did the us stop trading with North Korea||w076513,w072534,w049400",
+    "question_id": "2hop__34734_92852",
+    "hop": 2,
+    "question": "when did the us stop trading with North Korea",
+    "passages": [
+      {
+        "title": "Korean War",
+        "text": "On 27 June 1950, two days after the KPA invaded and three months before the Chinese entered the war, President Truman dispatched the United States Seventh Fleet to the Taiwan Strait, to prevent hostilities between the Nationalist Republic of China (Taiwan) and the People's Republic of China (PRC). On 4 August 1950, with the PRC invasion of Taiwan aborted, Mao Zedong reported to the Politburo that he would intervene in Korea when the People's Liberation Army's (PLA) Taiwan invasion force was reorganized into the PLA North East Frontier Force. China justified its entry into the war as a response to \"American aggression in the guise of the UN\"."
+      },
+      {
+        "title": "Economy of North Korea",
+        "text": "North Korea's foreign trade deteriorated in the 1990s. After hitting the bottom of $1.4 billion in 1998, it recovered slightly. North Korea's trade total in 2002 was $2.7 billion: only about 50% of $5.2 billion in 1988, even in nominal US dollars. These figures exclude intra-Korean trade, deemed internal, which rose in 2002 to $641 million. During the late 2000s trade grew strongly, almost tripling between 2007 and 2011 to $5.6 billion, with much of the growth being with China. By about 2010 external trade had returned to 1990 levels, and by 2014 was near double 1990 levels, alongside trade with China increasing from 50% of total trade in 2005 to near 90% in 2014."
+      },
+      {
+        "title": "History of Korea",
+        "text": "After the end of WWII in 1945, the Allies divided the country into a northern area, protected by the Soviets, and a southern area protected primarily by the United States. In 1948, when the powers failed to agree on the formation of a single government, this partition became the modern states of North and South Korea. The peninsula was divided at the 38th Parallel: the ``Republic of Korea ''was created in the south, with the backing of the US and Western Europe, and the`` Democratic People's Republic of Korea'' in the north, with the backing of the Soviets and the communist People's Republic of China. The new premier of North Korea, Kim il - Sung launched the Korean War in 1950 in an attempt to reunify the country under Communist rule. After immense material and human destruction, the conflict ended with a cease - fire in 1953. The two nations officially remain at war because a peace treaty was never signed. Both states were accepted into the United Nations in 1991."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__144317_120065||1||What city was Hans-Joachim Merker born?||w089626,w078455,w046023",
+    "question_id": "2hop__144317_120065",
+    "hop": 1,
+    "question": "What city was Hans-Joachim Merker born?",
+    "passages": [
+      {
+        "title": "Hans-Joachim Merker",
+        "text": "Hans-Joachim Merker (born 7 October 1929 in Merseburg, died 18 August 2014 in Berlin) was a German physician and anatomist. He was Professor of Anatomy at the Free University of Berlin from 1972 to 1998, and served as Dean of the Faculty of Medicine from 1980 to 1981. He was noted for his research on the fine structure of connective tissue, the morphology of hormone effects, and embryological and embryotoxic problems, and his research was central in the development of medical research utilising electron microscopy. Hans Georg Baumgarten noted on his death that he was \"not only a chair-holder, but a philosopher, humanist, anthropologist, developmental biologist, transdisciplinary scholar and scientist\"."
+      },
+      {
+        "title": "Bj\u00f6rn Merker",
+        "text": "Bj\u00f6rn Merker (in English, often: Bjorn Merker), Swedish citizen born May 15, 1943 in Tetschen (now Czech Republic), is a neuroscientist and an independent interdisciplinary scholar educated in the USA, now living in southern Sweden."
+      },
+      {
+        "title": "Paul Merker",
+        "text": "Paul Merker (born 1 February 1894: died Eichwalde 13 May 1969) was an activist member of Germany's Communist Party (KPD / \"Kommunistische Partei Deutschlands\") who later became a politician and a top official of East Germany's ruling SED (Socialist Unity Party of Germany/\"Sozialistische Einheitspartei Deutschlands\")."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__144317_120065||2||What year did Merseburg end?||w064515,w093753,w021117",
+    "question_id": "2hop__144317_120065",
+    "hop": 2,
+    "question": "What year did Merseburg end?",
+    "passages": [
+      {
+        "title": "Merseburg",
+        "text": "From 1657 to 1738 Merseburg was the residence of the Dukes of Saxe-Merseburg, after which it fell to the Electorate of Saxony. In 1815 following the Napoleonic Wars, the town became part of the Prussian Province of Saxony."
+      },
+      {
+        "title": "Late Middle Ages",
+        "text": "Bohemia prospered in the 14th century, and the Golden Bull of 1356 made the king of Bohemia first among the imperial electors, but the Hussite revolution threw the country into crisis. The Holy Roman Empire passed to the Habsburgs in 1438, where it remained until its dissolution in 1806. Yet in spite of the extensive territories held by the Habsburgs, the Empire itself remained fragmented, and much real power and influence lay with the individual principalities. In addition, financial institutions, such as the Hanseatic League and the Fugger family, held great power, on both economic and a political levels."
+      },
+      {
+        "title": "Holy Roman Empire",
+        "text": "The Holy Roman Empire (; ) was a multi-ethnic complex of territories in Western and Central Europe that developed during the Early Middle Ages and continued until its dissolution in 1806 during the Napoleonic Wars. The largest territory of the empire after 962 was the Kingdom of Germany, though it also came to include the neighboring Kingdom of Bohemia, the Kingdom of Burgundy, the Kingdom of Italy, and numerous other territories."
+      }
+    ],
+    "reason": "r00_calibration"
+  }
+]

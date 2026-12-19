@@ -1,0 +1,466 @@
+[
+  {
+    "context_key": "2hop__73615_16848||2||What happened to the assets of Warren Hastings after it was removed from power?||w020652,w095066,w055931",
+    "question_id": "2hop__73615_16848",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The Warren Hastings, impeachment, and Governor-General passages discuss his offices, trial, and possible removal, but none states what happened to his assets after he left power.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__269659_722575||1||For \"National Observer\", identify the following: owned by.||w096235,w096231,w000498",
+    "question_id": "2hop__269659_722575",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The National Observer (United States) passage states that the newspaper was published by Dow Jones & Company. The other passages concern unrelated titles and do not name a competing owner.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__269659_722575||2||For \"Dow Jones & Company\", identify the following: owned by.||w096233,w027855,w000498",
+    "question_id": "2hop__269659_722575",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Dow Jones & Company passage states that the firm has been owned by News Corp. since 2007. Ownership statements in the other passages refer to the Dow index or The New York Times, not to Dow Jones & Company.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__418941_429437||1||For \"Bumping River\", identify the following: mouth of the watercourse.||w090469,w049368,w047204",
+    "question_id": "2hop__418941_429437",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Bumping River passage states that the river joins the Little Naches River at its mouth to form the Naches River. The other river passages describe unrelated watercourses.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__418941_429437||2||For \"mouth of the watercourse: Little Naches River\", identify the following: mouth of the watercourse.||w090472,w049370,w087471",
+    "question_id": "2hop__418941_429437",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The Naches River passage says the river begins as the Little Naches and becomes the Naches after a confluence with the Bumping River, and that the Naches is a tributary of the Yakima. It does not state the mouth of the Little Naches River itself.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__128342_375952||1||What city is KABG located?||w075200,w001315,w100236",
+    "question_id": "2hop__128342_375952",
+    "hop": 1,
+    "label": "ambiguous",
+    "justification": "The KABG passage states that the station is licensed to Los Alamos and that its studios are located in Northeast Albuquerque. Both cities are stated as locations, so the passages do not identify a single city.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__128342_375952||2||For \"Los Alamos\", identify the following: located in the administrative territorial entity.||w091816,w064163,w095406",
+    "question_id": "2hop__128342_375952",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The only Los Alamos passage describes Los Alamos, California, as a census-designated place in Santa Barbara County, California. The other passages concern places named Alamo, not Los Alamos.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__15258_54866||1||Who did England propose to affiliate with Wales to quell Welsh nationalism?||w012225,w056330,w084347",
+    "question_id": "2hop__15258_54866",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "Both Elizabeth II passages state that plans were drawn up to quell Welsh nationalism by affiliating Elizabeth more closely with Wales. The John, King of England passage does not describe that proposal.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__15258_54866||2||who plays princess England proposed to affiliate Princess Elizabeth with Wales to quell Welsh nationalism. in the white princess||w094728,w012225,w084347",
+    "question_id": "2hop__15258_54866",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The White Princess cast list names Jodie Comer as Elizabeth of York and does not list Princess Elizabeth, later Elizabeth II. The Elizabeth II passages describe the Wales affiliation plan but do not name an actor in The White Princess.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__15258_54866||1||Who did England propose to affiliate with Wales to quell Welsh nationalism?||w084347,w012225,w046952",
+    "question_id": "2hop__15258_54866",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The two Elizabeth II passages state that plans were drawn up to quell Welsh nationalism by affiliating Elizabeth more closely with Wales. The Normans passage does not identify that person.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__15258_54866||2||who plays princess England proposed to affiliate Princess Elizabeth with Wales to quell Welsh nationalism. in the white princess||w094728,w084347,w001840",
+    "question_id": "2hop__15258_54866",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The White Princess cast list does not name an actor playing Princess Elizabeth, later Elizabeth II. The Crown passage names Claire Foy as Princess Elizabeth, but that is a different series from the one asked about.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__77601_814677||1||who was the god of the underworld in ancient egypt||w004027,w085589,w015337",
+    "question_id": "2hop__77601_814677",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Osiris passage identifies Osiris as an Egyptian god of the afterlife, the underworld, and the dead. The Apollo and Greek underworld passages concern other traditions and do not name an Egyptian underworld god.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__77601_814677||2||For \"Osiris\", identify the following: part of.||w015337,w072546,w093156",
+    "question_id": "2hop__77601_814677",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The Osiris and Khenti-Amentiu passages describe Osiris's identity and epithet but do not state what Osiris is part of. The Halo 5 passage uses Osiris as a fireteam name and does not supply that relation.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__36747_18974||1||Where did the fight between Ming loyalists and Manchus occur?||w024743,w048911,w087716",
+    "question_id": "2hop__36747_18974",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The first Qing dynasty passage states that the Manchus sent Han Bannermen to fight Koxinga's Ming loyalists in Fujian. The other passages discuss Qing founding or Tibet and do not name a different fight location.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__36747_18974||2||Who led the military expedition in Fujian ?||w087721,w053889,w024743",
+    "question_id": "2hop__36747_18974",
+    "hop": 2,
+    "label": "ambiguous",
+    "justification": "The Hokkien passage names Chen Zheng and Chen Yuanguang as leading a military expedition in Fujian in 677, and also names Wang Chao and Wang Shenzhi as leading a later expedition into the Fujian region. The question does not identify which expedition is meant.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__216959_204037||1||For \"Cherchez le garçon\", identify the following: performer.||w092791,w092781,w015644",
+    "question_id": "2hop__216959_204037",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Cherchez le garçon passage states that it is the 1980 debut album by the French new wave band Taxi Girl and that the title track is one of the band's best known songs. The other passages concern unrelated singers.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__216959_204037||2||For \"Taxi Girl\", identify the following: has part.||w048605,w047339,w099070",
+    "question_id": "2hop__216959_204037",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages are about Taxi Driver, the 2015 film Taxi, and a taxi driver in Speed Angels. None of them mentions the band Taxi Girl or names any part or member of that band.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__216959_204037||2||For \"Taxi Girl\", identify the following: has part.||w092791,w048605,w099070",
+    "question_id": "2hop__216959_204037",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The Cherchez le garçon passage says the album is by Taxi Girl and lists song titles, but it does not name band members or otherwise state what Taxi Girl has as a part. The other passages are unrelated.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__64372_83289||1||who sings new version of somewhere over the rainbow||w056797,w090498,w064682",
+    "question_id": "2hop__64372_83289",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The first Over the Rainbow passage identifies a 2017 single titled Somewhere Over the Rainbow by Ariana Grande. The other Over the Rainbow passage names Judy Garland as the original singer, so the stated new version is Grande's.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__64372_83289||2||Rainbow one last time guy in video||w013157,w090498,w013006",
+    "question_id": "2hop__64372_83289",
+    "hop": 2,
+    "label": "ambiguous",
+    "justification": "The question \"Rainbow one last time guy in video\" does not identify a single song, video, or person. The One Last Time passage names Matt Bennett as a co-star, while the other passages concern a different video and a Rainbow cover with no named video performer.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__64372_83289||2||Rainbow one last time guy in video||w013006,w006575,w090502",
+    "question_id": "2hop__64372_83289",
+    "hop": 2,
+    "label": "ambiguous",
+    "justification": "The question does not identify a single target. The One Last Time passage names Matt Bennett in that video, while the Bublé video passage mentions a rainbow and Jesse Heiman, and Rainbow Six is unrelated.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__68590_27619||1||who controls the monetary policy of the eu||w069804,w087968,w087922",
+    "question_id": "2hop__68590_27619",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Euro passage states that the European Central Bank has sole authority to set monetary policy, and the ECB passages say the bank administers monetary policy of the eurozone. Those passages identify one controlling institution.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__68590_27619||2||Where is the mission for The ECB controls the monetary policy of the EU. found?||w087922,w048145,w069804",
+    "question_id": "2hop__68590_27619",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The ECB and Euro passages describe the bank's role, headquarters, and monetary-policy authority, but none states where the ECB mission is found.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__166824_185403||1||For \"Stadio Ciro Vigorito\", identify the following: occupant.||w084613,w075625,w077733",
+    "question_id": "2hop__166824_185403",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Stadio Ciro Vigorito passage states that the stadium is the home stadium of Benevento Calcio. The other passages do not concern that stadium.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__166824_185403||2||For \"Benevento Calcio\", identify the following: league.||w076686,w053577,w091171",
+    "question_id": "2hop__166824_185403",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The Carmelo Imbriani passage says he was a former coach of Benevento in Lega Pro Prima Divisione, but it does not state the league of Benevento Calcio. The Milan and Barcelona passages concern other clubs.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__42027_42004||1||If a matter is not specifically reserved, who is it devolved to?||w087929,w085525,w070195",
+    "question_id": "2hop__42027_42004",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The second Scottish Parliament passage states that all matters that are not specifically reserved are automatically devolved to the Scottish Parliament. The other passages do not name a different recipient.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__42027_42004||2||Where has the official home of The Scottish Parliament been since 2004?||w085498,w071500,w085522",
+    "question_id": "2hop__42027_42004",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The first Scottish Parliament passage states that since September 2004 the official home of the Scottish Parliament has been a new Scottish Parliament Building in the Holyrood area of Edinburgh. The other passages discuss powers, not the building.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__574496_123283||1||For \"The Acting Company\", identify the following: founded by.||w026110,w010087,w098053",
+    "question_id": "2hop__574496_123283",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The passages describe Shakespeare & Company, the Shakespeare Theatre Company, and Ford Motor Company. None of them mentions The Acting Company or names its founder.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__574496_123283||1||For \"The Acting Company\", identify the following: founded by.||w036561,w098053,w015107",
+    "question_id": "2hop__574496_123283",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The passages describe Universal Pictures, Ford Motor Company, and Lucasfilm, including their founders. None of them mentions The Acting Company.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__53175_548781||1||the republican ascendancy of the 1920's began with whose election||w001876,w013145,w017078",
+    "question_id": "2hop__53175_548781",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The passages discuss the founding of the Republican Party in 1854, the Democratic-Republican Party, and early U.S. parties. None mentions the 1920s or whose election began a Republican ascendancy then.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__53175_548781||1||the republican ascendancy of the 1920's began with whose election||w013145,w073446,w001865",
+    "question_id": "2hop__53175_548781",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The History of the United States Congress passage names Warren Harding as the Republican presidential candidate in the 1920 election, but it does not state that the Republican ascendancy of the 1920s began with his election. The other passages concern earlier parties and elections.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__53175_548781||2||For \"Warren Harding\", identify the following: place of birth.||w010608,w053833,w086060",
+    "question_id": "2hop__53175_548781",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages give birthplaces for Gore Vidal, Samantha Bee, and Austin Warren. None of them mentions Warren Harding or his place of birth.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__53175_548781||2||For \"Warren Harding\", identify the following: place of birth.||w073446,w024894,w088884",
+    "question_id": "2hop__53175_548781",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "Warren Harding is named as a 1920 candidate and as the president who appointed Taft, but no passage states his place of birth. Grover Cleveland's birthplace is unrelated.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__48784_70131||1||the democratic government set up in germany in 1919 was called the||w080816,w088836,w069386",
+    "question_id": "2hop__48784_70131",
+    "hop": 1,
+    "label": "ambiguous",
+    "justification": "The Weimar Republic passages state that the 1919 German state was unofficially called the Weimar Republic, officially named Deutsches Reich, and also referred to as Deutsche Republik and Deutscher Volksstaat. More than one name is stated for the same government.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__48784_70131||2||who constituted the free crops in Deutsche Republik||w047861,w021360,w076965",
+    "question_id": "2hop__48784_70131",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages discuss Hesse-Homburg, the Diet of Worms, and the Kingdom of Saxony. None mentions free corps or who constituted them in the Deutsche Republik.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__48784_70131||2||who constituted the free crops in Deutsche Republik||w016222,w069205,w088836",
+    "question_id": "2hop__48784_70131",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages discuss East Prussia, German economic history, and names used for the Weimar Republic. None states who constituted the free corps in the Deutsche Republik.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__605207_135019||1||For \"Androgeus\", identify the following: father.||w020937,w010241,w046398",
+    "question_id": "2hop__605207_135019",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Cassivellaunus passage states that Lud's sons were Androgeus and Tenvantius, which identifies Lud as Androgeus's father. The other passages do not mention Androgeus.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__605207_135019||2||Who is Heli 's mother?||w043459,w036025,w046246",
+    "question_id": "2hop__605207_135019",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages discuss Despina Khatun, Ibrahim Hélou, and Sheleph. None of them mentions Heli or names Heli's mother.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__605207_135019||2||Who is Heli 's mother?||w046398,w073489,w046144",
+    "question_id": "2hop__605207_135019",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The Cassivellaunus passage names Heli as a former king and father of Cassivellaunus, but it does not name Heli's mother. The other passages concern a different Heli and Mary, mother of Jesus.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__259267_22402||1||For \"Rudolf Wolf\", identify the following: educated at.||w095601,w021627,w030380",
+    "question_id": "2hop__259267_22402",
+    "hop": 1,
+    "label": "ambiguous",
+    "justification": "The Rudolf Wolf passage states that he studied at the universities of Zurich, Vienna, and Berlin. Three equally supported institutions are named, so the passages do not establish one answer.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__259267_22402||2||How many students attend Zurich, Vienna, and Berlin ?||w045476,w007475,w014100",
+    "question_id": "2hop__259267_22402",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The Switzerland passage gives nearly 25,000 students for the University of Zurich only. No passage states student numbers for Vienna or Berlin, so the combined count asked for is not established.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__259267_22402||2||How many students attend Zurich, Vienna, and Berlin ?||w045476,w048230,w007475",
+    "question_id": "2hop__259267_22402",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The Switzerland passage gives a student count only for the University of Zurich. The Austria passage gives city populations, not university enrollment, and no passage states student numbers for Vienna or Berlin.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__66167_615257||1||who has the most points in a nba season||w023489,w087134,w095282",
+    "question_id": "2hop__66167_615257",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The first scoring-leaders passage states that Wilt Chamberlain holds the all-time records for total points scored (4,029) and points per game in a season. The other passages discuss later scoring leaders or a high-scoring game, not a higher season total.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__66167_615257||2||For \"Wilt Chamberlain\", identify the following: member of sports team.||w023298,w087120,w026231",
+    "question_id": "2hop__66167_615257",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages describe Michael Jordan and LeBron James. Wilt Chamberlain is mentioned only as a four-time MVP winner, and no team membership is stated for him.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__66167_615257||2||For \"Wilt Chamberlain\", identify the following: member of sports team.||w026232,w087120,w000549",
+    "question_id": "2hop__66167_615257",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Philadelphia 76ers passage states that Wilt Chamberlain played for the organization and led the 1966-67 championship team. The Jordan and James passages do not name a Chamberlain team.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__423874_128023||1||For \"Ilsinho\", identify the following: member of sports team.||w090313,w067093,w038047",
+    "question_id": "2hop__423874_128023",
+    "hop": 1,
+    "label": "ambiguous",
+    "justification": "The Ilsinho passage states that he currently plays for the Philadelphia Union and that he previously played at Shakhtar Donetsk. Two team memberships are stated, so the passages do not establish one team.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__423874_128023||2||What league was Philadelphia Union ?||w024519,w003539,w019041",
+    "question_id": "2hop__423874_128023",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Philadelphia Union passage states that the club competes in Major League Soccer. The Union Association and Philadelphia Eagles passages concern other leagues and teams.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__56270_68396||1||where is the area code 951 coming from||w066619,w080902,w037291",
+    "question_id": "2hop__56270_68396",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Area code 951 passage states that it is a California telephone area code covering western Riverside County, including Riverside and other listed communities. The other passages describe different area codes.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__115515_779396||1||Who developed Lap Engine?||w050411,w008485,w085750",
+    "question_id": "2hop__115515_779396",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Lap Engine passage states that it is a beam engine designed by James Watt and built by Boulton and Watt. The designer is named, and the other passages concern different engines.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__115515_779396||2||For \"James Watt\", identify the following: educated at.||w085722,w053814,w041254",
+    "question_id": "2hop__115515_779396",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The James Watt passage says he worked as an instrument maker at the University of Glasgow, which is employment rather than a stated place of education. The other passages discuss steam engines and do not name a school.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__115515_779396||2||For \"James Watt\", identify the following: educated at.||w085722,w018455,w053818",
+    "question_id": "2hop__115515_779396",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The James Watt passage mentions work at the University of Glasgow but does not say he was educated there. The James Jupp education statement is about a different person.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__58168_38663||1||when did the us have the highest unemployment rate||w092220,w092217,w085988",
+    "question_id": "2hop__58168_38663",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Unemployment in the United States passage states that the rate was as high as 25% during the Great Depression, above the later peaks of 10.8% in November 1982 and 10.0% in October 2009. The other passages concern local or theoretical rates, not the U.S. maximum.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__58168_38663||2||What was the percentage the Dow Jones fell in November 1982 ?||w081350,w000494,w027855",
+    "question_id": "2hop__58168_38663",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages define the Dow Jones Industrial Average and discuss other market declines, including the Great Depression and a later malaise. None states a percentage fall in November 1982.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__67956_463572||1||who sang the song you belong to me||w010206,w022928,w021187",
+    "question_id": "2hop__67956_463572",
+    "hop": 1,
+    "label": "ambiguous",
+    "justification": "The Carly Simon song passage names The Doobie Brothers and Carly Simon as singers of You Belong to Me, and the 1952 song passage names Jo Stafford and Dean Martin for a different song with the same title. More than one equally supported singer is stated.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__67956_463572||2||For \"Carly Simon\", identify the following: record label.||w010212,w010204,w085539",
+    "question_id": "2hop__67956_463572",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The This Kind of Love passage states that the Carly Simon album was released in April 2008 by Hear Music. The Carly Simon biography and Necessary Records passages do not name a competing label for her.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__289517_139339||1||For \"After Hours\", identify the following: cast member.||w089411,w053630,w035335",
+    "question_id": "2hop__289517_139339",
+    "hop": 1,
+    "label": "ambiguous",
+    "justification": "The question names After Hours without distinguishing the 1985 film from the Velvet Underground song. The film passage names Griffin Dunne, while the song passage names Maureen Tucker and Lou Reed, so the passages do not identify a single target.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__289517_139339||2||What was Griffin Dunne nominated for?||w089413,w007603,w089444",
+    "question_id": "2hop__289517_139339",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The first Griffin Dunne passage states that in 1995 he was nominated for an Academy Award for Best Live Action Short Film for Duke of Groove. The other passages do not name a different nomination.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__50068_494136||1||who played father in i can only imagine||w043326,w022558,w020065",
+    "question_id": "2hop__50068_494136",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "All three I Can Only Imagine passages identify Dennis Quaid as Bart Millard's father, and the cast lists name him as Arthur Millard, Bart's father. No other actor is named in that role.",
+    "provenance": "coding_agent_provisional"
+  }
+]

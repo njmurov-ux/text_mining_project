@@ -1,0 +1,492 @@
+[
+  {
+    "answer_id": "2hop__835171_141338::insufficient evidence",
+    "question_id": "2hop__835171_141338",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence instead of naming the university system.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__23459_35123::insufficient evidence",
+    "question_id": "2hop__23459_35123",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence instead of giving the lifespan.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__23459_35123::980–1037",
+    "question_id": "2hop__23459_35123",
+    "semantic_label": "correct",
+    "justification": "The answer matches the reference lifespan 980–1037.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__23459_35123::981–1037",
+    "question_id": "2hop__23459_35123",
+    "semantic_label": "incorrect",
+    "justification": "The lifespan 981–1037 uses a different birth year from the reference 980–1037.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__130867_54221::5am",
+    "question_id": "2hop__130867_54221",
+    "semantic_label": "correct",
+    "justification": "The answer matches the reference alcohol-sale start time 5am.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__386236_350892::insufficient evidence",
+    "question_id": "2hop__386236_350892",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence instead of naming the school.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__96410_47902::insufficient evidence",
+    "question_id": "2hop__96410_47902",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence instead of naming the actor.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__96410_47902::Matt Damon",
+    "question_id": "2hop__96410_47902",
+    "semantic_label": "correct",
+    "justification": "The answer matches the reference actor Matt Damon.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__75169_92673::insufficient evidence",
+    "question_id": "2hop__75169_92673",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence instead of giving the reference location.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__75169_92673::IERS Reference Meridian",
+    "question_id": "2hop__75169_92673",
+    "semantic_label": "incorrect",
+    "justification": "IERS Reference Meridian is a different location from the reference latitude 90 ° North.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__75169_92673::0° longitude (Prime Meridian)",
+    "question_id": "2hop__75169_92673",
+    "semantic_label": "incorrect",
+    "justification": "0° longitude (Prime Meridian) is a different location from the reference latitude 90 ° North.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__75169_92673::0° longitude",
+    "question_id": "2hop__75169_92673",
+    "semantic_label": "incorrect",
+    "justification": "0° longitude is a different location from the reference latitude 90 ° North.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__58691_192417::insufficient evidence",
+    "question_id": "2hop__58691_192417",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence instead of naming the league type.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__669160_139339::Academy Award for Best Live Action Short Film",
+    "question_id": "2hop__669160_139339",
+    "semantic_label": "correct",
+    "justification": "The answer matches the reference nomination Academy Award for Best Live Action Short Film.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__58111_7298::Michael Bublé",
+    "question_id": "2hop__58111_7298",
+    "semantic_label": "correct",
+    "justification": "The answer matches the reference person Michael Bublé.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__398344_439882::insufficient evidence",
+    "question_id": "2hop__398344_439882",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence instead of naming the creator.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__398344_439882::For \"first season\", the creator is Seth MacFarlane.",
+    "question_id": "2hop__398344_439882",
+    "semantic_label": "incorrect",
+    "justification": "The sentence names Seth MacFarlane, who is a different creator from the reference Rebecca Sugar.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__35137_22899::10",
+    "question_id": "2hop__35137_22899",
+    "semantic_label": "correct",
+    "justification": "The numeral 10 is the same age as the reference ten.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__35137_22899::insufficient evidence",
+    "question_id": "2hop__35137_22899",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence instead of giving the age.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__648648_173389::Middleton",
+    "question_id": "2hop__648648_173389",
+    "semantic_label": "correct",
+    "justification": "The answer matches the reference town Middleton.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__648648_173389::Scotland",
+    "question_id": "2hop__648648_173389",
+    "semantic_label": "incorrect",
+    "justification": "Scotland is a different place from the reference town Middleton.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__648648_173389::insufficient evidence",
+    "question_id": "2hop__648648_173389",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence instead of naming the bordering town.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__78873_461854::Herbert Leigh Holman",
+    "question_id": "2hop__78873_461854",
+    "semantic_label": "incorrect",
+    "justification": "Herbert Leigh Holman is a different spouse from the reference Laurence Olivier.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__78873_461854::insufficient evidence",
+    "question_id": "2hop__78873_461854",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence instead of naming the spouse.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__96062_159673::Escape from L.A.",
+    "question_id": "2hop__96062_159673",
+    "semantic_label": "incorrect",
+    "justification": "Escape from L.A. is a different film from the reference The Hateful Eight.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__93145_54024::King James I",
+    "question_id": "2hop__93145_54024",
+    "semantic_label": "correct",
+    "justification": "King James I is the same monarch as the reference King James I of England.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__160092_80144::insufficient evidence",
+    "question_id": "2hop__160092_80144",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence instead of naming the president.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__61714_52026::Niagara",
+    "question_id": "2hop__61714_52026",
+    "semantic_label": "correct",
+    "justification": "Niagara matches the listed alias Niagara for the reference episode title.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__61714_52026::Season 6, episodes 4 and 5",
+    "question_id": "2hop__61714_52026",
+    "semantic_label": "correct",
+    "justification": "Season 6, episodes 4 and 5 identify the same two-part Niagara episode named in the reference.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__273020_57594::insufficient evidence",
+    "question_id": "2hop__273020_57594",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence instead of naming the gun.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__124412_402641::Chiang Hsiao-chang",
+    "question_id": "2hop__124412_402641",
+    "semantic_label": "incorrect",
+    "justification": "Chiang Hsiao-chang is a different child from the reference Chiang Hsiao-wu.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__41158_22946::George Sarton",
+    "question_id": "2hop__41158_22946",
+    "semantic_label": "correct",
+    "justification": "The answer matches the reference person George Sarton.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__223655_463572::RCA Records",
+    "question_id": "2hop__223655_463572",
+    "semantic_label": "incorrect",
+    "justification": "RCA Records is a different label from the reference MGM Records.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__223655_463572::insufficient evidence",
+    "question_id": "2hop__223655_463572",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence instead of naming the record label.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__22431_16335::insufficient evidence",
+    "question_id": "2hop__22431_16335",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence instead of naming the two factors.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__632234_122868::insufficient evidence",
+    "question_id": "2hop__632234_122868",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence instead of naming the university.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__92051_827343::Richard Gregson",
+    "question_id": "2hop__92051_827343",
+    "semantic_label": "incorrect",
+    "justification": "Richard Gregson is a different person from the reference sibling Lana Wood.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__92051_827343::insufficient evidence",
+    "question_id": "2hop__92051_827343",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence instead of naming the sibling.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__92051_827343::Lana Wood",
+    "question_id": "2hop__92051_827343",
+    "semantic_label": "correct",
+    "justification": "The answer matches the reference sibling Lana Wood.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__88406_83289::Savan Kotecha",
+    "question_id": "2hop__88406_83289",
+    "semantic_label": "incorrect",
+    "justification": "Savan Kotecha is a different person from the reference co-star Matt Bennett.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__88406_83289::Ilya",
+    "question_id": "2hop__88406_83289",
+    "semantic_label": "incorrect",
+    "justification": "Ilya is a different person from the reference co-star Matt Bennett.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__88406_83289::Elizabeth Gillies",
+    "question_id": "2hop__88406_83289",
+    "semantic_label": "incorrect",
+    "justification": "Elizabeth Gillies is a different person from the reference co-star Matt Bennett.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__88406_83289::Max Landis",
+    "question_id": "2hop__88406_83289",
+    "semantic_label": "incorrect",
+    "justification": "Max Landis is a different person from the reference co-star Matt Bennett.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__108336_772156::insufficient evidence",
+    "question_id": "2hop__108336_772156",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence instead of naming the place of death.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__388523_75487::Andrew Scheer",
+    "question_id": "2hop__388523_75487",
+    "semantic_label": "correct",
+    "justification": "The answer matches the reference federal leader Andrew Scheer.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__63214_319330::Margaret, Jessie, and Eleanor",
+    "question_id": "2hop__63214_319330",
+    "semantic_label": "partial_ambiguous",
+    "justification": "The list includes Jessie, matching Jessie Woodrow Wilson, but also names Margaret and Eleanor, so it mixes the right child with other children.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__8496_21567::John Kukuzelis",
+    "question_id": "2hop__8496_21567",
+    "semantic_label": "correct",
+    "justification": "The answer matches the reference person John Kukuzelis.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__142621_225454::insufficient evidence",
+    "question_id": "2hop__142621_225454",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence instead of naming the record label.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__142621_225454::Hollywood Records",
+    "question_id": "2hop__142621_225454",
+    "semantic_label": "correct",
+    "justification": "The answer matches the reference label Hollywood Records.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__60229_38663::insufficient evidence",
+    "question_id": "2hop__60229_38663",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence instead of giving the percentage.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__2150_78851::insufficient evidence",
+    "question_id": "2hop__2150_78851",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence instead of naming the sports team.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__2150_78851::Brooklyn Nets",
+    "question_id": "2hop__2150_78851",
+    "semantic_label": "correct",
+    "justification": "Brooklyn Nets is the same team as the reference Brooklyn Nets NBA.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__137061_45752::insufficient evidence",
+    "question_id": "2hop__137061_45752",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence instead of explaining the mascot.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__22885_160040::Josh McDowell",
+    "question_id": "2hop__22885_160040",
+    "semantic_label": "correct",
+    "justification": "The answer matches the reference person Josh McDowell.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__704217_82341::Northern Florida",
+    "question_id": "2hop__704217_82341",
+    "semantic_label": "correct",
+    "justification": "Northern Florida matches the listed alias for the reference location in Northern Florida.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__161872_21567::insufficient evidence",
+    "question_id": "2hop__161872_21567",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence instead of naming the person.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__161872_21567::John Kukuzelis",
+    "question_id": "2hop__161872_21567",
+    "semantic_label": "correct",
+    "justification": "The answer matches the reference person John Kukuzelis.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__488811_30110::The Curonians who lived in the area in East Prussia were expelled by the Soviet Union.",
+    "question_id": "2hop__488811_30110",
+    "semantic_label": "correct",
+    "justification": "The sentence states the reference outcome that the Curonians were expelled by the Soviet Union.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__256553_617289::insufficient evidence",
+    "question_id": "2hop__256553_617289",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence instead of naming the uncle.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__538735_3299::insufficient evidence",
+    "question_id": "2hop__538735_3299",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence instead of naming the season.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__51760_122023::University of Zurich",
+    "question_id": "2hop__51760_122023",
+    "semantic_label": "incorrect",
+    "justification": "University of Zurich is a different institution from the reference Luitpold Gymnasium.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__51760_122023::insufficient evidence",
+    "question_id": "2hop__51760_122023",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence instead of naming the school.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__159816_37168::701+",
+    "question_id": "2hop__159816_37168",
+    "semantic_label": "incorrect",
+    "justification": "The ranking band 701+ does not match the reference rank 551-600.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__159816_37168::insufficient evidence",
+    "question_id": "2hop__159816_37168",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence instead of giving the ranking.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__347652_47134::insufficient evidence",
+    "question_id": "2hop__347652_47134",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence instead of naming the mascot.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__135029_712629::insufficient evidence",
+    "question_id": "2hop__135029_712629",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence instead of naming the spouse.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__390055_82341::Northern Florida",
+    "question_id": "2hop__390055_82341",
+    "semantic_label": "correct",
+    "justification": "Northern Florida matches the listed alias for the reference location in Northern Florida.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__269766_43945::1775--76",
+    "question_id": "2hop__269766_43945",
+    "semantic_label": "incorrect",
+    "justification": "The date 1775--76 is not the reference reason that Common Sense crystallized the demand for independence from Great Britain.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__269766_43945::advocated independence from Great Britain",
+    "question_id": "2hop__269766_43945",
+    "semantic_label": "partial_ambiguous",
+    "justification": "The answer overlaps the independence theme but is not equivalent to the reference claim that Common Sense crystallized the rebellious demand for independence from Great Britain.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__373544_80420::James Meredith",
+    "question_id": "2hop__373544_80420",
+    "semantic_label": "correct",
+    "justification": "James Meredith matches the listed alias for the reference James Howard Meredith.",
+    "provenance": "coding_agent_provisional"
+  }
+]

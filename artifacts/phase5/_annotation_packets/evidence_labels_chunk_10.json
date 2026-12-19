@@ -1,0 +1,466 @@
+[
+  {
+    "context_key": "2hop__671664_646310||2||For \"Stanly County, North Carolina, United States\", identify the following: contains administrative territorial entity.||w088359,w091277,w088360",
+    "question_id": "2hop__671664_646310",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Red Cross, North Carolina passage states that Red Cross is a town in Stanly County. The Stanly County Schools passage describes a school system, and the Surry County passage is about a different county.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__835171_141338||1||For \"Wolf V. Vishniac\", identify the following: educated at.||w093057,w030380,w065750",
+    "question_id": "2hop__835171_141338",
+    "hop": 1,
+    "label": "ambiguous",
+    "justification": "The Wolf V. Vishniac passage states that he was educated at Brooklyn College and Stanford University. Two equally supported schools are named, so the passages do not establish one answer.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__835171_141338||2||What company is Brooklyn College and Stanford University part of?||w013187,w020902,w024127",
+    "question_id": "2hop__835171_141338",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The Brooklyn College passage states that it is part of the City University of New York, but the Stanford Graduate School of Education passage only places that school inside Stanford University. No passage names a company that both institutions belong to.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__835171_141338||2||What company is Brooklyn College and Stanford University part of?||w013187,w016159,w093057",
+    "question_id": "2hop__835171_141338",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The Brooklyn College passage states that it is part of the City University of New York. The Stanford University passage describes the campus location and does not name a parent company, so the passages do not establish one company for both schools.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__23459_35123||1||Who was most influential in Islamic philosophy?||w088041,w091613,w092939",
+    "question_id": "2hop__23459_35123",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The History of science passage states that Ibn Sina (Avicenna) is regarded as the most influential philosopher of Islam. The Muslim world passages list other influential philosophers without naming a different most influential figure.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__23459_35123||2||What was the life span of Ibn Sina ?||w050216,w092939,w092980",
+    "question_id": "2hop__23459_35123",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The Avicenna and History of science passages describe Ibn Sina's career and reputation but do not give birth or death years. No life span is stated.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__23459_35123||2||What was the life span of Ibn Sina ?||w092924,w092939,w050216",
+    "question_id": "2hop__23459_35123",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Muslim world passage identifies the Persian scholar Ibn Sina (Avicenna) with the years 980–1037. The other passages discuss his works and career without giving a competing life span.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__130867_54221||1||What state is Narraguagus High School located?||w101266,w075058,w100599",
+    "question_id": "2hop__130867_54221",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Narraguagus Jr/Sr High School passage states that the school is in Harrington, Maine. The other passages describe schools in Massachusetts and Georgia.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__130867_54221||2||how early can you buy alcohol in Maine||w100319,w081796,w065128",
+    "question_id": "2hop__130867_54221",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Alcohol laws of Maine passage states that alcohol may be sold between 5am and 1am each day. The Legal drinking age passages give purchase ages, not Maine sale hours.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__130867_54221||2||how early can you buy alcohol in Maine||w100319,w065128,w071847",
+    "question_id": "2hop__130867_54221",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Alcohol laws of Maine passage states that alcohol may be sold between 5am and 1am each day. The Utah passage gives that state's hours, and the Legal drinking age passage gives purchase ages rather than Maine sale times.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__386236_350892||1||For \"Osbert Sitwell\", identify the following: sibling.||w007336,w004588,w000256",
+    "question_id": "2hop__386236_350892",
+    "hop": 1,
+    "label": "ambiguous",
+    "justification": "The Sitwells passage names Edith Sitwell, Osbert Sitwell, and Sacheverell Sitwell as three siblings. The question asks for a sibling without identifying which of Osbert's two named siblings is the target.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__96410_47902||1||The The Bourne Betrayal has what character?||w092072,w089572,w092073",
+    "question_id": "2hop__96410_47902",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The Bourne Betrayal passage identifies the novel as the fifth book in the Jason Bourne series but does not name any character in that novel. The other passages discuss The Bourne Sanction and the film The Bourne Legacy.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__96410_47902||1||The The Bourne Betrayal has what character?||w092072,w089572,w092084",
+    "question_id": "2hop__96410_47902",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The Bourne Betrayal passage names the series but does not state a character who appears in that novel. The Bourne film-series passage discusses later films and Matt Damon without identifying a character in The Bourne Betrayal.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__96410_47902||2||who is the actor who plays Jason Bourne||w060504,w090335,w092115",
+    "question_id": "2hop__96410_47902",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Bourne Legacy passage states that Jason Bourne does not appear because actor Matt Damon chose not to return for the fourth film. The other passages name actors in unrelated roles.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__96410_47902||2||who is the actor who plays Jason Bourne||w092073,w060504,w092086",
+    "question_id": "2hop__96410_47902",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Bourne Legacy passage states that Jason Bourne does not appear because actor Matt Damon chose not to return. The film-series table lists Damon as a producer of the 2016 film but does not name a different actor in the role.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__75169_92673||1||where is the starting meridian for the longitude system||w083502,w091276,w059185",
+    "question_id": "2hop__75169_92673",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The Prime meridian passages define a prime meridian as 0° longitude and say that the IERS Reference Meridian passes through a list that is not included. No place on the starting meridian is stated.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__75169_92673||2||where is IERS Reference Meridian on the world map||w059185,w091276,w083502",
+    "question_id": "2hop__75169_92673",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The Prime meridian passage says the IERS Reference Meridian passes through a sequence that is cut off after the colon. No country, city, or other map location is named.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__58691_192417||1||who plays in the thursday night football game||w019896,w019847,w093274",
+    "question_id": "2hop__58691_192417",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The Thursday Night Football passages describe the broadcast package, networks, and schedule but do not name the teams in any game. The question also does not identify which game is meant.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__58691_192417||1||who plays in the thursday night football game||w065179,w019898,w093269",
+    "question_id": "2hop__58691_192417",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The NFL on Thanksgiving Day table lists many holiday games, and the Thursday Night Football passage discusses Tony Romo as a commentator. No passage identifies one Thursday Night Football game or the teams in it.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__669160_139339||1||For \"Addicted to Love\", identify the following: director.||w019549,w047366,w032437",
+    "question_id": "2hop__669160_139339",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Addicted to Love (film) passage states that the 1997 film was directed by Griffin Dunne. The other passages name directors of different films.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__669160_139339||2||What was Griffin Dunne nominated for?||w089413,w007603,w089444",
+    "question_id": "2hop__669160_139339",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Griffin Dunne passage states that in 1995 he was nominated for an Academy Award for Best Live Action Short Film for Duke of Groove. The other passages do not name a competing nomination.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__58111_7298||1||who plays andy bernard's brother on the office||w010713,w067860,w092407",
+    "question_id": "2hop__58111_7298",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Boat and Garden Party passages both identify Andy Bernard's brother Walter as Josh Groban. The season 9 passage does not name a different actor for that role.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__58111_7298||2||Along with Josh Groban , what notable pop artist started out his career on adult contemporary radio?||w096446,w000214,w088912",
+    "question_id": "2hop__58111_7298",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Adult contemporary music passage states that Michael Bublé and Josh Groban started out as AC artists. The other passages list later crossover or format artists without naming another starter alongside Groban.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__398344_439882||1||For \"Steven the Sword Fighter\", identify the following: part of the series.||w086990,w094090,w095957",
+    "question_id": "2hop__398344_439882",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Steven the Sword Fighter passage states that it is the sixteenth episode of the first season of Steven Universe. The other passages describe a game and the series generally without naming a different series for that episode.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__398344_439882||2||For \"first season\", identify the following: creator.||w051561,w068564,w032852",
+    "question_id": "2hop__398344_439882",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The House of Cards, Once Upon a Time, and Amazing Race first-season passages list casts, networks, and dates but do not name a creator. The hop question also does not identify which series' first season is meant.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__398344_439882||2||For \"first season\", identify the following: creator.||w087555,w090179,w030913",
+    "question_id": "2hop__398344_439882",
+    "hop": 2,
+    "label": "ambiguous",
+    "justification": "The hop question asks for the creator of \"first season\" without naming a series. The passages name Seth MacFarlane for Family Guy, Carter Bays and Craig Thomas for How I Met Your Mother, and Frank Darabont or Robert Kirkman for The Walking Dead.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__35137_22899||1||Who wrote The Canon of Medicine?||w092980,w092939,w093974",
+    "question_id": "2hop__35137_22899",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The History of science passage states that Ibn Sina's two most notable medical works include The Canon of Medicine. The Avicenna passage likewise attributes the Canon of Medicine to Avicenna.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__35137_22899||2||By what age had Ibn Sīnā learned the entire Quran?||w093984,w092939,w000117",
+    "question_id": "2hop__35137_22899",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Avicenna passage states that, according to his autobiography, Avicenna had memorised the entire Quran by the age of 10. The other passages do not give a different age.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__35137_22899||2||By what age had Ibn Sīnā learned the entire Quran?||w093984,w092924,w028504",
+    "question_id": "2hop__35137_22899",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Avicenna passage states that Avicenna had memorised the entire Quran by the age of 10. The Muslim world and Madrasa passages discuss his books and teaching without giving another age.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__648648_173389||1||For \"Broadhurst Park\", identify the following: located in the administrative territorial entity.||w085538,w073146,w031428",
+    "question_id": "2hop__648648_173389",
+    "hop": 1,
+    "label": "ambiguous",
+    "justification": "The Broadhurst Park passage states that the ground is in Moston, Manchester, England. Several administrative entities are named, and the question does not identify a single level.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__648648_173389||2||For \"Moston, Manchester, England\", identify the following: shares border with.||w085536,w085538,w047035",
+    "question_id": "2hop__648648_173389",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Greengate passage states that Chadderton has common borders with Middleton and with Moston in the City of Manchester. That states one neighboring entity for Moston, and the other passages do not name a competing neighbor.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__78873_461854||1||who was the female star in gone with the wind||w095047,w095040,w095079",
+    "question_id": "2hop__78873_461854",
+    "hop": 1,
+    "label": "ambiguous",
+    "justification": "The Gone with the Wind passages name Vivien Leigh and Olivia de Havilland among the leading roles, and the Ona Munson passage names another actress in the film. The question asks for the female star without identifying one of those women.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__78873_461854||2||For \"Vivien Leigh\", identify the following: spouse.||w008159,w095062,w075252",
+    "question_id": "2hop__78873_461854",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Suzanne Farrington passage states that Farrington was the only child of Vivien Leigh and her first husband, Herbert Leigh Holman. The Vivien Leigh biography does not name a different spouse.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__78873_461854||2||For \"Vivien Leigh\", identify the following: spouse.||w094271,w008159,w063948",
+    "question_id": "2hop__78873_461854",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The Vivien Leigh passages say she was known as Lady Olivier after 1947 and that she traveled to be with Olivier, but they do not state that Olivier or anyone else was her spouse. The Scarlett O'Hara spouses are fictional.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__96062_159673||1||Who is in Escape from L.A. as a cast member?||w085138,w039263,w020417",
+    "question_id": "2hop__96062_159673",
+    "hop": 1,
+    "label": "ambiguous",
+    "justification": "The Escape from L.A. passage states that Kurt Russell stars and that the film co-stars Steve Buscemi, Stacy Keach, Bruce Campbell, and Pam Grier. Several equally supported cast members are named, and the question does not identify one.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__96062_159673||2||Steve Buscemi, Stacy Keach, Bruce Campbell, and Pam Grier is a character in which film?||w085138,w094611,w063947",
+    "question_id": "2hop__96062_159673",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Escape from L.A. passage states that the film co-stars Steve Buscemi, Stacy Keach, Bruce Campbell, and Pam Grier. The other passages do not place those four actors in another film.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__93145_54024||1||who was the ruler of england in 1616||w021479,w001842,w001844",
+    "question_id": "2hop__93145_54024",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The List of state leaders in 1616 passage states that England was ruled by James I, King of England (1603–1625). The other passages concern later Hanoverian rulers.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__93145_54024||2||who is king James I who translated the bible||w089040,w017351,w006200",
+    "question_id": "2hop__93145_54024",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The King James Version passages state that King James I convened the Hampton Court Conference and that the translation was completed in 1611. They do not identify James beyond that commissioning role, and they do not state that he translated the Bible.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__160092_80144||1||What country did Germany invade?||w022220,w056132,w088839",
+    "question_id": "2hop__160092_80144",
+    "hop": 1,
+    "label": "ambiguous",
+    "justification": "The History of Germany passage states that Germany invaded Poland, then Denmark, Norway, the Low Countries, France, and the Soviet Union. Several invaded countries are equally stated, and the question does not identify one.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__160092_80144||2||who became the president of Poland in 1990||w058929,w101740,w023094",
+    "question_id": "2hop__160092_80144",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The 1990 Polish presidential election passage states that Lech Wałęsa won the first round and then defeated Stanisław Tymiński in the runoff. The other passages discuss earlier presidents and the mayor of Warsaw.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__61714_52026||1||who is pam married to on the office||w092416,w092411,w092410",
+    "question_id": "2hop__61714_52026",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Pam Beesly passages state that Jim and Pam are married and that Pamela Morgan Halpert married Jim Halpert. The series passage also states that Jim and Pam marry.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__61714_52026||2||what episode in the office is Jim Halpert and pam's wedding||w011447,w092416,w092406",
+    "question_id": "2hop__61714_52026",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Pam Beesly passage states that Jim and Pam marry at Niagara Falls during the hour-long episode \"Niagara\". The other Pam passage places the wedding in Season 6's hour-long 4th and 5th episodes, which does not name a different wedding episode.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__273020_57594||1||For \"Pollock\", identify the following: producer.||w032935,w032928,w090622",
+    "question_id": "2hop__273020_57594",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The Pollock (film) passage discusses Ed Harris and Marcia Gay Harden but does not name a producer. The other passages are about the surname and a philosopher named Pollock.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__124412_402641||1||The father of Chiang Hsiao-wen is whom?||w086109,w086100,w040291",
+    "question_id": "2hop__124412_402641",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Chiang Hsiao-wen passage states that he was the eldest son of Chiang Ching-kuo. The sibling passages likewise identify Chiang Ching-kuo as their father.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__124412_402641||2||For \"Chiang Ching-kuo\", identify the following: child.||w086134,w040291,w086100",
+    "question_id": "2hop__124412_402641",
+    "hop": 2,
+    "label": "ambiguous",
+    "justification": "The Chiang Hsiao-chang passage names her as Chiang Ching-kuo's daughter, and the Chiang Hsiao-wu passage names several sons, including Hsiao-wen, Hsiao-wu, and Hsiao-yung. The question asks for a child without identifying which named child is the target.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__41158_22946||1||This person proposed explanations for the origins of earthquakes and the formation of mountains, what was his name?||w029047,w034435,w073515",
+    "question_id": "2hop__41158_22946",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Geology passage states that Ibn Sina proposed detailed explanations for the formation of mountains and the origin of earthquakes. The other passages discuss later naturalists and mountain uplift without naming another person who explained both earthquakes and mountains.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__41158_22946||2||Who said that Ibn Sina was one of the greatest thinkers?||w092980,w000117,w092939",
+    "question_id": "2hop__41158_22946",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Avicenna passage states that George Sarton described Ibn Sīnā as one of the greatest thinkers and medical scholars in history. The other passages do not attribute that statement to anyone else.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__41158_22946||2||Who said that Ibn Sina was one of the greatest thinkers?||w092980,w092939,w092924",
+    "question_id": "2hop__41158_22946",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Avicenna passage states that George Sarton described Ibn Sīnā as one of the greatest thinkers and medical scholars in history. The History of science and Muslim world passages praise his influence without naming another speaker of that claim.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__223655_463572||1||For \"Let There Be Love\", identify the following: performer.||w043945,w015537,w016922",
+    "question_id": "2hop__223655_463572",
+    "hop": 1,
+    "label": "ambiguous",
+    "justification": "The question names Let There Be Love without distinguishing the works. The song passage names Christina Aguilera, and the 1993 album passage names Joni James, so the passages do not identify a single performer.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__223655_463572||2||For \"Christina Aguilera\", identify the following: record label.||w043888,w099958,w014552",
+    "question_id": "2hop__223655_463572",
+    "hop": 2,
+    "label": "ambiguous",
+    "justification": "The Lotus passage states that RCA Records released Aguilera's 2012 album, and the Just Be Free passage states that Warlock Records released a demo album of her recordings. More than one label is stated, and the question does not identify a single release.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__22431_16335||1||Who were the largest single group of foreigners in 2010?||w082229,w074928,w051949",
+    "question_id": "2hop__22431_16335",
+    "hop": 1,
+    "label": "ambiguous",
+    "justification": "The hop question does not name a country or city. The Switzerland passage says Italians were the largest foreign group in 2012, while the London passage says people born in India were the largest foreign-born group in 2009–2010.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__22431_16335||1||Who were the largest single group of foreigners in 2010?||w082229,w074928,w057826",
+    "question_id": "2hop__22431_16335",
+    "hop": 1,
+    "label": "ambiguous",
+    "justification": "The hop question does not identify a place. The Switzerland passage names Italians as the largest foreign group in 2012, the London passage names India-born residents for 2009–2010, and the Canada passage lists 2015 source countries.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__632234_122868||1||For \"The National Dream\", identify the following: author.||w086445,w038401,w035187",
+    "question_id": "2hop__632234_122868",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The National Dream (book) passage states that it is a 1970 Canadian non-fiction book by Pierre Berton. The other passages concern different works.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__632234_122868||2||What is the university where Pierre Berton went?||w028493,w078884,w042137",
+    "question_id": "2hop__632234_122868",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Pierre Berton passage states that he was a history major at the University of British Columbia. The other passages describe the education of other people.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__92051_827343||1||who played susan walker in miracle on 34th street||w077234,w033789,w074715",
+    "question_id": "2hop__92051_827343",
+    "hop": 1,
+    "label": "ambiguous",
+    "justification": "The Miracle on 34th Street passages name Natalie Wood as Susan Walker, while the Mara Wilson passage states that she played Susan Walker in the 1994 film. The question does not identify which film version is meant.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__92051_827343||2||For \"Natalie Wood\", identify the following: sibling.||w072969,w044788,w063918",
+    "question_id": "2hop__92051_827343",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The Natasha Gregson Wagner passage names Natalie Wood as that actress's mother, which is a child relation rather than a sibling. The other passages do not mention Natalie Wood's siblings.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__88406_83289||1||who wrote no more tears left to cry||w090518,w090512,w008677",
+    "question_id": "2hop__88406_83289",
+    "hop": 1,
+    "label": "ambiguous",
+    "justification": "The No Tears Left to Cry passage states that the song was written by Grande, Savan Kotecha, Max Martin, and Ilya. Several equally supported writers are named, and the question does not identify one.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__88406_83289||2||Ariana Grande, Savan Kotecha one last time guy in video||w013006,w090541,w077015",
+    "question_id": "2hop__88406_83289",
+    "hop": 2,
+    "label": "ambiguous",
+    "justification": "The hop question is a keyword string that does not identify a single target. The One Last Time video passage names Matt Bennett as a co-star and also names Max Landis, while Savan Kotecha is listed only as a songwriter.",
+    "provenance": "coding_agent_provisional"
+  }
+]

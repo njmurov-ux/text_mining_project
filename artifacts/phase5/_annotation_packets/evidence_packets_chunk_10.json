@@ -1,0 +1,1220 @@
+[
+  {
+    "context_key": "2hop__671664_646310||2||For \"Stanly County, North Carolina, United States\", identify the following: contains administrative territorial entity.||w088359,w091277,w088360",
+    "question_id": "2hop__671664_646310",
+    "hop": 2,
+    "question": "For \"Stanly County, North Carolina, United States\", identify the following: contains administrative territorial entity.",
+    "passages": [
+      {
+        "title": "Stanly County Schools",
+        "text": "Stanly County Schools (abbreviated SCS) is a local education agency headquartered in Albemarle, North Carolina and is the public school system for Stanly County. With over 1,350 employees, Stanly County Schools is the largest employer in Stanly County, North Carolina serving more than 8,700 students in grades PK \u2013 12."
+      },
+      {
+        "title": "National Register of Historic Places listings in Surry County, North Carolina",
+        "text": "This list includes properties and districts listed on the National Register of Historic Places in Surry County, North Carolina, United States. Click the \"Map of all coordinates\" link to the right to view a Google map of all properties and districts with latitude and longitude coordinates in the table below."
+      },
+      {
+        "title": "Red Cross, North Carolina",
+        "text": "Red Cross is a town in Stanly County, North Carolina, United States. The population was 742 as of the 2010 Census."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__835171_141338||1||For \"Wolf V. Vishniac\", identify the following: educated at.||w093057,w030380,w065750",
+    "question_id": "2hop__835171_141338",
+    "hop": 1,
+    "question": "For \"Wolf V. Vishniac\", identify the following: educated at.",
+    "passages": [
+      {
+        "title": "Wolf V. Vishniac",
+        "text": "Roman Vishniac. Educated at Brooklyn College and Stanford University, he was a professor of biology at the University of Rochester. He died on a research trip to the Antarctic attempting to retrieve equipment in a crevasse. The crater Vishniac on Mars is named in his honor."
+      },
+      {
+        "title": "Edward Arthur Thompson",
+        "text": "Edward Arthur Thompson (22 May 1914 \u2013 1 January 1994) was an Irish-born British classicist, medievalist and professor at the University of Nottingham from 1948 to 1979. He wrote from a Marxist perspective, and argued that the Visigoths were settled in Aquitaine to counter the internal threat of the peasant bagaudae."
+      },
+      {
+        "title": "W. Craig Broadwater",
+        "text": "Born in Elk City, Oklahoma, Broadwater graduated from Paden City High School in West Virginia and received a Bachelor of Arts degree from West Virginia University in 1972 and a Juris Doctor from West Virginia University College of Law in 1977. He was also a Lieutenant in the United States Army from 1972 to 1982. He was in private practice in Wheeling, West Virginia from 1977 to 1983. He was a Hearing examiner for the West Virginia Worker's Compensation Fund from 1978 to 1981. He was a Special prosecuting attorney of Ohio County, West Virginia from 1982 to 1983, and then became a circuit court judge for the First Judicial Circuit of West Virginia, from 1983 to 1996."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__835171_141338||2||What company is Brooklyn College and Stanford University part of?||w013187,w020902,w024127",
+    "question_id": "2hop__835171_141338",
+    "hop": 2,
+    "question": "What company is Brooklyn College and Stanford University part of?",
+    "passages": [
+      {
+        "title": "Brooklyn College",
+        "text": "Brooklyn College is a public college in Brooklyn, New York City. It is part of the City University of New York."
+      },
+      {
+        "title": "Stanford Graduate School of Education",
+        "text": "The Stanford Graduate School of Education (also known as Stanford GSE, or GSE) is one of the seven schools of Stanford University, and is one of the top education schools in the United States. It was founded in 1891 and offers master's and doctoral programs in more than 25 areas of specialization, along with joint degrees with other programs at Stanford University including business, law, and public policy."
+      },
+      {
+        "title": "Harvard Business School",
+        "text": "Harvard Business School (HBS) is the graduate business school of Harvard University in Boston, Massachusetts. The school offers a large full-time MBA program, doctoral programs, HBS Online and many executive education programs. It owns Harvard Business Publishing, which publishes business books, leadership articles, online management tools for corporate learning, case studies and the monthly \"Harvard Business Review\". It is home to the Baker Library/Bloomberg Center."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__835171_141338||2||What company is Brooklyn College and Stanford University part of?||w013187,w016159,w093057",
+    "question_id": "2hop__835171_141338",
+    "hop": 2,
+    "question": "What company is Brooklyn College and Stanford University part of?",
+    "passages": [
+      {
+        "title": "Brooklyn College",
+        "text": "Brooklyn College is a public college in Brooklyn, New York City. It is part of the City University of New York."
+      },
+      {
+        "title": "Stanford University",
+        "text": "Most of Stanford University is on an 8,180-acre (12.8 sq mi; 33.1 km2) campus, one of the largest in the United States. It is located on the San Francisco Peninsula, in the northwest part of the Santa Clara Valley (Silicon Valley) approximately 37 miles (60 km) southeast of San Francisco and approximately 20 miles (30 km) northwest of San Jose. In 2008, 60% of this land remained undeveloped.Stanford's main campus includes a census-designated place within unincorporated Santa Clara County, although some of the university land (such as the Stanford Shopping Center and the Stanford Research Park) is within the city limits of Palo Alto. The campus also includes much land in unincorporated San Mateo County (including the SLAC National Accelerator Laboratory and the Jasper Ridge Biological Preserve), as well as in the city limits of Menlo Park (Stanford Hills neighborhood), Woodside, and Portola Valley."
+      },
+      {
+        "title": "Wolf V. Vishniac",
+        "text": "Roman Vishniac. Educated at Brooklyn College and Stanford University, he was a professor of biology at the University of Rochester. He died on a research trip to the Antarctic attempting to retrieve equipment in a crevasse. The crater Vishniac on Mars is named in his honor."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__23459_35123||1||Who was most influential in Islamic philosophy?||w088041,w091613,w092939",
+    "question_id": "2hop__23459_35123",
+    "hop": 1,
+    "question": "Who was most influential in Islamic philosophy?",
+    "passages": [
+      {
+        "title": "Muslim world",
+        "text": "Other influential Muslim philosophers include al-Jahiz, a pioneer in evolutionary thought; Ibn al-Haytham (Alhazen), a pioneer of phenomenology and the philosophy of science and a critic of Aristotelian natural philosophy and Aristotle's concept of place (topos); Al-Biruni, a critic of Aristotelian natural philosophy; Ibn Tufail and Ibn al-Nafis, pioneers of the philosophical novel; Shahab al-Din Suhrawardi, founder of Illuminationist philosophy; Fakhr al-Din al-Razi, a critic of Aristotelian logic and a pioneer of inductive logic; and Ibn Khaldun, a pioneer in the philosophy of history."
+      },
+      {
+        "title": "Muslim world",
+        "text": "Yet another influential philosopher who had an influence on modern philosophy was Ibn Tufail. His philosophical novel, Hayy ibn Yaqdha, translated into Latin as Philosophus Autodidactus in 1671, developed the themes of empiricism, tabula rasa, nature versus nurture, condition of possibility, materialism, and Molyneux's problem. European scholars and writers influenced by this novel include John Locke, Gottfried Leibniz, Melchis\u00e9dech Th\u00e9venot, John Wallis, Christiaan Huygens, George Keith, Robert Barclay, the Quakers, and Samuel Hartlib."
+      },
+      {
+        "title": "History of science",
+        "text": "Ibn Sina (Avicenna) is regarded as the most influential philosopher of Islam. He pioneered the science of experimental medicine and was the first physician to conduct clinical trials. His two most notable works in medicine are the Kit\u0101b al-shif\u0101\u02be (\"Book of Healing\") and The Canon of Medicine, both of which were used as standard medicinal texts in both the Muslim world and in Europe well into the 17th century. Amongst his many contributions are the discovery of the contagious nature of infectious diseases, and the introduction of clinical pharmacology."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__23459_35123||2||What was the life span of Ibn Sina ?||w050216,w092939,w092980",
+    "question_id": "2hop__23459_35123",
+    "hop": 2,
+    "question": "What was the life span of Ibn Sina ?",
+    "passages": [
+      {
+        "title": "Avicenna",
+        "text": "Ibn Sina subsequently settled at Rey, in the vicinity of modern Tehran, the home town of Rhazes; where Majd Addaula, a son of the last Buwayhid emir, was nominal ruler under the regency of his mother (Seyyedeh Khatun). About thirty of Ibn Sina's shorter works are said to have been composed in Rey. Constant feuds which raged between the regent and her second son, Shams al-Daula, however, compelled the scholar to quit the place. After a brief sojourn at Qazvin he passed southwards to Hamad\u00e3n where Shams al-Daula, another Buwayhid emir, had established himself. At first, Ibn Sina entered into the service of a high-born lady; but the emir, hearing of his arrival, called him in as medical attendant, and sent him back with presents to his dwelling. Ibn Sina was even raised to the office of vizier. The emir decreed that he should be banished from the country. Ibn Sina, however, remained hidden for forty days in sheikh Ahmed Fadhel's house, until a fresh attack of illness induced the emir to restore him to his post. Even during this perturbed time, Ibn Sina persevered with his studies and teaching. Every evening, extracts from his great works, the Canon and the Sanatio, were dictated and explained to his pupils. On the death of the emir, Ibn Sina ceased to be vizier and hid himself in the house of an apothecary, where, with intense assiduity, he continued the composition of his works."
+      },
+      {
+        "title": "History of science",
+        "text": "Ibn Sina (Avicenna) is regarded as the most influential philosopher of Islam. He pioneered the science of experimental medicine and was the first physician to conduct clinical trials. His two most notable works in medicine are the Kit\u0101b al-shif\u0101\u02be (\"Book of Healing\") and The Canon of Medicine, both of which were used as standard medicinal texts in both the Muslim world and in Europe well into the 17th century. Amongst his many contributions are the discovery of the contagious nature of infectious diseases, and the introduction of clinical pharmacology."
+      },
+      {
+        "title": "Avicenna",
+        "text": "George Sarton, the author of The History of Science, described Ibn S\u012bn\u0101 as \"one of the greatest thinkers and medical scholars in history\" and called him \"the most famous scientist of Islam and one of the most famous of all races, places, and times.\" He was one of the Islamic world's leading writers in the field of medicine. Along with Rhazes, Abulcasis, Ibn al-Nafis, and al-Ibadi, Ibn S\u012bn\u0101 is considered an important compiler of early Muslim medicine. He is remembered in the Western history of medicine as a major historical figure who made important contributions to medicine and the European Renaissance. His medical texts were unusual in that where controversy existed between Galen and Aristotle's views on medical matters (such as anatomy), he preferred to side with Aristotle, where necessary updating Aristotle's position to take into account post-Aristotelian advances in anatomical knowledge. Aristotle's dominant intellectual influence among medieval European scholars meant that Avicenna's linking of Galen's medical writings with Aristotle's philosophical writings in the Canon of Medicine (along with its comprehensive and logical organisation of knowledge) significantly increased Avicenna's importance in medieval Europe in comparison to other Islamic writers on medicine. His influence following translation of the Canon was such that from the early fourteenth to the mid-sixteenth centuries he was ranked with Hippocrates and Galen as one of the acknowledged authorities, princeps medicorum (\"prince of physicians\")."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__23459_35123||2||What was the life span of Ibn Sina ?||w092924,w092939,w050216",
+    "question_id": "2hop__23459_35123",
+    "hop": 2,
+    "question": "What was the life span of Ibn Sina ?",
+    "passages": [
+      {
+        "title": "Muslim world",
+        "text": "One of the common definitions for \"Islamic philosophy\" is \"the style of philosophy produced within the framework of Islamic culture.\" Islamic philosophy, in this definition is neither necessarily concerned with religious issues, nor is exclusively produced by Muslims. The Persian scholar Ibn Sina (Avicenna) (980\u20131037) had more than 450 books attributed to him. His writings were concerned with various subjects, most notably philosophy and medicine. His medical textbook The Canon of Medicine was used as the standard text in European universities for centuries. He also wrote The Book of Healing, an influential scientific and philosophical encyclopedia."
+      },
+      {
+        "title": "History of science",
+        "text": "Ibn Sina (Avicenna) is regarded as the most influential philosopher of Islam. He pioneered the science of experimental medicine and was the first physician to conduct clinical trials. His two most notable works in medicine are the Kit\u0101b al-shif\u0101\u02be (\"Book of Healing\") and The Canon of Medicine, both of which were used as standard medicinal texts in both the Muslim world and in Europe well into the 17th century. Amongst his many contributions are the discovery of the contagious nature of infectious diseases, and the introduction of clinical pharmacology."
+      },
+      {
+        "title": "Avicenna",
+        "text": "Ibn Sina subsequently settled at Rey, in the vicinity of modern Tehran, the home town of Rhazes; where Majd Addaula, a son of the last Buwayhid emir, was nominal ruler under the regency of his mother (Seyyedeh Khatun). About thirty of Ibn Sina's shorter works are said to have been composed in Rey. Constant feuds which raged between the regent and her second son, Shams al-Daula, however, compelled the scholar to quit the place. After a brief sojourn at Qazvin he passed southwards to Hamad\u00e3n where Shams al-Daula, another Buwayhid emir, had established himself. At first, Ibn Sina entered into the service of a high-born lady; but the emir, hearing of his arrival, called him in as medical attendant, and sent him back with presents to his dwelling. Ibn Sina was even raised to the office of vizier. The emir decreed that he should be banished from the country. Ibn Sina, however, remained hidden for forty days in sheikh Ahmed Fadhel's house, until a fresh attack of illness induced the emir to restore him to his post. Even during this perturbed time, Ibn Sina persevered with his studies and teaching. Every evening, extracts from his great works, the Canon and the Sanatio, were dictated and explained to his pupils. On the death of the emir, Ibn Sina ceased to be vizier and hid himself in the house of an apothecary, where, with intense assiduity, he continued the composition of his works."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__130867_54221||1||What state is Narraguagus High School located?||w101266,w075058,w100599",
+    "question_id": "2hop__130867_54221",
+    "hop": 1,
+    "question": "What state is Narraguagus High School located?",
+    "passages": [
+      {
+        "title": "Narraguagus Jr/Sr High School",
+        "text": "Narraguagus Jr/Sr High School is a regional secondary school in Harrington, Maine providing education to the communities of Addison, Cherryfield, Columbia, Columbia Falls, Harrington, and Milbridge. The school is operated by Maine School Administrative District 37 and is named for the Narraguagus River, which flows through the towns of Cherryfield and Milbridge."
+      },
+      {
+        "title": "Narragansett Regional High School",
+        "text": "Narragansett Regional High School (NRHS) is a US public high school serving students from the towns of Templeton, Massachusetts and Phillipston, Massachusetts. The principal is Mandy H. Vasil. Vasil, previously principal of Millbury Jr./Sr. High, began her tenure with Narragansett on July 1, 2016. The vice principal is John Vancelette. The Narragansett Regional School District superintendent is Dr. Christopher Casavant. The school is located in Baldwinville, a village that is part of Templeton."
+      },
+      {
+        "title": "Hephzibah High School",
+        "text": "Hephzibah High School is a high school located in south Richmond County in the town of Hephzibah, Georgia, United States. It is the largest high school, by attendance, in the Richmond County School System. It is located in a rural area and its students generally live in a rural or suburban setting."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__130867_54221||2||how early can you buy alcohol in Maine||w100319,w081796,w065128",
+    "question_id": "2hop__130867_54221",
+    "hop": 2,
+    "question": "how early can you buy alcohol in Maine",
+    "passages": [
+      {
+        "title": "Alcohol laws of Maine",
+        "text": "Alcohol may be sold between the hours of 5am and 1am each day of the week. On New Year's Day, alcohol may be sold until 2 a.m."
+      },
+      {
+        "title": "Legal drinking age",
+        "text": "In 2009 France raised its minimum purchase age to 18 years, and fines were increased for selling or serving alcohol to a minor (up to 7,500 \u20ac). Previous to 2009 the minimum age to purchase any alcohol from off licensed premises was 16 years. In order to purchase alcohol on premises the minimum age was 16 years for low alcoholic beverages such as wine, beer, cider, perry, mead, cr\u00e8me de cassis and juices from fermented fruits or vegetables that contain 1.2 to 3 \u00b0 alcohol, natural sweet wines from controlled cultivation -- to purchase or be served stronger alcoholic drinks one had to be 18 years of age."
+      },
+      {
+        "title": "Legal drinking age",
+        "text": "The minimum age to purchase and consume varies, but the most common age is 18 years. However, in North America the age limits varies between 18 and 21 years of age. Throughout the United States the minimum legal age to purchase any alcoholic beverage from a shop, supermarket, liquor store, bar, club or any other licensed premises is 21 years of age. In Canada each province can decide which minimum age limit is to be set to buy or consume alcohol. Most provinces have a minimum age of 19 years, while Alberta, Manitoba and Quebec have set a minimum age of 18 years. In South America all countries have set a minimum purchase age of 18 years, except for Guyana where minors aged 16 or 17 may consume a glass of beer, wine or cider in a restaurant provided they buy a meal, and Paraguay the only country with a minimum legal purchase and drinking age of 20 years."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__130867_54221||2||how early can you buy alcohol in Maine||w100319,w065128,w071847",
+    "question_id": "2hop__130867_54221",
+    "hop": 2,
+    "question": "how early can you buy alcohol in Maine",
+    "passages": [
+      {
+        "title": "Alcohol laws of Maine",
+        "text": "Alcohol may be sold between the hours of 5am and 1am each day of the week. On New Year's Day, alcohol may be sold until 2 a.m."
+      },
+      {
+        "title": "Legal drinking age",
+        "text": "The minimum age to purchase and consume varies, but the most common age is 18 years. However, in North America the age limits varies between 18 and 21 years of age. Throughout the United States the minimum legal age to purchase any alcoholic beverage from a shop, supermarket, liquor store, bar, club or any other licensed premises is 21 years of age. In Canada each province can decide which minimum age limit is to be set to buy or consume alcohol. Most provinces have a minimum age of 19 years, while Alberta, Manitoba and Quebec have set a minimum age of 18 years. In South America all countries have set a minimum purchase age of 18 years, except for Guyana where minors aged 16 or 17 may consume a glass of beer, wine or cider in a restaurant provided they buy a meal, and Paraguay the only country with a minimum legal purchase and drinking age of 20 years."
+      },
+      {
+        "title": "Alcohol laws of Utah",
+        "text": "Utah laws restrict supermarkets operating within the State to only sell packaged beer up to 4.0% ABV (or 3.2% alcohol by weight); beer containing alcohol greater than this amount (as well as Liquor and wine) can only be sold at state - controlled liquor stores. Bars, clubs, taverns, and other establishments selling in - house or ``on premise ''alcohol (excluding restaurants) are allowed to sell alcohol from 10: 00am -- 1: 00am. Locations defined as a restaurant under Utah law require that food also be ordered with any alcohol that is to be ordered and consumed (though they do not have to be ordered at the same time), and can sell alcohol from 11: 30am - 1: 00am."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__386236_350892||1||For \"Osbert Sitwell\", identify the following: sibling.||w007336,w004588,w000256",
+    "question_id": "2hop__386236_350892",
+    "hop": 1,
+    "question": "For \"Osbert Sitwell\", identify the following: sibling.",
+    "passages": [
+      {
+        "title": "The Sitwells",
+        "text": "The Sitwells (Edith Sitwell, Osbert Sitwell, Sacheverell Sitwell), from Scarborough, North Yorkshire, were three siblings who formed an identifiable literary and artistic clique around themselves in London in the period roughly 1916 to 1930. This was marked by some well-publicised events, notably Edith's \"Fa\u00e7ade\" with music by William Walton, with its public debut in 1923. All three Sitwells wrote; for a while their circle was considered by some to rival Bloomsbury, though others dismissed them as attention-seekers rather than serious artists."
+      },
+      {
+        "title": "Sibling",
+        "text": "Half - siblings are people who share one parent but not both. They may share the same mother but different fathers (in which case they are known as uterine siblings or maternal half - brothers / half - sisters), or they may have the same father but different mothers (in which case, they are known as agnate siblings or paternal half - brothers / half - sisters. In law, the term consanguine is used in place of agnate). They share only one parent instead of two as full siblings do and are on average 25% related."
+      },
+      {
+        "title": "Reresby Sitwell",
+        "text": "The elder son of Sir Sacheverell Sitwell, 6th Baronet, he was educated at Eton College and King's College, Cambridge, but left the latter of his own volition without a degree. He married Penelope Forbes, the niece of Bernard Forbes, 8th Earl of Granard, in 1952. He was succeeded in the baronetcy by George Sitwell, the son of his brother Francis, who died in 2004."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__96410_47902||1||The The Bourne Betrayal has what character?||w092072,w089572,w092073",
+    "question_id": "2hop__96410_47902",
+    "hop": 1,
+    "question": "The The Bourne Betrayal has what character?",
+    "passages": [
+      {
+        "title": "The Bourne Betrayal",
+        "text": "The Bourne Betrayal is the title for the novel by Eric Van Lustbader and the fifth novel in the Jason Bourne series created by Robert Ludlum. It was published in June 2007. It is Lustbader's second Bourne novel, following \"The Bourne Legacy\" that was published in 2004. Lustbader has written a sequel to \"The Bourne Betrayal\" titled \"The Bourne Sanction\"."
+      },
+      {
+        "title": "The Bourne Sanction",
+        "text": "The Bourne Sanction is the title for the novel by Eric Van Lustbader and the sixth novel in the Jason Bourne series created by Robert Ludlum. It was released on July 29, 2008. It is Lustbader's third Bourne novel, following \"The Bourne Betrayal\" that was published in 2007."
+      },
+      {
+        "title": "The Bourne Legacy (film)",
+        "text": "The Bourne Legacy is a 2012 American action thriller film directed by Tony Gilroy, and is the fourth installment in the series of films adapted from the Jason Bourne novels originated by Robert Ludlum and continued by Eric Van Lustbader, being preceded by The Bourne Identity (2002), The Bourne Supremacy (2004), and The Bourne Ultimatum (2007). Although this film has the same title as Van Lustbader's first Bourne novel, The Bourne Legacy, the actual screenplay bears little resemblance to the novel. Unlike the novel, which features Jason Bourne as the principal character, the film centers on black ops agent Aaron Cross (played by Jeremy Renner), an original character. In addition to Renner, the film stars Rachel Weisz and Edward Norton."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__96410_47902||1||The The Bourne Betrayal has what character?||w092072,w089572,w092084",
+    "question_id": "2hop__96410_47902",
+    "hop": 1,
+    "question": "The The Bourne Betrayal has what character?",
+    "passages": [
+      {
+        "title": "The Bourne Betrayal",
+        "text": "The Bourne Betrayal is the title for the novel by Eric Van Lustbader and the fifth novel in the Jason Bourne series created by Robert Ludlum. It was published in June 2007. It is Lustbader's second Bourne novel, following \"The Bourne Legacy\" that was published in 2004. Lustbader has written a sequel to \"The Bourne Betrayal\" titled \"The Bourne Sanction\"."
+      },
+      {
+        "title": "The Bourne Sanction",
+        "text": "The Bourne Sanction is the title for the novel by Eric Van Lustbader and the sixth novel in the Jason Bourne series created by Robert Ludlum. It was released on July 29, 2008. It is Lustbader's third Bourne novel, following \"The Bourne Betrayal\" that was published in 2007."
+      },
+      {
+        "title": "Bourne (film series)",
+        "text": "Producer Frank Marshall said Universal Pictures is hoping to plan a sequel to Jason Bourne, making it the sixth Bourne film. He also stated that a sequel to The Bourne Legacy featuring Renner's Cross is unlikely although he did not explicitly rule it out. However, in March 2017, Matt Damon cast doubt upon a sequel, hinting that people ``might be done ''with the character."
+      }
+    ],
+    "reason": "p5_hop1_recovery"
+  },
+  {
+    "context_key": "2hop__96410_47902||2||who is the actor who plays Jason Bourne||w060504,w090335,w092115",
+    "question_id": "2hop__96410_47902",
+    "hop": 2,
+    "question": "who is the actor who plays Jason Bourne",
+    "passages": [
+      {
+        "title": "The Bourne Legacy (film)",
+        "text": "The titular character Jason Bourne does not appear in The Bourne Legacy, because actor Matt Damon chose not to return for the fourth film, due to Paul Greengrass not directing. Bourne is shown in pictures and mentioned by name several times throughout the film. Tony Gilroy, co-screenwriter of the first three films, sought to continue the story of the film series without changing its key events, and parts of The Bourne Legacy take place at the same time as the previous film, The Bourne Ultimatum (2007)."
+      },
+      {
+        "title": "Jason Momoa",
+        "text": "Joseph Jason Namakaeha Momoa (born August 1, 1979) is an American actor. He played Aquaman in the DC Extended Universe, beginning with the 2016 superhero film Batman v Superman: Dawn of Justice, and in the 2017 ensemble Justice League and his 2018 solo film Aquaman. In Baywatch Hawaii, he portrayed Lifeguard Jason Ioane. On television, he played Ronon Dex on the military science fiction television series Stargate Atlantis (2004\u20132009), Khal Drogo in the HBO fantasy television series Game of Thrones (2011\u20132019), and Declan Harp in the CBC series Frontier (2016\u2013present)."
+      },
+      {
+        "title": "Adewale Akinnuoye-Agbaje",
+        "text": "Adewale Akinnuoye - Agbaje (/ \u02cc\u00e6de\u026a\u02c8w\u0251\u02d0le\u026a \u02cc\u00e6k\u026a\u02c8nu\u02d0. e\u026a \u0251\u02d0 \u0261\u02c8b\u0251\u02d0d\u0292e\u026a /; born 22 August 1967) is an English actor and former fashion model. He is best known for his roles as Lock - Nah in The Mummy Returns, Nykwana Wombosi in The Bourne Identity, Mr. Eko on Lost, and Simon Adebisi on Oz. His more recent roles include Malko in the fifth season of the HBO series Game of Thrones, providing the voice to the title character on the animated series Major Lazer, Dave Duerson in the NFL biopic drama Concussion, and Killer Croc in Suicide Squad."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__96410_47902||2||who is the actor who plays Jason Bourne||w092073,w060504,w092086",
+    "question_id": "2hop__96410_47902",
+    "hop": 2,
+    "question": "who is the actor who plays Jason Bourne",
+    "passages": [
+      {
+        "title": "The Bourne Legacy (film)",
+        "text": "The Bourne Legacy is a 2012 American action thriller film directed by Tony Gilroy, and is the fourth installment in the series of films adapted from the Jason Bourne novels originated by Robert Ludlum and continued by Eric Van Lustbader, being preceded by The Bourne Identity (2002), The Bourne Supremacy (2004), and The Bourne Ultimatum (2007). Although this film has the same title as Van Lustbader's first Bourne novel, The Bourne Legacy, the actual screenplay bears little resemblance to the novel. Unlike the novel, which features Jason Bourne as the principal character, the film centers on black ops agent Aaron Cross (played by Jeremy Renner), an original character. In addition to Renner, the film stars Rachel Weisz and Edward Norton."
+      },
+      {
+        "title": "The Bourne Legacy (film)",
+        "text": "The titular character Jason Bourne does not appear in The Bourne Legacy, because actor Matt Damon chose not to return for the fourth film, due to Paul Greengrass not directing. Bourne is shown in pictures and mentioned by name several times throughout the film. Tony Gilroy, co-screenwriter of the first three films, sought to continue the story of the film series without changing its key events, and parts of The Bourne Legacy take place at the same time as the previous film, The Bourne Ultimatum (2007)."
+      },
+      {
+        "title": "Bourne (film series)",
+        "text": "Film U.S. release date Director Screenwriter (s) Story by Producer (s) The Bourne Identity June 14, 2002 (2002 - 06 - 14) Doug Liman Tony Gilroy and William Blake Herron Doug Liman, Patrick Crowley and Richard N. Gladstein The Bourne Supremacy July 23, 2004 (2004 - 07 - 23) Paul Greengrass Tony Gilroy Frank Marshall, Patrick Crowley and Paul L. Sandberg The Bourne Ultimatum August 3, 2007 (2007 - 08 - 03) Tony Gilroy, Scott Z. Burns and George Nolfi Tony Gilroy The Bourne Legacy August 10, 2012 (2012 - 08 - 10) Tony Gilroy Tony Gilroy and Dan Gilroy Frank Marshall, Patrick Crowley, Jeffrey M. Weiner and Ben Smith Jason Bourne July 29, 2016 (2016 - 07 - 29) Paul Greengrass Paul Greengrass and Christopher Rouse Matt Damon, Paul Greengrass, Gregory Goodman, Frank Marshall, Jeffrey M. Weiner and Ben Smith"
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__75169_92673||1||where is the starting meridian for the longitude system||w083502,w091276,w059185",
+    "question_id": "2hop__75169_92673",
+    "hop": 1,
+    "question": "where is the starting meridian for the longitude system",
+    "passages": [
+      {
+        "title": "Prime meridian",
+        "text": "A prime meridian is a meridian (a line of longitude) in a geographic coordinate system at which longitude is defined to be 0 \u00b0. Together, a prime meridian and its antimeridian (the 180th meridian in a 360 \u00b0 - system) form a great circle. This great circle divides the sphere, e.g., Earth, into two hemispheres. If one uses directions of East and West from a defined prime meridian, then they can be called the Eastern Hemisphere and the Western Hemisphere."
+      },
+      {
+        "title": "Meridian (geography)",
+        "text": "A (geographical) meridian (or line of longitude) is the half of an imaginary great circle on the Earth's surface, terminated by the North Pole and the South Pole, connecting points of equal longitude. The position of a point along the meridian is given by its latitude indicating how many degrees north or south of the Equator the point is. Each meridian is perpendicular to all circles of latitude. Each is also the same length, being half of a great circle on the Earth's surface and therefore measuring 20,003.93 km (12,429.9 miles)."
+      },
+      {
+        "title": "Prime meridian",
+        "text": "On Earth, starting at the North Pole and heading south to the South Pole, the IERS Reference Meridian (as of 2016) passes through:"
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__75169_92673||2||where is IERS Reference Meridian on the world map||w059185,w091276,w083502",
+    "question_id": "2hop__75169_92673",
+    "hop": 2,
+    "question": "where is IERS Reference Meridian on the world map",
+    "passages": [
+      {
+        "title": "Prime meridian",
+        "text": "On Earth, starting at the North Pole and heading south to the South Pole, the IERS Reference Meridian (as of 2016) passes through:"
+      },
+      {
+        "title": "Meridian (geography)",
+        "text": "A (geographical) meridian (or line of longitude) is the half of an imaginary great circle on the Earth's surface, terminated by the North Pole and the South Pole, connecting points of equal longitude. The position of a point along the meridian is given by its latitude indicating how many degrees north or south of the Equator the point is. Each meridian is perpendicular to all circles of latitude. Each is also the same length, being half of a great circle on the Earth's surface and therefore measuring 20,003.93 km (12,429.9 miles)."
+      },
+      {
+        "title": "Prime meridian",
+        "text": "A prime meridian is a meridian (a line of longitude) in a geographic coordinate system at which longitude is defined to be 0 \u00b0. Together, a prime meridian and its antimeridian (the 180th meridian in a 360 \u00b0 - system) form a great circle. This great circle divides the sphere, e.g., Earth, into two hemispheres. If one uses directions of East and West from a defined prime meridian, then they can be called the Eastern Hemisphere and the Western Hemisphere."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__58691_192417||1||who plays in the thursday night football game||w019896,w019847,w093274",
+    "question_id": "2hop__58691_192417",
+    "hop": 1,
+    "question": "who plays in the thursday night football game",
+    "passages": [
+      {
+        "title": "Thursday Night Football",
+        "text": "Thursday Night Football Thursday Night Football logo since 2016 Also known as Run to the Playoffs (2006 -- present) Thursday Night Football on NFL Network (2006 -- present) Thursday Night Football on CBS (2014 -- present) NBC Thursday Night Football (2016 -- present) NFL Network Special (2017 -- present) Genre NFL football telecasts Presented by Jim Nantz Tony Romo Tracy Wolfson James Brown Bill Cowher Deion Sanders Rich Eisen Marshall Faulk Steve Mariucci Michael Irvin Greg Gumbel Trent Green Mike Tirico Cris Collinsworth Kurt Warner Heather Cox Liam McHugh Tony Dungy Rodney Harrison Theme music composer Helmut VonLichten (CBS) Jimmy Greco (NBC) Opening theme ``TNF 32 ''(CBS)`` Ca n't Hold Us Down'' (NBC) Country of origin United States Original language (s) English No. of seasons 12 (NFL Network seasons) 4 (CBS seasons) 2 (NBC seasons) No. of episodes 57 (games) Production Location (s) Various NFL stadiums (game telecasts, pregame, halftime and postgame shows) Camera setup Multi-camera Running time 180 minutes or until game ends (inc. adverts) Production company (s) National Football League NFL Network (2006 -- present) CBS Sports (2014 -- present) NBC Sports (2016 -- present) Release Original network NFL Network (2006 -- present) CBS (2014 -- present; select games) NBC (2016 -- present; select games) Universo via Telemundo Deportes (2016 -- present; Spanish simulcasts on select games) Amazon Prime Video (2017; select games) Picture format 480i (SDTV), 1080i (HDTV) Original release November 23, 2006 (2006 - 11 - 23) -- present Chronology Related shows NFL on CBS NFL on NBC The NFL Today Football Night in America NBC Sunday Night Football External links Website www.nfl.com/tnf"
+      },
+      {
+        "title": "Thursday Night Football",
+        "text": "Thursday Night Football (or simply TNF) is the branding used for broadcasts of National Football League (NFL) games that broadcast primarily on Thursday nights. Most of the games kick off at 8: 25 p.m. Eastern Time, but games in the package also air occasionally on Saturdays in the later portion of the season, as well as a single Sunday morning game from London in the NFL International Series (these games have been branded since 2017 as NFL Network Special)."
+      },
+      {
+        "title": "Thursday Night Football",
+        "text": "Debuting on November 23, 2006, the telecasts were originally part of NFL Network's Run to the Playoffs package, which consisted of eight total games broadcast on Thursday and Saturday nights (five on Thursdays, and three on Saturdays, originally branded as Saturday Night Football) during the latter portion of the season. Since 2012, the TNF package has begun during the second week of the NFL season; the NFL Kickoff Game and the Thanksgiving primetime game are both broadcast as part of NBC Sports' Sunday Night Football contract and are not included in Thursday Night Football, although the Thanksgiving primetime game was previously part of the package from 2006 until 2011."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__58691_192417||1||who plays in the thursday night football game||w065179,w019898,w093269",
+    "question_id": "2hop__58691_192417",
+    "hop": 1,
+    "question": "who plays in the thursday night football game",
+    "passages": [
+      {
+        "title": "NFL on Thanksgiving Day",
+        "text": "Season Visiting Team Score Home Team Score OT Nov. 23, 2006 Miami Dolphins 27 Detroit Lions 10 Tampa Bay Buccaneers 10 Dallas Cowboys 38 Denver Broncos 10 Kansas City Chiefs 19 Nov. 22, 2007 Green Bay Packers 37 Detroit Lions 26 New York Jets Dallas Cowboys 34 Indianapolis Colts 31 Atlanta Falcons 13 Nov. 27, 2008 Tennessee Titans 47 Detroit Lions 10 Seattle Seahawks 9 Dallas Cowboys 34 Arizona Cardinals 20 Philadelphia Eagles 48 Nov. 26, 2009 Green Bay Packers 34 Detroit Lions 12 Oakland Raiders 7 Dallas Cowboys 24 New York Giants 6 Denver Broncos 26 Nov. 25, 2010 New England Patriots 45 Detroit Lions 24 New Orleans Saints 30 Dallas Cowboys 27 Cincinnati Bengals 10 New York Jets 26 Nov. 24, 2011 Green Bay Packers 27 Detroit Lions 15 Miami Dolphins 19 Dallas Cowboys 20 San Francisco 49ers 6 Baltimore Ravens 16 Nov. 22, 2012 Houston Texans 34 Detroit Lions 31 (OT) Washington Redskins 38 Dallas Cowboys 31 New England Patriots 49 New York Jets 19 Nov. 28, 2013 Green Bay Packers 10 Detroit Lions 40 Oakland Raiders 24 Dallas Cowboys 31 Pittsburgh Steelers 20 Baltimore Ravens 22 Nov. 27, 2014 Chicago Bears 17 Detroit Lions 34 Philadelphia Eagles 33 Dallas Cowboys 10 Seattle Seahawks 19 San Francisco 49ers Nov. 26, 2015 Philadelphia Eagles 14 Detroit Lions 45 Carolina Panthers 33 Dallas Cowboys 14 Chicago Bears 17 Green Bay Packers 13 Nov. 24, 2016 Minnesota Vikings 13 Detroit Lions 16 Washington Redskins 26 Dallas Cowboys 31 Pittsburgh Steelers 28 Indianapolis Colts 7 Nov. 23, 2017 Minnesota Vikings 30 Detroit Lions 23 Los Angeles Chargers 28 Dallas Cowboys 6 New York Giants 10 Washington Redskins 20"
+      },
+      {
+        "title": "NBC Sunday Night Football",
+        "text": "Carrie Underwood became the performer for the theme song for the 2013 season, replacing Faith Hill. Her intro debuted on September 8, with the theme arrangement itself tilted even more towards country to reflect the change in singers. In this animation sequence, Underwood performs on stage inside a computer - generated stadium. Verizon also returned for more product placement. Some of the NFL stars appearing in this opening include Andrew Luck (Indianapolis Colts), Eli Manning (Giants), Peyton Manning (Denver Broncos), Clay Matthews (Packers) and J.J. Watt (Houston Texans). The animation ends with the NBC Sunday Night Football logo written in laser lighting."
+      },
+      {
+        "title": "Thursday Night Football",
+        "text": "For 2017, CBS hired Tony Romo as its lead color commentator. Numerous complications needed to be resolved, namely Romo's reluctance to cover both Sunday and Thursday nights as required under the Thursday Night Football contract, and the fact that Simms remains under contract with CBS through the next several years. However, the network confirmed via press release that Romo's duties would include Sunday and Thursday games."
+      }
+    ],
+    "reason": "p5_hop1_recovery"
+  },
+  {
+    "context_key": "2hop__669160_139339||1||For \"Addicted to Love\", identify the following: director.||w019549,w047366,w032437",
+    "question_id": "2hop__669160_139339",
+    "hop": 1,
+    "question": "For \"Addicted to Love\", identify the following: director.",
+    "passages": [
+      {
+        "title": "Addicted to Love (film)",
+        "text": "Addicted to Love is a 1997 American romantic comedy film directed by Griffin Dunne, starring Meg Ryan, Matthew Broderick, Tch\u00e9ky Karyo, and Kelly Preston. The movie's title is based on Robert Palmer's song \"Addicted to Love\", a cover of which by Neneh Cherry is featured in the film."
+      },
+      {
+        "title": "I Am a Sex Addict",
+        "text": "I Am a Sex Addict is a 2005 autobiographical comedy film by American independent director and screenwriter Caveh Zahedi. Presented in semi-documentary style, the film chronicles Zahedi's own sex addiction and its impact on his life, relationships, and film making. His addiction was manifested by visiting prostitutes, and being open about this with his successive partners."
+      },
+      {
+        "title": "Enduring Love (film)",
+        "text": "Enduring Love is a 2004 British psychological thriller film directed by Roger Michell with screenwriter Joe Penhall, based on the novel of the same name by Ian McEwan. The story concerns two strangers who become dangerously close after witnessing a deadly accident. It stars Daniel Craig, Rhys Ifans and Samantha Morton with Bill Nighy, Susan Lynch and Corin Redgrave."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__669160_139339||2||What was Griffin Dunne nominated for?||w089413,w007603,w089444",
+    "question_id": "2hop__669160_139339",
+    "hop": 2,
+    "question": "What was Griffin Dunne nominated for?",
+    "passages": [
+      {
+        "title": "Griffin Dunne",
+        "text": "In 1995, Griffin Dunne was nominated for an Academy Award for Best Live Action Short Film for \"Duke of Groove\", which he directed and co-wrote. He shared the nomination with producer Thom Colwell. Along with his producing partner, actress/producer Amy Robinson, he has produced several films including \"Baby It's You\", \"After Hours\", \"Running on Empty\" and \"Game 6\" through their company, Double Play Productions."
+      },
+      {
+        "title": "Griffin Dunne",
+        "text": "Dunne was born Thomas Griffin Dunne in New York City, the son of Ellen Beatriz (n\u00e9e Griffin) and Dominick Dunne. He is the older brother of Alexander and Dominique Dunne. His mother founded the victims' rights organization \"Justice for Homicide Victims\" after Dominique's murder in 1982. His father was a producer, writer, and actor. He is also the nephew of writers John Gregory Dunne and Joan Didion. Raised in Los Angeles, Dunne attended the Fay School in Southborough, Massachusetts and then went to high school in Colorado Springs, Colorado where he developed an interest in acting, appearing in many school plays. He was scheduled to perform in a school production of \"Othello\" when on the eve of a performance, Dunne was found smoking marijuana by a teacher. He was immediately expelled and soon after, he moved back to New York to pursue his acting interests. He studied acting at HB Studio in New York City."
+      },
+      {
+        "title": "The Accidental Husband",
+        "text": "The Accidental Husband is a 2008 American romantic comedy film directed by Griffin Dunne, and starring Uma Thurman, Jeffrey Dean Morgan, Colin Firth, Isabella Rossellini, and Sam Shepard. The film was written by Mimi Hare, Clare Naylor and Bonnie Sikowitz, and is produced by Jennifer Todd, Jason Blum, and Uma Thurman. It was theatrically released in the UK in 2008, but was released direct-to-DVD in the United States."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__58111_7298||1||who plays andy bernard's brother on the office||w010713,w067860,w092407",
+    "question_id": "2hop__58111_7298",
+    "hop": 1,
+    "question": "who plays andy bernard's brother on the office",
+    "passages": [
+      {
+        "title": "The Boat (The Office)",
+        "text": "Andy Bernard (Ed Helms) learns that his father took all the family money and fled to Argentina with his mistress. Left to pick up the pieces, Andy sells off family heirlooms, and is upset that he has to sell the family boat for lack of any other means for his mother to support herself. Erin Hannon (Ellie Kemper) convinces him that before he sells the boat, they should take it out for one last sunset cruise, and they drive to Stamford, Connecticut, where the boat is docked. Andy starts to hoist the main sail, but is stopped by a broker who is to sail it to the Caribbean for the buyer. With Erin's encouragement, Andy decides to take the boat to the Caribbean himself. He then finds his drunken brother Walter (Josh Groban) passed out in the liquor closet. Walter comes to and tells Andy he wanted to get the first relapse out of the way before checking into rehab. Andy invites him on the trip, saying they both need family time together and leaves, thanking Erin for her encouragement. Erin says to the camera that she would have loved to go with him if he asked. Back in the office that evening, Pete Miller (Jake Lacy) asks Erin to join him for drinks, and she accepts."
+      },
+      {
+        "title": "The Office (American season 9)",
+        "text": "The ninth season largely focuses on the relationship between Jim (John Krasinski) and Pam Halpert (Jenna Fischer). After Jim decides to follow his dream and start a sports marketing company in Philadelphia, Pam begins to worry about moving, and the couple's relationship experiences stress. Meanwhile, Andy Bernard (Ed Helms) abandons the office for a three - month boating trip, and eventually quits his job to pursue his dream of becoming a star, although he soon becomes famous for a viral video. Dwight Schrute (Rainn Wilson) is finally promoted to regional manager. The documentary airs, and a year later, the members of the office gather for Dwight and Angela's marriage as well as a final round of interviews."
+      },
+      {
+        "title": "Garden Party (The Office)",
+        "text": "Andy Bernard (Ed Helms) decides to throw a garden party at Schrute Farms to impress his parents and Robert California (James Spader), and exhaustively explains party manners to the office workers. Andy is jealous at the amount of attention his younger brother Walter Bernard, Jr. (Josh Groban) receives from his father, and thinks that by throwing an elaborate party he can ensure his father's blessings. At first, the party goes along smoothly. Andy makes a toast to Robert in order to get his fellow employees to toast him, as if to show to his parents and California that he is valued by his employees. His plan backfires, however, and instead more people toast Robert. To get everybody's mind off of Robert, Andy decides to sing ``More Than Words ''as a duet with his father. This too goes awry as his father corrects his playing and singing, and ultimately decides to sing a duet with Walter Jr. instead of Andy. Upset, Andy takes his guitar and storms off. His father confronts him privately about his outburst, and when Andy admits to trying to win his father's affection, he reacts with annoyance. This conversation is overheard by the other staff on the baby monitor Jim (John Krasinski) and Pam Halpert (Jenna Fischer) brought for their daughter, and Pam quickly turns off the monitor to let Andy save face. Darryl Philbin (Craig Robinson) and Oscar Martinez (Oscar Nunez) confide to the camera that they now understand why Andy feels he needs to prove himself to everyone. After his family leaves, a dejected Andy, feeling unwanted by his family and co-workers, says goodbye to the office staff as they turn the garden party into a barbecue. Darryl and Oscar, however, convince Andy to stay with a cheeseburger and a beer."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__58111_7298||2||Along with Josh Groban , what notable pop artist started out his career on adult contemporary radio?||w096446,w000214,w088912",
+    "question_id": "2hop__58111_7298",
+    "hop": 2,
+    "question": "Along with Josh Groban , what notable pop artist started out his career on adult contemporary radio?",
+    "passages": [
+      {
+        "title": "Adult contemporary music",
+        "text": "While most artists became established in other formats before moving to adult contemporary, Michael Bubl\u00e9 and Josh Groban started out as AC artists. Throughout this decade, artists such as Nick Lachey, James Blunt, John Mayer, Bruno Mars, Jason Mraz, Kelly Clarkson, Adele, Clay Aiken and Susan Boyle have become successful thanks to a ballad heavy sound. Much as some hot AC and modern rock artists have crossed over into each other, so too has soft AC crossed with country music in this decade. Country musicians such as Faith Hill, Shania Twain, LeAnn Rimes and Carrie Underwood have had success on both charts."
+      },
+      {
+        "title": "Adult contemporary music",
+        "text": "Mainstream AC itself has evolved in a similar fashion over the years; traditional AC artists like Barbra Streisand, the Carpenters, Dionne Warwick, Barry Manilow, John Denver, and Olivia Newton-John found it harder to have major Top 40 hits as the 1980s wore on, and due to the influence of MTV, artists who were staples of the Contemporary Hit Radio format, such as Richard Marx, Michael Jackson, Bonnie Tyler, George Michael, Phil Collins, and Laura Branigan began crossing over to the AC charts with greater frequency. Collins has been described by AllMusic as \"one of the most successful pop and adult contemporary singers of the '80s and beyond\". However, with the combination of MTV and AC radio, adult contemporary appeared harder to define as a genre, with established soft-rock artists of the past still charting pop hits and receiving airplay alongside mainstream radio fare from newer artists at the time."
+      },
+      {
+        "title": "Adult contemporary music",
+        "text": "Artists contributing to this format include mainly soft rock/pop singers such as, Andy Williams, Johnny Mathis, Nana Mouskouri, Celine Dion, Julio Iglesias, Frank Sinatra, Barry Manilow, Engelbert Humperdinck, and Marc Anthony."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__398344_439882||1||For \"Steven the Sword Fighter\", identify the following: part of the series.||w086990,w094090,w095957",
+    "question_id": "2hop__398344_439882",
+    "hop": 1,
+    "question": "For \"Steven the Sword Fighter\", identify the following: part of the series.",
+    "passages": [
+      {
+        "title": "Steven the Sword Fighter",
+        "text": "\"Steven the Sword Fighter\" is the sixteenth episode of the first season of the American animated television series \"Steven Universe\". It is written by Joe Johnston and Jeff Liu."
+      },
+      {
+        "title": "Steven Universe: Save the Light",
+        "text": "Save the Light features seven playable characters from the series, Steven, Garnet, Amethyst, Pearl, Connie, Greg and Peridot, with an eighth character to be added in a future content update; four characters can be equipped to a party at a time. The game has a ``blend of real - time and turn - based combat '', and more of a focus on exploration and puzzle - solving more than its predecessor. Players are able to explore Beach City and surrounding areas, and engage in battles with enemies. During battle, the players' actions, which include attacking and defending, will build up the star meter which allows the characters to pull off more powerful moves. A new feature allows characters to build up a relationship - based meter during battles and dialogue interactions; when filled, characters are able to fuse, such as Steven and Connie into Stevonnie."
+      },
+      {
+        "title": "List of Steven Universe characters",
+        "text": "\"Steven Universe\" is an American animated television series created by Rebecca Sugar. It is produced by Cartoon Network Studios and is the first Cartoon Network show to be created by a woman. The series focuses on the adventures of the Crystal Gems\u2014magical alien warriors who protect the Earth from their own kind\u2014and the humans they interact with in the fictional town of Beach City. It has received critical acclaim for the diversity and deep characterization of its characters; its portrayal of relationships, including queer relationships; and subversion of stereotypical gender norms, along with its art style, voice acting, music, and storytelling."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__398344_439882||2||For \"first season\", identify the following: creator.||w051561,w068564,w032852",
+    "question_id": "2hop__398344_439882",
+    "hop": 2,
+    "question": "For \"first season\", identify the following: creator.",
+    "passages": [
+      {
+        "title": "House of Cards (season 1)",
+        "text": "House of Cards (season 1) Season 1 promotional poster Starring Kevin Spacey Robin Wright Kate Mara Corey Stoll Michael Kelly Kristen Connolly Sakina Jaffrey Sandrine Holt Constance Zimmer Michel Gill Sebastian Arcelus Mahershala Ali Boris McGiver Nathan Darrow Rachel Brosnahan Country of origin United States No. of episodes 13 Release Original network Netflix Original release February 1, 2013 (2013 - 02 - 01) Season chronology Next \u2192 Season 2 List of House of Cards episodes"
+      },
+      {
+        "title": "Once Upon a Time (season 1)",
+        "text": "Once Upon a Time (season 1) DVD cover Starring Ginnifer Goodwin Jennifer Morrison Lana Parrilla Josh Dallas Eion Bailey Jared S. Gilmore Raphael Sbarge Jamie Dornan Robert Carlyle Country of origin United States No. of episodes 22 Release Original network ABC Original release October 23, 2011 (2011 - 10 - 23) -- May 13, 2012 (2012 - 05 - 13) Season chronology Next \u2192 Season 2 List of Once Upon a Time episodes"
+      },
+      {
+        "title": "The Amazing Race 1",
+        "text": "The Amazing Race 1 The Amazing Race logo Season Run September 5 -- December 13, 2001 Filming dates March 8 -- April 8, 2001 No. of Episodes 13 Presenter Phil Keoghan Winning team Rob Frisbee & Brennan Swain All - Stars Joe Baldassare & Bill Bartek, Kevin O'Connor & Drew Feinberg Season Stats Continents visited Countries visited 9 Cities visited 24 No. of legs 13 Distance traveled 35,000 mi (56,000 km) Season chronology \u2190 Previous N / A Next \u2192 Season 2"
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__398344_439882||2||For \"first season\", identify the following: creator.||w087555,w090179,w030913",
+    "question_id": "2hop__398344_439882",
+    "hop": 2,
+    "question": "For \"first season\", identify the following: creator.",
+    "passages": [
+      {
+        "title": "Family Guy (season 1)",
+        "text": "The first season of the animated comedy series Family Guy aired on Fox from January 31 to May 16, 1999, and consisted of seven episodes. The series follows the dysfunctional Griffin family -- father Peter, mother Lois, daughter Meg, son Chris, son Stewie and their anthropomorphic dog Brian, all of whom reside in their hometown of Quahog. The show features the voices of series creator Seth MacFarlane, Alex Borstein, Seth Green, and Lacey Chabert in the roles of the Griffin family. The executive producers for the first season were David Zuckerman and MacFarlane."
+      },
+      {
+        "title": "How I Met Your Mother (season 1)",
+        "text": "The first season of How I Met Your Mother, an American sitcom created by Carter Bays and Craig Thomas, premiered on CBS in the United States on September 19, 2005 and concluded on May 15, 2006. The season was directed by Pamela Fryman and produced by Bays & Thomas Productions and 20th Century Fox Television. It consists of 22 episodes, each running approximately 22 minutes in length."
+      },
+      {
+        "title": "The Walking Dead (season 1)",
+        "text": "The first season of The Walking Dead, an American post-apocalyptic horror television series on AMC, premiered on October 31, 2010, and concluded on December 5, 2010, consisting of 6 episodes. Developed for television by Frank Darabont, who wrote or co-wrote four of the season's six episodes and directed the pilot episode, ``Days Gone Bye '', the series is based on the eponymous series of comic books by Robert Kirkman, Tony Moore, and Charlie Adlard. It was executive produced by Darabont, Kirkman, David Alpert, Charles H. Eglee, and Gale Anne Hurd, with Darabont assuming the role of showrunner."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__35137_22899||1||Who wrote The Canon of Medicine?||w092980,w092939,w093974",
+    "question_id": "2hop__35137_22899",
+    "hop": 1,
+    "question": "Who wrote The Canon of Medicine?",
+    "passages": [
+      {
+        "title": "Avicenna",
+        "text": "George Sarton, the author of The History of Science, described Ibn S\u012bn\u0101 as \"one of the greatest thinkers and medical scholars in history\" and called him \"the most famous scientist of Islam and one of the most famous of all races, places, and times.\" He was one of the Islamic world's leading writers in the field of medicine. Along with Rhazes, Abulcasis, Ibn al-Nafis, and al-Ibadi, Ibn S\u012bn\u0101 is considered an important compiler of early Muslim medicine. He is remembered in the Western history of medicine as a major historical figure who made important contributions to medicine and the European Renaissance. His medical texts were unusual in that where controversy existed between Galen and Aristotle's views on medical matters (such as anatomy), he preferred to side with Aristotle, where necessary updating Aristotle's position to take into account post-Aristotelian advances in anatomical knowledge. Aristotle's dominant intellectual influence among medieval European scholars meant that Avicenna's linking of Galen's medical writings with Aristotle's philosophical writings in the Canon of Medicine (along with its comprehensive and logical organisation of knowledge) significantly increased Avicenna's importance in medieval Europe in comparison to other Islamic writers on medicine. His influence following translation of the Canon was such that from the early fourteenth to the mid-sixteenth centuries he was ranked with Hippocrates and Galen as one of the acknowledged authorities, princeps medicorum (\"prince of physicians\")."
+      },
+      {
+        "title": "History of science",
+        "text": "Ibn Sina (Avicenna) is regarded as the most influential philosopher of Islam. He pioneered the science of experimental medicine and was the first physician to conduct clinical trials. His two most notable works in medicine are the Kit\u0101b al-shif\u0101\u02be (\"Book of Healing\") and The Canon of Medicine, both of which were used as standard medicinal texts in both the Muslim world and in Europe well into the 17th century. Amongst his many contributions are the discovery of the contagious nature of infectious diseases, and the introduction of clinical pharmacology."
+      },
+      {
+        "title": "Pharmacy",
+        "text": "In Ancient Greece, Diocles of Carystus (4th century BC) was one of several men studying the medicinal properties of plants. He wrote several treatises on the topic. The Greek physician Pedanius Dioscorides is famous for writing a five volume book in his native Greek \u03a0\u03b5\u03c1\u03af \u03cd\u03bb\u03b7\u03c2 \u03b9\u03b1\u03c4\u03c1\u03b9\u03ba\u03ae\u03c2 in the 1st century AD. The Latin translation De Materia Medica (Concerning medical substances) was used a basis for many medieval texts, and was built upon by many middle eastern scientists during the Islamic Golden Age. The title coined the term materia medica."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__35137_22899||2||By what age had Ibn S\u012bn\u0101 learned the entire Quran?||w093984,w092939,w000117",
+    "question_id": "2hop__35137_22899",
+    "hop": 2,
+    "question": "By what age had Ibn S\u012bn\u0101 learned the entire Quran?",
+    "passages": [
+      {
+        "title": "Avicenna",
+        "text": "According to his autobiography, Avicenna had memorised the entire Quran by the age of 10. He learned Indian arithmetic from an Indian greengrocer,\u0621Mahmoud Massahi and he began to learn more from a wandering scholar who gained a livelihood by curing the sick and teaching the young. He also studied Fiqh (Islamic jurisprudence) under the Sunni Hanafi scholar Ismail al-Zahid. Avicenna was taught some extent of philosophy books such as Introduction (Isagoge)'s Porphyry (philosopher), Euclid's Elements, Ptolemy's Almagest by an unpopular philosopher, Abu Abdullah Nateli, who claimed philosophizing."
+      },
+      {
+        "title": "History of science",
+        "text": "Ibn Sina (Avicenna) is regarded as the most influential philosopher of Islam. He pioneered the science of experimental medicine and was the first physician to conduct clinical trials. His two most notable works in medicine are the Kit\u0101b al-shif\u0101\u02be (\"Book of Healing\") and The Canon of Medicine, both of which were used as standard medicinal texts in both the Muslim world and in Europe well into the 17th century. Amongst his many contributions are the discovery of the contagious nature of infectious diseases, and the introduction of clinical pharmacology."
+      },
+      {
+        "title": "Avicenna",
+        "text": "Ibn S\u012bn\u0101 wrote extensively on early Islamic philosophy, especially the subjects logic, ethics, and metaphysics, including treatises named Logic and Metaphysics. Most of his works were written in Arabic \u2013 then the language of science in the Middle East \u2013 and some in Persian. Of linguistic significance even to this day are a few books that he wrote in nearly pure Persian language (particularly the Danishnamah-yi 'Ala', Philosophy for Ala' ad-Dawla'). Ibn S\u012bn\u0101's commentaries on Aristotle often criticized the philosopher,[citation needed] encouraging a lively debate in the spirit of ijtihad."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__35137_22899||2||By what age had Ibn S\u012bn\u0101 learned the entire Quran?||w093984,w092924,w028504",
+    "question_id": "2hop__35137_22899",
+    "hop": 2,
+    "question": "By what age had Ibn S\u012bn\u0101 learned the entire Quran?",
+    "passages": [
+      {
+        "title": "Avicenna",
+        "text": "According to his autobiography, Avicenna had memorised the entire Quran by the age of 10. He learned Indian arithmetic from an Indian greengrocer,\u0621Mahmoud Massahi and he began to learn more from a wandering scholar who gained a livelihood by curing the sick and teaching the young. He also studied Fiqh (Islamic jurisprudence) under the Sunni Hanafi scholar Ismail al-Zahid. Avicenna was taught some extent of philosophy books such as Introduction (Isagoge)'s Porphyry (philosopher), Euclid's Elements, Ptolemy's Almagest by an unpopular philosopher, Abu Abdullah Nateli, who claimed philosophizing."
+      },
+      {
+        "title": "Muslim world",
+        "text": "One of the common definitions for \"Islamic philosophy\" is \"the style of philosophy produced within the framework of Islamic culture.\" Islamic philosophy, in this definition is neither necessarily concerned with religious issues, nor is exclusively produced by Muslims. The Persian scholar Ibn Sina (Avicenna) (980\u20131037) had more than 450 books attributed to him. His writings were concerned with various subjects, most notably philosophy and medicine. His medical textbook The Canon of Medicine was used as the standard text in European universities for centuries. He also wrote The Book of Healing, an influential scientific and philosophical encyclopedia."
+      },
+      {
+        "title": "Madrasa",
+        "text": "In the medieval Islamic world, an elementary school was known as a maktab, which dates back to at least the 10th century. Like madaris (which referred to higher education), a maktab was often attached to an endowed mosque. In the 11th century, the famous Persian Islamic philosopher and teacher Ibn S\u012bn\u0101 (known as Avicenna in the West), in one of his books, wrote a chapter about the maktab entitled \"The Role of the Teacher in the Training and Upbringing of Children,\" as a guide to teachers working at maktab schools. He wrote that children can learn better if taught in classes instead of individual tuition from private tutors, and he gave a number of reasons for why this is the case, citing the value of competition and emulation among pupils, as well as the usefulness of group discussions and debates. Ibn S\u012bn\u0101 described the curriculum of a maktab school in some detail, describing the curricula for two stages of education in a maktab school."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__648648_173389||1||For \"Broadhurst Park\", identify the following: located in the administrative territorial entity.||w085538,w073146,w031428",
+    "question_id": "2hop__648648_173389",
+    "hop": 1,
+    "question": "For \"Broadhurst Park\", identify the following: located in the administrative territorial entity.",
+    "passages": [
+      {
+        "title": "Broadhurst Park",
+        "text": "Broadhurst Park is a football ground in Moston, Manchester, England. It is the home of F.C. United of Manchester and Moston Juniors F.C. The ground was known by its project name, Moston Community Stadium, before being changed at a members' meeting in 2014."
+      },
+      {
+        "title": "Broadacres, Gauteng",
+        "text": "Broadacres is a suburb of Johannesburg, South Africa. It is located in Region A of the City of Johannesburg Metropolitan Municipality."
+      },
+      {
+        "title": "Shire of Broadsound",
+        "text": "Shire of Broadsound was a local government area in the Capricornia region of Queensland, Australia. The Shire, administered from the town of St Lawrence, covered an area of , and existed as a local government entity from 1879 until 2008, when it was amalgamated with the Shires of Belyando and Nebo to form the Isaac Region."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__648648_173389||2||For \"Moston, Manchester, England\", identify the following: shares border with.||w085536,w085538,w047035",
+    "question_id": "2hop__648648_173389",
+    "hop": 2,
+    "question": "For \"Moston, Manchester, England\", identify the following: shares border with.",
+    "passages": [
+      {
+        "title": "Greengate, Greater Manchester",
+        "text": "It is located in the south west of Chadderton, close to the town's common borders with Middleton to the west and Moston in the City of Manchester which lies to the south."
+      },
+      {
+        "title": "Broadhurst Park",
+        "text": "Broadhurst Park is a football ground in Moston, Manchester, England. It is the home of F.C. United of Manchester and Moston Juniors F.C. The ground was known by its project name, Moston Community Stadium, before being changed at a members' meeting in 2014."
+      },
+      {
+        "title": "Belton and Manthorpe",
+        "text": "Belton and Manthorpe is a civil parish in the South Kesteven district of Lincolnshire, England, consisting of Belton and Manthorpe, just north of Grantham. According to the 2001 census it had a population of 517 in 192 households. By 2011 the authorities recorded 528 people in 216 homes."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__78873_461854||1||who was the female star in gone with the wind||w095047,w095040,w095079",
+    "question_id": "2hop__78873_461854",
+    "hop": 1,
+    "question": "who was the female star in gone with the wind",
+    "passages": [
+      {
+        "title": "Ona Munson",
+        "text": "Ona Munson (born Owena Wolcott; June 16, 1903 -- February 11, 1955) was an American actress perhaps best known for her portrayal of madam Belle Watling in Gone with the Wind (1939)."
+      },
+      {
+        "title": "Gone with the Wind (film)",
+        "text": "Gone with the Wind is a 1939 American epic historical romance film, adapted from Margaret Mitchell's 1936 novel of the same name. The film was produced by David O. Selznick of Selznick International Pictures and directed by Victor Fleming. Set in the American South against the backdrop of the American Civil War and the Reconstruction era, the film tells the story of Scarlett O'Hara, the strong - willed daughter of a Georgia plantation owner. It follows her romantic pursuit of Ashley Wilkes, who is married to his cousin, Melanie Hamilton, and her subsequent marriage to Rhett Butler. The leading roles are played by Vivien Leigh (Scarlett), Clark Gable (Rhett), Leslie Howard (Ashley), and Olivia de Havilland (Melanie)."
+      },
+      {
+        "title": "Gone with the Wind (film)",
+        "text": "Gone with the Wind is a 1939 American epic historical romance film adapted from Margaret Mitchell's 1936 novel of the same name. The film was produced by David O. Selznick of Selznick International Pictures and directed by Victor Fleming. Set in the American South against the backdrop of the American Civil War and Reconstruction era, the film tells the story of Scarlett O'Hara, the strong - willed daughter of a Georgia plantation owner, from her romantic pursuit of Ashley Wilkes, who is married to his cousin, Melanie Hamilton, to her marriage to Rhett Butler. The leading roles are portrayed by Vivien Leigh (Scarlett), Clark Gable (Rhett), Leslie Howard (Ashley), and Olivia de Havilland (Melanie)."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__78873_461854||2||For \"Vivien Leigh\", identify the following: spouse.||w008159,w095062,w075252",
+    "question_id": "2hop__78873_461854",
+    "hop": 2,
+    "question": "For \"Vivien Leigh\", identify the following: spouse.",
+    "passages": [
+      {
+        "title": "Vivien Leigh",
+        "text": "Vivien Leigh (born Vivian Mary Hartley, and also known as Lady Olivier after 1947; 5 November 1913 -- 8 July 1967) was an English stage and film actress. She won two Academy Awards for Best Actress, for her iconic performances as Scarlett O'Hara in Gone with the Wind (1939) and Blanche DuBois in the film version of A Streetcar Named Desire (1951), a role she had also played on stage in London's West End in 1949. She also won a Tony Award for her work in the Broadway musical version of Tovarich (1963)."
+      },
+      {
+        "title": "Suzanne Farrington",
+        "text": "Suzanne Farrington (n\u00e9e Holman; 12 October 1933 \u2013 1 March 2015) was a British actress. She was the only child of Vivien Leigh and her first husband, Herbert Leigh Holman. Upon her mother's death, Farrington was bequeathed her mother's papers, including her letters, photographs, contracts and diaries."
+      },
+      {
+        "title": "Richard Leigh (author)",
+        "text": "Richard Harris Leigh (16 August 1943 \u2013 21 November 2007) was a novelist and short story writer born in New Jersey, United States to a British father and an American mother, who spent most of his life in the UK. Leigh earned a BA from Tufts University, a master's degree from the University of Chicago, and a Ph.D. from the State University of New York at Stony Brook."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__78873_461854||2||For \"Vivien Leigh\", identify the following: spouse.||w094271,w008159,w063948",
+    "question_id": "2hop__78873_461854",
+    "hop": 2,
+    "question": "For \"Vivien Leigh\", identify the following: spouse.",
+    "passages": [
+      {
+        "title": "Scarlett O'Hara",
+        "text": "Scarlett O'Hara Scarlett O'Hara as portrayed by Vivien Leigh in the 1939 film adaptation of Gone with the Wind First appearance Gone with the Wind Created by Margaret Mitchell Portrayed by Vivien Leigh (Gone with the Wind) Joanne Whalley (Scarlett) Information Full name Katie Scarlett O'Hara Gender Female Family Gerald O'Hara (father, deceased) Ellen Robillard O'Hara (mother, deceased) Susan Elinor ``Suellen ''O'Hara Benteen (sister) Caroline Irene`` Carreen'' O'Hara (sister) Gerald O'Hara Jr. (name of 3 brothers, all deceased) Spouse (s) Charles Hamilton (1st; deceased) Frank Kennedy (2nd; deceased) Rhett Butler (3rd) Children Wade Hampton Hamilton (son with Charles) Ella Lorena Kennedy (daughter with Frank) Eugenie Victoria ``Bonnie Blue ''Butler (daughter with Rhett; deceased) Katie Colum`` Cat'' Butler (daughter with Rhett in Scarlett) Relatives Langston Butler (father - in - law named in Scarlett; deceased) Eleanor Butler (mother - in - law in sequel Scarlett) Ross Butler (brother - in - law named in Scarlett) Rosemary Butler (sister - in - law) Pauline Robillard (maternal aunt) Eulalie Robillard (maternal aunt) Philippe Robillard (cousin of her mother) James O'Hara (paternal uncle) Andrew O'Hara (paternal uncle) Pierre Robillard (maternal grandfather) Solange Prudhomme Robillard (maternal grandmother) Katie Scarlett O'Hara (paternal grandmother) Will Benteen (brother - in - law) Unnamed Benteen (niece or nephew, via Suellen and Will) Melanie Hamilton (sister - in - law) Beau Wilkes (nephew) Religion Roman Catholicism Nationality Confederate, American"
+      },
+      {
+        "title": "Vivien Leigh",
+        "text": "Vivien Leigh (born Vivian Mary Hartley, and also known as Lady Olivier after 1947; 5 November 1913 -- 8 July 1967) was an English stage and film actress. She won two Academy Awards for Best Actress, for her iconic performances as Scarlett O'Hara in Gone with the Wind (1939) and Blanche DuBois in the film version of A Streetcar Named Desire (1951), a role she had also played on stage in London's West End in 1949. She also won a Tony Award for her work in the Broadway musical version of Tovarich (1963)."
+      },
+      {
+        "title": "Vivien Leigh",
+        "text": "Hollywood was in the midst of a widely publicized search to find an actress to portray Scarlett O'Hara in David O. Selznick's production of Gone with the Wind (1939). At the time, Myron Selznick\u2014David's brother and Leigh's American theatrical agent\u2014was the London representative of the Myron Selznick Agency. In February 1938, Leigh made a request to Myron Selznick that she be considered to play the part of Scarlett O'Hara.David O. Selznick watched her performances that month in Fire Over England and A Yank at Oxford and thought that she was excellent but in no way a possible Scarlett because she was \"too British\". Leigh travelled to Los Angeles, however, to be with Olivier and to try to convince David Selznick that she was the right person for the part. Myron Selznick also represented Olivier and when he met Leigh, he felt that she possessed the qualities that his brother was searching for. According to legend, Myron Selznick took Leigh and Olivier to the set where the burning of the Atlanta Depot scene was being filmed and stage-managed an encounter, where he introduced Leigh, derisively addressing his younger brother, \"Hey, genius, meet your Scarlett O'Hara.\" The following day, Leigh read a scene for Selznick, who organized a screen test with director George Cukor and wrote to his wife, \"She's the Scarlett dark horse and looks damn good. Not for anyone's ear but your own: it's narrowed down to Paulette Goddard, Jean Arthur, Joan Bennett and Vivien Leigh\". The director, George Cukor, concurred and praised Leigh's \"incredible wildness\". She secured the role of Scarlett soon after."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__96062_159673||1||Who is in Escape from L.A. as a cast member?||w085138,w039263,w020417",
+    "question_id": "2hop__96062_159673",
+    "hop": 1,
+    "question": "Who is in Escape from L.A. as a cast member?",
+    "passages": [
+      {
+        "title": "Escape from L.A.",
+        "text": "Escape from L.A. (also known as John Carpenter's Escape from L.A. or Escape from Los Angeles) is a 1996 American postapocalyptic action film co-written, co-scored, and directed by John Carpenter, co-written and produced by Debra Hill and Kurt Russell, with Russell also starring as Snake Plissken. A sequel to \"Escape from New York\", \"Escape from L.A.\" co-stars Steve Buscemi, Stacy Keach, Bruce Campbell, and Pam Grier. The film received a mixed reception and was a box-office bomb."
+      },
+      {
+        "title": "Welcome to L.A.",
+        "text": "Welcome to L.A. is a 1976 film directed by Alan Rudolph and starring Keith Carradine and an ensemble cast. The film focuses on themes of romantic despair and shallowness in the decadent upper class during the 1970s, illustrated through a \"La Ronde\"-like circle of sexual adventures and failed affairs revolving around a womanizing songwriter, his businessman father, and their associates."
+      },
+      {
+        "title": "Jack Thibeau",
+        "text": "Jack Thibeau (born January 14, 1946) is an American film and television actor best known for playing the prisoner Clarence Anglin in the 1979 film \"Escape from Alcatraz\". During his career, he frequently appeared in other movies that starred Clint Eastwood, such as \"Any Which Way You Can\" (1980), \"Sudden Impact\" (1983), and \"City Heat\" (1984)."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__96062_159673||2||Steve Buscemi, Stacy Keach, Bruce Campbell, and Pam Grier is a character in which film?||w085138,w094611,w063947",
+    "question_id": "2hop__96062_159673",
+    "hop": 2,
+    "question": "Steve Buscemi, Stacy Keach, Bruce Campbell, and Pam Grier is a character in which film?",
+    "passages": [
+      {
+        "title": "Escape from L.A.",
+        "text": "Escape from L.A. (also known as John Carpenter's Escape from L.A. or Escape from Los Angeles) is a 1996 American postapocalyptic action film co-written, co-scored, and directed by John Carpenter, co-written and produced by Debra Hill and Kurt Russell, with Russell also starring as Snake Plissken. A sequel to \"Escape from New York\", \"Escape from L.A.\" co-stars Steve Buscemi, Stacy Keach, Bruce Campbell, and Pam Grier. The film received a mixed reception and was a box-office bomb."
+      },
+      {
+        "title": "Paula Shaw",
+        "text": "Paula Shaw (born July 17, 1941) is an American actress. A life member of the Actors Studio, Shaw has portrayed characters in numerous films and on television (including a role as prostitute on \"Barney Miller\", Season 3, Episodes 2 & 3, \"Quarantine\", and Season 4, Episode 3, \"Bugs\"). She is perhaps most well known for portraying the character of Mrs. Pamela Voorhees in the \"Freddy vs. Jason\" movie. She lives in Vancouver, British Columbia, Canada."
+      },
+      {
+        "title": "The Hateful Eight",
+        "text": "The Hateful Eight (often marketed as The H8ful Eight) is a 2015 American western thriller film written and directed by Quentin Tarantino. It stars Samuel L. Jackson, Kurt Russell, Jennifer Jason Leigh, Walton Goggins, Demi\u00e1n Bichir, Tim Roth, Michael Madsen, and Bruce Dern as eight strangers who seek refuge from a blizzard in a stagecoach stopover some time after the American Civil War."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__93145_54024||1||who was the ruler of england in 1616||w021479,w001842,w001844",
+    "question_id": "2hop__93145_54024",
+    "hop": 1,
+    "question": "who was the ruler of england in 1616",
+    "passages": [
+      {
+        "title": "List of state leaders in 1616",
+        "text": "Kingdom of Denmark -- Christian IV (1588 -- 1648) Duchy of Schleswig -- Christian IV (1588 -- 1648) and John Adolphus (1590 -- 1616) in condominial rule Christian IV (1588 -- 1648) and Frederick III (1616 -- 1659) in condominial rule England - James I, King of England (1603 -- 1625) France - Louis XIII, King of France (1610 -- 1643) Holy Roman Empire -- Matthias, Holy Roman Emperor (1612 -- 1619) Bremen, Prince - Archbishopric -- John Frederick, Lutheran Administrator of the Prince - Archbishopric (1596 -- 1634) Holstein, Duchy -- Christian IV (1588 -- 1648) and John Adolphus (1590 -- 1616) in condominial rule Christian IV (1588 -- 1648) and Frederick III (1616 -- 1659) in condominial rule Prince - Bishopric of L\u00fcbeck -- John Frederick, Lutheran Administrator of the Prince - Bishopric (1607 -- 1634) Ottoman (Turkish) Empire -- Ahmed I, Ottoman Sultan (1603 -- 1617) Poland - Sigismund III Vasa, King of Poland (1587 -- 1632) Russia - Michael I, Tsar of Russia (1613 -- 1645) Kingdom of Scotland -- James VI (1587 -- 1625) Kingdom of Spain and Kingdom of Portugal and the Algarves -- Philip III of Spain and II of Portugal (1598 -- 1621) Sweden - Gustavus Adolphus (1611 -- 1632) United Provinces Estates of Friesland, Groningen, Guelders, Holland, Overijssel, Utrecht, Zeeland (1581 -- 1795) Stadtholder - Maurice of Nassau, Prince of Orange, Stadtholder of Gelre, Holland, Overijssel, Utrecht and Zeeland (1585 -- 1625) Grand Pensionary of Holland - Johan van Oldenbarnevelt (1586 -- 1619) Republic of Venice -- Giovanni Bembo, Doge of Venice (1615 -- 1618)"
+      },
+      {
+        "title": "George II of Great Britain",
+        "text": "George II (George Augustus; German: Georg II. August; 30 October / 9 November 1683 -- 25 October 1760) was King of Great Britain and Ireland, Duke of Brunswick - L\u00fcneburg (Hanover) and Prince - elector of the Holy Roman Empire from 11 June 1727 (O.S.) until his death in 1760."
+      },
+      {
+        "title": "Hanover",
+        "text": "In 1636 George, Duke of Brunswick-L\u00fcneburg, ruler of the Brunswick-L\u00fcneburg principality of Calenberg, moved his residence to Hanover. The Dukes of Brunswick-L\u00fcneburg were elevated by the Holy Roman Emperor to the rank of Prince-Elector in 1692, and this elevation was confirmed by the Imperial Diet in 1708. Thus the principality was upgraded to the Electorate of Brunswick-L\u00fcneburg, colloquially known as the Electorate of Hanover after Calenberg's capital (see also: House of Hanover). Its electors would later become monarchs of Great Britain (and from 1801, of the United Kingdom of Great Britain and Ireland). The first of these was George I Louis, who acceded to the British throne in 1714. The last British monarch who ruled in Hanover was William IV. Semi-Salic law, which required succession by the male line if possible, forbade the accession of Queen Victoria in Hanover. As a male-line descendant of George I, Queen Victoria was herself a member of the House of Hanover. Her descendants, however, bore her husband's titular name of Saxe-Coburg-Gotha. Three kings of Great Britain, or the United Kingdom, were concurrently also Electoral Princes of Hanover."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__93145_54024||2||who is king James I who translated the bible||w089040,w017351,w006200",
+    "question_id": "2hop__93145_54024",
+    "hop": 2,
+    "question": "who is king James I who translated the bible",
+    "passages": [
+      {
+        "title": "King James Version",
+        "text": "It was first printed by Robert Barker, the King's Printer, and was the third translation into English approved by the English Church authorities: The first had been the Great Bible, commissioned in the reign of King Henry VIII (1535), and the second had been the Bishops' Bible, commissioned in the reign of Queen Elizabeth I (1568). In January 1604, King James I convened the Hampton Court Conference, where a new English version was conceived in response to the problems of the earlier translations perceived by the Puritans, a faction of the Church of England. The translation is noted for its ``majesty of style '', and has been described as one of the most important books in English culture and a driving force in the shaping of the English - speaking world."
+      },
+      {
+        "title": "King James Version",
+        "text": "The King James Version (KJV), also known as the King James Bible (KJB) or simply the Authorized Version (AV), is an English translation of the Christian Bible for the Church of England begun in 1604 and completed in 1611. The books of the King James Version include the 39 books of the Old Testament, an intertestamental section containing 14 books of the Apocrypha (most of which correspond to books in the Vulgate Deuterocanon adhered to by Roman Catholics), and the 27 books of the New Testament."
+      },
+      {
+        "title": "King James Version",
+        "text": "The King James Version (KJV), also known as the King James Bible (KJB) or simply the Authorized Version (AV), is an English translation of the Christian Bible for the Church of England, begun in 1604 and completed in 1611. The books of the King James Version include the 39 books of the Old Testament, an intertestamental section containing 14 books of the Apocrypha, and the 27 books of the New Testament."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__160092_80144||1||What country did Germany invade?||w022220,w056132,w088839",
+    "question_id": "2hop__160092_80144",
+    "hop": 1,
+    "question": "What country did Germany invade?",
+    "passages": [
+      {
+        "title": "History of Germany",
+        "text": "In the early 1930s, the worldwide Great Depression hit Germany hard, as unemployment soared and people lost confidence in the government. In January 1933, Adolf Hitler was appointed Chancellor of Germany. His Nazi Party quickly established a totalitarian regime, and Nazi Germany made increasingly aggressive territorial demands, threatening war if they were not met. Remilitarization of the Rhineland came in 1936, then annexation of Austria in the Anschluss and parts of Czechoslovakia with the Munich Agreement in 1938, and further territory of Czechoslovakia in 1939. On 1 September 1939, Germany initiated World War II in Europe with the invasion of Poland. After forming a pact with the Soviet Union in 1939, Hitler and Stalin divided Eastern Europe. After a \"Phoney War\" in spring 1940, the Germans swept Denmark and Norway, the Low Countries, and France, giving Germany control of nearly all of Western Europe. Hitler invaded the Soviet Union in June 1941."
+      },
+      {
+        "title": "Operation Barbarossa",
+        "text": "Operation Barbarossa (German: \"Unternehmen Barbarossa\") was the code name for the Axis invasion of the Soviet Union, which started on Sunday, 22 June 1941, during World War II. The operation stemmed from Nazi Germany's ideological aims to conquer the western Soviet Union so that it could be repopulated by Germans (Lebensraum), to use Slavs as a slave labour force for the Axis war effort and to annihilate the rest according to Generalplan Ost, and to acquire the oil reserves of the Caucasus and the agricultural resources of Soviet territories."
+      },
+      {
+        "title": "Territorial evolution of Germany",
+        "text": "After invading Poland in 1939, Germany annexed the lands it was forced to give to a reformed Poland in 1919 -- 1922 by the Treaty of Versailles, including the ``Polish Corridor '', West Prussia, the Province of Posen, and East Upper Silesia. The Volkstag of the Free City of Danzig voted to become a part of Germany again, although Poles and Jews were deprived of their voting rights and all non-Nazi political parties were banned. Parts of Poland that had not been part of Wilhelmine Germany were also incorporated into the Reich."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__160092_80144||2||who became the president of Poland in 1990||w058929,w101740,w023094",
+    "question_id": "2hop__160092_80144",
+    "hop": 2,
+    "question": "who became the president of Poland in 1990",
+    "passages": [
+      {
+        "title": "1990 Polish presidential election",
+        "text": "The leader of the Solidarity movement, Lech Wa\u0142\u0119sa, won the first round. However, he did not earn over 50% of the vote, which led to a runoff election. Wa\u0142\u0119sa faced Polish - Canadian businessman Stanis\u0142aw Tymi\u0144ski in the second round, defeating him easily."
+      },
+      {
+        "title": "President of Poland",
+        "text": "The first president of Poland, Gabriel Narutowicz, was sworn in as president of the Second Republic on 11 December 1922. He was elected by the National Assembly (the Sejm and the Senate) under the terms of the 1921 Constitution of Poland. Previously J\u00f3zef Pi\u0142sudski had been ``Chief of State ''(Naczelnik Pa\u0144stwa) under the provisional 1919 Constitution. In 1926, Pi\u0142sudski. who was fed up with regional bickering, staged a coup deposed the president and had the National Assembly elect a new one, Ignacy Mo\u015bcicki, under the thumb of Sanacja. Just before Pi\u0142sudski died, parliament passed the 1935 April Constitution of Poland which incorporated Pi\u0142sudski's ideals, but was not in accord with the amendment procedures of the 1921 Constitution. Mo\u015bcicki continued as president until he resigned following the German invasion of Poland in 1939. Mo\u015bcicki and his government went into exile first into Romania, where Mo\u015bcicki was interned, then to Angers in France where W\u0142adys\u0142aw Raczkiewicz, at the time the Speaker of the Senate, assumed the presidency following Mo\u015bcicki's resignation on 29 September 1939, and then on to London. The transfer from Mo\u015bcicki to Raczkiewicz was in accordance with Article 24 of the 1935 April Constitution."
+      },
+      {
+        "title": "Warsaw",
+        "text": "The mayor of Warsaw is called President. Generally, in Poland, the mayors of bigger cities are called presidents \u2013 i.e. such cities, which have over 100,000 people or these, where already was president before 1990. The first Warsaw President was Jan Andrzej Menich (1695\u20131696). Between 1975 and 1990 the Warsaw Presidents was simultaneously the Warsaw Voivode. Since 1990 the President of Warsaw had been elected by the City council. In the years of 1994\u20131999 the mayor of the district Centrum automatically was designated as the President of Warsaw: the mayor of Centrum was elected by the district council of Centrum and the council was elected only by the Centrum residents. Since 2002 the President of Warsaw is elected by all of the citizens of Warsaw."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__61714_52026||1||who is pam married to on the office||w092416,w092411,w092410",
+    "question_id": "2hop__61714_52026",
+    "hop": 1,
+    "question": "who is pam married to on the office",
+    "passages": [
+      {
+        "title": "Pam Beesly",
+        "text": "The ``will they or wo n't they ''tension between Jim and Pam is a strong storyline in the early episodes of The Office, encompassing much of Seasons 1 to 3. In the opener of Season 4, the two characters are revealed to be dating, and as such, other character romances, such as the romance between fellow co-workers Dwight Schrute and Angela Martin, begin to move more toward the forefront of episodes. In Season 6, Jim and Pam are married in the season's 4th and 5th episodes (hour long), a feat considered noteworthy by many television critics, as bringing together the two lead love interests in a television series is often thought to be a risky venture. Their child is born in the second half of the season, during another hour long,`` The Delivery''. Pam and Jim's second child is born during season 8. In season 9, their marriage becomes strained when Jim takes up a second job in Philadelphia. They ultimately decide to leave Dunder Mifflin together so Jim can pursue his dream job."
+      },
+      {
+        "title": "The Office (American TV series)",
+        "text": "Jim and Pam marry and have a baby named Cecelia Marie Halpert. Meanwhile, Andy and Erin develop mutual interest in one another, but find their inherent awkwardness inhibits his attempts to ask her out on a date. Rumors of bankruptcy begin to surround Dunder Mifflin, and by Christmas, Wallace announces to the branch that Dunder Mifflin has accepted a buyout from Sabre Corporation, a printer company. While Wallace and other executives are let go, the Scranton office survives due to its relative success within the company, and Michael Scott is now the highest level employee at Dunder Mifflin.  In the season finale, Dwight buys the office park. Michael agrees to make an announcement to the press regarding a case of faulty printers. When Jo Bennet, Sabre CEO, asks how she can repay him, Michael responds that she could bring Holly back to the Scranton branch."
+      },
+      {
+        "title": "Pam Beesly",
+        "text": "Pamela Morgan Halpert (n\u00e9e Beesly) is a fictional character on the U.S. television sitcom The Office, played by Jenna Fischer. Her counterpart in the original UK series of The Office is Dawn Tinsley. Her character is initially the receptionist at the paper distribution company Dunder Mifflin, before becoming a saleswoman and eventually office administrator until her termination in the series finale. Her character is shy, growing assertive but amiable, and artistically inclined, and shares romantic interest with Jim Halpert, whom she begins dating in the fourth season and marries and starts a family with as the series continues."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__61714_52026||2||what episode in the office is Jim Halpert and pam's wedding||w011447,w092416,w092406",
+    "question_id": "2hop__61714_52026",
+    "hop": 2,
+    "question": "what episode in the office is Jim Halpert and pam's wedding",
+    "passages": [
+      {
+        "title": "Finale (The Office)",
+        "text": "Jim Halpert (John Krasinski) has been appointed best man at the wedding and proceeds to plan a series of ``good surprises ''(`` Guten Pranken'') for Dwight during his bachelor party, which consists of most of the current and former male employees. At the bachelor party, the group has Dwight fire a bazooka and receive a lap dance from Elizabeth the Stripper (Jackie Debatin), though Dwight thinks she is their waitress and remains oblivious. At the bachelorette party, with the current and former female employees plus Angela's sister Rachael (Rachael Harris), the group is shocked to see that the stripper hired for entertainment is Meredith Palmer's (Kate Flannery) son Jake (Spencer Daniels). Angela is then kidnapped by Dwight's cousin Mose (Michael Schur). After hearing about Angela's kidnapping, Dwight and the male employees visit the bar that Kevin owns, where Dwight, at Jim's insistence to bury the hatchet, is forced to apologize to Kevin and confirm that his firing was not personal but based solely on his job performance, which cheers him up. The two decide to make amends. Mose then leads Dwight and Jim out to his car where Angela is stuck in the trunk and finally let out."
+      },
+      {
+        "title": "Pam Beesly",
+        "text": "The ``will they or wo n't they ''tension between Jim and Pam is a strong storyline in the early episodes of The Office, encompassing much of Seasons 1 to 3. In the opener of Season 4, the two characters are revealed to be dating, and as such, other character romances, such as the romance between fellow co-workers Dwight Schrute and Angela Martin, begin to move more toward the forefront of episodes. In Season 6, Jim and Pam are married in the season's 4th and 5th episodes (hour long), a feat considered noteworthy by many television critics, as bringing together the two lead love interests in a television series is often thought to be a risky venture. Their child is born in the second half of the season, during another hour long,`` The Delivery''. Pam and Jim's second child is born during season 8. In season 9, their marriage becomes strained when Jim takes up a second job in Philadelphia. They ultimately decide to leave Dunder Mifflin together so Jim can pursue his dream job."
+      },
+      {
+        "title": "Pam Beesly",
+        "text": "Jim and Pam marry early in the season, at Niagara Falls, during the highly anticipated, hour long episode, ``Niagara ''. The ending of the episode, in which their co-workers dance down the aisle, is an imitation of a viral YouTube video -- JK Wedding Entrance Dance. Following the wedding, a multi-episode story arc begins in which it is revealed that Michael hooked up with Pam's mother the night of the wedding. The two break up during`` Double Date'', an episode that ends with Pam slapping Michael in response to his actions."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__273020_57594||1||For \"Pollock\", identify the following: producer.||w032935,w032928,w090622",
+    "question_id": "2hop__273020_57594",
+    "hop": 1,
+    "question": "For \"Pollock\", identify the following: producer.",
+    "passages": [
+      {
+        "title": "Pollock (surname)",
+        "text": "Pollock is a surname of Scottish origin. It may have derived from the fish of the same name, see Pollock. For an alternative derivation see the Jewish surnames article."
+      },
+      {
+        "title": "John L. Pollock",
+        "text": "John L. Pollock (1940\u20132009) was an American philosopher known for influential work in epistemology, philosophical logic, cognitive science, and artificial intelligence."
+      },
+      {
+        "title": "Pollock (film)",
+        "text": "Marcia Gay Harden won the Academy Award for Best Supporting Actress for portraying Lee Krasner, Pollock's wife. Ed Harris received an Academy Award nomination for Best Actor for his portrayal of Pollock. The film was a long-term personal project for Harris based on his previous reading of Pollock's biography.Ed Harris\u2019s father had noticed that he resembled Pollock."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__124412_402641||1||The father of Chiang Hsiao-wen is whom?||w086109,w086100,w040291",
+    "question_id": "2hop__124412_402641",
+    "hop": 1,
+    "question": "The father of Chiang Hsiao-wen is whom?",
+    "passages": [
+      {
+        "title": "Chiang Hsiao-wen",
+        "text": "Chiang Hsiao-wen (; also known as Alan Chiang; 14 December 1935 \u2013 14 April 1989) was the eldest son of Chiang Ching-kuo, the President of the Republic of China in Taiwan from 1978 to 1988. His mother is Faina Ipatyevna Vakhreva, also known as Chiang Fang-liang. He had one younger sister, Hsiao-chang, and two younger brothers, Hsiao-wu and Hsiao-yung. He had two half-brothers, Winston Chang and John Chiang, with whom he shared the same father."
+      },
+      {
+        "title": "Chiang Hsiao-wu",
+        "text": "Chiang Hsiao-wu (; also known as Alex Chiang; April 25, 1945 - July 1, 1991) was the second son of Chiang Ching-kuo, the President of the Republic of China in Taiwan from 1978 to 1988. His mother is Faina Ipatyevna Vakhreva, also known as Chiang Fang-liang. He had one older brother, Hsiao-wen, one older sister, Hsiao-chang, and one younger brother, Hsiao-yung. He also had two half-brothers, Winston Chang and John Chiang, with whom he shared the same father."
+      },
+      {
+        "title": "Chiang Hsiao-chang",
+        "text": "Chiang Hsiao-chang (; born 1938) is the only daughter of Chiang Ching-kuo, the President of the Republic of China in Taiwan from 1978 to 1988. Her mother is Faina Ipatyevna Vakhreva, also known as Chiang Fang-liang. She had one older brother, Hsiao-wen, and two younger brothers, Hsiao-wu and Hsiao-yung. She is the only living member of Chiang Ching-kuo's legitimate children, and was the only one among the siblings who could converse in Russian with their mother."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__124412_402641||2||For \"Chiang Ching-kuo\", identify the following: child.||w086134,w040291,w086100",
+    "question_id": "2hop__124412_402641",
+    "hop": 2,
+    "question": "For \"Chiang Ching-kuo\", identify the following: child.",
+    "passages": [
+      {
+        "title": "Chiang Ching-kuo",
+        "text": "The son of President Chiang Kai-shek and his first wife, Mao Fumei, Chiang Ching-kuo was born in Fenghua, Zhejiang, with the courtesy name of Ji\u00e0nf\u0113ng (). He had an adopted brother, Chiang Wei-kuo. \"Ching\" literally means \"longitude\" while \"kuo\" means \"nation\"; in his brother's name, \"wei\" literally means \"parallel (of latitude)\". The names are inspired by the references in Chinese classics such as the \"Guoyu\", in which \"to draw the longitudes and latitudes of the world\" is used as a metaphor for a person with great abilities, especially in managing a country."
+      },
+      {
+        "title": "Chiang Hsiao-chang",
+        "text": "Chiang Hsiao-chang (; born 1938) is the only daughter of Chiang Ching-kuo, the President of the Republic of China in Taiwan from 1978 to 1988. Her mother is Faina Ipatyevna Vakhreva, also known as Chiang Fang-liang. She had one older brother, Hsiao-wen, and two younger brothers, Hsiao-wu and Hsiao-yung. She is the only living member of Chiang Ching-kuo's legitimate children, and was the only one among the siblings who could converse in Russian with their mother."
+      },
+      {
+        "title": "Chiang Hsiao-wu",
+        "text": "Chiang Hsiao-wu (; also known as Alex Chiang; April 25, 1945 - July 1, 1991) was the second son of Chiang Ching-kuo, the President of the Republic of China in Taiwan from 1978 to 1988. His mother is Faina Ipatyevna Vakhreva, also known as Chiang Fang-liang. He had one older brother, Hsiao-wen, one older sister, Hsiao-chang, and one younger brother, Hsiao-yung. He also had two half-brothers, Winston Chang and John Chiang, with whom he shared the same father."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__41158_22946||1||This person proposed explanations for the origins of earthquakes and the formation of mountains, what was his name?||w029047,w034435,w073515",
+    "question_id": "2hop__41158_22946",
+    "hop": 1,
+    "question": "This person proposed explanations for the origins of earthquakes and the formation of mountains, what was his name?",
+    "passages": [
+      {
+        "title": "Geology",
+        "text": "Some modern scholars, such as Fielding H. Garrison, are of the opinion that the origin of the science of geology can be traced to Persia after the Muslim conquests had come to an end. Abu al-Rayhan al-Biruni (973\u20131048 CE) was one of the earliest Persian geologists, whose works included the earliest writings on the geology of India, hypothesizing that the Indian subcontinent was once a sea. Drawing from Greek and Indian scientific literature that were not destroyed by the Muslim conquests, the Persian scholar Ibn Sina (Avicenna, 981\u20131037) proposed detailed explanations for the formation of mountains, the origin of earthquakes, and other topics central to modern geology, which provided an essential foundation for the later development of the science. In China, the polymath Shen Kuo (1031\u20131095) formulated a hypothesis for the process of land formation: based on his observation of fossil animal shells in a geological stratum in a mountain hundreds of miles from the ocean, he inferred that the land was formed by erosion of the mountains and by deposition of silt."
+      },
+      {
+        "title": "Alps",
+        "text": "Conrad Gessner was the first naturalist to ascend the mountains in the 16th century, to study them, writing that in the mountains he found the \"theatre of the Lord\". By the 19th century more naturalists began to arrive to explore, study and conquer the high peaks; they were followed by artists, writers and painters. Two men who first explored the regions of ice and snow were Horace-B\u00e9n\u00e9dict de Saussure (1740\u20131799) in the Pennine Alps, and the Benedictine monk of Disentis Placidus a Spescha (1752\u20131833). Born in Geneva, Saussure was enamored with the mountains from an early age; he left a law career to become a naturalist and spent many years trekking through the Bernese Oberland, the Savoy, the Piedmont and Valais, studying the glaciers and the geology, as he became an early proponent of the theory of rock upheaval. Saussure, in 1787, was a member of the third ascent of Mont Blanc\u2014today the summits of all the peaks have been climbed."
+      },
+      {
+        "title": "Frank Bursley Taylor",
+        "text": "Frank Bursley Taylor (1860 \u2013 1938) was an American geologist, the son of a lawyer in Fort Wayne, Indiana. He was a Harvard dropout who studied privately financed in large part by his wealthy father. He became a specialist in the glacial geology of the Great Lakes, and proposed to the Geological Society of America on December 29, 1908 that the continents moved on the Earth's surface, that a shallow region in the Atlantic marks where Africa and South America were once joined, and that the collisions of continents could uplift mountains. His ideas were based on his studies on mountain ranges as the Andes, Rockies, Alps and Himalayas, concluding that these mountains could have been formed only as a result of titanic lateral pressures that thrust the earth's surface upward."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__41158_22946||2||Who said that Ibn Sina was one of the greatest thinkers?||w092980,w000117,w092939",
+    "question_id": "2hop__41158_22946",
+    "hop": 2,
+    "question": "Who said that Ibn Sina was one of the greatest thinkers?",
+    "passages": [
+      {
+        "title": "Avicenna",
+        "text": "George Sarton, the author of The History of Science, described Ibn S\u012bn\u0101 as \"one of the greatest thinkers and medical scholars in history\" and called him \"the most famous scientist of Islam and one of the most famous of all races, places, and times.\" He was one of the Islamic world's leading writers in the field of medicine. Along with Rhazes, Abulcasis, Ibn al-Nafis, and al-Ibadi, Ibn S\u012bn\u0101 is considered an important compiler of early Muslim medicine. He is remembered in the Western history of medicine as a major historical figure who made important contributions to medicine and the European Renaissance. His medical texts were unusual in that where controversy existed between Galen and Aristotle's views on medical matters (such as anatomy), he preferred to side with Aristotle, where necessary updating Aristotle's position to take into account post-Aristotelian advances in anatomical knowledge. Aristotle's dominant intellectual influence among medieval European scholars meant that Avicenna's linking of Galen's medical writings with Aristotle's philosophical writings in the Canon of Medicine (along with its comprehensive and logical organisation of knowledge) significantly increased Avicenna's importance in medieval Europe in comparison to other Islamic writers on medicine. His influence following translation of the Canon was such that from the early fourteenth to the mid-sixteenth centuries he was ranked with Hippocrates and Galen as one of the acknowledged authorities, princeps medicorum (\"prince of physicians\")."
+      },
+      {
+        "title": "Avicenna",
+        "text": "Ibn S\u012bn\u0101 wrote extensively on early Islamic philosophy, especially the subjects logic, ethics, and metaphysics, including treatises named Logic and Metaphysics. Most of his works were written in Arabic \u2013 then the language of science in the Middle East \u2013 and some in Persian. Of linguistic significance even to this day are a few books that he wrote in nearly pure Persian language (particularly the Danishnamah-yi 'Ala', Philosophy for Ala' ad-Dawla'). Ibn S\u012bn\u0101's commentaries on Aristotle often criticized the philosopher,[citation needed] encouraging a lively debate in the spirit of ijtihad."
+      },
+      {
+        "title": "History of science",
+        "text": "Ibn Sina (Avicenna) is regarded as the most influential philosopher of Islam. He pioneered the science of experimental medicine and was the first physician to conduct clinical trials. His two most notable works in medicine are the Kit\u0101b al-shif\u0101\u02be (\"Book of Healing\") and The Canon of Medicine, both of which were used as standard medicinal texts in both the Muslim world and in Europe well into the 17th century. Amongst his many contributions are the discovery of the contagious nature of infectious diseases, and the introduction of clinical pharmacology."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__41158_22946||2||Who said that Ibn Sina was one of the greatest thinkers?||w092980,w092939,w092924",
+    "question_id": "2hop__41158_22946",
+    "hop": 2,
+    "question": "Who said that Ibn Sina was one of the greatest thinkers?",
+    "passages": [
+      {
+        "title": "Avicenna",
+        "text": "George Sarton, the author of The History of Science, described Ibn S\u012bn\u0101 as \"one of the greatest thinkers and medical scholars in history\" and called him \"the most famous scientist of Islam and one of the most famous of all races, places, and times.\" He was one of the Islamic world's leading writers in the field of medicine. Along with Rhazes, Abulcasis, Ibn al-Nafis, and al-Ibadi, Ibn S\u012bn\u0101 is considered an important compiler of early Muslim medicine. He is remembered in the Western history of medicine as a major historical figure who made important contributions to medicine and the European Renaissance. His medical texts were unusual in that where controversy existed between Galen and Aristotle's views on medical matters (such as anatomy), he preferred to side with Aristotle, where necessary updating Aristotle's position to take into account post-Aristotelian advances in anatomical knowledge. Aristotle's dominant intellectual influence among medieval European scholars meant that Avicenna's linking of Galen's medical writings with Aristotle's philosophical writings in the Canon of Medicine (along with its comprehensive and logical organisation of knowledge) significantly increased Avicenna's importance in medieval Europe in comparison to other Islamic writers on medicine. His influence following translation of the Canon was such that from the early fourteenth to the mid-sixteenth centuries he was ranked with Hippocrates and Galen as one of the acknowledged authorities, princeps medicorum (\"prince of physicians\")."
+      },
+      {
+        "title": "History of science",
+        "text": "Ibn Sina (Avicenna) is regarded as the most influential philosopher of Islam. He pioneered the science of experimental medicine and was the first physician to conduct clinical trials. His two most notable works in medicine are the Kit\u0101b al-shif\u0101\u02be (\"Book of Healing\") and The Canon of Medicine, both of which were used as standard medicinal texts in both the Muslim world and in Europe well into the 17th century. Amongst his many contributions are the discovery of the contagious nature of infectious diseases, and the introduction of clinical pharmacology."
+      },
+      {
+        "title": "Muslim world",
+        "text": "One of the common definitions for \"Islamic philosophy\" is \"the style of philosophy produced within the framework of Islamic culture.\" Islamic philosophy, in this definition is neither necessarily concerned with religious issues, nor is exclusively produced by Muslims. The Persian scholar Ibn Sina (Avicenna) (980\u20131037) had more than 450 books attributed to him. His writings were concerned with various subjects, most notably philosophy and medicine. His medical textbook The Canon of Medicine was used as the standard text in European universities for centuries. He also wrote The Book of Healing, an influential scientific and philosophical encyclopedia."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__223655_463572||1||For \"Let There Be Love\", identify the following: performer.||w043945,w015537,w016922",
+    "question_id": "2hop__223655_463572",
+    "hop": 1,
+    "question": "For \"Let There Be Love\", identify the following: performer.",
+    "passages": [
+      {
+        "title": "Let There Be Love (Christina Aguilera song)",
+        "text": "\"Let There Be Love\" is a song recorded by American singer Christina Aguilera for her seventh studio album, \"Lotus\" (2012). It was written and produced by Max Martin and Shellback, with additional writing from Bonnie McKee, Oliver Goldstein, Oscar Holter and Jakke Erixson. Having originally collaborated with other producers in her earlier works, Aguilera stated that the \"full circle\" her career had taken became the right time to work with Martin. The song combines dance-pop, EDM and pop music genres, and is influenced by electronica and trance. Its instrumentation incorporates synths, drums and electronics."
+      },
+      {
+        "title": "Let There Be Love (1993 Joni James album)",
+        "text": "\"Let There Be Love\" was an album of songs recorded by Joni James as airchecks, released by Jasmine Records on March 1, 1993. While many of the songs included on the album were hits for Joni James in the 1950s, these are different performances."
+      },
+      {
+        "title": "Let Me Be There",
+        "text": "``Let Me Be There ''is a popular song written by John Rostill. It was first recorded by Olivia Newton - John in 1973 and included on her album of the same name. The country - influenced song was Newton - John's first Top 10 single in the U.S., peaking at No. 6, and also won her a Grammy Award for Best Female Country Vocalist. Mike Sammes sings a bass vocal harmony on the song."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__223655_463572||2||For \"Christina Aguilera\", identify the following: record label.||w043888,w099958,w014552",
+    "question_id": "2hop__223655_463572",
+    "hop": 2,
+    "question": "For \"Christina Aguilera\", identify the following: record label.",
+    "passages": [
+      {
+        "title": "Lotus (Christina Aguilera album)",
+        "text": "Lotus is the seventh studio album by American singer and songwriter Christina Aguilera. RCA Records released the album on November 9, 2012. Its music incorporates pop styles with elements of dance-pop, rock in the form of upbeat songs and piano-driven ballads. Aguilera described the album as a \"rebirth\", drawing inspiration from events in her life, her appearance on \"The Voice\", and her divorce. The album was recorded at Aguilera's home studio. As executive producer, she collaborated with a wide range of producers, including new partners Alex da Kid, Max Martin, Lucas Secon and Tracklacers."
+      },
+      {
+        "title": "Just Be Free",
+        "text": "Just Be Free is a demo album released by Warlock Records featuring music recorded by American singer Christina Aguilera. After finishing her run on \"The New Mickey Mouse Club\", a then fifteen-year-old Aguilera began recording the album with New Jersey-based producers Roberts Alleca and Michael Brown. The pair gave Aguilera the opportunity to use a recording studio and presented her with demo music with the understanding that they could use the material for their own purpose, but also claiming they would not commercially release the recordings. Musically, the album consisted of dance style tracks as well as ballads, and saw Aguilera performing in Spanish language songs. The record was conceived to showcase Aguilera's vocals in an effort to reach out to record labels, a venture which actually backfired after the recordings were not very well received among critics. Six years after the completion of the album and Aguilera had achieved mainstream success, Brown and Allecca released the record and \"Just Be Free\" has sold over 128,000 copies in the United States."
+      },
+      {
+        "title": "Lotus Intro",
+        "text": "\"Lotus Intro\" is a song recorded by American singer Christina Aguilera for her seventh studio album, \"Lotus\" (2012). Written by Aguilera, Dwayne Abernathy, Candice Pillay and Alex da Kid, the song is about her rebirth as an artist, and is a representation of the symbolic nature of the Lotus Flower. \"Lotus Intro\" was created from Aguilera's passion for \"chill-out\" electronica music, and incorporates electronic and electronica styles. A sample of M83's \"Midnight City\" was originally included in the demo, but was ultimately not cleared."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__22431_16335||1||Who were the largest single group of foreigners in 2010?||w082229,w074928,w051949",
+    "question_id": "2hop__22431_16335",
+    "hop": 1,
+    "question": "Who were the largest single group of foreigners in 2010?",
+    "passages": [
+      {
+        "title": "Switzerland",
+        "text": "In 2012, resident foreigners made up 23.3% of the population. Most of these (64%) were from European Union or EFTA countries. Italians were the largest single group of foreigners with 15.6% of total foreign population. They were closely followed by Germans (15.2%), immigrants from Portugal (12.7%), France (5.6%), Serbia (5.3%), Turkey (3.8%), Spain (3.7%), and Austria (2%). Immigrants from Sri Lanka, most of them former Tamil refugees, were the largest group among people of Asian origin (6.3%). Additionally, the figures from 2012 show that 34.7% of the permanent resident population aged 15 or over in Switzerland, i.e. 2,335,000 persons, had an immigrant background. A third of this population (853,000) held Swiss citizenship. Four fifths of persons with an immigration background were themselves immigrants (first generation foreigners and native-born and naturalised Swiss citizens), whereas one fifth were born in Switzerland (second generation foreigners and native-born and naturalised Swiss citizens). In the 2000s, domestic and international institutions expressed concern about what they perceived as an increase in xenophobia, particularly in some political campaigns. In reply to one critical report the Federal Council noted that \"racism unfortunately is present in Switzerland\", but stated that the high proportion of foreign citizens in the country, as well as the generally unproblematic integration of foreigners\", underlined Switzerland's openness."
+      },
+      {
+        "title": "London",
+        "text": "The 2011 census showed that 36.7 per cent of Greater London's population were born outside the UK. The table to the right shows the 30 most common countries of birth of London residents in 2011, the date of the last published UK Census. A portion of the German-born population are likely to be British nationals born to parents serving in the British Armed Forces in Germany. Estimates produced by the Office for National Statistics indicate that the five largest foreign-born groups living in London in the period July 2009 to June 2010 were those born in India, Poland, the Republic of Ireland, Bangladesh and Nigeria."
+      },
+      {
+        "title": "Demographics of Sydney",
+        "text": "Significant overseas born populations Country of Birth Population (2011) United Kingdom 155,065 China 146,853 India 86,767 New Zealand 77,297 Vietnam 69,405 Philippines 61,122 Lebanon 54,215 South Korea 39,694 Italy 39,155 Hong Kong 36,804 South Africa 31,681 Fiji 29,598 Iraq 28,594 Greece 28,192 Indonesia 24,707"
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__22431_16335||1||Who were the largest single group of foreigners in 2010?||w082229,w074928,w057826",
+    "question_id": "2hop__22431_16335",
+    "hop": 1,
+    "question": "Who were the largest single group of foreigners in 2010?",
+    "passages": [
+      {
+        "title": "Switzerland",
+        "text": "In 2012, resident foreigners made up 23.3% of the population. Most of these (64%) were from European Union or EFTA countries. Italians were the largest single group of foreigners with 15.6% of total foreign population. They were closely followed by Germans (15.2%), immigrants from Portugal (12.7%), France (5.6%), Serbia (5.3%), Turkey (3.8%), Spain (3.7%), and Austria (2%). Immigrants from Sri Lanka, most of them former Tamil refugees, were the largest group among people of Asian origin (6.3%). Additionally, the figures from 2012 show that 34.7% of the permanent resident population aged 15 or over in Switzerland, i.e. 2,335,000 persons, had an immigrant background. A third of this population (853,000) held Swiss citizenship. Four fifths of persons with an immigration background were themselves immigrants (first generation foreigners and native-born and naturalised Swiss citizens), whereas one fifth were born in Switzerland (second generation foreigners and native-born and naturalised Swiss citizens). In the 2000s, domestic and international institutions expressed concern about what they perceived as an increase in xenophobia, particularly in some political campaigns. In reply to one critical report the Federal Council noted that \"racism unfortunately is present in Switzerland\", but stated that the high proportion of foreign citizens in the country, as well as the generally unproblematic integration of foreigners\", underlined Switzerland's openness."
+      },
+      {
+        "title": "London",
+        "text": "The 2011 census showed that 36.7 per cent of Greater London's population were born outside the UK. The table to the right shows the 30 most common countries of birth of London residents in 2011, the date of the last published UK Census. A portion of the German-born population are likely to be British nationals born to parents serving in the British Armed Forces in Germany. Estimates produced by the Office for National Statistics indicate that the five largest foreign-born groups living in London in the period July 2009 to June 2010 were those born in India, Poland, the Republic of Ireland, Bangladesh and Nigeria."
+      },
+      {
+        "title": "Immigration to Canada",
+        "text": "Permanent Residents Admitted in 2015, by Top 10 Source Countries Rank Country Number Percentage Philippines 50,846 18.7 India 39,530 14.5 China 19,532 7.2 Iran 11,669 4.3 5 Pakistan 11,329 4.2 6 Syria 9,853 3.6 7 United States 7,522 3.0 8 France 5,807 2.0 9 United Kingdom 5,451 2.0 10 Nigeria 4,133 2.0 Top 10 Total 165,672 61.5 Other 106,173 38.5 Total 271,845 100"
+      }
+    ],
+    "reason": "p5_hop1_recovery"
+  },
+  {
+    "context_key": "2hop__632234_122868||1||For \"The National Dream\", identify the following: author.||w086445,w038401,w035187",
+    "question_id": "2hop__632234_122868",
+    "hop": 1,
+    "question": "For \"The National Dream\", identify the following: author.",
+    "passages": [
+      {
+        "title": "The National Dream (book)",
+        "text": "The National Dream is a 1970 Canadian non-fiction book by Pierre Berton describing the planning and commencement of the Canadian Pacific Railway between 1871 and 1881."
+      },
+      {
+        "title": "The Book of Dreams (Jack Vance novel)",
+        "text": "The Book of Dreams is a science fiction book by American author Jack Vance, the fifth and last novel (1981) in the \"Demon Princes\" series."
+      },
+      {
+        "title": "Dreaming (journal)",
+        "text": "Dreaming is a peer-reviewed academic journal published by the American Psychological Association on behalf of the International Association for the Study of Dreams. The journal covers research on dreaming, as well as on dreaming from the viewpoint of any of the arts and humanities. The current editor-in-chief is Deirdre Barrett (Harvard Medical School)."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__632234_122868||2||What is the university where Pierre Berton went?||w028493,w078884,w042137",
+    "question_id": "2hop__632234_122868",
+    "hop": 2,
+    "question": "What is the university where Pierre Berton went?",
+    "passages": [
+      {
+        "title": "Pierre Berton",
+        "text": "Like his father, Pierre Berton worked in Klondike mining camps during his years as a history major at the University of British Columbia, where he also worked on the student paper \"The Ubyssey\". He spent his early newspaper career in Vancouver, where at 21 he was the youngest city editor on any Canadian daily, replacing editorial staff that had been called up during the Second World War."
+      },
+      {
+        "title": "Jack Bertoli",
+        "text": "Jack Bertoli was taught by Spanish Jesuit priests in India, in St. Mary's High School, and the Campion School, in Bombay, and later at the International School of Geneva, Switzerland. His step-father, Giovanni Bertoli, contacted the Dean of the University of Geneva, and enrolled him in the university to study architecture, without his school certificate. Jack Bertoli obtained his diploma, a Masters in Architecture, from the University of Geneva in the shortest time ever, a record that still stands today. He studied under the guidance of Eugene Beaudouin, a French \"Grand Prix de Rome\" architect who designed and built the Tour Montparnasse in Paris. Bertoli, with several fellowships offered to him from the United States, attended Princeton University, USA, where he obtained a second Masters of Fine Arts in Planning, and was later offered an Instructorship in Architecture by Princeton University."
+      },
+      {
+        "title": "Louis Pasteur University",
+        "text": "Louis Pasteur University (\"Universit\u00e9 Louis-Pasteur\"), also known as Strasbourg I or ULP was a large university in Strasbourg, Alsace, France. As of 15 January 2007, there were 18,847 students enrolled at the university, including around 3,000 foreign students. Research and teaching at ULP concentrated on the natural sciences, technology and medicine. On 1 January 2009, Louis Pasteur University became part of the refounded University of Strasbourg and lost its status as an independent university."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__92051_827343||1||who played susan walker in miracle on 34th street||w077234,w033789,w074715",
+    "question_id": "2hop__92051_827343",
+    "hop": 1,
+    "question": "who played susan walker in miracle on 34th street",
+    "passages": [
+      {
+        "title": "Miracle on 34th Street",
+        "text": "Attorney Fred Gailey (John Payne), Doris's neighbor, takes the young divorc\u00e9e's daughter Susan (Natalie Wood) to see Santa. Doris has raised her to not believe in fairy tales, but Susan is shaken after seeing Kris speak Dutch with a girl who does not know English. Doris asks Kringle to tell Susan that he is not Santa, but he insists that he is."
+      },
+      {
+        "title": "Mara Wilson",
+        "text": "Mara Elizabeth Wilson (born July 24, 1987) is an American author and former child actress. She is known for playing Natalie Hillard in Mrs. Doubtfire (1993), Susan Walker in Miracle on 34th Street (1994), and Matilda Wormwood in Matilda (1996). Since retiring from film acting, Wilson has focused on writing."
+      },
+      {
+        "title": "Miracle on 34th Street",
+        "text": "Maureen O'Hara as Doris Walker John Payne as Frederick M. ``Fred ''Gailey Edmund Gwenn as Kris Kringle Gene Lockhart as The Hon. Henry X. Harper Natalie Wood as Susan Walker Porter Hall as Granville Sawyer William Frawley as Charlie Halloran Jerome Cowan as District Attorney Thomas Mara Philip Tonge as Julian Shellhammer"
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__92051_827343||2||For \"Natalie Wood\", identify the following: sibling.||w072969,w044788,w063918",
+    "question_id": "2hop__92051_827343",
+    "hop": 2,
+    "question": "For \"Natalie Wood\", identify the following: sibling.",
+    "passages": [
+      {
+        "title": "Practical Magic",
+        "text": "Evan Rachel Wood as Kylie Owens, daughter of Sally Owens, who lives with her mom and aunts after the death of her father, Michael. She looks and acts a lot like her Aunt Gillian."
+      },
+      {
+        "title": "Natasha Gregson Wagner",
+        "text": "Natasha Gregson (professionally known as Natasha Gregson Wagner: born September 29, 1970) is an American actress, the daughter of film producer Richard Gregson and actress Natalie Wood."
+      },
+      {
+        "title": "Miranda Hill",
+        "text": "Miranda Hill (Wisbech 1836\u20131910) was an English social reformer. She worked closely, from 1891, with her more famous sister Octavia Hill on major housing reform projects in England. She was the daughter of James Hill, corn merchant and banker, and Caroline Southwood Smith, the daughter of Dr Thomas Southwood Smith, the pioneer of sanitary reform. The sisters were brought up in reduced financial circumstances, and were never formally schooled. To earn her living, Miranda became a teacher at age 13."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__88406_83289||1||who wrote no more tears left to cry||w090518,w090512,w008677",
+    "question_id": "2hop__88406_83289",
+    "hop": 1,
+    "question": "who wrote no more tears left to cry",
+    "passages": [
+      {
+        "title": "No Tears Left to Cry",
+        "text": "``No Tears Left to Cry ''is a song by American singer Ariana Grande from her upcoming fourth studio album, Sweetener. Written by Grande, Savan Kotecha and its producers Max Martin and Ilya, it was released by Republic Records as the album's lead single on April 20, 2018, alongside its music video. Commercially, the song has topped the charts in Australia, the Czech Republic, Hungary, Ireland, Malaysia, Norway, Portugal, Serbia, Singapore, and Slovakia and reached the top five in Austria, Canada, Germany, Finland, Latvia, the Netherlands, New Zealand, Switzerland, the United Kingdom, and the United States, as well as the top ten in Belgium, Denmark, Italy, Spain, and Sweden."
+      },
+      {
+        "title": "No Tears Left to Cry",
+        "text": "Variety initially reported on April 9, 2018 that the track would be released on April 27, 2018. Grande began teasing the release on social media on April 15, 2018, using teardrop emojis and the song's title written as ``\u028e\u0279\u0254 o\u0287 \u0287\u025f\u01ddl s\u0279\u0250\u01dd\u0287 ou ''. The title appeared on billboards across the US and featured on grey sweatshirts worn on social media by Grande, her half - brother Frankie and then - boyfriend Mac Miller. A listening party in London was also held. The song premiered worldwide at midnight ET on April 20, 2018, as the lead single from Grande's upcoming fourth studio album, Sweetener. The grey sweatshirts were made available for purchase on Grande's website the following day, bundled with a digital copy of the track. In the US,`` No Tears Left to Cry'' was sent to hot adult contemporary radio stations on April 23, 2018, and to rhythmic contemporary and contemporary hit radio stations the next day."
+      },
+      {
+        "title": "Do Not Stand at My Grave and Weep",
+        "text": "``Do Not Stand at My Grave and Weep ''is a poem written in 1932 by Mary Elizabeth Frye. Although the origin of the poem was disputed until later in her life, Mary Frye's authorship was confirmed in 1998 after research by Abigail Van Buren, a newspaper columnist."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__88406_83289||2||Ariana Grande, Savan Kotecha one last time guy in video||w013006,w090541,w077015",
+    "question_id": "2hop__88406_83289",
+    "hop": 2,
+    "question": "Ariana Grande, Savan Kotecha one last time guy in video",
+    "passages": [
+      {
+        "title": "One Last Time (Ariana Grande song)",
+        "text": "The music video was filmed in early January 2015 and it also stars Matt Bennett, who was also Grande's co-star from the Nickelodeon sitcom Victorious. Max Landis also confirmed that one of the voices of the news reporters in the beginning of the video was actress Elizabeth Gillies, who also co-starred in Victorious with Grande and Bennett. Gillies previously appeared Grande's music video for her single ``Right There ''(2013). Around that time, Max Landis revealed`` One Last Time'' as Grande's next single after tweeting, ``Earth will pass catastrophically through the tail of the comet Eurydice in one week. Gather family and lovers close, one... last... time ''. The lyric video for`` One Last Time'' was released on Grande's official Vevo on February 6, 2015, at the same time it was announced that the music video was finished. On February 12, 2015, three days before the release of the music video, Grande released a teaser of the music video via Instagram. The music video was visually presented as a found footage, similar to Landis' previous work Chronicle. The ``One Last Time ''music video was released on February 15, 2015 on Vevo. It surpassed 100 million views on June 8, making it Grande's sixth Vevo - certified music video after`` Love Me Harder''."
+      },
+      {
+        "title": "One Last Time (Ariana Grande song)",
+        "text": "\"One Last Time\" is a song recorded by American singer Ariana Grande for her second studio album \"My Everything\". It was written by David Guetta, Savan Kotecha, Giorgio Tuinfort, Rami Yacoub, and Carl Falk. The song was produced by the latter two, with Tuinfort serving as a co-producer and Ilya serving both as a co-producer and vocal producer. \"One Last Time\" was first released on the iTunes Store on August 22, 2014 as the second promotional single from the album. On February 10, 2015, the song was sent to contemporary hit radio as the fifth and final single from the album. A French version of the song featuring French singer Kendji Girac, alternatively titled \"Attends-moi\", was released on February 16, 2015 in France, Belgium and Switzerland. It is also included on the deluxe version of Girac's debut studio album \"Kendji\" (2015). An Italian version of the song featuring Italian rapper Fedez was released on May 26, 2015 only in Italy."
+      },
+      {
+        "title": "One Love Manchester",
+        "text": "One Love Manchester was a benefit concert and British television special held on 4 June 2017, which was organised by American singer Ariana Grande in response to the bombing after her concert at Manchester Arena two weeks earlier. The concert took place at Old Trafford Cricket Ground in Old Trafford, Greater Manchester, and aired live on BBC One in the UK with hosts Sara Cox and Ore Oduba. The concert was attended by 50,000 people. Guest stars included Justin Bieber, the Black Eyed Peas, Coldplay, Miley Cyrus, Marcus Mumford, Niall Horan, Little Mix, Katy Perry, Take That, Imogen Heap, Pharrell Williams, Robbie Williams and Liam Gallagher."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  }
+]

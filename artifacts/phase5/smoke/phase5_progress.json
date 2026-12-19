@@ -1,0 +1,21 @@
+{
+  "completed_questions": 2,
+  "records": 8,
+  "split": "development_smoke",
+  "stats": {
+    "bm25_seconds": 2.885962462000407,
+    "dense_seconds": 0.8429606260001492,
+    "interruptions": 0,
+    "query_encode_seconds": 0.08454934399969716,
+    "reader_calls": 10,
+    "reader_reused": 2,
+    "reader_seconds": 11.6485243850002,
+    "rerank_calls": 6,
+    "rerank_seconds": 37.71073995100096,
+    "search_calls": 5,
+    "search_reused": 1,
+    "sufficiency_calls": 10,
+    "sufficiency_reused": 2,
+    "sufficiency_seconds": 13.526015054000254
+  }
+}

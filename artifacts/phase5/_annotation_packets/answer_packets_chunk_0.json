@@ -1,0 +1,655 @@
+[
+  {
+    "answer_id": "2hop__6827_55848::insufficient evidence",
+    "question_id": "2hop__6827_55848",
+    "question": "When was the first branch of the company that bought FleetBoston Financial established?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "November 3, 1930",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__6827_55848::1904",
+    "question_id": "2hop__6827_55848",
+    "question": "When was the first branch of the company that bought FleetBoston Financial established?",
+    "final_answer": "1904",
+    "reference_answer": "November 3, 1930",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__748615_123956::15 February 1942",
+    "question_id": "2hop__748615_123956",
+    "question": "On what date did Battle of the birth place of Marzuki Alie end?",
+    "final_answer": "15 February 1942",
+    "reference_answer": "15 February 1942",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__711639_110949::11 September 1962",
+    "question_id": "2hop__711639_110949",
+    "question": "What is the Sarah performer's birth date?",
+    "final_answer": "11 September 1962",
+    "reference_answer": "11 September 1962",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__2416_86208::insufficient evidence",
+    "question_id": "2hop__2416_86208",
+    "question": "When does the river that pumps the engine flood every year?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "August",
+    "answer_aliases": [
+      "Aug"
+    ],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__75207_46837::insufficient evidence",
+    "question_id": "2hop__75207_46837",
+    "question": "When does the winter season begin in the place where fuser and alberto meet the indigenous couple who were traveling for work?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "June",
+    "answer_aliases": [
+      "Jun"
+    ],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__175168_110222::10 June 1819",
+    "question_id": "2hop__175168_110222",
+    "question": "When was the creator of The Painter's Studio born?",
+    "final_answer": "10 June 1819",
+    "reference_answer": "10 June 1819",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__61714_89309::insufficient evidence",
+    "question_id": "2hop__61714_89309",
+    "question": "What was the date that Pam got married in The Office?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "October 8, 2009",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__278022_71701::1938",
+    "question_id": "2hop__278022_71701",
+    "question": "what year did the Japanese get to city where Wang Yue died and the rest of Guangdong province?",
+    "final_answer": "1938",
+    "reference_answer": "November 5",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__278022_71701::2011",
+    "question_id": "2hop__278022_71701",
+    "question": "what year did the Japanese get to city where Wang Yue died and the rest of Guangdong province?",
+    "final_answer": "2011",
+    "reference_answer": "November 5",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__37097_86208::August 15",
+    "question_id": "2hop__37097_86208",
+    "question": "When does the river that the majority of Egyptians live near flood each year?",
+    "final_answer": "August 15",
+    "reference_answer": "August",
+    "answer_aliases": [
+      "Aug"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__37097_86208::The passages do not explicitly state the exact date when the Nile floods every year. While one passage mentions the rainy season from May to August and another refers to the",
+    "question_id": "2hop__37097_86208",
+    "question": "When does the river that the majority of Egyptians live near flood each year?",
+    "final_answer": "The passages do not explicitly state the exact date when the Nile floods every year. While one passage mentions the rainy season from May to August and another refers to the",
+    "reference_answer": "August",
+    "answer_aliases": [
+      "Aug"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__9238_9237::insufficient evidence",
+    "question_id": "2hop__9238_9237",
+    "question": "When did the first mosque in the place where Marshall Islands International Airport is located open?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "September 2012",
+    "answer_aliases": [
+      "2012"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__9238_9237::September 2012",
+    "question_id": "2hop__9238_9237",
+    "question": "When did the first mosque in the place where Marshall Islands International Airport is located open?",
+    "final_answer": "September 2012",
+    "reference_answer": "September 2012",
+    "answer_aliases": [
+      "2012"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__24661_66233::October 3, 2018",
+    "question_id": "2hop__24661_66233",
+    "question": "When does the new season of the Carolina Hurricanes' league start?",
+    "final_answer": "October 3, 2018",
+    "reference_answer": "October 3, 2018",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__24661_66233::October 4, 2017",
+    "question_id": "2hop__24661_66233",
+    "question": "When does the new season of the Carolina Hurricanes' league start?",
+    "final_answer": "October 4, 2017",
+    "reference_answer": "October 3, 2018",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__142699_67465::March 11, 2011",
+    "question_id": "2hop__142699_67465",
+    "question": "When did the rapper on On and On and Beyond release Best day Ever?",
+    "final_answer": "March 11, 2011",
+    "reference_answer": "March 11, 2011",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__136179_13529::June 1982",
+    "question_id": "2hop__136179_13529",
+    "question": "When was the player that Iglesia Maradoniana is named after signed by Barcelona?",
+    "final_answer": "June 1982",
+    "reference_answer": "June 1982",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__136179_13529::1982",
+    "question_id": "2hop__136179_13529",
+    "question": "When was the player that Iglesia Maradoniana is named after signed by Barcelona?",
+    "final_answer": "1982",
+    "reference_answer": "June 1982",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__13548_13529::insufficient evidence",
+    "question_id": "2hop__13548_13529",
+    "question": "When was the person who Messi's goals in Copa del Rey compared to get signed by Barcelona?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "June 1982",
+    "answer_aliases": [],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__13548_13529::June 1982",
+    "question_id": "2hop__13548_13529",
+    "question": "When was the person who Messi's goals in Copa del Rey compared to get signed by Barcelona?",
+    "final_answer": "June 1982",
+    "reference_answer": "June 1982",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__13548_13529::1982",
+    "question_id": "2hop__13548_13529",
+    "question": "When was the person who Messi's goals in Copa del Rey compared to get signed by Barcelona?",
+    "final_answer": "1982",
+    "reference_answer": "June 1982",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__159741_161674::October",
+    "question_id": "2hop__159741_161674",
+    "question": "What month did the person who retained trust in Longchamp go away to the Holy Land?",
+    "final_answer": "October",
+    "reference_answer": "October",
+    "answer_aliases": [
+      "Oct"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__159741_161674::September",
+    "question_id": "2hop__159741_161674",
+    "question": "What month did the person who retained trust in Longchamp go away to the Holy Land?",
+    "final_answer": "September",
+    "reference_answer": "October",
+    "answer_aliases": [
+      "Oct"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__159741_161674::insufficient evidence",
+    "question_id": "2hop__159741_161674",
+    "question": "What month did the person who retained trust in Longchamp go away to the Holy Land?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "October",
+    "answer_aliases": [
+      "Oct"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__635544_110949::insufficient evidence",
+    "question_id": "2hop__635544_110949",
+    "question": "What is the date of birth of the person who was part of Ratata?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "11 September 1962",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__132472_120537::insufficient evidence",
+    "question_id": "2hop__132472_120537",
+    "question": "When was the company that makes ALARM abolished?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "30 November 1999",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__818692_113442::13 August 1896",
+    "question_id": "2hop__818692_113442",
+    "question": "What date did the creator of Autumn Leaves die?",
+    "final_answer": "13 August 1896",
+    "reference_answer": "13 August 1896",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__198650_84856::January 20, 2017",
+    "question_id": "2hop__198650_84856",
+    "question": "When does the new season start for the show starring the author of True Story: A Novel?",
+    "final_answer": "January 20, 2017",
+    "reference_answer": "January 20, 2017",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__198650_84856::January 19, 2018",
+    "question_id": "2hop__198650_84856",
+    "question": "When does the new season start for the show starring the author of True Story: A Novel?",
+    "final_answer": "January 19, 2018",
+    "reference_answer": "January 20, 2017",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__293131_110222::10 June 1819",
+    "question_id": "2hop__293131_110222",
+    "question": "What is the date of birth of the 'Woman with a Parrot' creator?",
+    "final_answer": "10 June 1819",
+    "reference_answer": "10 June 1819",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__655505_110949::11 September 1962",
+    "question_id": "2hop__655505_110949",
+    "question": "What is the Till dom ensamma performer's birth date?",
+    "final_answer": "11 September 1962",
+    "reference_answer": "11 September 1962",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__9223_9237::insufficient evidence",
+    "question_id": "2hop__9223_9237",
+    "question": "When did the first mosque open in the place where Tobolar Copra plant is located?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "September 2012",
+    "answer_aliases": [
+      "2012"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__24661_81961::October 3, 2018",
+    "question_id": "2hop__24661_81961",
+    "question": "When does the regular season begin for the league the Carolina Hurricanes belong to?",
+    "final_answer": "October 3, 2018",
+    "reference_answer": "October 4, 2017",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__24661_81961::October 4, 2017",
+    "question_id": "2hop__24661_81961",
+    "question": "When does the regular season begin for the league the Carolina Hurricanes belong to?",
+    "final_answer": "October 4, 2017",
+    "reference_answer": "October 4, 2017",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__503085_110222::10 June 1819",
+    "question_id": "2hop__503085_110222",
+    "question": "When was the painter of Femme nue couch\u00e9e born?",
+    "final_answer": "10 June 1819",
+    "reference_answer": "10 June 1819",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__85463_66122::1953",
+    "question_id": "2hop__85463_66122",
+    "question": "When did the stalemate happen in the war where UN troops approached the Yalu River?",
+    "final_answer": "1953",
+    "reference_answer": "began 10 July 1951",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__85463_66122::insufficient evidence",
+    "question_id": "2hop__85463_66122",
+    "question": "When did the stalemate happen in the war where UN troops approached the Yalu River?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "began 10 July 1951",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__3739_13529::insufficient evidence",
+    "question_id": "2hop__3739_13529",
+    "question": "When was the football star who backed out due to relay controversy signed by Barcelona?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "June 1982",
+    "answer_aliases": [],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__3739_13529::June 1982",
+    "question_id": "2hop__3739_13529",
+    "question": "When was the football star who backed out due to relay controversy signed by Barcelona?",
+    "final_answer": "June 1982",
+    "reference_answer": "June 1982",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__3739_13529::1982",
+    "question_id": "2hop__3739_13529",
+    "question": "When was the football star who backed out due to relay controversy signed by Barcelona?",
+    "final_answer": "1982",
+    "reference_answer": "June 1982",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__780238_110949::11 September 1962",
+    "question_id": "2hop__780238_110949",
+    "question": "When was the composer of Till dom ensamma born?",
+    "final_answer": "11 September 1962",
+    "reference_answer": "11 September 1962",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__156044_57816::100",
+    "question_id": "2hop__156044_57816",
+    "question": "What is the ranking of the law school at the university employing Bruce Nissen?",
+    "final_answer": "100",
+    "reference_answer": "100",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__23459_35124::450",
+    "question_id": "2hop__23459_35124",
+    "question": "How many books were said to be written by the most influential in Islamic philosophy?",
+    "final_answer": "450",
+    "reference_answer": "450",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__658472_5385::insufficient evidence",
+    "question_id": "2hop__658472_5385",
+    "question": "How many people work at the school where Gene Ball was educated?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "11,900",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__658472_5385::11,900",
+    "question_id": "2hop__658472_5385",
+    "question": "How many people work at the school where Gene Ball was educated?",
+    "final_answer": "11,900",
+    "reference_answer": "11,900",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__619265_45326::insufficient evidence",
+    "question_id": "2hop__619265_45326",
+    "question": "How many episodes are in season 5 of the series with The Bag or the Bat?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "12",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__13592_49388::insufficient evidence",
+    "question_id": "2hop__13592_49388",
+    "question": "How many games in a season of the league in which Barcelona won titles in 1948 and 1949?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "38",
+    "answer_aliases": [],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__20268_42014::2",
+    "question_id": "2hop__20268_42014",
+    "question": "How many members in the seats of the organization that enacted the Directory of Public Worship into law are members of the Scottish Government?",
+    "final_answer": "2",
+    "reference_answer": "2",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__494659_5385::insufficient evidence",
+    "question_id": "2hop__494659_5385",
+    "question": "How many people work at the school that holds the Julian P. Kanter Political Commercial Archive?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "11,900",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__494659_5385::11,900",
+    "question_id": "2hop__494659_5385",
+    "question": "How many people work at the school that holds the Julian P. Kanter Political Commercial Archive?",
+    "final_answer": "11,900",
+    "reference_answer": "11,900",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__47712_25719::insufficient evidence",
+    "question_id": "2hop__47712_25719",
+    "question": "At the end of which year did tribes from the place where the Celts are said to have migrated from invade the Roman empire?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "406",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__754753_57816::100",
+    "question_id": "2hop__754753_57816",
+    "question": "What is the U.S. News ranking of the law school at Carlos Alvarez's employer?",
+    "final_answer": "100",
+    "reference_answer": "100",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__754753_57816::insufficient evidence",
+    "question_id": "2hop__754753_57816",
+    "question": "What is the U.S. News ranking of the law school at Carlos Alvarez's employer?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "100",
+    "answer_aliases": [],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__123509_5385::insufficient evidence",
+    "question_id": "2hop__123509_5385",
+    "question": "How many people work in the university that is related with Mark F. Green?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "11,900",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__123509_5385::11,900",
+    "question_id": "2hop__123509_5385",
+    "question": "How many people work in the university that is related with Mark F. Green?",
+    "final_answer": "11,900",
+    "reference_answer": "11,900",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__445963_6063::insufficient evidence",
+    "question_id": "2hop__445963_6063",
+    "question": "What is the population of Francis Watson's birthplace?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "4,255",
+    "answer_aliases": [],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__445963_6063::4,255",
+    "question_id": "2hop__445963_6063",
+    "question": "What is the population of Francis Watson's birthplace?",
+    "final_answer": "4,255",
+    "reference_answer": "4,255",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__315072_120259::insufficient evidence",
+    "question_id": "2hop__315072_120259",
+    "question": "When was the country Merewalh was a citizen of abolished?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "918",
+    "answer_aliases": [],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__510679_57816::100",
+    "question_id": "2hop__510679_57816",
+    "question": "What is the U.S. News ranking of the law school at Abraham Lavender's employer?",
+    "final_answer": "100",
+    "reference_answer": "100",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__669837_31270::insufficient evidence",
+    "question_id": "2hop__669837_31270",
+    "question": "How far from Nashville in miles is the place of death of Felix Ives Batson?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "45",
+    "answer_aliases": [],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__445963_6098::insufficient evidence",
+    "question_id": "2hop__445963_6098",
+    "question": "Over how many slaves ended up getting emancipated on the birth place of Francis Watson?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "800",
+    "answer_aliases": [],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__445963_6098::800",
+    "question_id": "2hop__445963_6098",
+    "question": "Over how many slaves ended up getting emancipated on the birth place of Francis Watson?",
+    "final_answer": "800",
+    "reference_answer": "800",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__813461_31270::insufficient evidence",
+    "question_id": "2hop__813461_31270",
+    "question": "How many miles are there between Nashville and the place in Tennessee where Mark Day was born?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "45",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__813461_31270::72",
+    "question_id": "2hop__813461_31270",
+    "question": "How many miles are there between Nashville and the place in Tennessee where Mark Day was born?",
+    "final_answer": "72",
+    "reference_answer": "45",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__35566_17873::insufficient evidence",
+    "question_id": "2hop__35566_17873",
+    "question": "What happened to Buckingham after the departure of the queen who Martha Ann Ricks presented the famed Liberian coffee tree to?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "palace was seldom used, even neglected",
+    "answer_aliases": [
+      "palace",
+      "Palace"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__156700_63853::insufficient evidence",
+    "question_id": "2hop__156700_63853",
+    "question": "What is the source of the river of which Kraai River is a tributary?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Thaba Putsoa",
+    "answer_aliases": [],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__56806_7298::Michael Bubl\u00e9",
+    "question_id": "2hop__56806_7298",
+    "question": "What pop artist started his career on adult contemporary radio along with the subject of the song The One That Got Away?",
+    "final_answer": "Michael Bubl\u00e9",
+    "reference_answer": "Michael Bubl\u00e9",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__75207_53316::insufficient evidence",
+    "question_id": "2hop__75207_53316",
+    "question": "Before the military coup was staged, who was the president of the country where Fuser and Alberto met the indigenous couple who were traveling to look for work?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Salvador Allende",
+    "answer_aliases": [],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__76402_653666::Emma Hale Smith",
+    "question_id": "2hop__76402_653666",
+    "question": "Who is the mother of the founder of Mormonism?",
+    "final_answer": "Emma Hale Smith",
+    "reference_answer": "Lucy Mack Smith",
+    "answer_aliases": [],
+    "terminated": false
+  }
+]

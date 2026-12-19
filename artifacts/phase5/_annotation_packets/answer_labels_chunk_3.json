@@ -1,0 +1,492 @@
+[
+  {
+    "answer_id": "2hop__124933_653666::Lucy Mack Smith",
+    "question_id": "2hop__124933_653666",
+    "semantic_label": "correct",
+    "justification": "The final answer matches the reference mother Lucy Mack Smith.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__593633_82341::insufficient evidence",
+    "question_id": "2hop__593633_82341",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__44652_165532::insufficient evidence",
+    "question_id": "2hop__44652_165532",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__502473_634689::insufficient evidence",
+    "question_id": "2hop__502473_634689",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__684839_139312::Academy Award nomination for Best Supporting Actor",
+    "question_id": "2hop__684839_139312",
+    "semantic_label": "correct",
+    "justification": "The answer identifies the same Best Supporting Actor Academy Award named in the reference, with nomination wording that matches the question.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__752214_639679::insufficient evidence",
+    "question_id": "2hop__752214_639679",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__761291_87295::Queen Clarisse Renaldi",
+    "question_id": "2hop__761291_87295",
+    "semantic_label": "correct",
+    "justification": "Queen Clarisse Renaldi is the same Princess Diaries character as the reference Queen dowager Clarisse Renaldi.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__449673_91104::ATS-6",
+    "question_id": "2hop__449673_91104",
+    "semantic_label": "correct",
+    "justification": "ATS-6 matches the official alias of the reference satellite ATS - 6.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__6736_6733::insufficient evidence",
+    "question_id": "2hop__6736_6733",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__88834_356793::Steve Irwin",
+    "question_id": "2hop__88834_356793",
+    "semantic_label": "correct",
+    "justification": "The final answer matches the reference father Steve Irwin.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__123214_22402::25,000",
+    "question_id": "2hop__123214_22402",
+    "semantic_label": "correct",
+    "justification": "25,000 is the same student count as the reference nearly 25,000, with only the hedge omitted.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__32887_578772::instance of: Tang dynasty",
+    "question_id": "2hop__32887_578772",
+    "semantic_label": "incorrect",
+    "justification": "Tang dynasty does not match the reference type Chinese surname.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__32887_578772::insufficient evidence",
+    "question_id": "2hop__32887_578772",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__501624_181960::Slade School of Art",
+    "question_id": "2hop__501624_181960",
+    "semantic_label": "correct",
+    "justification": "The final answer matches the reference school Slade School of Art.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__157339_156796::Limpopo River",
+    "question_id": "2hop__157339_156796",
+    "semantic_label": "correct",
+    "justification": "The final answer matches the reference river Limpopo River.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__30390_92972::insufficient evidence",
+    "question_id": "2hop__30390_92972",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__864201_80026::insufficient evidence",
+    "question_id": "2hop__864201_80026",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__72118_83769::Fred O'Bannion",
+    "question_id": "2hop__72118_83769",
+    "semantic_label": "correct",
+    "justification": "The final answer matches the reference character Fred O'Bannion.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__55463_19033::Great American Bash",
+    "question_id": "2hop__55463_19033",
+    "semantic_label": "correct",
+    "justification": "The final answer matches the reference event Great American Bash.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__726717_610238::instance of: National Cycle Network",
+    "question_id": "2hop__726717_610238",
+    "semantic_label": "incorrect",
+    "justification": "National Cycle Network names the specific network, not the reference type national cycling route network.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__825727_584042::insufficient evidence",
+    "question_id": "2hop__825727_584042",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__2148_78851::Brooklyn Nets",
+    "question_id": "2hop__2148_78851",
+    "semantic_label": "correct",
+    "justification": "Brooklyn Nets is the same team as the reference Brooklyn Nets NBA.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__21103_16334::modern-day Italians",
+    "question_id": "2hop__21103_16334",
+    "semantic_label": "correct",
+    "justification": "The final answer matches the reference population modern-day Italians.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__21103_16334::Italians",
+    "question_id": "2hop__21103_16334",
+    "semantic_label": "correct",
+    "justification": "Italians identifies the same modern population as the reference modern-day Italians.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__847433_11402::The question asks for the total area in square miles according to the United States Census Bureau.",
+    "question_id": "2hop__847433_11402",
+    "semantic_label": "malformed",
+    "justification": "The output restates the question and does not give a usable area value.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__847433_11402::insufficient evidence",
+    "question_id": "2hop__847433_11402",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__847433_11402::The question asks for the total area in square miles according to the United States Census Bureau. However, the question does not specify which city's total area is being",
+    "question_id": "2hop__847433_11402",
+    "semantic_label": "malformed",
+    "justification": "The output is truncated mid-sentence and never supplies a usable area value.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__810884_22402::insufficient evidence",
+    "question_id": "2hop__810884_22402",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__365236_19320::insufficient evidence",
+    "question_id": "2hop__365236_19320",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__152027_141308::Apple Corps Ltd.",
+    "question_id": "2hop__152027_141308",
+    "semantic_label": "correct",
+    "justification": "Apple Corps Ltd. is a more precise legal name for the same company as the reference Apple Corps.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__65576_80026::insufficient evidence",
+    "question_id": "2hop__65576_80026",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__778212_22458::International Football Association Board",
+    "question_id": "2hop__778212_22458",
+    "semantic_label": "incorrect",
+    "justification": "International Football Association Board is a different organization from the reference International Federation of Association Football.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__778212_22458::insufficient evidence",
+    "question_id": "2hop__778212_22458",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__37765_85990::insufficient evidence",
+    "question_id": "2hop__37765_85990",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__82858_654855::Socialist Party of America",
+    "question_id": "2hop__82858_654855",
+    "semantic_label": "correct",
+    "justification": "The final answer matches the reference party Socialist Party of America.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__506035_325512::Pearl River County",
+    "question_id": "2hop__506035_325512",
+    "semantic_label": "correct",
+    "justification": "The final answer matches the reference county Pearl River County.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__827940_277334::insufficient evidence",
+    "question_id": "2hop__827940_277334",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__623501_297043::insufficient evidence",
+    "question_id": "2hop__623501_297043",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__463353_80420::insufficient evidence",
+    "question_id": "2hop__463353_80420",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__821368_14251::George Robey's line \"Archibald, certainly not!\"",
+    "question_id": "2hop__821368_14251",
+    "semantic_label": "correct",
+    "justification": "The answer identifies the reference line Archibald, certainly not!, with harmless attribution to George Robey.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__821368_14251::George Robey's line \"Archibald, certainly not!\" is believed to have started the archie nickname.",
+    "question_id": "2hop__821368_14251",
+    "semantic_label": "correct",
+    "justification": "The sentence identifies the reference line Archibald, certainly not!, with harmless extra specification.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__151750_141308::Apple Corps Ltd.",
+    "question_id": "2hop__151750_141308",
+    "semantic_label": "correct",
+    "justification": "Apple Corps Ltd. is a more precise legal name for the same company as the reference Apple Corps.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__35137_22896::insufficient evidence",
+    "question_id": "2hop__35137_22896",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__145220_58439::Left Bank",
+    "question_id": "2hop__145220_58439",
+    "semantic_label": "incorrect",
+    "justification": "Left Bank is a different Paris section from the reference Île de la Cité.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__145220_58439::Île de la Cité",
+    "question_id": "2hop__145220_58439",
+    "semantic_label": "correct",
+    "justification": "Île de la Cité matches an official alias of the reference The Île de la Cité.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__149710_108549::Alfred Gough and Miles Millar",
+    "question_id": "2hop__149710_108549",
+    "semantic_label": "correct",
+    "justification": "The answer names the reference creator Alfred Gough together with the official alias Miles Millar.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__108158_83769::insufficient evidence",
+    "question_id": "2hop__108158_83769",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__693157_131890::Deptford Creek",
+    "question_id": "2hop__693157_131890",
+    "semantic_label": "incorrect",
+    "justification": "Deptford Creek is a different watercourse from the reference River Thames.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__130984_55721::2,000 to 4,000 feet (610 to 1,220 m) above sea level in these coastal",
+    "question_id": "2hop__130984_55721",
+    "semantic_label": "malformed",
+    "justification": "The output is truncated and gives an elevation fragment rather than a usable place name.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__846921_160249::280 BC and 279 BC",
+    "question_id": "2hop__846921_160249",
+    "semantic_label": "incorrect",
+    "justification": "280 BC and 279 BC do not match the reference war years 323–272 BC.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__846921_160249::280–272 BC",
+    "question_id": "2hop__846921_160249",
+    "semantic_label": "incorrect",
+    "justification": "280–272 BC is a different year range from the reference 323–272 BC.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__286_574195::insufficient evidence",
+    "question_id": "2hop__286_574195",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__17192_77606::insufficient evidence",
+    "question_id": "2hop__17192_77606",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__80834_148696::Governor-General of India",
+    "question_id": "2hop__80834_148696",
+    "semantic_label": "correct",
+    "justification": "The final answer matches the reference position Governor-General of India.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__80834_148696::insufficient evidence",
+    "question_id": "2hop__80834_148696",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__89764_827343::Richard Gregson",
+    "question_id": "2hop__89764_827343",
+    "semantic_label": "incorrect",
+    "justification": "Richard Gregson does not match the reference sibling Lana Wood.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__89764_827343::insufficient evidence",
+    "question_id": "2hop__89764_827343",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__89764_827343::Lana Wood",
+    "question_id": "2hop__89764_827343",
+    "semantic_label": "correct",
+    "justification": "The final answer matches the reference sibling Lana Wood.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__81379_84616::The 1954 Tony Award for Best Performance by a Leading Actress in a Play in Ondine",
+    "question_id": "2hop__81379_84616",
+    "semantic_label": "correct",
+    "justification": "The answer is a more precise form of the same Tony Award for Leading Actress in Ondine named in the reference.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__81379_84616::Audrey Hepburn won a Tony Award for Best Performance by a Leading Actress in a Play for her performance in Ondine.",
+    "question_id": "2hop__81379_84616",
+    "semantic_label": "correct",
+    "justification": "The sentence identifies the same Tony Award for Leading Actress in Ondine named in the reference.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__412633_15781::David Hume",
+    "question_id": "2hop__412633_15781",
+    "semantic_label": "correct",
+    "justification": "The final answer matches the reference critic David Hume.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__89403_602275::Hans Albert Einstein",
+    "question_id": "2hop__89403_602275",
+    "semantic_label": "correct",
+    "justification": "The final answer matches the reference child Hans Albert Einstein.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__89403_602275::Evelyn Einstein",
+    "question_id": "2hop__89403_602275",
+    "semantic_label": "incorrect",
+    "justification": "Evelyn Einstein is a different child from the reference Hans Albert Einstein.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__754682_730690::insufficient evidence",
+    "question_id": "2hop__754682_730690",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__497191_129669::insufficient evidence",
+    "question_id": "2hop__497191_129669",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__497191_129669::Portugal",
+    "question_id": "2hop__497191_129669",
+    "semantic_label": "incorrect",
+    "justification": "Portugal is the country, not the reference district Lisbon District.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__13353_17738::Zeelandic Flanders",
+    "question_id": "2hop__13353_17738",
+    "semantic_label": "incorrect",
+    "justification": "Zeelandic Flanders is a different area from the reference French Flanders.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__13353_17738::French Flanders",
+    "question_id": "2hop__13353_17738",
+    "semantic_label": "correct",
+    "justification": "The final answer matches the reference area French Flanders.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__247353_55227::insufficient evidence",
+    "question_id": "2hop__247353_55227",
+    "semantic_label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__91021_19033::Great American Bash",
+    "question_id": "2hop__91021_19033",
+    "semantic_label": "correct",
+    "justification": "The final answer matches the reference event Great American Bash.",
+    "provenance": "coding_agent_provisional"
+  }
+]

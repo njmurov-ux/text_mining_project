@@ -1,0 +1,466 @@
+[
+  {
+    "context_key": "2hop__6827_55848||1||Who bought FleetBoston Financial?||w094133,w086093,w050332",
+    "question_id": "2hop__6827_55848",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Bank of America passage states that in 2004 Bank of America announced it would purchase FleetBoston Financial for $47 billion. The other passages do not name a competing buyer.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__6827_55848||2||when was the first Bank of America established||w094165,w002196,w094177",
+    "question_id": "2hop__6827_55848",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Bank of America passage states that the history of Bank of America dates back to October 17, 1904, when Amadeo Pietro Giannini founded the Bank of Italy. The First Bank of the United States passages concern a different bank.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__6827_55848||2||when was the first Bank of America established||w094165,w002196,w017452",
+    "question_id": "2hop__6827_55848",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Bank of America passage states that the history of Bank of America dates back to October 17, 1904, when the Bank of Italy was founded. The First and Second Bank of the United States passages are about other institutions.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__748615_123956||1||For \"Marzuki Alie\", identify the following: place of birth.||w092326,w074210,w047362",
+    "question_id": "2hop__748615_123956",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Marzuki Alie passage states that he was born in Palembang, South Sumatera on 6 November 1955. The other passages are about a band and a different person.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__748615_123956||2||On what date did Battle of Palembang, South Sumatera end?||w092308,w076858,w076855",
+    "question_id": "2hop__748615_123956",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Battle of Palembang passage states that the battle occurred near Palembang, on Sumatra, on 13–15 February 1942, so the stated end of that date range is 15 February 1942. The Fort Sumter passages are about a different battle.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__711639_110949||1||For \"Sarah\", identify the following: performer.||w048771,w094085,w038450",
+    "question_id": "2hop__711639_110949",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Sarah (Mauro Scocco song) passage states that \"Sarah\" is a song written and recorded by Mauro Scocco. The other passages are about people named Sarah, not a performer of the song.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__711639_110949||2||What is the date of birth for Mauro Scocco ?||w006465,w094074,w094085",
+    "question_id": "2hop__711639_110949",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Mauro Scocco passage states that he was born 11 September 1962. The other passages discuss his albums and the song Sarah without a competing birth date.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__2416_86208||1||From what river did the engine pump water?||w053826,w090775,w088611",
+    "question_id": "2hop__2416_86208",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The steam-engine passage says Newcomen's engine was used for pumping water, but it names no river. The Pittsburgh Steam Engine Company and Hargrave River passages likewise do not state a river from which an engine pumped water.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__2416_86208||1||From what river did the engine pump water?||w053828,w088615,w053819",
+    "question_id": "2hop__2416_86208",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The Davis Island Lock and Dam passage says the site pumps water from the Ohio River, but it does not identify that site as the engine in the question. The Savery and steam-engine passages mention pumping water without naming a river.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__2416_86208||2||when does Ohio River flood every year||w032313,w020636,w032307",
+    "question_id": "2hop__2416_86208",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The Ohio River passages describe the river's course and do not say when it floods. The Great Flood of 1862 passage is about Oregon, Nevada, and California, not an annual Ohio River flood.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__2416_86208||2||when does Ohio River flood every year||w098363,w020636,w056405",
+    "question_id": "2hop__2416_86208",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The Ohio River passage covers treaties and maps and does not give an annual flood time. The Oklahoma City passage says the North Canadian River once flooded every year, which is a different river.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__75207_46837||1||where do fuser and alberto meet the indigenous couple who were traveling to look for work||w046547,w062129,w018058",
+    "question_id": "2hop__75207_46837",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The Motorcycle Diaries passage says Guevara and Granado encounter a couple in Chile, but it never names fuser or alberto. The other passages do not describe that meeting.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__75207_46837||1||where do fuser and alberto meet the indigenous couple who were traveling to look for work||w062129,w046547,w010304",
+    "question_id": "2hop__75207_46837",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The Motorcycle Diaries passage places Guevara and Granado's encounter with a couple in Chile, without naming fuser or alberto. The remaining passages do not state where those two people met the couple.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__175168_110222||1||For \"The Painter's Studio\", identify the following: creator.||w089782,w078833,w004596",
+    "question_id": "2hop__175168_110222",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Painter's Studio passage states that it is an 1855 oil painting by Gustave Courbet. The other passages name creators of different works.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__175168_110222||2||The date of birth of Gustave Courbet is?||w007394,w056438,w089782",
+    "question_id": "2hop__175168_110222",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Gustave Courbet passage gives the dates 10 June 1819 – 31 December 1877, so the birth date is stated. The painting passages do not give a different birth date.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__61714_89309||1||who is pam married to on the office||w092416,w092411,w092410",
+    "question_id": "2hop__61714_89309",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Pam Beesly passages state that Jim and Pam are married and that she marries Jim Halpert. The Office passage likewise says Jim and Pam marry.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__61714_89309||2||what was the date of Jim Halpert and pams wedding||w092406,w092416,w092414",
+    "question_id": "2hop__61714_89309",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The Pam Beesly passages say Jim and Pam marry at Niagara Falls in the episode \"Niagara\" and that they are married in Season 6, but no calendar wedding date is stated. The Jim Halpert passage does not give a wedding date.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__61714_89309||2||what was the date of Jim Halpert and pams wedding||w003511,w092405,w092416",
+    "question_id": "2hop__61714_89309",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages say Pam marries Jim Halpert in the sixth season and in Season 6 episodes 4 and 5, and one passage gives Pam's birth date, but none states the wedding date. Episode and season references are not a calendar date.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__278022_71701||1||For \"Wang Yue\", identify the following: place of death.||w087666,w031162,w012209",
+    "question_id": "2hop__278022_71701",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The Death of Wang Yue passage says she was run over in Foshan, Guangdong, sent to a hospital, and died eight days later, but it does not state the place of death. The other passages concern different people.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__278022_71701||2||what year did the japanese get to Foshan, Guangdong and the rest of guangdong province||w087652,w021725,w034495",
+    "question_id": "2hop__278022_71701",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The Twenty-First Army passage says Japanese forces took Foshan by November 5 and the province by the end of November, but it never states the year. The other passages do not give that year.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__278022_71701||1||For \"Wang Yue\", identify the following: place of death.||w087666,w012206,w003919",
+    "question_id": "2hop__278022_71701",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The Death of Wang Yue passage places the road incident in Foshan and says she died eight days later after hospital treatment, without naming the place of death. The other passages do not identify Wang Yue's death place.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__37097_86208||1||Majority of Egypt people live near what river?||w064290,w100308,w068071",
+    "question_id": "2hop__37097_86208",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Egypt passage states that the great majority of its people live near the banks of the Nile River. The Nile passage likewise says most of Egypt's population lies along the Nile valley.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__37097_86208||2||when does Nile flood every year||w068106,w061092,w068071",
+    "question_id": "2hop__37097_86208",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The Flooding of the Nile passages mention a holiday starting August 15 and a monsoon between May and August, but they do not state when the Nile itself floods. Inferring the flood season from the monsoon or the holiday would go beyond the stated text.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__37097_86208||2||when does Nile flood every year||w061092,w068106,w089200",
+    "question_id": "2hop__37097_86208",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages give the May–August monsoon that causes Nile flooding and an August 15 flood holiday, but they never state when the Nile floods. The Oxyrhynchus passage only says that town did not flood every year.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__9238_9237||1||Where is the Marshall Islands International Airport located?||w091498,w035634,w091484",
+    "question_id": "2hop__9238_9237",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The airport passage states that Marshall Islands International Airport is located in the western part of Rairok on the south side of Majuro Atoll. The other passages also place it in Majuro.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__9238_9237||2||When did the first mosque in Rairok, Majuro Atoll, the capital of the Republic of the Marshall Islands open?||w091498,w043504,w091484",
+    "question_id": "2hop__9238_9237",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages describe the airport, the country, and the airline, and none mentions a mosque or an opening date. No passage establishes when the first mosque in Rairok opened.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__9238_9237||2||When did the first mosque in Rairok, Majuro Atoll, the capital of the Republic of the Marshall Islands open?||w046447,w043504,w091498",
+    "question_id": "2hop__9238_9237",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The Marshall Islands religion passage says the first mosque opened in the capital in September 2012, but it does not say that mosque was in Rairok. The airport passage places Rairok on Majuro Atoll without mentioning a mosque.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__24661_66233||1||What league do the Carolina Hurricanes belong to?||w087764,w010137,w070584",
+    "question_id": "2hop__24661_66233",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The North Carolina passage states that the Carolina Hurricanes play in the National Hockey League. The Raleigh passages likewise identify the franchise as the National Hockey League's Carolina Hurricanes.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__24661_66233||2||when does the new season of National Hockey League start||w088016,w088048,w088056",
+    "question_id": "2hop__24661_66233",
+    "hop": 2,
+    "label": "ambiguous",
+    "justification": "The passages state that the 2017–18 regular season began on October 4, 2017 and that the 2018–19 regular season began or was scheduled to begin on October 3, 2018. The question does not identify which season is the new one.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__142699_67465||1||Which artist or group performed On and On and Beyond?||w090939,w012318,w100669",
+    "question_id": "2hop__142699_67465",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The On and On and Beyond passage states that it is the debut extended play by American rapper Mac Miller. The other passages are about different works.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__142699_67465||2||when did Mac Miller release best day ever||w013338,w090939,w090965",
+    "question_id": "2hop__142699_67465",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Best Day Ever passage states that the mixtape was released online March 11, 2011. The other passages give release dates for different Mac Miller releases.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__136179_13529||1||Who is the Iglesia Maradoniana named after?||w076390,w062116,w006925",
+    "question_id": "2hop__136179_13529",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Iglesia Maradoniana passage identifies it as the Maradonian Church created by fans of Diego Maradona. The other passages are about a different Maradona and a different church.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__136179_13529||2||When was Diego Maradona signed by Barcelona?||w091164,w006486,w091248",
+    "question_id": "2hop__136179_13529",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The FC Barcelona passage states that in June 1982 Diego Maradona was signed from Boca Juniors, in the club's own history. The Diego Maradona passage gives earlier Argentinos Juniors and Boca dates, not a Barcelona signing date.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__13548_13529||1||To whom was Messi's goal in the first leg of the Copa del Rey compared?||w091170,w091162,w009155",
+    "question_id": "2hop__13548_13529",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The Lionel Messi passages cover later seasons, his youth career, and his birth, and none mentions a Copa del Rey first-leg goal or a comparison. No passage names the person to whom that goal was compared.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__13548_13529||1||To whom was Messi's goal in the first leg of the Copa del Rey compared?||w091163,w091170,w087801",
+    "question_id": "2hop__13548_13529",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The FC Barcelona passage states that in the Copa del Rey first leg against Getafe, a goal from Messi brought comparison to Diego Maradona's goal of the century. The other passages do not name a competing comparison.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__159741_161674||1||Who's trust did Longchamp retain?||w067813,w086914,w017089",
+    "question_id": "2hop__159741_161674",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The William de Longchamp passage states that he retained Richard's trust and was employed by the king until 1197. The other passages do not name a different person whose trust he retained.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__159741_161674||2||What month did Richard's go away from the Holy Land?||w086909,w021657,w017088",
+    "question_id": "2hop__159741_161674",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Third Crusade passage states that Richard departed the Holy Land on 9 October 1192, so the month is October. The other passages are about different events and a different Richard.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__635544_110949||1||For \"Ratata\", identify the following: has part.||w094083,w085846,w008195",
+    "question_id": "2hop__635544_110949",
+    "hop": 1,
+    "label": "ambiguous",
+    "justification": "The Ratata passage names Mauro Scocco as the frontman and Johan Ekelund as having played with the band, and it says the group was a 4-piece without naming the other members. The question does not identify a single part.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__635544_110949||2||What is the date of birth for Ratata ?||w094083,w042272,w085262",
+    "question_id": "2hop__635544_110949",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The Ratata passage says the group was formed in 1980, which is a formation year rather than a date of birth. The other passages give unrelated birth dates for other people or awards.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__635544_110949||2||What is the date of birth for Ratata ?||w094083,w006465,w008338",
+    "question_id": "2hop__635544_110949",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The Ratata passage gives a 1980 formation year, and the Mauro Scocco passage gives Scocco's birth date of 11 September 1962, which is a different entity. No passage states a date of birth for Ratata.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__132472_120537||1||What company makes ALARM?||w094724,w094723,w051144",
+    "question_id": "2hop__132472_120537",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The ALARM passage states that British Aerospace Dynamics offered ALARM in the Ministry of Defence missile competition. The other passages are about films or documentaries titled The Alarm or Sound an Alarm.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__132472_120537||2||When was British Aerospace Dynamics abolished?||w046669,w041875,w053503",
+    "question_id": "2hop__132472_120537",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages mention the 1977 formation of British Aerospace, the 1959 abolition of the Ministry of Supply, and the 1999 formation of BAE Systems, but none states when British Aerospace Dynamics was abolished.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__132472_120537||2||When was British Aerospace Dynamics abolished?||w046669,w053503,w094814",
+    "question_id": "2hop__132472_120537",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The Sea Wolf passage says BAC later became British Aerospace (BAe) Dynamics (now MBDA), but it gives no abolition date. The other passages likewise do not state when British Aerospace Dynamics was abolished.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__818692_113442||1||For \"Autumn Leaves\", identify the following: creator.||w091203,w035659,w076179",
+    "question_id": "2hop__818692_113442",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Autumn Leaves passage states that the 1856 painting is by John Everett Millais. The other passages name creators of different works.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__818692_113442||2||What date did John Everett Millais die?||w091140,w091207,w089026",
+    "question_id": "2hop__818692_113442",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The John Everett Millais passage gives the dates 8 June 1829 – 13 August 1896, so the death date is stated. The painting passages do not give a different death date.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__198650_84856||1||For \"True Story: A Novel\", identify the following: author.||w096427,w054599,w038610",
+    "question_id": "2hop__198650_84856",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The True Story: A Novel passage states that it is a book by Bill Maher. The other passages name authors of different books.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__198650_84856||2||when does the new season of Bill Maher start||w096412,w096374,w028920",
+    "question_id": "2hop__198650_84856",
+    "hop": 2,
+    "label": "ambiguous",
+    "justification": "The Real Time with Bill Maher tables list many season premiere dates, including January 20, 2017 for season 15 and January 19, 2018 for season 16. The question does not identify which season is the new one.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__198650_84856||2||when does the new season of Bill Maher start||w096374,w028920,w096412",
+    "question_id": "2hop__198650_84856",
+    "hop": 2,
+    "label": "ambiguous",
+    "justification": "The season tables give several Real Time with Bill Maher premiere dates, including January 19, 2018 for season 16 and January 20, 2017 for season 15. The question does not single out one season as the new season.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__293131_110222||1||For \"Woman with a Parrot\", identify the following: creator.||w089811,w067874,w089808",
+    "question_id": "2hop__293131_110222",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Woman with a Parrot passage states that La Femme au perroquet is an oil painting by Gustave Courbet. The other passages do not name a creator of that painting.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__293131_110222||2||The date of birth of Gustave Courbet is?||w007394,w056438,w089782",
+    "question_id": "2hop__293131_110222",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Gustave Courbet passage gives the dates 10 June 1819 – 31 December 1877, so the birth date is stated. The painting passages do not give a different birth date.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__655505_110949||1||For \"Till dom ensamma\", identify the following: performer.||w094070,w020404,w006373",
+    "question_id": "2hop__655505_110949",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Till dom ensamma passage states that the song was written by Mauro Scocco and recorded by himself. The other passages are about different songs and performers.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__655505_110949||2||What is the date of birth for Mauro Scocco ?||w006465,w094074,w094085",
+    "question_id": "2hop__655505_110949",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Mauro Scocco passage states that he was born 11 September 1962. The other passages discuss his albums and songs without a competing birth date.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__9223_9237||1||Where was the Tobolar Copra plant located?||w079220,w091479,w061890",
+    "question_id": "2hop__9223_9237",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Marshall Islands passage states that the Tobolar Copra processing plant is in the Marshall Islands capital of Majuro. The other passages do not give a different location.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__9223_9237||2||When did the first mosque in Majuro open?||w091441,w082713,w044391",
+    "question_id": "2hop__9223_9237",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages give opening or construction dates for mosques in Australia, Jakarta, and Prizren, and none mentions Majuro. No passage states when the first mosque in Majuro opened.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__9223_9237||2||When did the first mosque in Majuro open?||w020178,w091441,w082713",
+    "question_id": "2hop__9223_9237",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages discuss early mosques in India and Australia and the opening of Istiqlal Mosque in Jakarta, without mentioning Majuro. No passage states when the first mosque in Majuro opened.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__24661_81961||1||What league do the Carolina Hurricanes belong to?||w087764,w010137,w070584",
+    "question_id": "2hop__24661_81961",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The North Carolina passage states that the Carolina Hurricanes play in the National Hockey League. The Raleigh passages likewise identify the franchise as the National Hockey League's Carolina Hurricanes.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__24661_81961||2||when does the regular season for the National Hockey League begin||w088016,w088056,w083975",
+    "question_id": "2hop__24661_81961",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "All three 2018–19 NHL season passages state that the regular season begins or began on October 3, 2018. No other season start date is shown.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__503085_110222||1||For \"Femme nue couchée\", identify the following: creator.||w089792,w089796,w099489",
+    "question_id": "2hop__503085_110222",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Femme nue couchée passage states that it is an 1862 painting by Gustave Courbet. The other passages are about a talk show and a writer, not the painting's creator.",
+    "provenance": "coding_agent_provisional"
+  }
+]

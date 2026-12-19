@@ -1,0 +1,1220 @@
+[
+  {
+    "context_key": "2hop__249867_557232||1||For \"Desert Forest Golf Club\", identify the following: located in the administrative territorial entity.||w092815,w099235,w065262",
+    "question_id": "2hop__249867_557232",
+    "hop": 1,
+    "question": "For \"Desert Forest Golf Club\", identify the following: located in the administrative territorial entity.",
+    "passages": [
+      {
+        "title": "Desert Forest Golf Club",
+        "text": "Desert Forest Golf Club is a par-72 golf course and club located in Carefree, Arizona. The course is 7201 yards long and located underneath Black Mountain in the Sonoran desert."
+      },
+      {
+        "title": "Prescott National Forest",
+        "text": "The Prescott National Forest is a 1.25 million acre (510,000 ha) United States National Forest located in north central Arizona in the vicinity of Prescott. The forest is located in the mountains southwest of Flagstaff and north of Phoenix in Yavapai County, with a small portion (about 3.5 percent) extending into southwestern Coconino County. Its administrative offices are in Prescott. There are local ranger district offices in Camp Verde, Chino Valley, and Prescott. The forest includes Lynx Creek where Sam Miller panned for gold and was wounded by a cougar."
+      },
+      {
+        "title": "Desert Beach, California",
+        "text": "Desert Beach is an unincorporated community in Riverside County, California, United States. Desert Beach is located on the north shore of the Salton Sea near California State Route 111, east-southeast of Mecca."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__249867_557232||2||For \"Carefree, Arizona\", identify the following: located in the administrative territorial entity.||w092816,w100361,w101092",
+    "question_id": "2hop__249867_557232",
+    "hop": 2,
+    "question": "For \"Carefree, Arizona\", identify the following: located in the administrative territorial entity.",
+    "passages": [
+      {
+        "title": "Carefree, Arizona",
+        "text": "Carefree is a town in Maricopa County, Arizona, United States. As of the 2010 United States Census, the population of the town is 3,363."
+      },
+      {
+        "title": "Arizona",
+        "text": "Arizona ( (listen); Navajo: Hoozdo Hahoodzo Navajo pronunciation: [x\u00f2\u02d0zt\u00f2 x\u0251\u0300x\u00f2\u02d0ts\u00f2]; O'odham: Al\u012d \u1e63onak Uto-Aztecan pronunciation: [\u02e1a\u027ai \u02e1\u0282onak]) is a state in the southwestern region of the United States. It is also part of the Western and the Mountain states. It is the sixth largest and the 14th most populous of the 50 states. Its capital and largest city is Phoenix. Arizona shares the Four Corners region with Utah, Colorado, and New Mexico; its other neighboring states are Nevada and California to the west and the Mexican states of Sonora and Baja California to the south and southwest."
+      },
+      {
+        "title": "Arizona",
+        "text": "State of Arizona Flag Seal Nickname (s): The Grand Canyon State; The Copper State Motto (s): Ditat Deus (God enriches) State song (s): ``The Arizona March Song ''and`` Arizona'' Official language English Spoken languages As of 2010 English 74.1% Spanish 19.5% Navajo 1.9% Other 4.5% Demonym Arizonan Capital Phoenix Largest city Phoenix Largest metro Phoenix metropolitan area Area Ranked 6th Total 113,990 sq mi (295,234 km) Width 310 miles (500 km) Length 400 miles (645 km)% water 0.35 Latitude 31 \u00b0 20 \u2032 N to 37 \u00b0 N Longitude 109 \u00b0 03 \u2032 W to 114 \u00b0 49 \u2032 W Population Ranked 14th Total 6,931,071 (2016 est.) Density 57 / sq mi (22 / km) Ranked 33rd Median household income $52,248 (33rd) Elevation Highest point Humphreys Peak 12,637 ft (3852 m) Mean 4,100 ft (1250 m) Lowest point Colorado River at the Sonora border 72 ft (22 m) Before statehood Arizona Territory Admission to Union February 14, 1912 (48th) Governor Doug Ducey (R) Secretary of State Michele Reagan (R) Legislature Arizona Legislature Upper house Senate Lower house House of Representatives U.S. Senators John McCain (R) Jeff Flake (R) U.S. House delegation 5 Republicans, 4 Democrats (list) Time zones most of state Mountain: UTC \u2212 7 (no DST) Navajo Nation Mountain: UTC \u2212 7 / \u2212 6 ISO 3166 US - AZ Abbreviations AZ, Ariz. Website www.az.gov"
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__30384_30351||1||Other than Max Weber, who was a notable influence to Hayek's statements regarding resource distribution?||w087619,w087615,w087614",
+    "question_id": "2hop__30384_30351",
+    "hop": 1,
+    "question": "Other than Max Weber, who was a notable influence to Hayek's statements regarding resource distribution?",
+    "passages": [
+      {
+        "title": "Friedrich Hayek",
+        "text": "Building on the earlier work of Ludwig von Mises and others, Hayek also argued that while in centrally planned economies an individual or a select group of individuals must determine the distribution of resources, these planners will never have enough information to carry out this allocation reliably. This argument, first proposed by Max Weber, says that the efficient exchange and use of resources can be maintained only through the price mechanism in free markets (see economic calculation problem)."
+      },
+      {
+        "title": "Friedrich Hayek",
+        "text": "Hayek's influence on the development of economics is widely acknowledged. Hayek is the second-most frequently cited economist (after Kenneth Arrow) in the Nobel lectures of the prize winners in economics, which is particularly striking since his own lecture was critical of the field of orthodox economics and neo-classical modelisation. A number of Nobel Laureates in economics, such as Vernon Smith and Herbert A. Simon, recognise Hayek as the greatest modern economist. Another Nobel winner, Paul Samuelson, believed that Hayek was worthy of his award but nevertheless claimed that \"there were good historical reasons for fading memories of Hayek within the mainstream last half of the twentieth century economist fraternity. In 1931, Hayek's Prices and Production had enjoyed an ultra-short Byronic success. In retrospect hindsight tells us that its mumbo-jumbo about the period of production grossly misdiagnosed the macroeconomics of the 1927\u20131931 (and the 1931\u20132007) historical scene\". Despite this comment, Samuelson spent the last 50 years of his life obsessed with the problems of capital theory identified by Hayek and B\u00f6hm-Bawerk, and Samuelson flatly judged Hayek to have been right and his own teacher, Joseph Schumpeter, to have been wrong on the central economic question of the 20th century, the feasibility of socialist economic planning in a production goods dominated economy."
+      },
+      {
+        "title": "Friedrich Hayek",
+        "text": "Hayek's greatest intellectual debt was to Carl Menger, who pioneered an approach to social explanation similar to that developed in Britain by Bernard Mandeville and the Scottish moral philosophers in the Scottish Enlightenment. He had a wide-reaching influence on contemporary economics, politics, philosophy, sociology, psychology and anthropology. For example, Hayek's discussion in The Road to Serfdom (1944) about truth, falsehood and the use of language influenced some later opponents of postmodernism."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__30384_30351||2||For whom did Hayek work upon being hired by Ludwig von Mises ?||w087610,w087617,w087619",
+    "question_id": "2hop__30384_30351",
+    "hop": 2,
+    "question": "For whom did Hayek work upon being hired by Ludwig von Mises ?",
+    "passages": [
+      {
+        "title": "Friedrich Hayek",
+        "text": "With the help of Mises, in the late 1920s Hayek founded and served as director of the Austrian Institute for Business Cycle Research, before joining the faculty of the London School of Economics (LSE) in 1931 at the behest of Lionel Robbins. Upon his arrival in London, Hayek was quickly recognised as one of the leading economic theorists in the world, and his development of the economics of processes in time and the co-ordination function of prices inspired the ground-breaking work of John Hicks, Abba Lerner, and many others in the development of modern microeconomics."
+      },
+      {
+        "title": "Friedrich Hayek",
+        "text": "During Hayek's years at the University of Vienna, Carl Menger's work on the explanatory strategy of social science and Friedrich von Wieser's commanding presence in the classroom left a lasting influence on him. Upon the completion of his examinations, Hayek was hired by Ludwig von Mises on the recommendation of Wieser as a specialist for the Austrian government working on the legal and economic details of the Treaty of Saint Germain. Between 1923 and 1924 Hayek worked as a research assistant to Prof. Jeremiah Jenks of New York University, compiling macroeconomic data on the American economy and the operations of the US Federal Reserve."
+      },
+      {
+        "title": "Friedrich Hayek",
+        "text": "Building on the earlier work of Ludwig von Mises and others, Hayek also argued that while in centrally planned economies an individual or a select group of individuals must determine the distribution of resources, these planners will never have enough information to carry out this allocation reliably. This argument, first proposed by Max Weber, says that the efficient exchange and use of resources can be maintained only through the price mechanism in free markets (see economic calculation problem)."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__30384_30351||1||Other than Max Weber, who was a notable influence to Hayek's statements regarding resource distribution?||w087619,w030604,w087617",
+    "question_id": "2hop__30384_30351",
+    "hop": 1,
+    "question": "Other than Max Weber, who was a notable influence to Hayek's statements regarding resource distribution?",
+    "passages": [
+      {
+        "title": "Friedrich Hayek",
+        "text": "Building on the earlier work of Ludwig von Mises and others, Hayek also argued that while in centrally planned economies an individual or a select group of individuals must determine the distribution of resources, these planners will never have enough information to carry out this allocation reliably. This argument, first proposed by Max Weber, says that the efficient exchange and use of resources can be maintained only through the price mechanism in free markets (see economic calculation problem)."
+      },
+      {
+        "title": "Hermann Baumgarten",
+        "text": "Hermann Baumgarten (; ; 28 April 1825 \u2013 19 June 1893) was a German historian and a political publicist whose work had a major impact on liberalism during the unification of Germany. Baumgarten's philosophy also created a significant political impression on Max Weber, an influential social theorist of the late 19th and early 20th centuries."
+      },
+      {
+        "title": "Friedrich Hayek",
+        "text": "During Hayek's years at the University of Vienna, Carl Menger's work on the explanatory strategy of social science and Friedrich von Wieser's commanding presence in the classroom left a lasting influence on him. Upon the completion of his examinations, Hayek was hired by Ludwig von Mises on the recommendation of Wieser as a specialist for the Austrian government working on the legal and economic details of the Treaty of Saint Germain. Between 1923 and 1924 Hayek worked as a research assistant to Prof. Jeremiah Jenks of New York University, compiling macroeconomic data on the American economy and the operations of the US Federal Reserve."
+      }
+    ],
+    "reason": "p5_hop1_recovery"
+  },
+  {
+    "context_key": "2hop__819974_129669||1||For \"P\u00f3voa de Santa Iria\", identify the following: located in the administrative territorial entity.||w085636,w016346,w060217",
+    "question_id": "2hop__819974_129669",
+    "hop": 1,
+    "question": "For \"P\u00f3voa de Santa Iria\", identify the following: located in the administrative territorial entity.",
+    "passages": [
+      {
+        "title": "P\u00f3voa de Santa Iria e Forte da Casa",
+        "text": "P\u00f3voa de Santa Iria e Forte da Casa is a civil parish in the municipality of Vila Franca de Xira, Portugal. It was formed in 2013 by the merger of the former parishes P\u00f3voa de Santa Iria and Forte da Casa. The population in 2011 was 40,404, in an area of 9.16\u00a0km\u00b2."
+      },
+      {
+        "title": "Santa Tereza de Goi\u00e1s",
+        "text": "Santa Tereza de Goias is a municipality in north Goi\u00e1s state, Brazil. Santa Tereza de Goi\u00e1s is often spelled \"Santa Teresa de Goi\u00e1s\"."
+      },
+      {
+        "title": "Florencia, Caquet\u00e1",
+        "text": "Florencia (, ) is a municipality and capital city of the Department of Caquet\u00e1, Colombia. It is the most important city in southwest Colombia because of its population as well as its more than a hundred years of history."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__819974_129669||2||In which state is Vila Franca de Xira located?||w085599,w090807,w040992",
+    "question_id": "2hop__819974_129669",
+    "hop": 2,
+    "question": "In which state is Vila Franca de Xira located?",
+    "passages": [
+      {
+        "title": "Vila Franca de Xira",
+        "text": "Vila Franca de Xira () is a municipality in the Lisbon District in Portugal. The population in 2011 was 136,886, in an area of 318.19\u00a0km\u00b2. Situated on both banks of the Tagus River, 32\u00a0km north-east of the Portuguese capital Lisbon, settlement in the area dates back to neolithic times, as evidenced by findings in the Cave of Pedra Furada. Vila Franca de Xira is said to have been founded by French followers of Portugal's first king, Afonso Henriques, around 1200."
+      },
+      {
+        "title": "Xico, State of Mexico",
+        "text": "Xico is a city in the State of Mexico, Mexico. It serves as the municipal seat of Valle de Chalco municipality, with which it is, for all practical purposes, coterminous. The municipality lies adjacent to the east side of the Federal District (Distrito Federal) and is part of the Mexico City metropolitan area. The city and municipality lie on the old lakebed of Lake Chalco, which was drained like much of the Basin of Mexico. The city name comes from the nearby Xico hill (Cerro de Xico) and the name of the municipality comes from the old lake plus a reference to the \"Programa Nacional de Solidaridad\" (National Program of Solidarity) which was initiated here. The municipality's glyph and shield make reference to both names. It is a distinct entity from the city and municipality of Chalco, which is nearby. \"Chalco\" in both names refers to the Chalca tribe that were one of the original inhabitants of the area."
+      },
+      {
+        "title": "Xica",
+        "text": "Xica () is a 1976 Brazilian comedy film directed and written by Carlos Diegues, based on the novel by , which is a romanticized retelling of the true story of Chica da Silva, an 18th-century African slave in Brazil, who attracts the attention of a powerful Portuguese land-owner and eventually rises into the Brazilian high society. The movie stars Zez\u00e9 Motta, Walmor Chagas and Jos\u00e9 Wilker. It was chosen as the Brazilian submission for the Academy Award for Best Foreign Language Film at the 49th Academy Awards, but it failed to get a nomination."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__40970_90367||1||Where have herbivorous fishes been seen feeding on gelatinous zooplankton?||w100899,w100896,w100895",
+    "question_id": "2hop__40970_90367",
+    "hop": 1,
+    "question": "Where have herbivorous fishes been seen feeding on gelatinous zooplankton?",
+    "passages": [
+      {
+        "title": "Ctenophora",
+        "text": "Ctenophores used to be regarded as \"dead ends\" in marine food chains because it was thought their low ratio of organic matter to salt and water made them a poor diet for other animals. It is also often difficult to identify the remains of ctenophores in the guts of possible predators, although the combs sometimes remain intact long enough to provide a clue. Detailed investigation of chum salmon, Oncorhynchus keta, showed that these fish digest ctenophores 20 times as fast as an equal weight of shrimps, and that ctenophores can provide a good diet if there are enough of them around. Beroids prey mainly on other ctenophores. Some jellyfish and turtles eat large quantities of ctenophores, and jellyfish may temporarily wipe out ctenophore populations. Since ctenophores and jellyfish often have large seasonal variations in population, most fish that prey on them are generalists, and may have a greater effect on populations than the specialist jelly-eaters. This is underlined by an observation of herbivorous fishes deliberately feeding on gelatinous zooplankton during blooms in the Red Sea. The larvae of some sea anemones are parasites on ctenophores, as are the larvae of some flatworms that parasitize fish when they reach adulthood."
+      },
+      {
+        "title": "Ctenophora",
+        "text": "Almost all ctenophores are predators \u2013 there are no vegetarians and only one genus that is partly parasitic. If food is plentiful, they can eat 10 times their own weight per day. While Beroe preys mainly on other ctenophores, other surface-water species prey on zooplankton (planktonic animals) ranging in size from the microscopic, including mollusc and fish larvae, to small adult crustaceans such as copepods, amphipods, and even krill. Members of the genus Haeckelia prey on jellyfish and incorporate their prey's nematocysts (stinging cells) into their own tentacles instead of colloblasts. Ctenophores have been compared to spiders in their wide range of techniques from capturing prey \u2013 some hang motionless in the water using their tentacles as \"webs\", some are ambush predators like Salticid jumping spiders, and some dangle a sticky droplet at the end of a fine thread, as bolas spiders do. This variety explains the wide range of body forms in a phylum with rather few species. The two-tentacled \"cydippid\" Lampea feeds exclusively on salps, close relatives of sea-squirts that form large chain-like floating colonies, and juveniles of Lampea attach themselves like parasites to salps that are too large for them to swallow. Members of the cydippid genus Pleurobrachia and the lobate Bolinopsis often reach high population densities at the same place and time because they specialize in different types of prey: Pleurobrachia's long tentacles mainly capture relatively strong swimmers such as adult copepods, while Bolinopsis generally feeds on smaller, weaker swimmers such as rotifers and mollusc and crustacean larvae."
+      },
+      {
+        "title": "Predation",
+        "text": "Grazing organisms may also kill their prey species, but this is seldom the case. While some herbivores like zooplankton live on unicellular phytoplankton and therefore, by the individualized nature of the organism, kill their prey, many only eat a small part of the plant. Grazing livestock may pull some grass out at the roots, but most is simply grazed upon, allowing the plant to regrow once again. Kelp is frequently grazed in subtidal kelp forests, but regrows at the base of the blade continuously to cope with browsing pressure. Animals may also be 'grazed' upon; female mosquitos land on hosts briefly to gain sufficient proteins for the development of their offspring. Starfish may be grazed on, being capable of regenerating lost arms."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__40970_90367||2||role of god in crossing Red Sea||w100897,w038990,w100413",
+    "question_id": "2hop__40970_90367",
+    "hop": 2,
+    "question": "role of god in crossing Red Sea",
+    "passages": [
+      {
+        "title": "Crossing the Red Sea",
+        "text": "According to the Exodus account, Moses held out his staff and the Red Sea was parted by God. The Israelites walked on the exposed dry ground and crossed the sea, followed by the Egyptian army. Moses again moved his staff once the Israelites had crossed and the sea closed again, drowning the whole Egyptian army."
+      },
+      {
+        "title": "Crossing the Red Sea",
+        "text": "No archaeological evidence has been found that confirms the crossing of the Red Sea ever took place. Zahi Hawass, an Egyptian archaeologist and formerly Egypt's Minister of State for Antiquities Affairs, said of the Exodus and Passover story, the Israelite's' biblical flight from Egypt and the 40 years of wandering the desert in search of the Promised Land, ``Really, it's a myth... Sometimes as archaeologists we have to say that never happened because there is no historical evidence. ''"
+      },
+      {
+        "title": "Red Sea",
+        "text": "The Red Sea (also the Erythraean Sea) is a seawater inlet of the Indian Ocean, lying between Africa and Asia. The connection to the ocean is in the south through the Bab el Mandeb strait and the Gulf of Aden. To the north lie the Sinai Peninsula, the Gulf of Aqaba, and the Gulf of Suez (leading to the Suez Canal). The Red Sea is a Global 200 ecoregion. The sea is underlain by the Red Sea Rift which is part of the Great Rift Valley."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__678516_179720||1||For \"Ruby Loftus Screwing a Breech Ring\", identify the following: creator.||w088632,w028080,w082418",
+    "question_id": "2hop__678516_179720",
+    "hop": 1,
+    "question": "For \"Ruby Loftus Screwing a Breech Ring\", identify the following: creator.",
+    "passages": [
+      {
+        "title": "Ruby Loftus Screwing a Breech Ring",
+        "text": "Ruby Loftus Screwing a Breech Ring is a 1943 painting by the British painter Laura Knight depicting a young woman, Ruby Loftus (1921\u20132004), working at an industrial lathe as part of the British war effort in World War II. The painting was commissioned by the War Artists' Advisory Committee (WAAC), and is now part of the Imperial War Museum's art collection. The painting brought instant fame to Loftus, and has been likened to the American figure of \"Rosie the Riveter\"."
+      },
+      {
+        "title": "The Hands Resist Him",
+        "text": "The Hands Resist Him is a painting created by artist Bill Stoneham in 1972. It depicts a young boy and female doll standing in front of a glass paneled door against which many hands are pressed. According to Stoneham, the boy is based on a photograph of himself at age five, the doorway is a representation of the dividing line between the waking world and the world of fantasy and impossibilities, while the doll is a guide that will escort the boy through it. The titular hands represent alternate lives or possibilities. The painting became the subject of an urban legend and a viral internet meme in February 2000 when it was posted for sale on eBay along with a description implying that it was haunted."
+      },
+      {
+        "title": "Breezing Up (A Fair Wind)",
+        "text": "Breezing Up (A Fair Wind) is an oil painting by American artist Winslow Homer. It depicts a catboat called the \"Gloucester\" chopping through that city's harbor under \"a fair wind\" (Homer's original title). Inside the boat are a man, three boys, and their catch."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__678516_179720||2||For \"Laura Knight\", identify the following: spouse.||w054258,w005815,w088627",
+    "question_id": "2hop__678516_179720",
+    "hop": 2,
+    "question": "For \"Laura Knight\", identify the following: spouse.",
+    "passages": [
+      {
+        "title": "Into the Badlands (TV series)",
+        "text": "Emily Beecham as Minerva, better known as ``The Widow '', the Badlands' newest Baron; a brilliant martial artist and skilled swordswoman. She has adopted a blue - winged butterfly as her Baronial symbol, shown in yellow on a light blue banner. It represents a transformation from insignificance to beauty and power. Her territory of oil fields produces crude oil."
+      },
+      {
+        "title": "Laura Tobin",
+        "text": "Laura Tobin Laura Elizabeth Tobin (1981 - 10 - 10) 10 October 1981 (age 36) Northampton, England Education Duston Upper School Alma mater Reading University Occupation Meteorologist Years active 2007 -- present Employer BBC (2007 -- 12) ITV Breakfast (2012 --) Spouse (s) Dean Brown (m. 2010) Children"
+      },
+      {
+        "title": "Staithes group",
+        "text": "The group contained renowned artists such as Laura Knight (who kept a studio in the village with her husband and fellow painter Harold Knight), Frederick W. Jackson, Edward E. Anderson, Joseph R. Bagshawe, Thomas Barrett and James W. Booth."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__46862_68042||1||political party that favored harsh punishment of southern states after civil war||w005318,w012533,w034363",
+    "question_id": "2hop__46862_68042",
+    "hop": 1,
+    "question": "political party that favored harsh punishment of southern states after civil war",
+    "passages": [
+      {
+        "title": "North Carolina",
+        "text": "With the defeat of the Confederacy in 1865, the Reconstruction Era began. The United States abolished slavery without compensation to slaveholders or reparations to freedmen. A Republican Party coalition of black freedmen, northern carpetbaggers and local scalawags controlled state government for three years. The white conservative Democrats regained control of the state legislature in 1870, in part by Ku Klux Klan violence and terrorism at the polls, to suppress black voting. Republicans were elected to the governorship until 1876, when the Red Shirts, a paramilitary organization that arose in 1874 and was allied with the Democratic Party, helped suppress black voting. More than 150 black Americans were murdered in electoral violence in 1876."
+      },
+      {
+        "title": "If the South Had Won the Civil War",
+        "text": "The Confederacy was also faced with the issue of slavery, very much contested despite its victory in what came to be known as ``The War of the Southern Revolution. ''With the rest of the world abolishing slavery, Confederates started feeling that they were out of step. Virginia abolished slavery in its territory, followed by Kentucky and North Carolina, and later Maryland and Tennessee. A new political force named the Jeffersonian Party called for abolition of slavery and gained the support of such prominent persons as Stephen Dodson Ramseur, Robert E. Rodes, John Pegram and, later, Leonidas Polk. Finally, Confederate slavery was fully abolished in 1885, the Liberation Bill being adopted with little opposition under the presidency of James Longstreet. Southerners having resolved this by themselves, rather than having the decision forced upon them by a victorious hostile army, helped avoid any lingering bitterness, and no organization resembling the Ku Klux Klan arose."
+      },
+      {
+        "title": "Tennessee",
+        "text": "Tennessee politics, like that of most U.S. states, are dominated by the Republican and the Democratic parties. Historian Dewey W. Grantham traces divisions in the state to the period of the American Civil War: for decades afterward, the eastern third of the state was Republican and the western two thirds voted Democrat. This division was related to the state's pattern of farming, plantations and slaveholding. The eastern section was made up of yeoman farmers, but Middle and West Tennessee cultivated crops, such as tobacco and cotton, that were dependent on the use of slave labor. These areas became defined as Democratic after the war."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__95970_456836||1||Who has acted in the film Sous les pieds des femmes?||w089793,w082627,w005041",
+    "question_id": "2hop__95970_456836",
+    "hop": 1,
+    "question": "Who has acted in the film Sous les pieds des femmes?",
+    "passages": [
+      {
+        "title": "Sous les pieds des femmes",
+        "text": "Sous les pieds des femmes (also known as \"Under Women's Feet\") is a 1997 French drama film written and directed by Rachida Krim and starring Claudia Cardinale."
+      },
+      {
+        "title": "Les Bonnes Femmes",
+        "text": "Les Bonnes Femmes is a French comedic drama directed by Claude Chabrol. Its mix of melodrama, absurd comedy and tragedy is typical for the early, experimental New wave films. It was one of the earliest and most revered films of the French New Wave, although it was a financial flop on its initial release. There is a considerable number of scenes set on the streets, and the viewer gets an expansive look at how Paris looked at the time, in night and day."
+      },
+      {
+        "title": "Sylvie Testud",
+        "text": "Sylvie Testud (born 17 January 1971) is a French actress, writer, and film director, whose film career began in 1991. She won the C\u00e9sar Award for Most Promising Actress for \"Murderous Maids\" (2000), the C\u00e9sar Award for Best Actress for \"Fear and Trembling\" (2003), and the European Film Award for Best Actress for \"Lourdes\" (2009). Her other film roles include \"Beyond Silence\" (1996), \"La Vie en Rose\" (2007), and \"French Women\" (2014)."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__95970_456836||2||For \"Claudia Cardinale\", identify the following: place of birth.||w093198,w093186,w076099",
+    "question_id": "2hop__95970_456836",
+    "hop": 2,
+    "question": "For \"Claudia Cardinale\", identify the following: place of birth.",
+    "passages": [
+      {
+        "title": "Claudia Cardinale",
+        "text": "Claudia Cardinale was born Claude Jos\u00e9phine Rose Cardinale in La Goulette, a neighborhood of Tunis, French protectorate of Tunisia, on 15 April 1938. Her mother, Yolande Greco, was born in Tunisia to Sicilian emigrants from Trapani. Her maternal grandparents had a small shipbuilding firm in Trapani, but later settled in La Goulette, where a large Italian community existed. Her father, Francesco Cardinale, was a railway worker, born in Gela, Sicily. Her native languages were French, Tunisian Arabic, and the Sicilian language of her parents. She did not learn to speak Italian until she had already begun to be cast for Italian films."
+      },
+      {
+        "title": "A Summer in La Goulette",
+        "text": "The film also features La Goulette native Claudia Cardinale as herself. The film was entered into the 46th Berlin International Film Festival."
+      },
+      {
+        "title": "Claudia Ferraris",
+        "text": "Claudia Ferraris (born 5 October 1988 in Bergamo, Lombardia, Italy) is the winner of the Miss Universo Italia 2008 pageant that was held at the Palazzo dei Congressi in Riccione, Emilia-Romagna on 31 May 2008. She represented Italy at the Miss Universe 2008 pageant in Nha Trang, Vietnam on 14 July. She placed in the top 10, ranking 9th at the end of the competition. In 2006, she had entered the Miss Italia pageant as Miss Lombardia and had placed among the top 10 there as well."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__126188_396277||1||Who was Abel's Island illustrated by?||w055159,w040278,w031104",
+    "question_id": "2hop__126188_396277",
+    "hop": 1,
+    "question": "Who was Abel's Island illustrated by?",
+    "passages": [
+      {
+        "title": "Abel's Island",
+        "text": "Abel's Island is a children's novel written and illustrated by William Steig. It won a Newbery Honor. It was published by Collin Publishers, Toronto, Ontario in 1976. It is a survival story of a mouse stranded on an island."
+      },
+      {
+        "title": "The Water of the Wondrous Isles",
+        "text": "The Water of the Wondrous Isles is a fantasy novel by William Morris, perhaps the first writer of modern fantasy to unite an imaginary world with the element of the supernatural, and thus a precursor of much of present-day fantasy literature. It was first printed in 1897 by Morris' own Kelmscott Press on vellum and artisanal paper in a blackletter type of his own design. For the wider reading public, a hardcover trade edition was published later that year by Longmans, Green and Co. The novel was republished by Ballantine Books as the thirty-eighth volume of the Ballantine Adult Fantasy series in November, 1971. The Ballantine edition includes an introduction by Lin Carter."
+      },
+      {
+        "title": "The Quarrel of Oberon and Titania",
+        "text": "The Quarrel of Oberon and Titania is an oil on canvas painting by the Scottish artist Sir Joseph Noel Paton. Painted in 1849, it depicts the scene from William Shakespeare's comedy play \"A Midsummer Night's Dream\", when the fairy queen Titania and fairy king Oberon quarrel; Oberon was considered the King of the fairies in medieval and Renaissance literature. When exhibited in Edinburgh during 1850, it was declared as the \"painting of the season\". It was acquired by the National Galleries of Scotland in 1897, having initially been bought by the Royal Association for Promoting the Fine Arts in Scotland during 1850. An earlier version of this painting was Paton's diploma picture, which was submitted to the Royal Scottish Academy in 1846; they paid \u00a3700 for it."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__126188_396277||2||For \"William Steig\", identify the following: notable work.||w005714,w031093,w098665",
+    "question_id": "2hop__126188_396277",
+    "hop": 2,
+    "question": "For \"William Steig\", identify the following: notable work.",
+    "passages": [
+      {
+        "title": "The Hireling Shepherd",
+        "text": "The Hireling Shepherd (1851) is a painting by the Pre-Raphaelite artist William Holman Hunt. It represents a shepherd neglecting his flock in favour of an attractive country girl to whom he shows a death's-head hawkmoth. The meaning of the image has been much debated."
+      },
+      {
+        "title": "William Alfred Ismay",
+        "text": "William Alfred Ismay or Bill Ismay (10 April 1910 \u2013 13 January 2001) was a librarian, writer and collector in Wakefield, West Yorkshire known for his significant collection of post-war studio pottery. The collection called the W.A. Ismay Collection was bequeathed to the Yorkshire Museum and is one of the world's largest collections of 20th-century studio pottery. It includes work by Bernard Leach, Hans Coper, Shoji Hamada, Takeshi Yasuda, David Leach Dan Arbeid and Lucie Rie."
+      },
+      {
+        "title": "Maurice Steger",
+        "text": "In addition, Maurice Steger has recorded several albums, many of which have been crowned with international awards, including Vivaldi's concertos for recorder, the Telemann flute quartets for Deutsche Grammophon (with Reinhard Goebel and the Musica Antiqua K\u00f6ln). Steger records for harmonia mundi. He won the most important classical awards for his projects, the solo concerts of Telemann with the Akademie f\u00fcr Alte Musik Berlin and the album Giuseppe Sammartini (2007) with his own consort. The latest recordings are an album of early Baroque music, \"Venezia 1625\", a dazzling CD with Corelli Concertos \"Mr. Corelli in London\" and \"Una Follia di Napoli\" with Concertos by Southern Italian Composers (2013)."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__126188_396277||2||For \"William Steig\", identify the following: notable work.||w090308,w082205,w082200",
+    "question_id": "2hop__126188_396277",
+    "hop": 2,
+    "question": "For \"William Steig\", identify the following: notable work.",
+    "passages": [
+      {
+        "title": "Shrek (character)",
+        "text": "Shrek is a fictional ogre character created by American author William Steig. Shrek is the protagonist of the book of the same name and of eponymous films by DreamWorks Animation. The name \"Shrek\" is derived from the German word \"Schreck\", meaning \"fright\" or \"terror\". Shrek is voiced by Mike Myers, although it was planned for him to be voiced by Chris Farley before his death in December 1997, and played by Brian d'Arcy James in the musical."
+      },
+      {
+        "title": "Shrek!",
+        "text": "Shrek! is a picture book published in 1990 by American book writer and cartoonist William Steig, about a repugnant and monstrous green creature who leaves home to see the world and ends up saving a princess. The name \"Shrek\" is the romanization of the Yiddish word \u05e9\u05e8\u05e2\u05e7, corresponding to German \"\" and meaning \"fear\" or \"fright\", but also used as a common exclamation, often in the form \"Oy Shrek!\"."
+      },
+      {
+        "title": "Shrek (franchise)",
+        "text": "The Shrek franchise from DreamWorks Animation, based on William Steig's picture book Shrek!, consists of four computer - animated films including: Shrek (2001), Shrek 2 (2004), Shrek the Third (2007), and Shrek Forever After (2010), with a fifth film planned for a 2019 or 2020 release. A short 4 - D film, Shrek 4 - D, which originally was a theme park ride, was released in 2003."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__75781_512508||1||who provided evidence to suggest the existence of the neutron||w092842,w046994,w092836",
+    "question_id": "2hop__75781_512508",
+    "hop": 1,
+    "question": "who provided evidence to suggest the existence of the neutron",
+    "passages": [
+      {
+        "title": "Neutron",
+        "text": "In 1931, Walther Bothe and Herbert Becker found that if alpha particle radiation from polonium fell on beryllium, boron, or lithium, an unusually penetrating radiation was produced. The radiation was not influenced by an electric field, so Bothe and Becker assumed it was gamma radiation. The following year Ir\u00e8ne Joliot - Curie and Fr\u00e9d\u00e9ric Joliot in Paris showed that if this ``gamma ''radiation fell on paraffin, or any other hydrogen - containing compound, it ejected protons of very high energy. Neither Rutherford nor James Chadwick at the Cavendish Laboratory in Cambridge were convinced by the gamma ray interpretation. Chadwick quickly performed a series of experiments that showed that the new radiation consisted of uncharged particles with about the same mass as the proton. These particles were neutrons. Chadwick won the Nobel Prize in Physics for this discovery in 1935."
+      },
+      {
+        "title": "Discovery of the neutron",
+        "text": "The essential nature of the atomic nucleus was established with the discovery of the neutron by James Chadwick in 1932 and the determination that it was a new elementary particle, distinct from the proton."
+      },
+      {
+        "title": "History of nuclear weapons",
+        "text": "In January 1933, Adolf Hitler was appointed Chancellor of Germany and it quickly became unsafe for Jewish scientists to remain in the country. Le\u00f3 Szil\u00e1rd fled to London where he proposed, and in 1934 patented, the idea of a nuclear chain reaction via neutrons. The patent also introduced the term critical mass to describe the minimum amount of material required to sustain the chain reaction and its potential to cause an explosion. (British patent 630,726.) He subsequently assigned the patent to the British Admiralty so that it could be covered by the Official Secrets Act. In a very real sense, Szil\u00e1rd was the father of the atomic bomb academically. Also in 1934, Ir\u00e8ne and Fr\u00e9d\u00e9ric Joliot - Curie discovered that artificial radioactivity could be induced in stable elements by bombarding them with alpha particles; Enrico Fermi reported similar results when bombarding uranium with neutrons."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__75781_512508||2||For \"Chadwick\", identify the following: participant in.||w046993,w046999,w092831",
+    "question_id": "2hop__75781_512508",
+    "hop": 2,
+    "question": "For \"Chadwick\", identify the following: participant in.",
+    "passages": [
+      {
+        "title": "John White Chadwick",
+        "text": "John White Chadwick (19 October 1840 \u2013 11 December 1904) was an American writer and clergyman of the Unitarian Church."
+      },
+      {
+        "title": "Arnold Jacques Chadwick",
+        "text": "Flight Commander Arnold Jacques Chadwick was a Canadian-born World War I flying ace credited with 11 aerial victories. He became an ace twice over; once while flying Sopwith Pups and again while piloting Sopwith Camels."
+      },
+      {
+        "title": "James Chadwick",
+        "text": "During the Second World War, Chadwick carried out research as part of the Tube Alloys project to build an atomic bomb, while his Manchester lab and environs were harassed by Luftwaffe bombing. When the Quebec Agreement merged his project with the American Manhattan Project, he became part of the British Mission, and worked at the Los Alamos Laboratory and in Washington, D.C. He surprised everyone by earning the almost-complete trust of project director Leslie R. Groves, Jr. For his efforts, Chadwick received a knighthood in the New Year Honours on 1 January 1945. In July 1945, he viewed the Trinity nuclear test. After this, he served as the British scientific advisor to the United Nations Atomic Energy Commission. Uncomfortable with the trend toward Big Science, Chadwick became the Master of Gonville and Caius College in 1948. He retired in 1959."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__48033_90973||1||who does mila kunis voice in family guy||w038128,w038133,w084945",
+    "question_id": "2hop__48033_90973",
+    "hop": 1,
+    "question": "who does mila kunis voice in family guy",
+    "passages": [
+      {
+        "title": "List of Family Guy cast members",
+        "text": "Mila Kunis is the voice of the character named Meg Griffin. Kunis won the role after auditions and a slight rewrite of the character, in part due to her performance on That '70s Show. MacFarlane called Kunis back after her first audition, instructing her to speak slower, and then told her to come back another time and enunciate more. Once she claimed that she had it under control, MacFarlane hired her. Kunis described her character as ``the scapegoat ''. She further explained,`` Meg gets picked on a lot. But it's funny. It's like the middle child. She is constantly in the state of being an awkward 14 - year - old, when you're kind of going through puberty and what - not. She's just in a perpetual mode of humiliation. And it's fun.''"
+      },
+      {
+        "title": "List of Family Guy cast members",
+        "text": "Mila Kunis voices Meg Griffin. Kunis won the role after auditions and a slight rewrite of the character, in part due to her performance on That '70s Show. MacFarlane called Kunis back after her first audition, instructing her to speak slower, and then told her to come back another time and enunciate more. Once she claimed that she had it under control, MacFarlane hired her. Kunis described her character as ``the scapegoat ''. She further explained,`` Meg gets picked on a lot. But it's funny. It's like the middle child. She is constantly in the state of being an awkward 14 - year - old, when you're kind of going through puberty and what - not. She's just in a perpetual mode of humiliation. And it's fun.''"
+      },
+      {
+        "title": "Meg Griffin",
+        "text": "Meg Griffin Family Guy character First appearance 1998 Pilot Pitch of Family Guy (Early version) ``Death Has a Shadow ''(Official version) Created by Seth MacFarlane Voiced by Lacey Chabert (1999 -- 2000, 2011, 2012) Mila Kunis (1999 -- present) Tara Strong (singing voice) Information Occupation High school student Family Peter Griffin (father) Lois Griffin (mother) Chris Griffin (brother) Stewie Griffin (brother) Brian Griffin (dog) Spouse (s) Dr. Michael Milano (ex-fianc\u00e9) Nationality American"
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__48033_90973||2||who did the original voice of Meg Griffin||w087538,w087550,w037466",
+    "question_id": "2hop__48033_90973",
+    "hop": 2,
+    "question": "who did the original voice of Meg Griffin",
+    "passages": [
+      {
+        "title": "Meg Griffin",
+        "text": "Meg made her first appearance on television when Family Guy debuted on Fox on January 31, 1999, with the episode ``Death Has a Shadow ''. Originally voiced by Lacey Chabert during the first season, she has been voiced by Mila Kunis since season 2, although Chabert returned to voice Meg in Yug Ylimaf and Back to the Pilot."
+      },
+      {
+        "title": "Meg Griffin",
+        "text": "Meg debuted on television when Family Guy debuted on Fox on January 31, 1999, with the episode ``Death Has a Shadow ''. Originally voiced by Lacey Chabert during the first season, she has been voiced by Mila Kunis since season 2, although Chabert returned to voice Meg in`` Yug Ylimaf'' and ``Back to the Pilot ''."
+      },
+      {
+        "title": "Meg Griffin",
+        "text": "On the season 1 DVD commentary for the Drawn Together episode ``Hot Tub '', Cree Summer claims she was offered the role to play Meg but was dismissed by the producers. Meg was voiced by an uncredited Lacey Chabert for the first season, and by Mila Kunis in subsequent seasons after Chabert became busy with school and appearing on Party of Five at the time, although some of her work became second season episodes due to production order. Mila Kunis won the role after auditions and a slight rewrite of the character, in part due to her performance on That '70s Show. MacFarlane called Kunis back after her first audition, instructing her to speak more slowly, and then told her to come back another time and enunciate more. Once she claimed that she had it under control, MacFarlane hired her. MacFarlane stated that Kunis`` had a very natural quality to Meg'' and she's ``in a lot of ways (...) almost more right for the character ''. Kunis's voice is first heard as Meg in Episode 3 of season two`` Da Boom'', and the voices switch back and forth in the broadcast order until settling on Kunis. Tara Strong provides Meg's singing voice in ``Do n't Make Me Over ''."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__596188_297986||1||For \"Mycenae House\", identify the following: location.||w090281,w090280,w052046",
+    "question_id": "2hop__596188_297986",
+    "hop": 1,
+    "question": "For \"Mycenae House\", identify the following: location.",
+    "passages": [
+      {
+        "title": "Mycenae House",
+        "text": "Mycenae House is a community centre housed in a former convent building adjacent to the Georgian villa, Woodlands House, in Mycenae Road, in the Westcombe Park area of Greenwich, London."
+      },
+      {
+        "title": "Mycenae, New York",
+        "text": "Mycenae is a hamlet in the Town of Manlius, within Onondaga County, USA. It lies at the meeting point of New York Route 5 and Route 290. Mycenae is located at 43\u00b0 02' 56\" North, 75\u00b0 55' 50\" West. Presumably the hamlet was named after the ancient Greek city of Mycenae."
+      },
+      {
+        "title": "Hatfield House",
+        "text": "Hatfield House is a country house set in a large park, the Great Park, on the eastern side of the town of Hatfield, Hertfordshire, England. The present Jacobean house, a leading example of the prodigy house, was built in 1611 by Robert Cecil, 1st Earl of Salisbury and Chief Minister to King James I, and has been the home of the Cecil family ever since. It is a prime example of Jacobean architecture. The estate includes extensive grounds and surviving parts of an earlier palace. The house, currently the home of Robert Gascoyne-Cecil, 7th Marquess of Salisbury, is open to the public."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__596188_297986||2||For \"Westcombe Park area of Greenwich, London\", identify the following: located in the administrative territorial entity.||w090281,w032562,w037500",
+    "question_id": "2hop__596188_297986",
+    "hop": 2,
+    "question": "For \"Westcombe Park area of Greenwich, London\", identify the following: located in the administrative territorial entity.",
+    "passages": [
+      {
+        "title": "Mycenae House",
+        "text": "Mycenae House is a community centre housed in a former convent building adjacent to the Georgian villa, Woodlands House, in Mycenae Road, in the Westcombe Park area of Greenwich, London."
+      },
+      {
+        "title": "Maze Hill",
+        "text": "Maze Hill is an area in Greenwich and Blackheath, in south-east London, lying to the east of Greenwich Park, and west of the Westcombe Park area of Blackheath. It is part of the Royal Borough of Greenwich, and takes its name from the main thoroughfare, Maze Hill. It gives its name to Maze Hill railway station."
+      },
+      {
+        "title": "Salisbury, Dominica",
+        "text": "Salisbury is a town on the west coast of the small Caribbean island nation of Dominica. It is located at and is a part of the country's St. Joseph administrative division. Its population is 2,129."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__13106_158105||1||Which Microsoft executive announced IPTV as \"soon\" in 2007?||w089836,w072315,w084016",
+    "question_id": "2hop__13106_158105",
+    "hop": 1,
+    "question": "Which Microsoft executive announced IPTV as \"soon\" in 2007?",
+    "passages": [
+      {
+        "title": "Xbox 360",
+        "text": "At the 2007, 2008, and 2009 Consumer Electronics Shows, Microsoft had announced that IPTV services would soon be made available to use through the Xbox 360. In 2007, Microsoft chairman Bill Gates stated that IPTV on Xbox 360 was expected to be available to consumers by the holiday season, using the Microsoft TV IPTV Edition platform. In 2008, Gates and president of Entertainment & Devices Robbie Bach announced a partnership with BT in the United Kingdom, in which the BT Vision advanced TV service, using the newer Microsoft Mediaroom IPTV platform, would be accessible via Xbox 360, planned for the middle of the year. BT Vision's DVR-based features would not be available on Xbox 360 due to limited hard drive capacity. In 2010, while announcing version 2.0 of Microsoft Mediaroom, Microsoft CEO Steve Ballmer mentioned that AT&T's U-verse IPTV service would enable Xbox 360s to be used as set-top boxes later in the year. As of January 2010, IPTV on Xbox 360 has yet to be deployed beyond limited trials."
+      },
+      {
+        "title": "Stephen Toulouse",
+        "text": "Stephen Toulouse, also known as Stepto, (August 1972 \u2013 October 26, 2017) was an American policy specialist and public relations manager who served as the Director of Xbox Live Policy and Enforcement at Microsoft. He frequently represented Microsoft and Xbox Live in various media, including on Larry Hryb's \"Major Nelson Radio\" Xbox-related podcast, to discuss security and policy issues."
+      },
+      {
+        "title": "Seven Seconds (TV series)",
+        "text": "Seven Seconds is an American crime drama web television series that follows the people involved in investigating the death of a young black boy and the boy's family as they reel after the loss. Veena Sud is the series' creator and executive producer / showrunner, and Gavin O'Connor is the director and executive producer. The series, produced by Fox 21 Television Studios, is based on the Russian movie The Major (2013), written and directed by Yuri Bykov. The first season, consisting of 10 episodes, was released on Netflix on February 23, 2018."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__13106_158105||2||Which two features were played up by Bill Gates||w092965,w039686,w066390",
+    "question_id": "2hop__13106_158105",
+    "hop": 2,
+    "question": "Which two features were played up by Bill Gates",
+    "passages": [
+      {
+        "title": "Pirates of Silicon Valley",
+        "text": "Pirates of Silicon Valley is an original 1999 American made for television biographical drama film, directed by Martyn Burke and starring Noah Wyle as Steve Jobs and Anthony Michael Hall as Bill Gates. Spanning the years 1971\u20131997 and based on Paul Freiberger and Michael Swaine's 1984 book \"Fire in the Valley: The Making of the Personal Computer, \"it explores the impact of the rivalry between Jobs (Apple Computer) and Gates (Microsoft) on the development of the personal computer."
+      },
+      {
+        "title": "National Treasure (film)",
+        "text": "Nicolas Cage as Benjamin Franklin Gates: An American treasure hunter and cryptologist. Sean Bean as Ian Howe: An entrepreneur and treasure hunter who is a former friend of Benjamin Gates. Harvey Keitel as Agent Peter Sadusky: A FBI Special Agent in charge of the theft of the Declaration of Independence. Jon Voight as Patrick Henry Gates: A former treasure hunter and the father of Benjamin Gates. Justin Bartha as Riley Poole: A sarcastic computer expert and best friend of Benjamin Gates. Diane Kruger as Dr. Abigail Chase (Ph. D.): An archivist at the National Archives who aids in Benjamin Gates treasure hunting. Christopher Plummer as John Adams Gates: The father of Patrick Gates and the grandfather of Benjamin Gates."
+      },
+      {
+        "title": "Windows 98",
+        "text": "The release of Windows 98 was preceded by a notable press demonstration at COMDEX in April 1998. Microsoft CEO Bill Gates was highlighting the operating system's ease of use and enhanced support for Plug and Play (PnP). However, when presentation assistant Chris Capossela hot plugged a USB scanner in, the operating system crashed, displaying a Blue Screen of Death. Bill Gates remarked after derisive applause and cheering from the audience, \"That must be why we're not shipping Windows 98 yet.\" Video footage of this event became a popular Internet phenomenon."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__13106_158105||2||Which two features were played up by Bill Gates||w092965,w066390,w039685",
+    "question_id": "2hop__13106_158105",
+    "hop": 2,
+    "question": "Which two features were played up by Bill Gates",
+    "passages": [
+      {
+        "title": "Pirates of Silicon Valley",
+        "text": "Pirates of Silicon Valley is an original 1999 American made for television biographical drama film, directed by Martyn Burke and starring Noah Wyle as Steve Jobs and Anthony Michael Hall as Bill Gates. Spanning the years 1971\u20131997 and based on Paul Freiberger and Michael Swaine's 1984 book \"Fire in the Valley: The Making of the Personal Computer, \"it explores the impact of the rivalry between Jobs (Apple Computer) and Gates (Microsoft) on the development of the personal computer."
+      },
+      {
+        "title": "Windows 98",
+        "text": "The release of Windows 98 was preceded by a notable press demonstration at COMDEX in April 1998. Microsoft CEO Bill Gates was highlighting the operating system's ease of use and enhanced support for Plug and Play (PnP). However, when presentation assistant Chris Capossela hot plugged a USB scanner in, the operating system crashed, displaying a Blue Screen of Death. Bill Gates remarked after derisive applause and cheering from the audience, \"That must be why we're not shipping Windows 98 yet.\" Video footage of this event became a popular Internet phenomenon."
+      },
+      {
+        "title": "Bill Gates",
+        "text": "Microsoft's Altair BASIC was popular with computer hobbyists, but Gates discovered that a pre-market copy had leaked into the community and was being widely copied and distributed. In February 1976, Gates wrote an Open Letter to Hobbyists in the MITS newsletter in which he asserted that more than 90 percent of the users of Microsoft Altair BASIC had not paid Microsoft for it and by doing so the Altair \"hobby market\" was in danger of eliminating the incentive for any professional developers to produce, distribute, and maintain high-quality software.  This letter was unpopular with many computer hobbyists, but Gates persisted in his belief that software developers should be able to demand payment. Microsoft became independent of MITS in late 1976, and it continued to develop programming language software for various systems. The company moved from Albuquerque to its new home in Bellevue, Washington, on January 1, 1979.During Microsoft's early years, all employees had broad responsibility for the company's business.  Gates oversaw the business details, but continued to write code as well. In the first five years, according to Bill Gates' own claims, he personally reviewed every line of code the company shipped, and often rewrote parts of it as he saw fit."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__517145_367341||1||For \"Green Ice\", identify the following: cast member.||w085847,w094539,w089669",
+    "question_id": "2hop__517145_367341",
+    "hop": 1,
+    "question": "For \"Green Ice\", identify the following: cast member.",
+    "passages": [
+      {
+        "title": "Green Ice (soundtrack)",
+        "text": "Green Ice is the soundtrack to the 1981 United Kingdom science fiction film \"Green Ice\" starring Ryan O'Neal. The soundtrack was recorded by Bill Wyman and contains 18 original songs."
+      },
+      {
+        "title": "The Ice Pirates",
+        "text": "The Ice Pirates is a 1984 comic science fiction film directed by Stewart Raffill, who co-wrote the screenplay with \"Krull\" writer Stanford Sherman. The film stars Robert Urich, Mary Crosby and Michael D. Roberts; other notable featured actors are Anjelica Huston, Ron Perlman, Bruce Vilanch, John Carradine, and former football player John Matuszak."
+      },
+      {
+        "title": "The Big Chill (film)",
+        "text": "The Big Chill is a 1983 American comedy - drama film directed by Lawrence Kasdan, starring Tom Berenger, Glenn Close, Jeff Goldblum, William Hurt, Kevin Kline, Mary Kay Place, Meg Tilly, and JoBeth Williams. The plot focuses on a group of baby boomer college friends, who attended the University of Michigan, reunite after 15 years when one of their old comrades, Alex, commits suicide without warning. Kevin Costner was cast as Alex, but all scenes showing his face were cut."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__562154_69048||1||For \"DeltaWomen\", identify the following: headquarters location.||w084691,w097768,w065881",
+    "question_id": "2hop__562154_69048",
+    "hop": 1,
+    "question": "For \"DeltaWomen\", identify the following: headquarters location.",
+    "passages": [
+      {
+        "title": "DeltaWomen",
+        "text": "Delta Women is a non-governmental organization founded primarily to enable the women of Delta State, Nigeria. The organization advocates for women rights, creates awareness and holds seminars on child abuse and campaigns on female sexual harassment in higher educational institutions."
+      },
+      {
+        "title": "Delta DMD",
+        "text": "Delta DMD (), a subsidiary company of Delta Holding, is an importer and wholesaler of food and beauty products with headquarters in Belgrade, Serbia. It is also operating in neighboring Montenegro. It was founded in 1997, and has around 340 employees."
+      },
+      {
+        "title": "Woman's Christian Temperance Union Administration Building",
+        "text": "The Woman's Christian Temperance Union Administration Building is a historic building in Evanston, Illinois, United States. It has served as the publishing house and national headquarters of the Woman's Christian Temperance Union since its construction in 1910. The organization had an important role in the national discussion on prohibition and women's suffrage."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__562154_69048||1||For \"DeltaWomen\", identify the following: headquarters location.||w084691,w030457,w081194",
+    "question_id": "2hop__562154_69048",
+    "hop": 1,
+    "question": "For \"DeltaWomen\", identify the following: headquarters location.",
+    "passages": [
+      {
+        "title": "DeltaWomen",
+        "text": "Delta Women is a non-governmental organization founded primarily to enable the women of Delta State, Nigeria. The organization advocates for women rights, creates awareness and holds seminars on child abuse and campaigns on female sexual harassment in higher educational institutions."
+      },
+      {
+        "title": "Headquarters of the United Nations",
+        "text": "The United Nations is headquartered in New York City, in a complex designed by Brazilian architect Oscar Niemeyer. The complex has served as the official headquarters of the United Nations since its completion in 1952. It is located in the Turtle Bay neighborhood of Manhattan, on spacious grounds overlooking the East River. Its borders are First Avenue on the west, East 42nd Street to the south, East 48th Street on the north and the East River to the east. The term ``Turtle Bay ''is occasionally used as a metonym for the UN headquarters or for the United Nations as a whole."
+      },
+      {
+        "title": "Order of the Phoenix (fictional organisation)",
+        "text": "When Harry reported that Voldemort had returned, towards the end of Harry Potter and the Goblet of Fire, Dumbledore reactivated the Order. Many of the original members returned and were soon joined by recruits who effectively replaced those who had died in service during the first conflict. The Order established their headquarters at Number Twelve, Grimmauld Place, Sirius Black's family home, during the interval between the fourth and fifth books in the series. Dumbledore was the Secret - Keeper for the Order, meaning that only he could reveal the location of the Order's headquarters to others. Dumbledore's death in book six made the location vulnerable and it was abandoned in favour of The Burrow as a result."
+      }
+    ],
+    "reason": "p5_hop1_recovery"
+  },
+  {
+    "context_key": "2hop__6745_6731||1||/u/ remaining distinct is like what form of Catalan?||w091003,w034537,w034529",
+    "question_id": "2hop__6745_6731",
+    "hop": 1,
+    "question": "/u/ remaining distinct is like what form of Catalan?",
+    "passages": [
+      {
+        "title": "Catalan language",
+        "text": "The morphology of Catalan personal pronouns is complex, specially in unstressed forms, which are numerous (13 distinct forms, compared to 11 in Spanish or 9 in Italian).  Features include the gender-neutral ho and the great degree of freedom when combining different unstressed pronouns (65 combinations)."
+      },
+      {
+        "title": "Catalan language",
+        "text": "In Majorcan, unstressed vowels reduce to four: /a e \u025b/ follow the Eastern Catalan reduction pattern; however /o \u0254/ reduce to [o], with /u/ remaining distinct, as in Western Catalan."
+      },
+      {
+        "title": "Catalan language",
+        "text": "Catalan dialects are relatively uniform, and are mutually intelligible. They are divided into two blocks, Eastern and Western, differing mostly in pronunciation. The terms \"Catalan\" and \"Valencian\" (respectively used in Catalonia and the Valencian Community) are two different varieties of the same language. There are two institutions regulating the two standard varieties, the Institute of Catalan Studies in Catalonia and the Valencian Academy of the Language in Valencia."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__6745_6731||2||What two dialects does Western Catalan include?||w034549,w034529,w087673",
+    "question_id": "2hop__6745_6731",
+    "hop": 2,
+    "question": "What two dialects does Western Catalan include?",
+    "passages": [
+      {
+        "title": "Catalan language",
+        "text": "Western Catalan comprises the two dialects of Northwestern Catalan and Valencian; the Eastern block comprises four dialects: Central Catalan, Balearic, Rossellonese, and Alguerese. Each dialect can be further subdivided in several subdialects."
+      },
+      {
+        "title": "Catalan language",
+        "text": "Catalan dialects are relatively uniform, and are mutually intelligible. They are divided into two blocks, Eastern and Western, differing mostly in pronunciation. The terms \"Catalan\" and \"Valencian\" (respectively used in Catalonia and the Valencian Community) are two different varieties of the same language. There are two institutions regulating the two standard varieties, the Institute of Catalan Studies in Catalonia and the Valencian Academy of the Language in Valencia."
+      },
+      {
+        "title": "Catalan language",
+        "text": "Valencian is classified as a Western dialect, along with the northwestern varieties spoken in Western Catalonia (provinces of Lleida and the western half of Tarragona). The various forms of Catalan and Valencian are mutually intelligible (ranging from 90% to 95%)"
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__608902_653666||1||For \"Katharine Smith Salisbury\", identify the following: sibling.||w090091,w022938,w063918",
+    "question_id": "2hop__608902_653666",
+    "hop": 1,
+    "question": "For \"Katharine Smith Salisbury\", identify the following: sibling.",
+    "passages": [
+      {
+        "title": "Katharine Smith Salisbury",
+        "text": "Katharine Smith Salisbury (July 8, 1813 \u2013 February 1, 1900) was a sister to Joseph Smith and an early convert in the Latter Day Saint movement."
+      },
+      {
+        "title": "Kemble family",
+        "text": "In George Henry Harlow's famous painting \"The Court for the Trial of Queen Katharine\" he depicted many of the Kemble family members. The subject of the painting comes from Henry VIII, Act II, Scene iv, and the refutation of Cardinal Wolsey, charged with obtaining Henry's divorce from his Queen, Katherine. The production was mounted by John Philip Kemble when he took over the management of Covent Garden in 1806. Harlow was a personal friend of the Kemble family and this picture is homage to his friends. John Philip Kemble clothed in scarlet plays Wolsey; his brother Charles Kemble (in black) has the part of Thomas Cromwell and sits behind the table. Immediately behind and above him is Stephen Kemble as Henry. The sister, Sarah Siddons, is Katherine."
+      },
+      {
+        "title": "Miranda Hill",
+        "text": "Miranda Hill (Wisbech 1836\u20131910) was an English social reformer. She worked closely, from 1891, with her more famous sister Octavia Hill on major housing reform projects in England. She was the daughter of James Hill, corn merchant and banker, and Caroline Southwood Smith, the daughter of Dr Thomas Southwood Smith, the pioneer of sanitary reform. The sisters were brought up in reduced financial circumstances, and were never formally schooled. To earn her living, Miranda became a teacher at age 13."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__608902_653666||2||For \"Joseph Smith\", identify the following: mother.||w088093,w038973,w082135",
+    "question_id": "2hop__608902_653666",
+    "hop": 2,
+    "question": "For \"Joseph Smith\", identify the following: mother.",
+    "passages": [
+      {
+        "title": "History of Joseph Smith by His Mother",
+        "text": "History of Joseph Smith by His Mother is a biography of Joseph Smith, founder of the Latter Day Saint movement, according to his mother, Lucy Mack Smith. It was originally titled Biographical Sketches of Joseph Smith, the Prophet, and His Progenitors for Many Generations and was published by Orson Pratt in Liverpool in 1853."
+      },
+      {
+        "title": "Julia Murdock Smith",
+        "text": "Julia Murdock Smith Dixon Middleton (May 1, 1831 \u2013 September 12, 1880) was an early member of the Latter Day Saint movement and the eldest surviving child and only daughter of Joseph Smith and Emma Hale Smith. She was adopted by the Smiths."
+      },
+      {
+        "title": "Saint Joseph",
+        "text": "Joseph (Hebrew: \u05d9\u05d5\u05b9\u05e1\u05b5\u05e3 \u200e, translit. Yosef; Greek: \u1f38\u03c9\u03c3\u03ae\u03c6, translit. Ios\u00e9ph) is a figure in the Gospels who was married to Mary, Jesus' mother, and, in the Christian tradition, was Jesus's legal father. Joseph is venerated as Saint Joseph in the Catholic Church, Orthodox Church, Oriental Orthodox Church, Anglican Communion, Lutheranism, and Methodism. Some differing views are due to theological interpretations versus historical views."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__608902_653666||1||For \"Katharine Smith Salisbury\", identify the following: sibling.||w090091,w004215,w090099",
+    "question_id": "2hop__608902_653666",
+    "hop": 1,
+    "question": "For \"Katharine Smith Salisbury\", identify the following: sibling.",
+    "passages": [
+      {
+        "title": "Katharine Smith Salisbury",
+        "text": "Katharine Smith Salisbury (July 8, 1813 \u2013 February 1, 1900) was a sister to Joseph Smith and an early convert in the Latter Day Saint movement."
+      },
+      {
+        "title": "Adolescence",
+        "text": "During childhood, siblings are a source of conflict and frustration as well as a support system. Adolescence may affect this relationship differently, depending on sibling gender. In same-sex sibling pairs, intimacy increases during early adolescence, then remains stable. Mixed-sex siblings pairs act differently; siblings drift apart during early adolescent years, but experience an increase in intimacy starting at middle adolescence. Sibling interactions are children's first relational experiences, the ones that shape their social and self-understanding for life. Sustaining positive sibling relations can assist adolescents in a number of ways. Siblings are able to act as peers, and may increase one another's sociability and feelings of self-worth. Older siblings can give guidance to younger siblings, although the impact of this can be either positive or negative depending on the activity of the older sibling."
+      },
+      {
+        "title": "Harare",
+        "text": "The city was founded in 1890 by the Pioneer Column, a small military force of the British South Africa Company, and named Fort Salisbury after the British prime minister Lord Salisbury. Company administrators demarcated the city and ran it until Southern Rhodesia achieved responsible government in 1923. Salisbury was thereafter the seat of the Southern Rhodesian (later Rhodesian) government and, between 1953 and 1963, the capital of the Central African Federation. It retained the name Salisbury until 1982, when it was renamed Harare on the second anniversary of Zimbabwean independence."
+      }
+    ],
+    "reason": "p5_hop1_recovery"
+  },
+  {
+    "context_key": "2hop__67660_67223||1||who is the narrator on how i met your mother||w090167,w090155,w090168",
+    "question_id": "2hop__67660_67223",
+    "hop": 1,
+    "question": "who is the narrator on how i met your mother",
+    "passages": [
+      {
+        "title": "The Mother (How I Met Your Mother)",
+        "text": "Tracy McConnell, better known as ``The Mother '', is the title character from the CBS television sitcom How I Met Your Mother. The show, narrated by Future Ted, tells the story of how Ted Mosby met The Mother. Tracy McConnell appears in 8 episodes from`` Lucky Penny'' to ``The Time Travelers ''as an unseen character; she was first seen fully in`` Something New'' and was promoted to a main character in season 9. The Mother is played by Cristin Milioti."
+      },
+      {
+        "title": "Ted Mosby",
+        "text": "Theodore Evelyn Mosby is a fictional character and the main protagonist in the U.S. television sitcom How I Met Your Mother, portrayed by Josh Radnor. Ted also serves as the show's narrator from the future, voiced by Bob Saget, as he tells his children the ``long version ''of how he met their mother."
+      },
+      {
+        "title": "The Mother (How I Met Your Mother)",
+        "text": "Tracy McConnell (colloquial: ``The Mother '') is the title character from the CBS television sitcom How I Met Your Mother. The show, narrated by Future Ted (Bob Saget), tells the story of how Ted Mosby (Josh Radnor) met The Mother. Tracy McConnell appears in eight episodes, from`` Lucky Penny'' to ``The Time Travelers '', as an unseen character; she was first seen fully in`` Something New'' and was promoted to a main character in season 9. The Mother is played by Cristin Milioti."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__67660_67223||2||who married Bob Saget in how i met your mother||w090176,w015124,w090201",
+    "question_id": "2hop__67660_67223",
+    "hop": 2,
+    "question": "who married Bob Saget in how i met your mother",
+    "passages": [
+      {
+        "title": "How I Met Your Mother",
+        "text": "Bob Saget as Future Ted Mosby (voice only, uncredited), Ted's future self, telling his children the story of how he met their mother, in the year 2030."
+      },
+      {
+        "title": "How I Met Your Mother (season 1)",
+        "text": "The season introduces Ted Mosby (voiced by Bob Saget) in the year 2030 as he sits his daughter and son down to tell them the story of how he met their mother. The story begins in 2005 with Ted (Josh Radnor) as a single, 27 - year - old architect living in Manhattan with his two best friends from college: Marshall Eriksen (Jason Segel), a law student, and Lily Aldrin (Alyson Hannigan), a kindergarten teacher, who have been dating for almost nine years when Marshall proposes. Their engagement causes Ted to think about marriage and finding his soul mate, much to the disgust of his self - appointed best friend Barney Stinson (Neil Patrick Harris). Ted begins his search for his perfect mate and meets an ambitious young reporter, Robin Scherbatsky (Cobie Smulders), whom he quickly falls in love with. Robin, however, does n't want to rush into a relationship and the two decide to be friends. Ted begins dating a baker, Victoria, but when she moves to Germany for a culinary fellowship, Ted leads Robin to believe that she broke up with him. As a result, Victoria breaks up with Ted and Robin begins to distance herself from him, though they eventually reconcile. As her wedding date approaches, Lily begins to wonder if she's missed any opportunities because of her relationship with Marshall and decides to pursue an art fellowship in San Francisco, breaking her engagement in the process. At the end of the season, Marshall is seen looking desolate and miserable, while Ted and Robin agree to pursue a relationship."
+      },
+      {
+        "title": "How I Met Your Mother",
+        "text": "The show's frame story depicts Ted (voice of Bob Saget, uncredited) verbally retelling the story to his son Luke (David Henrie) and daughter Penny (Lyndsy Fonseca) as they sit on the couch in the year 2030. This future - set frame is officially the show's ``present day ''and How I Met Your Mother exploits this framing device in numerous ways: to depict and re-depict events from multiple points of view; to set up jokes using quick and sometimes multiple flashbacks nested within the oral retelling; to substitute visual, verbal or aural euphemisms for activities Ted does n't want to talk about with his children (sexual practices, use of illicit substances, vulgar language, etc.); and even to add some elements of humor: in the episode`` How I Met Everyone Else'', Ted describes his dates with a girlfriend whose name he has forgotten, leading all characters to act as though her given name were ``Blah - Blah. ''"
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__67660_67223||2||who married Bob Saget in how i met your mother||w015124,w090168,w066804",
+    "question_id": "2hop__67660_67223",
+    "hop": 2,
+    "question": "who married Bob Saget in how i met your mother",
+    "passages": [
+      {
+        "title": "How I Met Your Mother (season 1)",
+        "text": "The season introduces Ted Mosby (voiced by Bob Saget) in the year 2030 as he sits his daughter and son down to tell them the story of how he met their mother. The story begins in 2005 with Ted (Josh Radnor) as a single, 27 - year - old architect living in Manhattan with his two best friends from college: Marshall Eriksen (Jason Segel), a law student, and Lily Aldrin (Alyson Hannigan), a kindergarten teacher, who have been dating for almost nine years when Marshall proposes. Their engagement causes Ted to think about marriage and finding his soul mate, much to the disgust of his self - appointed best friend Barney Stinson (Neil Patrick Harris). Ted begins his search for his perfect mate and meets an ambitious young reporter, Robin Scherbatsky (Cobie Smulders), whom he quickly falls in love with. Robin, however, does n't want to rush into a relationship and the two decide to be friends. Ted begins dating a baker, Victoria, but when she moves to Germany for a culinary fellowship, Ted leads Robin to believe that she broke up with him. As a result, Victoria breaks up with Ted and Robin begins to distance herself from him, though they eventually reconcile. As her wedding date approaches, Lily begins to wonder if she's missed any opportunities because of her relationship with Marshall and decides to pursue an art fellowship in San Francisco, breaking her engagement in the process. At the end of the season, Marshall is seen looking desolate and miserable, while Ted and Robin agree to pursue a relationship."
+      },
+      {
+        "title": "The Mother (How I Met Your Mother)",
+        "text": "Tracy McConnell (colloquial: ``The Mother '') is the title character from the CBS television sitcom How I Met Your Mother. The show, narrated by Future Ted (Bob Saget), tells the story of how Ted Mosby (Josh Radnor) met The Mother. Tracy McConnell appears in eight episodes, from`` Lucky Penny'' to ``The Time Travelers '', as an unseen character; she was first seen fully in`` Something New'' and was promoted to a main character in season 9. The Mother is played by Cristin Milioti."
+      },
+      {
+        "title": "Pilot (How I Met Your Mother)",
+        "text": "The pilot episode of the American television sitcom How I Met Your Mother premiered on CBS on September 19, 2005. It was written by series creators Carter Bays and Craig Thomas, and directed by Pamela Fryman The pilot takes place in 2030, as a future Ted Mosby (Voiced by Bob Saget) is telling his kids the story of how he met their mother. It flashes back to 2005 to a younger Ted (Josh Radnor) who meets Robin Scherbatsky (Cobie Smulders), a reporter who he becomes smitten for. Meanwhile, Ted's lawyer friend Marshall Eriksen (Jason Segel) plans on proposing to his girlfriend Lily Aldrin (Alyson Hannigan), a kindergarten teacher."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__161151_50883||1||Where can bison antiquus be found?||w075267,w085417,w064441",
+    "question_id": "2hop__161151_50883",
+    "hop": 1,
+    "question": "Where can bison antiquus be found?",
+    "passages": [
+      {
+        "title": "Bison antiquus",
+        "text": "Bison antiquus, the ancient or antique bison, is an extinct species of bison that lived in North America until around 10,000 years ago (ya). It was one of the most common large herbivores on the North American continent during the late Pleistocene, and is a direct ancestor of the living American bison."
+      },
+      {
+        "title": "Bison antiquus",
+        "text": "During the later Pleistocene epoch, between 240,000 and 220,000 years ago, steppe wisent (B. priscus) migrated from Siberia into Alaska across the Bering Land Bridge. Bison priscus inhabited northern North America throughout the remainder of the Pleistocene. In western North America, B. priscus evolved into long-horned bison, B. latifrons, which then evolved into B. antiquus. The larger B. latifrons appears to have died out by about 20,000 ya. After the extinction of B. latifrons, B. antiquus became increasingly abundant in parts of midcontinent North America from 18,000 ya until about 10,000 ya, after which the species appears to have given rise to the living species, B. bison. B. antiquus is the most commonly recovered large mammalian herbivore from the La Brea tar pits.B. antiquus was taller, had larger bones and horns, and was 15-25% larger overall than modern bison. It reached up to 2.27 m (7.5 ft) tall, 4.6 m (15 ft) long, and a weight of 1,588 kg (3500 lb). From tip to tip, the horns of B. antiquus measured about 3 ft (nearly 1 m)."
+      },
+      {
+        "title": "Saiga antelope",
+        "text": "They also lived in Beringian North America during the Pleistocene. Today, the dominant subspecies (S. t. tatarica) is only found in one location in Russia (in the Republic of Kalmykia and Astrakhan Oblast) and three areas in Kazakhstan (the Ural, Ustiurt, and Betpak-Dala populations). A proportion of the Ustiurt population migrates south to Uzbekistan and occasionally Turkmenistan in winter. It is extinct in the People's Republic of China and southwestern Mongolia. It was hunted extensively in Romania and Moldova until it became extinct in those regions at the end of the 18th century. The Mongolian subspecies (S. t. mongolica) is found only in western Mongolia."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__161151_50883||1||Where can bison antiquus be found?||w075267,w085417,w061244",
+    "question_id": "2hop__161151_50883",
+    "hop": 1,
+    "question": "Where can bison antiquus be found?",
+    "passages": [
+      {
+        "title": "Bison antiquus",
+        "text": "Bison antiquus, the ancient or antique bison, is an extinct species of bison that lived in North America until around 10,000 years ago (ya). It was one of the most common large herbivores on the North American continent during the late Pleistocene, and is a direct ancestor of the living American bison."
+      },
+      {
+        "title": "Bison antiquus",
+        "text": "During the later Pleistocene epoch, between 240,000 and 220,000 years ago, steppe wisent (B. priscus) migrated from Siberia into Alaska across the Bering Land Bridge. Bison priscus inhabited northern North America throughout the remainder of the Pleistocene. In western North America, B. priscus evolved into long-horned bison, B. latifrons, which then evolved into B. antiquus. The larger B. latifrons appears to have died out by about 20,000 ya. After the extinction of B. latifrons, B. antiquus became increasingly abundant in parts of midcontinent North America from 18,000 ya until about 10,000 ya, after which the species appears to have given rise to the living species, B. bison. B. antiquus is the most commonly recovered large mammalian herbivore from the La Brea tar pits.B. antiquus was taller, had larger bones and horns, and was 15-25% larger overall than modern bison. It reached up to 2.27 m (7.5 ft) tall, 4.6 m (15 ft) long, and a weight of 1,588 kg (3500 lb). From tip to tip, the horns of B. antiquus measured about 3 ft (nearly 1 m)."
+      },
+      {
+        "title": "Cooper Bison Kill Site",
+        "text": "The Cooper Bison Kill Site is an archaeological site near Fort Supply in Harper County, Oklahoma, United States. Located along the Beaver River, it was explored in 1993 and 1994 and found to contain artifacts of the Folsom tradition, including arrowheads. It is believed that these artifacts are the results of hunters killing bison in an arroyo. The hunters of this culture found the site continuously useful; the known artifacts are believed to be the results of three different hunts."
+      }
+    ],
+    "reason": "p5_hop1_recovery"
+  },
+  {
+    "context_key": "2hop__16581_16569||1||Who first brought a postal service into Umayyad lands?||w025104,w022065,w086404",
+    "question_id": "2hop__16581_16569",
+    "hop": 1,
+    "question": "Who first brought a postal service into Umayyad lands?",
+    "passages": [
+      {
+        "title": "Umayyad Caliphate",
+        "text": "Mu'awiyah introduced postal service, Abd al-Malik extended it throughout his empire, and Walid made full use of it. The Umayyad Caliph Abd al-Malik developed a regular postal service. Umar bin Abdul-Aziz developed it further by building caravanserais at stages along the Khurasan highway. Relays of horses were used for the conveyance of dispatches between the caliph and his agents and officials posted in the provinces. The main highways were divided into stages of 12 miles (19 km) each and each stage had horses, donkeys or camels ready to carry the post. Primarily the service met the needs of Government officials, but travellers and their important dispatches were also benefitted by the system. The postal carriages were also used for the swift transport of troops. They were able to carry fifty to a hundred men at a time. Under Governor Yusuf bin Umar, the postal department of Iraq cost 4,000,000 dirhams a year."
+      },
+      {
+        "title": "Umayyad Caliphate",
+        "text": "The Umayyad Caliphate (Arabic: \u0627\u0644\u062e\u0644\u0627\u0641\u0629 \u0627\u0644\u0623\u0645\u0648\u064a\u0629\u200e, trans. Al-Khil\u0101fat al-\u02beumawiyya) was the second of the four major Islamic caliphates established after the death of Muhammad. This caliphate was centered on the Umayyad dynasty (Arabic: \u0627\u0644\u0623\u0645\u0648\u064a\u0648\u0646\u200e, al-\u02beUmawiyy\u016bn, or \u0628\u0646\u0648 \u0623\u0645\u064a\u0629, Ban\u016b \u02beUmayya, \"Sons of Umayya\"), hailing from Mecca. The Umayyad family had first come to power under the third caliph, Uthman ibn Affan (r. 644\u2013656), but the Umayyad regime was founded by Muawiya ibn Abi Sufyan, long-time governor of Syria, after the end of the First Muslim Civil War in 661 CE/41 AH. Syria remained the Umayyads' main power base thereafter, and Damascus was their capital. The Umayyads continued the Muslim conquests, incorporating the Caucasus, Transoxiana, Sindh, the Maghreb and the Iberian Peninsula (Al-Andalus) into the Muslim world. At its greatest extent, the Umayyad Caliphate covered 15 million km2 (5.79 million square miles), making it the largest empire (in terms of area - not in terms of population) the world had yet seen, and the fifth largest ever to exist."
+      },
+      {
+        "title": "Umayyad Caliphate",
+        "text": "Most historians[who?] consider Caliph Muawiyah (661\u201380) to have been the second ruler of the Umayyad dynasty, even though he was the first to assert the Umayyads' right to rule on a dynastic principle. It was really the caliphate of Uthman Ibn Affan (644\u2013656), a member of Umayyad clan himself, that witnessed the revival and then the ascendancy of the Umayyad clan to the corridors of power. Uthman placed some of the trusted members of his clan at prominent and strong positions throughout the state. Most notable was the appointment of Marwan ibn al-Hakam, Uthman's first cousin, as his top advisor, which created a stir among the Hashimite companions of Muhammad, as Marwan along with his father Al-Hakam ibn Abi al-'As had been permanently exiled from Medina by Muhammad during his lifetime. Uthman also appointed as governor of Kufa his half-brother, Walid ibn Uqba, who was accused by Hashmites of leading prayer while under the influence of alcohol. Uthman also consolidated Muawiyah's governorship of Syria by granting him control over a larger area and appointed his foster brother Abdullah ibn Saad as the Governor of Egypt. However, since Uthman never named an heir, he cannot be considered the founder of a dynasty."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__16581_16569||2||What tribe did Mu'awiyah 's wife belong to?||w086407,w067087,w022065",
+    "question_id": "2hop__16581_16569",
+    "hop": 2,
+    "question": "What tribe did Mu'awiyah 's wife belong to?",
+    "passages": [
+      {
+        "title": "Mu'awiya ibn Hisham",
+        "text": "Mu'awiya ibn Hisham () was an Arab general, the son of the Umayyad Caliph Hisham ibn Abd al-Malik (r. 723\u2013743), who distinguished himself in the Arab\u2013Byzantine Wars. His son, Abd al-Rahman ibn Mu'awiya, was the founder of the Emirate of C\u00f3rdoba and the Umayyad line of al-Andalus."
+      },
+      {
+        "title": "Umayyad Caliphate",
+        "text": "With limited resources Muawiyah went about creating allies. Muawiyah married Maysum the daughter of the chief of the Kalb tribe, that was a large Jacobite Christian Arab tribe in Syria. His marriage to Maysum was politically motivated. The Kalb tribe had remained largely neutral when the Muslims first went into Syria. After the plague that killed much of the Muslim Army in Syria, by marrying Maysum, Muawiyah started to use the Jacobite Christians, against the Romans. Muawiya's wife Maysum (Yazid's mother) was also a Jacobite Christian. With limited resources and the Byzantine just over the border, Muawiyah worked in cooperation with the local Christian population. To stop Byzantine harassment from the sea during the Arab-Byzantine Wars, in 649 Muawiyah set up a navy; manned by Monophysitise Christians, Copts and Jacobite Syrian Christians sailors and Muslim troops."
+      },
+      {
+        "title": "Umayyad Caliphate",
+        "text": "The Umayyad Caliphate (Arabic: \u0627\u0644\u062e\u0644\u0627\u0641\u0629 \u0627\u0644\u0623\u0645\u0648\u064a\u0629\u200e, trans. Al-Khil\u0101fat al-\u02beumawiyya) was the second of the four major Islamic caliphates established after the death of Muhammad. This caliphate was centered on the Umayyad dynasty (Arabic: \u0627\u0644\u0623\u0645\u0648\u064a\u0648\u0646\u200e, al-\u02beUmawiyy\u016bn, or \u0628\u0646\u0648 \u0623\u0645\u064a\u0629, Ban\u016b \u02beUmayya, \"Sons of Umayya\"), hailing from Mecca. The Umayyad family had first come to power under the third caliph, Uthman ibn Affan (r. 644\u2013656), but the Umayyad regime was founded by Muawiya ibn Abi Sufyan, long-time governor of Syria, after the end of the First Muslim Civil War in 661 CE/41 AH. Syria remained the Umayyads' main power base thereafter, and Damascus was their capital. The Umayyads continued the Muslim conquests, incorporating the Caucasus, Transoxiana, Sindh, the Maghreb and the Iberian Peninsula (Al-Andalus) into the Muslim world. At its greatest extent, the Umayyad Caliphate covered 15 million km2 (5.79 million square miles), making it the largest empire (in terms of area - not in terms of population) the world had yet seen, and the fifth largest ever to exist."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__35173_17335||1||Who ended the Archaemenid Empire by conquest in 330 BC?||w082739,w076621,w082463",
+    "question_id": "2hop__35173_17335",
+    "hop": 1,
+    "question": "Who ended the Archaemenid Empire by conquest in 330 BC?",
+    "passages": [
+      {
+        "title": "Hellenistic period",
+        "text": "Scholars and historians are divided as to what event signals the end of the Hellenistic era. The Hellenistic period may be seen to end either with the final conquest of the Greek heartlands by Rome in 146 BC following the Achean War, with the final defeat of the Ptolemaic Kingdom at the Battle of Actium in 31 BC, or even the move by Roman emperor Constantine the Great of the capital of the Roman Empire to Constantinople in 330 AD. \"Hellenistic\" is distinguished from \"Hellenic\" in that the first encompasses the entire sphere of direct ancient Greek influence, while the latter refers to Greece itself."
+      },
+      {
+        "title": "Egypt (Roman province)",
+        "text": "The Roman province of Egypt (, ; ) was established in 30 BC after Octavian (the future Roman emperor Augustus) defeated his rival Mark Antony, deposed Pharaoh Cleopatra, and annexed the Ptolemaic Kingdom to the Roman Empire. The province encompassed most of modern-day Egypt except for the Sinai Peninsula (which would later be conquered by Trajan). Aegyptus was bordered by the provinces of Crete and Cyrenaica to the west and Judea (later Arabia Petraea) to the East."
+      },
+      {
+        "title": "Fall of Constantinople",
+        "text": "The capture of the city (and two other Byzantine splinter territories soon thereafter) marked the end of the Byzantine Empire, a continuation of the Roman Empire, an imperial state dating to 27 BC, which had lasted for nearly 1,500 years. The conquest of Constantinople also dealt a massive blow to Christendom, as the Muslim Ottoman armies thereafter were left unchecked to advance into Europe without an adversary to their rear."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__35173_17335||1||Who ended the Archaemenid Empire by conquest in 330 BC?||w064509,w076227,w093764",
+    "question_id": "2hop__35173_17335",
+    "hop": 1,
+    "question": "Who ended the Archaemenid Empire by conquest in 330 BC?",
+    "passages": [
+      {
+        "title": "Iran",
+        "text": "Iran is home to one of the world's oldest civilizations, beginning with the formation of the Proto-Elamite and Elamite kingdoms in 3200\u20132800 BC. The Iranian Medes unified the area into the first of many empires in 625 BC, after which it became the dominant cultural and political power in the region. Iran reached the pinnacle of its power during the Achaemenid Empire founded by Cyrus the Great in 550 BC, which at its greatest extent comprised major portions of the ancient world, stretching from parts of the Balkans (Thrace-Macedonia, Bulgaria-Paeonia) and Eastern Europe proper in the west, to the Indus Valley in the east, making it the largest empire the world had yet seen. The empire collapsed in 330 BC following the conquests of Alexander the Great. The Parthian Empire emerged from the ashes and was succeeded by the Sassanid Dynasty in 224 AD, under which Iran again became one of the leading powers in the world, along with the Roman-Byzantine Empire, for a period of more than four centuries."
+      },
+      {
+        "title": "Greece",
+        "text": "Following the assassination of Phillip II, his son Alexander III (\"The Great\") assumed the leadership of the League of Corinth and launched an invasion of the Persian Empire with the combined forces of all Greek states in 334 BC. Undefeated in battle, Alexander had conquered the Persian Empire in its entirety by 330 BC. By the time of his death in 323 BC, he had created one of the largest empires in history, stretching from Greece to India. His empire split into several kingdoms upon his death, the most famous of which were the Seleucid Empire, Ptolemaic Egypt, the Greco-Bactrian Kingdom and the Indo-Greek Kingdom. Many Greeks migrated to Alexandria, Antioch, Seleucia and the many other new Hellenistic cities in Asia and Africa. Although the political unity of Alexander's empire could not be maintained, it resulted in the Hellenistic civilization and spread the Greek language and Greek culture in the territories conquered by Alexander. Greek science, technology and mathematics are generally considered to have reached their peak during the Hellenistic period."
+      },
+      {
+        "title": "The Afghan Campaign",
+        "text": "The Afghan Campaign is a historical novel by the American writer Steven Pressfield. It was first published in 2006 by the Broadway division of Random House. It is the story of Alexander the Great's invasion of the Afghan kingdoms (the Afghanistan of today) in 330\u00a0BC through the eyes of Matthias (\u039c\u03b1\u03bd\u03c4\u03af\u03b8\u03b5\u03bf\u03c2 in Greek), a young soldier from Macedonia, who narrates the"
+      }
+    ],
+    "reason": "p5_hop1_recovery"
+  },
+  {
+    "context_key": "2hop__82270_177869||1||who was the first african american presidential candidate nominated||w064844,w086255,w080289",
+    "question_id": "2hop__82270_177869",
+    "hop": 1,
+    "question": "who was the first african american presidential candidate nominated",
+    "passages": [
+      {
+        "title": "African-American candidates for President of the United States",
+        "text": "In 1972, Shirley Chisholm was the first African - American major party candidate for president. She was a candidate for the Democratic Party nomination and participated in the Democratic primaries in numerous states. She campaigned in 12 states and won 28 delegates. In the actual balloting at the 1972 Democratic National Convention, she gained additional votes from disaffected Democrats and ended with 152 delegates."
+      },
+      {
+        "title": "African-American candidates for President of the United States",
+        "text": "Major party, African American candidates for President of the United States could not run in primaries until nearly the third quarter of the 20th century, after the passage of the Civil Rights Act (1964) and Voting Rights Act (1965) opened up political participation to blacks in the South. Also, party changes to give more weight to candidates' performance in primaries, rather than to party leaders' negotiation in secret, opened up the fields. In 2008, Senator Barack Obama was elected the 44th president of the United States, the first African American to win the office."
+      },
+      {
+        "title": "African-American candidates for President of the United States",
+        "text": "In 1888 Frederick Douglass was invited to speak at the Republican National Convention. Afterward during the roll call vote, he received one vote, so was nominally a candidate for the presidency. In those years, the candidates for the presidency and vice presidency were chosen by state representatives voting at the nominating convention. Many decisions were made by negotiations of state and party leaders ``behind closed doors. ''Douglass was not a serious candidate in contemporary terms."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__82270_177869||2||For \"Shirley Chisholm\", identify the following: spouse.||w063826,w035522,w064844",
+    "question_id": "2hop__82270_177869",
+    "hop": 2,
+    "question": "For \"Shirley Chisholm\", identify the following: spouse.",
+    "passages": [
+      {
+        "title": "Shirley Chisholm",
+        "text": "Shirley Anita Chisholm (n\u00e9e St. Hill; November 30, 1924 -- January 1, 2005) was an American politician, educator, and author. In 1968, she became the first black woman elected to the United States Congress, and she represented New York's 12th Congressional District for seven terms from 1969 to 1983. In 1972, she became the first black candidate for a major party's nomination for President of the United States, and the first woman to run for the Democratic Party's presidential nomination."
+      },
+      {
+        "title": "Shirley Dinsdale",
+        "text": "Shirley Dinsdale Layburn (October 31, 1926 \u2013 May 9, 1999), better known by her maiden name of Shirley Dinsdale, was an American ventriloquist and television and radio personality of the 1940s and early 1950s."
+      },
+      {
+        "title": "African-American candidates for President of the United States",
+        "text": "In 1972, Shirley Chisholm was the first African - American major party candidate for president. She was a candidate for the Democratic Party nomination and participated in the Democratic primaries in numerous states. She campaigned in 12 states and won 28 delegates. In the actual balloting at the 1972 Democratic National Convention, she gained additional votes from disaffected Democrats and ended with 152 delegates."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__82270_177869||2||For \"Shirley Chisholm\", identify the following: spouse.||w063826,w064844,w038310",
+    "question_id": "2hop__82270_177869",
+    "hop": 2,
+    "question": "For \"Shirley Chisholm\", identify the following: spouse.",
+    "passages": [
+      {
+        "title": "Shirley Chisholm",
+        "text": "Shirley Anita Chisholm (n\u00e9e St. Hill; November 30, 1924 -- January 1, 2005) was an American politician, educator, and author. In 1968, she became the first black woman elected to the United States Congress, and she represented New York's 12th Congressional District for seven terms from 1969 to 1983. In 1972, she became the first black candidate for a major party's nomination for President of the United States, and the first woman to run for the Democratic Party's presidential nomination."
+      },
+      {
+        "title": "African-American candidates for President of the United States",
+        "text": "In 1972, Shirley Chisholm was the first African - American major party candidate for president. She was a candidate for the Democratic Party nomination and participated in the Democratic primaries in numerous states. She campaigned in 12 states and won 28 delegates. In the actual balloting at the 1972 Democratic National Convention, she gained additional votes from disaffected Democrats and ended with 152 delegates."
+      },
+      {
+        "title": "Francis Dickens",
+        "text": "Francis Jeffrey Dickens (15 January 1844 \u2013 11 June 1886) was the third son and fifth child of Victorian English novelist Charles Dickens and his wife Catherine Dickens n\u00e9e Hogarth."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__126306_396277||1||Who was Sylvester and the Magic Pebble illustrated by?||w089075,w055164,w016954",
+    "question_id": "2hop__126306_396277",
+    "hop": 1,
+    "question": "Who was Sylvester and the Magic Pebble illustrated by?",
+    "passages": [
+      {
+        "title": "Sylvester and the Magic Pebble",
+        "text": "Sylvester and the Magic Pebble is an award-winning children's picture book written and illustrated by William Steig, and published in 1969."
+      },
+      {
+        "title": "Harry Kitten and Tucker Mouse",
+        "text": "Harry Kitten and Tucker Mouse is a children's book written by George Selden and illustrated by Garth Williams. It is the prequel to \"The Cricket in Times Square\". Dell Publishing originally published the book in 1986."
+      },
+      {
+        "title": "The Tale of Samuel Whiskers or The Roly-Poly Pudding",
+        "text": "The Tale of Samuel Whiskers or The Roly-Poly Pudding is a children's book written and illustrated by Beatrix Potter and first published by Frederick Warne & Co. in October 1908 as \"The Roly-Poly Pudding\". In 1926, it was re-published as \"The Tale of Samuel Whiskers\". The book is dedicated to the author's fancy rat \"Sammy\" and tells of Tom Kitten's escape from two rats who plan to make him into a pudding. The tale was adapted to animation in 1993."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__126306_396277||2||For \"William Steig\", identify the following: notable work.||w005714,w031093,w098665",
+    "question_id": "2hop__126306_396277",
+    "hop": 2,
+    "question": "For \"William Steig\", identify the following: notable work.",
+    "passages": [
+      {
+        "title": "The Hireling Shepherd",
+        "text": "The Hireling Shepherd (1851) is a painting by the Pre-Raphaelite artist William Holman Hunt. It represents a shepherd neglecting his flock in favour of an attractive country girl to whom he shows a death's-head hawkmoth. The meaning of the image has been much debated."
+      },
+      {
+        "title": "William Alfred Ismay",
+        "text": "William Alfred Ismay or Bill Ismay (10 April 1910 \u2013 13 January 2001) was a librarian, writer and collector in Wakefield, West Yorkshire known for his significant collection of post-war studio pottery. The collection called the W.A. Ismay Collection was bequeathed to the Yorkshire Museum and is one of the world's largest collections of 20th-century studio pottery. It includes work by Bernard Leach, Hans Coper, Shoji Hamada, Takeshi Yasuda, David Leach Dan Arbeid and Lucie Rie."
+      },
+      {
+        "title": "Maurice Steger",
+        "text": "In addition, Maurice Steger has recorded several albums, many of which have been crowned with international awards, including Vivaldi's concertos for recorder, the Telemann flute quartets for Deutsche Grammophon (with Reinhard Goebel and the Musica Antiqua K\u00f6ln). Steger records for harmonia mundi. He won the most important classical awards for his projects, the solo concerts of Telemann with the Akademie f\u00fcr Alte Musik Berlin and the album Giuseppe Sammartini (2007) with his own consort. The latest recordings are an album of early Baroque music, \"Venezia 1625\", a dazzling CD with Corelli Concertos \"Mr. Corelli in London\" and \"Una Follia di Napoli\" with Concertos by Southern Italian Composers (2013)."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__126306_396277||2||For \"William Steig\", identify the following: notable work.||w090308,w082205,w082200",
+    "question_id": "2hop__126306_396277",
+    "hop": 2,
+    "question": "For \"William Steig\", identify the following: notable work.",
+    "passages": [
+      {
+        "title": "Shrek (character)",
+        "text": "Shrek is a fictional ogre character created by American author William Steig. Shrek is the protagonist of the book of the same name and of eponymous films by DreamWorks Animation. The name \"Shrek\" is derived from the German word \"Schreck\", meaning \"fright\" or \"terror\". Shrek is voiced by Mike Myers, although it was planned for him to be voiced by Chris Farley before his death in December 1997, and played by Brian d'Arcy James in the musical."
+      },
+      {
+        "title": "Shrek!",
+        "text": "Shrek! is a picture book published in 1990 by American book writer and cartoonist William Steig, about a repugnant and monstrous green creature who leaves home to see the world and ends up saving a princess. The name \"Shrek\" is the romanization of the Yiddish word \u05e9\u05e8\u05e2\u05e7, corresponding to German \"\" and meaning \"fear\" or \"fright\", but also used as a common exclamation, often in the form \"Oy Shrek!\"."
+      },
+      {
+        "title": "Shrek (franchise)",
+        "text": "The Shrek franchise from DreamWorks Animation, based on William Steig's picture book Shrek!, consists of four computer - animated films including: Shrek (2001), Shrek 2 (2004), Shrek the Third (2007), and Shrek Forever After (2010), with a fifth film planned for a 2019 or 2020 release. A short 4 - D film, Shrek 4 - D, which originally was a theme park ride, was released in 2003."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__128945_47686||1||What town or city does CKIS-FM serve?||w030711,w096185,w082107",
+    "question_id": "2hop__128945_47686",
+    "hop": 1,
+    "question": "What town or city does CKIS-FM serve?",
+    "passages": [
+      {
+        "title": "CKIS-FM",
+        "text": "CKIS-FM is a Canadian radio station, broadcasting at 92.5 MHz in Toronto, Ontario. Owned by Rogers Media, the station broadcasts a Top 40 (CHR) format branded as \"KiSS 92.5\". The station is one of two top-40 stations licensed to the city of Toronto (the other being CKFM-FM)."
+      },
+      {
+        "title": "CKDH-FM",
+        "text": "CKDH-FM is a Canadian radio station broadcasting at 101.7 FM in Amherst, Nova Scotia, owned by the Maritime Broadcasting System, and currently offers a country music format."
+      },
+      {
+        "title": "CKXC-FM",
+        "text": "CKXC-FM is a Canadian radio station broadcasting at 93.5 FM in Kingston, Ontario owned by Rogers Media. The station currently broadcasts a country music format branded as Country 93.5."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__128945_47686||2||where do greyhound buses leave from in Toronto||w096244,w096247,w081938",
+    "question_id": "2hop__128945_47686",
+    "hop": 2,
+    "question": "where do greyhound buses leave from in Toronto",
+    "passages": [
+      {
+        "title": "Toronto Coach Terminal",
+        "text": "The Toronto Coach Terminal is the central bus station for inter-city services in Toronto, Ontario, Canada. It is located at 610 Bay Street, in the city's Downtown. The terminal is owned by Toronto Coach Terminal Inc., a wholly owned subsidiary of the Toronto Transit Commission (TTC). The TTC managed the station directly until July 8, 2012, when it was leased out in its entirety to bus lines Coach Canada and Greyhound Canada for $1.2 million annually. Opened in 1931 as the Gray Coach Terminal, the Art Deco style terminal was home base for Gray Coach, an interurban bus service then owned by the TTC. It replaced an earlier open air terminal, Gray Line Terminal."
+      },
+      {
+        "title": "Philadelphia",
+        "text": "Philadelphia is also a major hub for Greyhound Lines, which operates 24-hour service to points east of the Mississippi River. Most of Greyhound's services in Philadelphia operate to/from the Philadelphia Greyhound Terminal, located at 1001 Filbert Street in Center City Philadelphia. In 2006, the Philadelphia Greyhound Terminal was the second busiest Greyhound terminal in the United States, after the Port Authority Bus Terminal in New York. Besides Greyhound, six other bus operators provide service to the Center City Greyhound terminal: Bieber Tourways, Capitol Trailways, Martz Trailways, Peter Pan Bus Lines, Susquehanna Trailways, and the bus division for New Jersey Transit. Other services include Megabus and Bolt Bus."
+      },
+      {
+        "title": "Dufferin Street bridges",
+        "text": "The Dufferin Street bridges are two inter-connected vehicular bridges in Toronto, Ontario, Canada. The bridges carry Dufferin Street over a railway corridor and the Gardiner Expressway to Exhibition Place. The bridges closed to vehicular traffic in 2013. Temporary structures, namely Bailey bridges over the railway tracks, will be built in 2013-2014 to allow a resumption of traffic in early 2014. Beginning in 2016 the bridges will be completely rebuilt to allow more tracks to cross underneath and create a single span to the CNE grounds. As of March 2019 the spans over the Gardiner Expressway remain in place and the bailey bridges replacing the older outer pedestrian bridges of the northern span with the inner vehicular steel plate box girder bridge still in place."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__199513_801817||1||For \"S\u00e3o Jos\u00e9 dos Campos\", identify the following: named after.||w073143,w085648,w034705",
+    "question_id": "2hop__199513_801817",
+    "hop": 1,
+    "question": "For \"S\u00e3o Jos\u00e9 dos Campos\", identify the following: named after.",
+    "passages": [
+      {
+        "title": "S\u00e3o Jos\u00e9 dos Campos",
+        "text": "S\u00e3o Jos\u00e9 dos Campos (, meaning Saint Joseph of the Fields) is a major city and the seat of the municipality of the same name in the state of S\u00e3o Paulo, Brazil. One of the leading industrial and research centers with emphasis in aerospace sciences in Latin America, the city is located in the Para\u00edba Valley, between the two most active production and consumption regions in the country, S\u00e3o Paulo ( from the city) and Rio de Janeiro (). It is the main city of the Metropolitan Region of Vale do Para\u00edba e Litoral Norte. A native of S\u00e3o Jos\u00e9 dos Campos is called a \"joseense\" ()."
+      },
+      {
+        "title": "Si mis campos hablaran",
+        "text": "Si mis campos hablaran is a 1947 Chilean film directed by Jos\u00e9 Bohr and starring Chela Bon. It was entered into the 1954 Cannes Film Festival."
+      },
+      {
+        "title": "Campo Grande Atl\u00e9tico Clube",
+        "text": "Campo Grande Atl\u00e9tico Clube, or Campo Grande as they are usually called, is a Brazilian football team from Campo Grande neighborhood, Rio de Janeiro in Rio de Janeiro, founded on June 13, 1940."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__199513_801817||2||For \"Saint Joseph of the Fields\", identify the following: place of birth.||w032445,w037224,w001758",
+    "question_id": "2hop__199513_801817",
+    "hop": 2,
+    "question": "For \"Saint Joseph of the Fields\", identify the following: place of birth.",
+    "passages": [
+      {
+        "title": "Joseph Fields",
+        "text": "Joseph Albert Fields (February 21, 1895 \u2013 March 4, 1966) was an American playwright, theatre director, screenwriter, and film producer."
+      },
+      {
+        "title": "Joseph Masters",
+        "text": "Joseph Masters (1802 \u2013 21 December 1873) was a New Zealand cooper, community leader, farmer, politician and writer. He was born in Derby, Derbyshire, England in 1802. Masterton is named after him."
+      },
+      {
+        "title": "Joseph-Marie Timon-David",
+        "text": "Joseph-Marie Timon-David was born on January 29, 1823 in Marseille, into a wealthy and deeply Christian family, which had experienced the trials of the French Revolution. His father spent much of Joseph's youth abroad. Joseph was the fifth child of the family, an endearing, sensitive, imaginative, willing, intelligent and intuitive boy. His mother educated him with tact and patience, which is not the case for all the teachers to whom he is entrusted during his childhood. The memory of their harsh methods of education will remain with him."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__199513_801817||2||For \"Saint Joseph of the Fields\", identify the following: place of birth.||w073143,w070653,w001758",
+    "question_id": "2hop__199513_801817",
+    "hop": 2,
+    "question": "For \"Saint Joseph of the Fields\", identify the following: place of birth.",
+    "passages": [
+      {
+        "title": "S\u00e3o Jos\u00e9 dos Campos",
+        "text": "S\u00e3o Jos\u00e9 dos Campos (, meaning Saint Joseph of the Fields) is a major city and the seat of the municipality of the same name in the state of S\u00e3o Paulo, Brazil. One of the leading industrial and research centers with emphasis in aerospace sciences in Latin America, the city is located in the Para\u00edba Valley, between the two most active production and consumption regions in the country, S\u00e3o Paulo ( from the city) and Rio de Janeiro (). It is the main city of the Metropolitan Region of Vale do Para\u00edba e Litoral Norte. A native of S\u00e3o Jos\u00e9 dos Campos is called a \"joseense\" ()."
+      },
+      {
+        "title": "Barbara J. Fields",
+        "text": "Barbara Jeanne Fields (born 1947 in Charleston, South Carolina) is a professor of American history at Columbia University. Her focus is on the history of the American South, 19th century social history, and the transition to capitalism in the United States."
+      },
+      {
+        "title": "Joseph-Marie Timon-David",
+        "text": "Joseph-Marie Timon-David was born on January 29, 1823 in Marseille, into a wealthy and deeply Christian family, which had experienced the trials of the French Revolution. His father spent much of Joseph's youth abroad. Joseph was the fifth child of the family, an endearing, sensitive, imaginative, willing, intelligent and intuitive boy. His mother educated him with tact and patience, which is not the case for all the teachers to whom he is entrusted during his childhood. The memory of their harsh methods of education will remain with him."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__55552_158105||1||who developed the first version of windows operating system in 1983||w069727,w092286,w008801",
+    "question_id": "2hop__55552_158105",
+    "hop": 1,
+    "question": "who developed the first version of windows operating system in 1983",
+    "passages": [
+      {
+        "title": "Microsoft Windows version history",
+        "text": "Microsoft Windows was announced by Bill Gates on November 10, 1983. Microsoft introduced Windows as a graphical user interface for MS - DOS, which had been introduced a couple of years earlier. In the 1990s, the product line evolved from an operating environment into a fully complete, modern operating system over two lines of development, each with their own separate codebase."
+      },
+      {
+        "title": "Windows 8",
+        "text": "Windows 8 development started before Windows 7 had shipped in 2009. At the Consumer Electronics Show in January 2011, it was announced that the next version of Windows would add support for ARM system-on-chips alongside the existing x86 processors produced by vendors, especially AMD and Intel. Windows division president Steven Sinofsky demonstrated an early build of the port on prototype devices, while Microsoft CEO Steve Ballmer announced the company's goal for Windows to be \"everywhere on every kind of device without compromise.\" Details also began to surface about a new application framework for Windows 8 codenamed \"Jupiter\", which would be used to make \"immersive\" applications using XAML (similarly to Windows Phone and Silverlight) that could be distributed via a new packaging system and a rumored application store."
+      },
+      {
+        "title": "History of Microsoft",
+        "text": "DOS (Disk Operating System) was the operating system that brought the company its real success. IBM first approached Microsoft about its upcoming IBM Personal Computer (IBM PC) in July 1980. On August 12, 1981, after negotiations with Digital Research failed, IBM awarded a contract to Microsoft to provide a version of the CP / M operating system, which was set to be used in the IBM PC. For this deal, Microsoft purchased a CP / M clone called 86 - DOS from Tim Paterson of Seattle Computer Products for less than US $100,000, which IBM renamed to IBM PC DOS. Microsoft did not have an operating system when they closed the deal with IBM and IBM had not done their homework. Due to potential copyright infringement problems with CP / M, IBM marketed both CP / M and PC DOS for US $240 and US $40, respectively, with PC DOS eventually becoming the standard because of its lower price. 35 of the company's 100 employees worked on the IBM project for more than a year. When the IBM PC debuted, Microsoft was the only company that offered operating system, programming language, and application software for the new computer."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__55552_158105||2||Which two features were played up by Bill Gates||w092965,w039686,w066390",
+    "question_id": "2hop__55552_158105",
+    "hop": 2,
+    "question": "Which two features were played up by Bill Gates",
+    "passages": [
+      {
+        "title": "Pirates of Silicon Valley",
+        "text": "Pirates of Silicon Valley is an original 1999 American made for television biographical drama film, directed by Martyn Burke and starring Noah Wyle as Steve Jobs and Anthony Michael Hall as Bill Gates. Spanning the years 1971\u20131997 and based on Paul Freiberger and Michael Swaine's 1984 book \"Fire in the Valley: The Making of the Personal Computer, \"it explores the impact of the rivalry between Jobs (Apple Computer) and Gates (Microsoft) on the development of the personal computer."
+      },
+      {
+        "title": "National Treasure (film)",
+        "text": "Nicolas Cage as Benjamin Franklin Gates: An American treasure hunter and cryptologist. Sean Bean as Ian Howe: An entrepreneur and treasure hunter who is a former friend of Benjamin Gates. Harvey Keitel as Agent Peter Sadusky: A FBI Special Agent in charge of the theft of the Declaration of Independence. Jon Voight as Patrick Henry Gates: A former treasure hunter and the father of Benjamin Gates. Justin Bartha as Riley Poole: A sarcastic computer expert and best friend of Benjamin Gates. Diane Kruger as Dr. Abigail Chase (Ph. D.): An archivist at the National Archives who aids in Benjamin Gates treasure hunting. Christopher Plummer as John Adams Gates: The father of Patrick Gates and the grandfather of Benjamin Gates."
+      },
+      {
+        "title": "Windows 98",
+        "text": "The release of Windows 98 was preceded by a notable press demonstration at COMDEX in April 1998. Microsoft CEO Bill Gates was highlighting the operating system's ease of use and enhanced support for Plug and Play (PnP). However, when presentation assistant Chris Capossela hot plugged a USB scanner in, the operating system crashed, displaying a Blue Screen of Death. Bill Gates remarked after derisive applause and cheering from the audience, \"That must be why we're not shipping Windows 98 yet.\" Video footage of this event became a popular Internet phenomenon."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__55552_158105||2||Which two features were played up by Bill Gates||w092965,w066390,w039685",
+    "question_id": "2hop__55552_158105",
+    "hop": 2,
+    "question": "Which two features were played up by Bill Gates",
+    "passages": [
+      {
+        "title": "Pirates of Silicon Valley",
+        "text": "Pirates of Silicon Valley is an original 1999 American made for television biographical drama film, directed by Martyn Burke and starring Noah Wyle as Steve Jobs and Anthony Michael Hall as Bill Gates. Spanning the years 1971\u20131997 and based on Paul Freiberger and Michael Swaine's 1984 book \"Fire in the Valley: The Making of the Personal Computer, \"it explores the impact of the rivalry between Jobs (Apple Computer) and Gates (Microsoft) on the development of the personal computer."
+      },
+      {
+        "title": "Windows 98",
+        "text": "The release of Windows 98 was preceded by a notable press demonstration at COMDEX in April 1998. Microsoft CEO Bill Gates was highlighting the operating system's ease of use and enhanced support for Plug and Play (PnP). However, when presentation assistant Chris Capossela hot plugged a USB scanner in, the operating system crashed, displaying a Blue Screen of Death. Bill Gates remarked after derisive applause and cheering from the audience, \"That must be why we're not shipping Windows 98 yet.\" Video footage of this event became a popular Internet phenomenon."
+      },
+      {
+        "title": "Bill Gates",
+        "text": "Microsoft's Altair BASIC was popular with computer hobbyists, but Gates discovered that a pre-market copy had leaked into the community and was being widely copied and distributed. In February 1976, Gates wrote an Open Letter to Hobbyists in the MITS newsletter in which he asserted that more than 90 percent of the users of Microsoft Altair BASIC had not paid Microsoft for it and by doing so the Altair \"hobby market\" was in danger of eliminating the incentive for any professional developers to produce, distribute, and maintain high-quality software.  This letter was unpopular with many computer hobbyists, but Gates persisted in his belief that software developers should be able to demand payment. Microsoft became independent of MITS in late 1976, and it continued to develop programming language software for various systems. The company moved from Albuquerque to its new home in Bellevue, Washington, on January 1, 1979.During Microsoft's early years, all employees had broad responsibility for the company's business.  Gates oversaw the business details, but continued to write code as well. In the first five years, according to Bill Gates' own claims, he personally reviewed every line of code the company shipped, and often rewrote parts of it as he saw fit."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__265989_531490||1||For \"WarGames\", identify the following: screenwriter.||w092490,w101213,w032412",
+    "question_id": "2hop__265989_531490",
+    "hop": 1,
+    "question": "For \"WarGames\", identify the following: screenwriter.",
+    "passages": [
+      {
+        "title": "WarGames",
+        "text": "WarGames is a 1983 American Cold War science fiction film written by Lawrence Lasker and Walter F. Parkes and directed by John Badham. The film stars Matthew Broderick, Dabney Coleman, John Wood, and Ally Sheedy. The film follows David Lightman (Broderick), a young hacker who unwittingly accesses WOPR (War Operation Plan Response), a United States military supercomputer originally programmed to predict possible outcomes of nuclear war. Lightman gets WOPR to run a nuclear war simulation, believing it to be a computer game. The computer, now tied into the nuclear weapons control system and unable to tell the difference between simulation and reality, attempts to start World War III."
+      },
+      {
+        "title": "Battlehawks 1942",
+        "text": "According to the game's designer Lawrence Holland, Chris Roberts told him at an industry conference that he had reverse-engineered \"Battlehawks 1942\" to create the game engine for \"Wing Commander\". Holland said: \"Many years ago, while working at Skywalker ranch on \"Battlehawks 1942\", I overheard two people talking over my shoulder about the game I was working on. Imagine my surprise when I turned around and saw Steven Spielberg and George Lucas discussing it and learning further that Steven Spielberg was playing and enjoying it. He was an early video game convert.\""
+      },
+      {
+        "title": "George Schenck",
+        "text": "George Schenck is an American screenwriter. His credits include \"Futureworld\", the TV-movie \"The Phantom of Hollywood\" and numerous episodes of \"NCIS\"."
+      }
+    ],
+    "reason": "r00_calibration"
+  }
+]

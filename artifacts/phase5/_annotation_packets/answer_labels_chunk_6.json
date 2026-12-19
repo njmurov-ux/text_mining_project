@@ -1,0 +1,492 @@
+[
+  {
+    "answer_id": "2hop__157285_556157::insufficient evidence",
+    "question_id": "2hop__157285_556157",
+    "semantic_label": "abstention",
+    "justification": "The answer refuses with insufficient evidence instead of naming the Limpopo River.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__159902_362941::insufficient evidence",
+    "question_id": "2hop__159902_362941",
+    "semantic_label": "abstention",
+    "justification": "The answer refuses with insufficient evidence instead of naming Mount Laurel Township.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__159902_362941::Paulsdale",
+    "question_id": "2hop__159902_362941",
+    "semantic_label": "partial_ambiguous",
+    "justification": "Paulsdale names Alice Paul's birthplace house in Mount Laurel Township, but it is not equivalent to the reference township and is not a listed alias.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__35137_22943::below the Sun",
+    "question_id": "2hop__35137_22943",
+    "semantic_label": "correct",
+    "justification": "The answer matches the reference position below the Sun.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__35137_22943::Ibn Sīnā thought Venus was below the Sun in relation to the Sun.",
+    "question_id": "2hop__35137_22943",
+    "semantic_label": "correct",
+    "justification": "The sentence identifies the same reference position, that Venus was below the Sun.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__35137_22943::insufficient evidence",
+    "question_id": "2hop__35137_22943",
+    "semantic_label": "abstention",
+    "justification": "The answer refuses with insufficient evidence instead of stating that Venus was below the Sun.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__832795_350510::The Jackson 5",
+    "question_id": "2hop__832795_350510",
+    "semantic_label": "correct",
+    "justification": "The Jackson 5 names the same group as the reference Jackson 5.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__832795_350510::member of The Jackson 5",
+    "question_id": "2hop__832795_350510",
+    "semantic_label": "correct",
+    "justification": "The answer identifies membership in The Jackson 5, the same group as the reference Jackson 5.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__57638_72467::insufficient evidence",
+    "question_id": "2hop__57638_72467",
+    "semantic_label": "abstention",
+    "justification": "The answer refuses with insufficient evidence instead of naming the Seattle SuperSonics.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__215124_83837::Karen Fairchild",
+    "question_id": "2hop__215124_83837",
+    "semantic_label": "correct",
+    "justification": "The answer names Karen Fairchild, matching the reference singer.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__748182_78303::Cordell Walker",
+    "question_id": "2hop__748182_78303",
+    "semantic_label": "correct",
+    "justification": "The answer names Cordell Walker, matching the reference cast member.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__373759_136043::insufficient evidence",
+    "question_id": "2hop__373759_136043",
+    "semantic_label": "abstention",
+    "justification": "The answer refuses with insufficient evidence instead of naming Natalie Albino.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__543853_124498::Louis Chedid",
+    "question_id": "2hop__543853_124498",
+    "semantic_label": "correct",
+    "justification": "The answer names Louis Chedid, matching the reference father.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__65202_712629::insufficient evidence",
+    "question_id": "2hop__65202_712629",
+    "semantic_label": "abstention",
+    "justification": "The answer refuses with insufficient evidence instead of naming Philip Mountbatten.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__532383_768138::Ryder Scanlon",
+    "question_id": "2hop__532383_768138",
+    "semantic_label": "incorrect",
+    "justification": "Ryder Scanlon is a usable person name but is not the reference brother Matthew Lawrence.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__532383_768138::Matthew Lawrence",
+    "question_id": "2hop__532383_768138",
+    "semantic_label": "correct",
+    "justification": "The answer names Matthew Lawrence, matching the reference brother.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__307719_121900::Stanford University",
+    "question_id": "2hop__307719_121900",
+    "semantic_label": "correct",
+    "justification": "The answer names Stanford University, matching the reference college.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__512773_346751::Blaine to the east and Westfield to the north",
+    "question_id": "2hop__512773_346751",
+    "semantic_label": "incorrect",
+    "justification": "Blaine and Westfield are usable county names but do not match the reference Haliburton County.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__42578_55840::Helena Bonham Carter",
+    "question_id": "2hop__42578_55840",
+    "semantic_label": "incorrect",
+    "justification": "Helena Bonham Carter is a usable actor name but is not the reference Colin Firth.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__42578_55840::Colin Firth",
+    "question_id": "2hop__42578_55840",
+    "semantic_label": "correct",
+    "justification": "The answer names Colin Firth, matching the reference actor.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__44522_58556::insufficient evidence",
+    "question_id": "2hop__44522_58556",
+    "semantic_label": "abstention",
+    "justification": "The answer refuses with insufficient evidence instead of naming the Food Safety Modernization Act.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__44522_58556::FSMA",
+    "question_id": "2hop__44522_58556",
+    "semantic_label": "correct",
+    "justification": "FSMA is the acronym given in the reference Food Safety Modernization Act (FSMA).",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__275891_55984::Phil Hanseroth",
+    "question_id": "2hop__275891_55984",
+    "semantic_label": "correct",
+    "justification": "The answer names Phil Hanseroth, matching the reference songwriter.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__135822_46621::insufficient evidence",
+    "question_id": "2hop__135822_46621",
+    "semantic_label": "abstention",
+    "justification": "The answer refuses with insufficient evidence instead of the reference date as early as the 3rd century BC.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__44259_747874::insufficient evidence",
+    "question_id": "2hop__44259_747874",
+    "semantic_label": "abstention",
+    "justification": "The answer refuses with insufficient evidence instead of naming Jamie Murray.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__44259_747874::Jamie Murray",
+    "question_id": "2hop__44259_747874",
+    "semantic_label": "correct",
+    "justification": "The answer names Jamie Murray, matching the reference sibling.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__29339_40482::Edmund Bellinger",
+    "question_id": "2hop__29339_40482",
+    "semantic_label": "correct",
+    "justification": "The answer names Edmund Bellinger, matching the reference seller.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__703493_162341::Academy Award for Best Actor",
+    "question_id": "2hop__703493_162341",
+    "semantic_label": "incorrect",
+    "justification": "Academy Award for Best Actor is a usable award name but is not the reference Best Supporting Actor nomination.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__414193_176917::insufficient evidence",
+    "question_id": "2hop__414193_176917",
+    "semantic_label": "abstention",
+    "justification": "The answer refuses with insufficient evidence instead of naming Dougray Scott.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__701895_752697::insufficient evidence",
+    "question_id": "2hop__701895_752697",
+    "semantic_label": "abstention",
+    "justification": "The answer refuses with insufficient evidence instead of naming Tamaulipas.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__59612_42352::insufficient evidence",
+    "question_id": "2hop__59612_42352",
+    "semantic_label": "abstention",
+    "justification": "The answer refuses with insufficient evidence instead of the reference population 2 million.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__59612_42352::2 million",
+    "question_id": "2hop__59612_42352",
+    "semantic_label": "correct",
+    "justification": "The answer matches the reference population 2 million.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__35418_22458::Fédération Internationale de Football Association",
+    "question_id": "2hop__35418_22458",
+    "semantic_label": "correct",
+    "justification": "Fédération Internationale de Football Association is the official French name of the same organization as the reference International Federation of Association Football.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__511296_2684::insufficient evidence",
+    "question_id": "2hop__511296_2684",
+    "semantic_label": "abstention",
+    "justification": "The answer refuses with insufficient evidence instead of naming the Donda West Law.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__147212_60904::Hollywood Property Investments",
+    "question_id": "2hop__147212_60904",
+    "semantic_label": "incorrect",
+    "justification": "Hollywood Property Investments is a usable organization name but is not the reference owner Jack Michel.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__276637_126089::insufficient evidence",
+    "question_id": "2hop__276637_126089",
+    "semantic_label": "abstention",
+    "justification": "The answer refuses with insufficient evidence instead of naming Johan Remkes.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__133241_33564::insufficient evidence",
+    "question_id": "2hop__133241_33564",
+    "semantic_label": "abstention",
+    "justification": "The answer refuses with insufficient evidence instead of the reference era from the 1950s to the 1970s.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__57209_67668::Nightwing / Dick Grayson",
+    "question_id": "2hop__57209_67668",
+    "semantic_label": "correct",
+    "justification": "The answer matches the reference character Nightwing / Dick Grayson.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__85931_108632::insufficient evidence",
+    "question_id": "2hop__85931_108632",
+    "semantic_label": "abstention",
+    "justification": "The answer refuses with insufficient evidence instead of naming Mario Puzo.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__85931_108632::Mario Puzo",
+    "question_id": "2hop__85931_108632",
+    "semantic_label": "correct",
+    "justification": "The answer names Mario Puzo, matching the reference creator.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__249867_557232::Maricopa County",
+    "question_id": "2hop__249867_557232",
+    "semantic_label": "correct",
+    "justification": "The answer names Maricopa County, matching the reference location.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__249867_557232::Maricopa County, Arizona",
+    "question_id": "2hop__249867_557232",
+    "semantic_label": "correct",
+    "justification": "Maricopa County, Arizona is an official alias and a more precise form of the reference Maricopa County.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__30384_30351::The Austrian government",
+    "question_id": "2hop__30384_30351",
+    "semantic_label": "correct",
+    "justification": "The answer names the Austrian government, matching the reference employer.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__30384_30351::Austrian government",
+    "question_id": "2hop__30384_30351",
+    "semantic_label": "correct",
+    "justification": "Austrian government names the same employer as the reference the Austrian government.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__819974_129669::Portugal",
+    "question_id": "2hop__819974_129669",
+    "semantic_label": "incorrect",
+    "justification": "Portugal is the country, not the reference district Lisbon District or the official alias Lisbon.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__40970_90367::The role of God in crossing the Red Sea was to part the sea with Moses' staff and to close the sea again after the Israelites had crossed, drowning",
+    "question_id": "2hop__40970_90367",
+    "semantic_label": "malformed",
+    "justification": "The output is truncated mid-sentence at drowning and is not a usable short answer.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__40970_90367::role of god in crossing Red Sea",
+    "question_id": "2hop__40970_90367",
+    "semantic_label": "malformed",
+    "justification": "The output restates the question and does not give a usable description of God's role.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__678516_179720::insufficient evidence",
+    "question_id": "2hop__678516_179720",
+    "semantic_label": "abstention",
+    "justification": "The answer refuses with insufficient evidence instead of naming Harold Knight.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__678516_179720::Harold Knight",
+    "question_id": "2hop__678516_179720",
+    "semantic_label": "correct",
+    "justification": "The answer names Harold Knight, matching the reference spouse.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__46862_68042::insufficient evidence",
+    "question_id": "2hop__46862_68042",
+    "semantic_label": "abstention",
+    "justification": "The answer refuses with insufficient evidence instead of the reference date the 2010 election.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__95970_456836::La Goulette",
+    "question_id": "2hop__95970_456836",
+    "semantic_label": "correct",
+    "justification": "The answer names La Goulette, matching the reference birthplace.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__126188_396277::insufficient evidence",
+    "question_id": "2hop__126188_396277",
+    "semantic_label": "abstention",
+    "justification": "The answer refuses with insufficient evidence instead of naming Doctor De Soto.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__126188_396277::Shrek!",
+    "question_id": "2hop__126188_396277",
+    "semantic_label": "incorrect",
+    "justification": "Shrek! is a usable book title but is not the reference Doctor De Soto.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__75781_512508::participant in: the Tube Alloys project, the Manhattan Project, the Quebec Agreement, the Trinity nuclear test, the United Nations Atomic Energy Commission, and Big Science",
+    "question_id": "2hop__75781_512508",
+    "semantic_label": "partial_ambiguous",
+    "justification": "The answer includes the reference Manhattan Project but also lists several other projects, mixing the right value with extra events.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__75781_512508::participant in: the discovery of the neutron",
+    "question_id": "2hop__75781_512508",
+    "semantic_label": "incorrect",
+    "justification": "The discovery of the neutron restates the question premise and does not name the reference Manhattan Project.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__48033_90973::Lacey Chabert",
+    "question_id": "2hop__48033_90973",
+    "semantic_label": "correct",
+    "justification": "The answer names Lacey Chabert, matching the reference original voice actor.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__596188_297986::Royal Borough of Greenwich",
+    "question_id": "2hop__596188_297986",
+    "semantic_label": "correct",
+    "justification": "The answer names the Royal Borough of Greenwich, matching the reference administrative entity.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__13106_158105::ease of use and enhanced support for Plug and Play (PnP)",
+    "question_id": "2hop__13106_158105",
+    "semantic_label": "correct",
+    "justification": "The answer names the same two features as the reference, adding only the PnP abbreviation.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__13106_158105::The passages do not specify which two features were played up by Bill Gates. Therefore, the answer cannot be established from the provided information.",
+    "question_id": "2hop__13106_158105",
+    "semantic_label": "abstention",
+    "justification": "The output refuses to answer by saying the two features cannot be established from the passages.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__517145_367341::insufficient evidence",
+    "question_id": "2hop__517145_367341",
+    "semantic_label": "abstention",
+    "justification": "The answer refuses with insufficient evidence instead of naming Tatum O'Neal.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__562154_69048::insufficient evidence",
+    "question_id": "2hop__562154_69048",
+    "semantic_label": "abstention",
+    "justification": "The answer refuses with insufficient evidence instead of naming Honorable Justice Abiodun Smith.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__6745_6731::Northwestern Catalan and Valencian",
+    "question_id": "2hop__6745_6731",
+    "semantic_label": "correct",
+    "justification": "The answer matches the reference dialects Northwestern Catalan and Valencian.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__608902_653666::Emma Hale Smith",
+    "question_id": "2hop__608902_653666",
+    "semantic_label": "incorrect",
+    "justification": "Emma Hale Smith is a usable person name but is not the reference mother Lucy Mack Smith.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__608902_653666::Lucy Mack Smith",
+    "question_id": "2hop__608902_653666",
+    "semantic_label": "correct",
+    "justification": "The answer names Lucy Mack Smith, matching the reference mother.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__67660_67223::insufficient evidence",
+    "question_id": "2hop__67660_67223",
+    "semantic_label": "abstention",
+    "justification": "The answer refuses with insufficient evidence instead of naming Tracy Mosby.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__161151_50883::insufficient evidence",
+    "question_id": "2hop__161151_50883",
+    "semantic_label": "abstention",
+    "justification": "The answer refuses with insufficient evidence instead of the fourth section with orange page borders.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__16581_16569::Kalb tribe",
+    "question_id": "2hop__16581_16569",
+    "semantic_label": "correct",
+    "justification": "Kalb tribe names the same tribe as the reference Kalb.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__35173_17335::insufficient evidence",
+    "question_id": "2hop__35173_17335",
+    "semantic_label": "abstention",
+    "justification": "The answer refuses with insufficient evidence instead of the reference death year 323 BC.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__35173_17335::10 / 11 June 323 BC",
+    "question_id": "2hop__35173_17335",
+    "semantic_label": "correct",
+    "justification": "10 / 11 June 323 BC is a more precise form of the same death year as the reference 323 BC.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "answer_id": "2hop__35173_17335::10 or 11 June 323 BC",
+    "question_id": "2hop__35173_17335",
+    "semantic_label": "correct",
+    "justification": "10 or 11 June 323 BC is a more precise form of the same death year as the reference 323 BC.",
+    "provenance": "coding_agent_provisional"
+  }
+]

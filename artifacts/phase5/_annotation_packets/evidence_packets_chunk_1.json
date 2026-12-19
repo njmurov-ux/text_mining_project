@@ -1,0 +1,1220 @@
+[
+  {
+    "context_key": "2hop__503085_110222||2||The date of birth of Gustave Courbet is?||w007394,w056438,w089782",
+    "question_id": "2hop__503085_110222",
+    "hop": 2,
+    "question": "The date of birth of Gustave Courbet is?",
+    "passages": [
+      {
+        "title": "Gustave Courbet",
+        "text": "Jean D\u00e9sir\u00e9 Gustave Courbet (; 10 June 1819 \u2013 31 December 1877) was a French painter who led the Realism movement in 19th-century French painting. Committed to painting only what he could see, he rejected academic convention and the Romanticism of the previous generation of visual artists. His independence set an example that was important to later artists, such as the Impressionists and the Cubists. Courbet occupies an important place in 19th-century French painting as an innovator and as an artist willing to make bold social statements through his work."
+      },
+      {
+        "title": "A Burial At Ornans",
+        "text": "A Burial At Ornans (, also known as A Funeral At Ornans) is a painting of 1849\u201350 by Gustave Courbet, and one of the major turning points of 19th-century French art. The painting records the funeral in September 1848 of his great-uncle in the painter's birthplace, the small town of Ornans. It treats an ordinary provincial funeral with unflattering realism, and on the giant scale traditionally reserved for the heroic or religious scenes of history painting. Its exhibition at the 1850\u201351 Paris Salon created an \"explosive reaction\" and brought Courbet instant fame. It is currently displayed at the Mus\u00e9e d'Orsay in Paris, France."
+      },
+      {
+        "title": "The Painter's Studio",
+        "text": "The Painter's Studio: A real allegory summing up seven years of my artistic and moral life (\"L'Atelier du peintre\") is an 1855 oil on canvas painting by Gustave Courbet. It is located in the Mus\u00e9e d'Orsay in Paris, France."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__85463_66122||1||when did un troops approach the yalu river||w068346,w089433,w089389",
+    "question_id": "2hop__85463_66122",
+    "hop": 1,
+    "question": "when did un troops approach the yalu river",
+    "passages": [
+      {
+        "title": "Yalu River",
+        "text": "The Korean side of the river was heavily industrialized during the period of Japanese rule (1910 -- 1945), and by 1945 almost 20% of Imperial Japan's total industrial output originated in Korea. During the Korean War, the movement of United Nations troops approaching the river precipitated massive Chinese intervention from around Dandong. In the course of the conflict every bridge across the river except one was destroyed. The one remaining bridge was the Sino -- Korean Friendship Bridge connecting Sinuiju, North Korea to Dandong, China. During the war the valley surrounding the western end of the river also became the focal point of a series of dogfights for air superiority over North Korea, earning the nickname ``MiG Alley ''in reference to the MiG - 15 fighters flown by the combined North Korean, Chinese and Soviet forces."
+      },
+      {
+        "title": "Korean War",
+        "text": "After the first two months of the conflict, South Korean forces were on the point of defeat, forced back to the Pusan Perimeter. In September 1950, an amphibious UN counter-offensive was launched at Inchon, and cut off many of the North Korean attackers. Those that escaped envelopment and capture were rapidly forced back north all the way to the border with China at the Yalu River, or into the mountainous interior. At this point, in October 1950, Chinese forces crossed the Yalu and entered the war. Chinese intervention triggered a retreat of UN forces which continued until mid-1951. After these dramatic reversals of fortune, which saw Seoul change hands four times, the last two years of conflict became a war of attrition, with the front line close to the 38th parallel. The war in the air, however, was never a stalemate. North Korea was subject to a massive bombing campaign. Jet fighters confronted each other in air-to-air combat for the first time in history, and Soviet pilots covertly flew in defense of their Communist allies."
+      },
+      {
+        "title": "Korean War",
+        "text": "After secretly crossing the Yalu River on 19 October, the PVA 13th Army Group launched the First Phase Offensive on 25 October, attacking the advancing UN forces near the Sino-Korean border. This military decision made solely by China changed the attitude of the Soviet Union. Twelve days after Chinese troops entered the war, Stalin allowed the Soviet Air Force to provide air cover, and supported more aid to China. After decimating the ROK II Corps at the Battle of Onjong, the first confrontation between Chinese and U.S. military occurred on 1 November 1950; deep in North Korea, thousands of soldiers from the PVA 39th Army encircled and attacked the U.S. 8th Cavalry Regiment with three-prong assaults\u2014from the north, northwest, and west\u2014and overran the defensive position flanks in the Battle of Unsan. The surprise assault resulted in the UN forces retreating back to the Ch'ongch'on River, while the Chinese unexpectedly disappeared into mountain hideouts following victory. It is unclear why the Chinese did not press the attack and follow up their victory."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__85463_66122||2||when did 1950 became a stalemate||w068692,w048262,w004223",
+    "question_id": "2hop__85463_66122",
+    "hop": 2,
+    "question": "when did 1950 became a stalemate",
+    "passages": [
+      {
+        "title": "Division of Korea",
+        "text": "The subsequent Korean War, which lasted from 1950 to 1953, ended with a stalemate and has left the two Koreas separated by the Korean Demilitarized Zone (DMZ) up to the present day."
+      },
+      {
+        "title": "South Korea",
+        "text": "On June 25, 1950, North Korea invaded South Korea, sparking the Korean War, the Cold War's first major conflict, which continued until 1953. At the time, the Soviet Union had boycotted the United Nations (UN), thus forfeiting their veto rights. This allowed the UN to intervene in a civil war when it became apparent that the superior North Korean forces would unify the entire country. The Soviet Union and China backed North Korea, with the later participation of millions of Chinese troops. After an ebb and flow that saw both sides almost pushed to the brink of extinction, and massive losses among Korean civilians in both the north and the south, the war eventually reached a stalemate. The 1953 armistice, never signed by South Korea, split the peninsula along the demilitarized zone near the original demarcation line. No peace treaty was ever signed, resulting in the two countries remaining technically at war. Over 1.2 million people died during the Korean War."
+      },
+      {
+        "title": "Korean War",
+        "text": "On 7 June 1950, Kim Il - sung called for a Korea - wide election on 5 -- 8 August 1950 and a consultative conference in Haeju on 15 -- 17 June 1950. On 11 June, the North sent three diplomats to the South as a peace overture that Rhee rejected outright. On 21 June, Kim Il - Sung revised his war plan to involve a general attack across the 38th parallel, rather than a limited operation in the Ongjin peninsula. Kim was concerned that South Korean agents learned about the plans and South Korean forces were strengthening their defenses. Stalin agreed to this change of plan."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__85463_66122||2||when did 1950 became a stalemate||w048262,w068692,w089433",
+    "question_id": "2hop__85463_66122",
+    "hop": 2,
+    "question": "when did 1950 became a stalemate",
+    "passages": [
+      {
+        "title": "South Korea",
+        "text": "On June 25, 1950, North Korea invaded South Korea, sparking the Korean War, the Cold War's first major conflict, which continued until 1953. At the time, the Soviet Union had boycotted the United Nations (UN), thus forfeiting their veto rights. This allowed the UN to intervene in a civil war when it became apparent that the superior North Korean forces would unify the entire country. The Soviet Union and China backed North Korea, with the later participation of millions of Chinese troops. After an ebb and flow that saw both sides almost pushed to the brink of extinction, and massive losses among Korean civilians in both the north and the south, the war eventually reached a stalemate. The 1953 armistice, never signed by South Korea, split the peninsula along the demilitarized zone near the original demarcation line. No peace treaty was ever signed, resulting in the two countries remaining technically at war. Over 1.2 million people died during the Korean War."
+      },
+      {
+        "title": "Division of Korea",
+        "text": "The subsequent Korean War, which lasted from 1950 to 1953, ended with a stalemate and has left the two Koreas separated by the Korean Demilitarized Zone (DMZ) up to the present day."
+      },
+      {
+        "title": "Korean War",
+        "text": "After the first two months of the conflict, South Korean forces were on the point of defeat, forced back to the Pusan Perimeter. In September 1950, an amphibious UN counter-offensive was launched at Inchon, and cut off many of the North Korean attackers. Those that escaped envelopment and capture were rapidly forced back north all the way to the border with China at the Yalu River, or into the mountainous interior. At this point, in October 1950, Chinese forces crossed the Yalu and entered the war. Chinese intervention triggered a retreat of UN forces which continued until mid-1951. After these dramatic reversals of fortune, which saw Seoul change hands four times, the last two years of conflict became a war of attrition, with the front line close to the 38th parallel. The war in the air, however, was never a stalemate. North Korea was subject to a massive bombing campaign. Jet fighters confronted each other in air-to-air combat for the first time in history, and Soviet pilots covertly flew in defense of their Communist allies."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__3739_13529||1||What football star backed out due to relay controversy?||w013967,w091371,w075074",
+    "question_id": "2hop__3739_13529",
+    "hop": 1,
+    "question": "What football star backed out due to relay controversy?",
+    "passages": [
+      {
+        "title": "Eric Ramsey",
+        "text": "Eric Ramsey was a defensive back for Auburn University's football team in the early 1990s who used a tape recorder to secretly record conversations between his football coaches and Booster \"Corky\" Frost regarding an illicit player payment scheme. Ramsey's allegations also included racist practices at Auburn, including disapproval of inter-racial dating in the community and segregation of black and white players in the resident athletic dorm. After his tapes were revealed, Auburn received strict penalties and probation for the sixth time in the school's history. This scandal prompted Coach Pat Dye's resignation and preceded the hiring of Samford University football coach Terry Bowden."
+      },
+      {
+        "title": "Shawne Merriman",
+        "text": "Shawne DeAndre Merriman (born May 25, 1984), nicknamed \"Lights Out\", is a former American football linebacker. He played college football at Maryland and was drafted 12th overall by the San Diego Chargers in the 2005 NFL Draft. He earned NFL Defensive Rookie of the Year honors in his first season and recorded quarterback sacks in his first three seasons, also making three Pro Bowls as well as three All-Pro selections. He was hampered by injuries his next three seasons, and the Chargers waived Merriman midseason in 2010. He was acquired through waivers by the Buffalo Bills that season, but he only played minimally with the Bills due to continued injuries. He was released by the Bills before the 2012 season before they re-signed him mid-season."
+      },
+      {
+        "title": "Le'Veon Bell",
+        "text": "Le'Veon Andrew Bell Sr. ( ; born February 18, 1992) is an American football running back for the New York Jets of the National Football League (NFL). He played college football at Michigan State, and was drafted by the Pittsburgh Steelers in the second round of the 2013 NFL Draft."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__3739_13529||1||What football star backed out due to relay controversy?||w058314,w096135,w029971",
+    "question_id": "2hop__3739_13529",
+    "hop": 1,
+    "question": "What football star backed out due to relay controversy?",
+    "passages": [
+      {
+        "title": "2008 Summer Olympics torch relay",
+        "text": "The outreach director of HRTR, Susan Prager, is also the communication director of \"Friends of Falun Gong\", a quasi-government non-profit funded by fmr. Congressman Tom Lanto's wife and Ambassador Mark Palmer of NED. A major setback to the event was caused by footballer Diego Maradona, scheduled to open the relay through Buenos Aires, pulling out in an attempt to avoid the Olympic controversy. Trying to avoid the scenes that marred the relay in the UK, France and the US, the city government designed a complex security operative to protect the torch relay, involving 1200 police officers and 3000 other people, including public employees and volunteers. Overall, the protests were peaceful in nature, although there were a few incidents such as the throwing of several water balloons in an attempt to extinguish the Olympic flame, and minor scuffles between Olympic protesters and supporters from Chinese immigrant communities."
+      },
+      {
+        "title": "Bernardo Harris",
+        "text": "Towards the end of the 1999 playoff game, a pass was caught by Hall of Fame wide-receiver Jerry Rice, following the catch, Bernardo Harris stripped Jerry Rice of the ball, and was recovered by the Green Bay Packers. The game appeared to be won by the Green Bay Packers. However, the call on the field was that Rice was down by contact and San Francisco retained possession. Video replay showed that Rice has fumbled the ball, however, at that time replay was not used in the NFL. The 49ers went on to defeat the Green Bay Packers on that drive, by a final score of 30-27. Due to the controversial Harris call, the NFL announced the following season that it would begin instituting video replay."
+      },
+      {
+        "title": "Drew Brees",
+        "text": "Drew Christopher Brees (/ bri\u02d0z /;) (born January 15, 1979) is an American football quarterback for the New Orleans Saints of the National Football League (NFL). After a prolific college football career at Purdue University, he was chosen by the San Diego Chargers with the first pick in the second round of the 2001 NFL Draft. He left college as one of the most decorated players in Purdue and Big Ten Conference history, establishing two NCAA records, 13 Big Ten Conference records, and 19 Purdue University records. As of 2017, he remains the Big Ten record - holder in several passing categories, including completions (1,026), attempts (1,678), and yards (11,792)."
+      }
+    ],
+    "reason": "p5_hop1_recovery"
+  },
+  {
+    "context_key": "2hop__780238_110949||1||For \"Till dom ensamma\", identify the following: composer.||w094070,w001903,w036250",
+    "question_id": "2hop__780238_110949",
+    "hop": 1,
+    "question": "For \"Till dom ensamma\", identify the following: composer.",
+    "passages": [
+      {
+        "title": "Till dom ensamma",
+        "text": "Till dom ensamma is a song written by Mauro Scocco, and recorded by himself on the 1991 album Dr. Space dagbok, and released as a single the same year."
+      },
+      {
+        "title": "Fr\u00e9d\u00e9ric Chopin",
+        "text": "Polish composers of the following generation included virtuosi such as Moritz Moszkowski, but, in the opinion of J. Barrie Jones, his \"one worthy successor\" among his compatriots was Karol Szymanowski (1882\u20131937). Edvard Grieg, Anton\u00edn Dvo\u0159\u00e1k, Isaac Alb\u00e9niz, Pyotr Ilyich Tchaikovsky and Sergei Rachmaninoff, among others, are regarded by critics as having been influenced by Chopin's use of national modes and idioms. Alexander Scriabin was devoted to the music of Chopin, and his early published works include nineteen mazurkas, as well as numerous \u00e9tudes and preludes; his teacher Nikolai Zverev drilled him in Chopin's works to improve his virtuosity as a performer. In the 20th century, composers who paid homage to (or in some cases parodied) the music of Chopin included George Crumb, Bohuslav Martin\u016f, Darius Milhaud, Igor Stravinsky and Heitor Villa-Lobos."
+      },
+      {
+        "title": "Tolga Kashif",
+        "text": "Tolga Kashif (Tolga Ka\u015fif) (born 1962) is a British born musical conductor, composer, orchestrator, producer and arranger of Turkish Cypriot descent."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__780238_110949||2||What is the date of birth for Mauro Scocco ?||w006465,w094074,w094085",
+    "question_id": "2hop__780238_110949",
+    "hop": 2,
+    "question": "What is the date of birth for Mauro Scocco ?",
+    "passages": [
+      {
+        "title": "Mauro Scocco",
+        "text": "Mauro Scocco (born 11 September 1962) is a Swedish pop artist of Italian descent. He has been described as \"one of the sharpest songwriters in Sweden\". Scocco was the singer for the pop group Ratata (1980\u201383) transformed into a duo with Johan Ekelund (1983\u201389). After Ratata, Scocco has continued as a solo artist since. In 2014, he cooperated with Plura Jonsson releasing a joint album as \"Mauro & Plura\"."
+      },
+      {
+        "title": "Hits (Mauro Scocco album)",
+        "text": "Hits is the first greatest hits album by Swedish pop music artist Mauro Scocco. It was released in 1997 on Scocco's own record label Diesel Music and Hollywood Records in the United States and Canada."
+      },
+      {
+        "title": "Sarah (Mauro Scocco song)",
+        "text": "\"Sarah\" is a song written and recorded by Mauro Scocco on the 1988 album \"Mauro Scocco\". The song charted at Svensktoppen for 14 veckor weeks between 7 October 1988-22 January 1989, topping the chart. The single was released in 1988, and topped the Swedish singles chart. Sarah also became the most popular Trackslistan song of 1988."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__156044_57816||1||What is Bruce Nissen's place of employment?||w089241,w074963,w082927",
+    "question_id": "2hop__156044_57816",
+    "hop": 1,
+    "question": "What is Bruce Nissen's place of employment?",
+    "passages": [
+      {
+        "title": "Bruce Nissen",
+        "text": "Bruce Nissen (born January 20, 1948) is a professor of labor studies and director of research at the Center for Labor Research and Studies (CLRS) at Florida International University (FIU). He also formerly directed that university's Research Institute on Social and Economic Policy (RISEP)."
+      },
+      {
+        "title": "Peter Nijkamp",
+        "text": "Peter Nijkamp (born 26 February 1946) is a Dutch economist, Professor of Regional Economics and Economic Geography at the Vrije Universiteit, Amsterdam, the Netherlands, a fellow of the Tinbergen Institute and President of the Governing Board of the Netherlands Research Council (NWO). He is ranked among the top 100 economists in the world according to IDEAS/RePEc, and is by far the most prolific economist. Towards the end of his career at the VU university Nijkamp faced accusations of (self)plagiarism and VU-appointed investigators have criticised referencing methods in some of his work."
+      },
+      {
+        "title": "Thomas Maissen",
+        "text": "Thomas Maissen (born 23 October 1962 in Zurich, Switzerland) is a professor of modern history at Heidelberg University and co-director of the Cluster of Excellence \"Asia and Europe in a Global Context\". As of September 2013 he is detached as director of the German Historical Institute in Paris."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__156044_57816||2||Florida International University (FIU) law school ranking us news||w089240,w018339,w089237",
+    "question_id": "2hop__156044_57816",
+    "hop": 2,
+    "question": "Florida International University (FIU) law school ranking us news",
+    "passages": [
+      {
+        "title": "Florida International University College of Law",
+        "text": "The 2017 U.S. News & World Report's ``Best Law School Rankings ''ranked the FIU College of Law at 100 in the United States. This represents an increase of more than 51 spots since 2009."
+      },
+      {
+        "title": "Florida International University School of Architecture",
+        "text": "The FIU School of Architecture is the architecture school at Florida International University, located in Miami, Florida in the United States. It is one of the university's 26 schools and colleges and is a school within the College of Architecture and the Arts. The school was founded in the 1980s."
+      },
+      {
+        "title": "Washington University in St. Louis",
+        "text": "In the 2015 US News & World Report America's Best Graduate Schools, the law school is ranked 18th nationally, out of over 180 law schools. In particular, its Clinical Education Program is currently ranked 4th in the nation. This year, the median score placed the average student in the 96th percentile of test takers. The law school offers a full-time day program, beginning in August, for the J.D. degree. The law school is located in a state-of-the-art building, Anheuser-Busch Hall (opened in 1997). The building combines traditional architecture, a five-story open-stacks library, an integration of indoor and outdoor spaces, and the latest wireless and other technologies. National Jurist ranked Washington University 4th among the \"25 Most Wired Law Schools.\""
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__23459_35124||1||Who was most influential in Islamic philosophy?||w088041,w091613,w092939",
+    "question_id": "2hop__23459_35124",
+    "hop": 1,
+    "question": "Who was most influential in Islamic philosophy?",
+    "passages": [
+      {
+        "title": "Muslim world",
+        "text": "Other influential Muslim philosophers include al-Jahiz, a pioneer in evolutionary thought; Ibn al-Haytham (Alhazen), a pioneer of phenomenology and the philosophy of science and a critic of Aristotelian natural philosophy and Aristotle's concept of place (topos); Al-Biruni, a critic of Aristotelian natural philosophy; Ibn Tufail and Ibn al-Nafis, pioneers of the philosophical novel; Shahab al-Din Suhrawardi, founder of Illuminationist philosophy; Fakhr al-Din al-Razi, a critic of Aristotelian logic and a pioneer of inductive logic; and Ibn Khaldun, a pioneer in the philosophy of history."
+      },
+      {
+        "title": "Muslim world",
+        "text": "Yet another influential philosopher who had an influence on modern philosophy was Ibn Tufail. His philosophical novel, Hayy ibn Yaqdha, translated into Latin as Philosophus Autodidactus in 1671, developed the themes of empiricism, tabula rasa, nature versus nurture, condition of possibility, materialism, and Molyneux's problem. European scholars and writers influenced by this novel include John Locke, Gottfried Leibniz, Melchis\u00e9dech Th\u00e9venot, John Wallis, Christiaan Huygens, George Keith, Robert Barclay, the Quakers, and Samuel Hartlib."
+      },
+      {
+        "title": "History of science",
+        "text": "Ibn Sina (Avicenna) is regarded as the most influential philosopher of Islam. He pioneered the science of experimental medicine and was the first physician to conduct clinical trials. His two most notable works in medicine are the Kit\u0101b al-shif\u0101\u02be (\"Book of Healing\") and The Canon of Medicine, both of which were used as standard medicinal texts in both the Muslim world and in Europe well into the 17th century. Amongst his many contributions are the discovery of the contagious nature of infectious diseases, and the introduction of clinical pharmacology."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__23459_35124||2||How many books were said to have been written by Ibn Sina ?||w000117,w092924,w050216",
+    "question_id": "2hop__23459_35124",
+    "hop": 2,
+    "question": "How many books were said to have been written by Ibn Sina ?",
+    "passages": [
+      {
+        "title": "Avicenna",
+        "text": "Ibn S\u012bn\u0101 wrote extensively on early Islamic philosophy, especially the subjects logic, ethics, and metaphysics, including treatises named Logic and Metaphysics. Most of his works were written in Arabic \u2013 then the language of science in the Middle East \u2013 and some in Persian. Of linguistic significance even to this day are a few books that he wrote in nearly pure Persian language (particularly the Danishnamah-yi 'Ala', Philosophy for Ala' ad-Dawla'). Ibn S\u012bn\u0101's commentaries on Aristotle often criticized the philosopher,[citation needed] encouraging a lively debate in the spirit of ijtihad."
+      },
+      {
+        "title": "Muslim world",
+        "text": "One of the common definitions for \"Islamic philosophy\" is \"the style of philosophy produced within the framework of Islamic culture.\" Islamic philosophy, in this definition is neither necessarily concerned with religious issues, nor is exclusively produced by Muslims. The Persian scholar Ibn Sina (Avicenna) (980\u20131037) had more than 450 books attributed to him. His writings were concerned with various subjects, most notably philosophy and medicine. His medical textbook The Canon of Medicine was used as the standard text in European universities for centuries. He also wrote The Book of Healing, an influential scientific and philosophical encyclopedia."
+      },
+      {
+        "title": "Avicenna",
+        "text": "Ibn Sina subsequently settled at Rey, in the vicinity of modern Tehran, the home town of Rhazes; where Majd Addaula, a son of the last Buwayhid emir, was nominal ruler under the regency of his mother (Seyyedeh Khatun). About thirty of Ibn Sina's shorter works are said to have been composed in Rey. Constant feuds which raged between the regent and her second son, Shams al-Daula, however, compelled the scholar to quit the place. After a brief sojourn at Qazvin he passed southwards to Hamad\u00e3n where Shams al-Daula, another Buwayhid emir, had established himself. At first, Ibn Sina entered into the service of a high-born lady; but the emir, hearing of his arrival, called him in as medical attendant, and sent him back with presents to his dwelling. Ibn Sina was even raised to the office of vizier. The emir decreed that he should be banished from the country. Ibn Sina, however, remained hidden for forty days in sheikh Ahmed Fadhel's house, until a fresh attack of illness induced the emir to restore him to his post. Even during this perturbed time, Ibn Sina persevered with his studies and teaching. Every evening, extracts from his great works, the Canon and the Sanatio, were dictated and explained to his pupils. On the death of the emir, Ibn Sina ceased to be vizier and hid himself in the house of an apothecary, where, with intense assiduity, he continued the composition of his works."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__658472_5385||1||For \"Gene Ball\", identify the following: educated at.||w093932,w000269,w013859",
+    "question_id": "2hop__658472_5385",
+    "hop": 1,
+    "question": "For \"Gene Ball\", identify the following: educated at.",
+    "passages": [
+      {
+        "title": "Gene Ball",
+        "text": "Ball obtained a bachelor's degree from the University of Oklahoma, and attended graduate school at the University of Rochester, completing a master's degree and finishing his doctorate in 1982. While at Rochester, he met Rick Rashid, and together they created Alto Trek, one of the earlier networked multiplayer computer games."
+      },
+      {
+        "title": "Gene Hiser",
+        "text": "He was born in Baltimore, Maryland. He attended college at the University of Maryland, where he played on the baseball team."
+      },
+      {
+        "title": "Gene Banks",
+        "text": "Eugene Lavon Banks (born May 15, 1959) is a retired American professional basketball player. He is one of a handful of players to make high school All-America three times. He was named to the McDonald's American team in 1977 and was the very first McDonald's Classic MVP. He also played in the prestigious Dapper Dan Scholastic High School All-American Basketball Classic in Pittsburgh, Pennsylvania and won MVP honors of that game. He scored a career high 53 points in his senior year at West Philadelphia high school and was voted the number one high school player of the year, along with Albert King."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__658472_5385||2||How many people work in University of Oklahoma, University of Rochester ?||w056721,w089311,w046941",
+    "question_id": "2hop__658472_5385",
+    "hop": 2,
+    "question": "How many people work in University of Oklahoma, University of Rochester ?",
+    "passages": [
+      {
+        "title": "Oklahoma",
+        "text": "Oklahoma had 598 incorporated places in 2010, including four cities over 100,000 in population and 43 over 10,000. Two of the fifty largest cities in the United States are located in Oklahoma, Oklahoma City and Tulsa, and 65 percent of Oklahomans live within their metropolitan areas, or spheres of economic and social influence defined by the United States Census Bureau as a metropolitan statistical area. Oklahoma City, the state's capital and largest city, had the largest metropolitan area in the state in 2010, with 1,252,987 people, and the metropolitan area of Tulsa had 937,478 residents. Between 2000 and 2010, the cities that led the state in population growth were Blanchard (172.4%), Elgin (78.2%), Jenks (77.0%), Piedmont (56.7%), Bixby (56.6%), and Owasso (56.3%)."
+      },
+      {
+        "title": "Oklahoma City",
+        "text": "The University of Oklahoma has several institutions of higher learning in the city and metropolitan area, with OU Medicine and the University of Oklahoma Health Sciences Center campuses located east of downtown in the Oklahoma Health Center district, and the main campus located to the south in the suburb of Norman. The OU Medicine hosting the state's only Level-One trauma center. OU Health Sciences Center is one of the nation's largest independent medical centers, employing more than 12,000 people. OU is one of only four major universities in the nation to operate six medical schools.[clarification needed]"
+      },
+      {
+        "title": "Oklahoma City",
+        "text": "While not in Oklahoma City proper, other large employers within the MSA region include: Tinker Air Force Base (27,000); University of Oklahoma (11,900); University of Central Oklahoma (2,900); and Norman Regional Hospital (2,800)."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__619265_45326||1||For \"The Bag or the Bat\", identify the following: part of the series.||w087437,w072394,w089575",
+    "question_id": "2hop__619265_45326",
+    "hop": 1,
+    "question": "For \"The Bag or the Bat\", identify the following: part of the series.",
+    "passages": [
+      {
+        "title": "The Bag or the Bat",
+        "text": "\"The Bag or the Bat\" is the pilot episode of the Showtime original series \"Ray Donovan\", and premiered on June 30, 2013. The series premiere was directed by Allen Coulter and written by series creator Ann Biderman. Prior to the premiere television airing, the episode was uploaded to YouTube by Showtime and was previewed over 150,000 times."
+      },
+      {
+        "title": "Casey at the Bat",
+        "text": "A baseball team from the fictional town of ``Mudville ''(implied to be the home team) is losing by two runs in its last inning. Both the team and its fans, a crowd of 5,000, believe they can win if Casey, Mudville's star player, gets to bat. However, Casey is scheduled to be the fifth batter of the inning, and the first two batters (Cooney and Barrows) fail to get on base. The next two batters (Flynn and Jimmy Blake) are perceived to be weak hitters with little chance of reaching base to allow Casey a chance to bat."
+      },
+      {
+        "title": "The Following",
+        "text": "The Following is an American crime thriller television series created by Kevin Williamson, and jointly produced by Outerbanks Entertainment and Warner Bros. Television."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__619265_45326||2||number of episodes in The Bag or the Bat season 5||w091205,w081279,w089307",
+    "question_id": "2hop__619265_45326",
+    "hop": 2,
+    "question": "number of episodes in The Bag or the Bat season 5",
+    "passages": [
+      {
+        "title": "List of Orange Is the New Black episodes",
+        "text": "As of June 9, 2017, 65 episodes of Orange Is the New Black have been released, concluding the fifth season. Ten of the thirteen episodes of the fifth season were leaked online by hackers prior to its scheduled premiere date."
+      },
+      {
+        "title": "List of Arrow episodes",
+        "text": "The fifth season debuted on October 5, 2016. On January 8, 2017, The CW renewed the series for a sixth season, which is scheduled to debut on October 12, 2017. As of May 24, 2017, 115 episodes of Arrow have aired, concluding the fifth season."
+      },
+      {
+        "title": "Arrested Development (season 5)",
+        "text": "The fifth season of the television comedy series Arrested Development premiered on Netflix on May 29, 2018. The season will consist of 16 episodes, split into two eight - episode parts; with the second half premiering later in 2018. This is the second revival season after the series was canceled by Fox in 2006; the fourth season premiered in 2013."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__13592_49388||1||What titles did Barcelona win in 1948 and 1949?||w087808,w091171,w091165",
+    "question_id": "2hop__13592_49388",
+    "hop": 1,
+    "question": "What titles did Barcelona win in 1948 and 1949?",
+    "passages": [
+      {
+        "title": "FC Barcelona",
+        "text": "After the construction was complete there was no further room for expansion at Les Corts. Back-to-back La Liga titles in 1948 and 1949 and the signing of L\u00e1szl\u00f3 Kubala in June 1950, who would later go on to score 196 goals in 256 matches, drew larger crowds to the games. The club began to make plans for a new stadium. The building of Camp Nou commenced on 28 March 1954, before a crowd of 60,000 Bar\u00e7a fans. The first stone of the future stadium was laid in place under the auspices of Governor Felipe Acedo Colunga and with the blessing of Archbishop of Barcelona Gregorio Modrego. Construction took three years and ended on 24 September 1957 with a final cost of 288 million pesetas, 336% over budget."
+      },
+      {
+        "title": "FC Barcelona",
+        "text": "Barcelona is one of three founding members of the Primera Divisi\u00f3n that have never been relegated from the top division, along with Athletic Bilbao and Real Madrid. In 2009, Barcelona became the first Spanish club to win the continental treble consisting of La Liga, Copa del Rey, and the UEFA Champions League, and also became the first football club to win six out of six competitions in a single year, completing the sextuple in also winning the Spanish Super Cup, UEFA Super Cup and FIFA Club World Cup. In 2011, the club became European champions again and won five trophies. This Barcelona team, which reached a record six consecutive Champions League semi-finals and won 14 trophies in just four years under Pep Guardiola, is considered by some in the sport to be the greatest team of all time. In June 2015, Barcelona became the first European club in history to achieve the continental treble twice."
+      },
+      {
+        "title": "FC Barcelona",
+        "text": "Barcelona is the only European club to have played continental football every season since 1955, and one of three clubs to have never been relegated from La Liga, along with Athletic Bilbao and Real Madrid. In 2009, Barcelona became the first club in Spain to win the treble consisting of La Liga, Copa del Rey, and the Champions League. That same year, it also became the first football club ever to win six out of six competitions in a single year, thus completing the sextuple, comprising the aforementioned treble and the Spanish Super Cup, UEFA Super Cup and FIFA Club World Cup. In the 2014\u201315 season, Barcelona won another historic treble, making them the first club in European football to win the treble twice."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__20268_42014||1||Which government enacted the Directory of Public Worship teachings into law?||w003856,w023221,w093059",
+    "question_id": "2hop__20268_42014",
+    "hop": 1,
+    "question": "Which government enacted the Directory of Public Worship teachings into law?",
+    "passages": [
+      {
+        "title": "Presbyterianism",
+        "text": "Presbyterian denominations that trace their heritage to the British Isles usually organise their church services inspired by the principles in the Directory of Public Worship, developed by the Westminster Assembly in the 1640s. This directory documented Reformed worship practices and theology adopted and developed over the preceding century by British Puritans, initially guided by John Calvin and John Knox. It was enacted as law by the Scottish Parliament, and became one of the foundational documents of Presbyterian church legislation elsewhere."
+      },
+      {
+        "title": "Separation of church and state in the United States",
+        "text": "In 1962, the Supreme Court addressed the issue of officially-sponsored prayer or religious recitations in public schools. In Engel v. Vitale, 370 U.S. 421 (1962), the Court, by a vote of 6-1, determined it unconstitutional for state officials to compose an official school prayer and require its recitation in public schools, even when the prayer is non-denominational and students may excuse themselves from participation. (The prayer required by the New York State Board of Regents prior to the Court's decision consisted of: \"Almighty God, we acknowledge our dependence upon Thee, and we beg Thy blessings upon us, our parents, our teachers, and our country. Amen.\") As the Court stated:"
+      },
+      {
+        "title": "Separation of church and state in the United States",
+        "text": "The incorporation of the First Amendment establishment clause in the landmark case of Everson v. Board of Education has impacted the subsequent interpretation of the separation of church and state in regard to the state governments. Although upholding the state law in that case, which provided for public busing to private religious schools, the Supreme Court held that the First Amendment establishment clause was fully applicable to the state governments. A more recent case involving the application of this principle against the states was Board of Education of Kiryas Joel Village School District v. Grumet (1994)."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__20268_42014||2||How many members in the seats of Scottish Parliament are members of the Scottish Government?||w094826,w094832,w092140",
+    "question_id": "2hop__20268_42014",
+    "hop": 2,
+    "question": "How many members in the seats of Scottish Parliament are members of the Scottish Government?",
+    "passages": [
+      {
+        "title": "Scottish Parliament",
+        "text": "The debating chamber of the Scottish Parliament has seating arranged in a hemicycle, which reflects the desire to encourage consensus amongst elected members. There are 131 seats in the debating chamber. Of the total 131 seats, 129 are occupied by the Parliament's elected MSPs and 2 are seats for the Scottish Law Officers \u2013 the Lord Advocate and the Solicitor General for Scotland, who are not elected members of the Parliament but are members of the Scottish Government. As such the Law Officers may attend and speak in the plenary meetings of the Parliament but, as they are not elected MSPs, cannot vote. Members are able to sit anywhere in the debating chamber, but typically sit in their party groupings. The First Minister, Scottish cabinet ministers and Law officers sit in the front row, in the middle section of the chamber. The largest party in the Parliament sits in the middle of the semicircle, with opposing parties on either side. The Presiding Officer, parliamentary clerks and officials sit opposite members at the front of the debating chamber."
+      },
+      {
+        "title": "Parliament",
+        "text": "In the United Kingdom, Parliament consists of the House of Commons, the House of Lords, and the Monarch. The House of Commons is composed of 650 (soon to be 600) members who are directly elected by British citizens to represent single - member constituencies. The leader of a Party that wins more than half the seats, or less than half but is able to gain the support of smaller parties to achieve a majority in the house is invited by the Monarch to form a government. The House of Lords is a body of long - serving, unelected members: Lords Temporal - 92 of whom inherit their titles (and of whom 90 are elected internally by members of the House to lifetime seats), 588 of whom have been appointed to lifetime seats, and Lords Spiritual - 26 bishops, who are part of the house while they remain in office."
+      },
+      {
+        "title": "Scottish Parliament",
+        "text": "The election produced a majority SNP government, making this the first time in the Scottish Parliament where a party has commanded a parliamentary majority. The SNP took 16 seats from Labour, with many of their key figures not returned to parliament, although Labour leader Iain Gray retained East Lothian by 151 votes. The SNP took a further eight seats from the Liberal Democrats and one seat from the Conservatives. The SNP overall majority meant that there was sufficient support in the Scottish Parliament to hold a referendum on Scottish independence."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__494659_5385||1||For \"Julian P. Kanter Political Commercial Archive\", identify the following: part of.||w093909,w093906,w003884",
+    "question_id": "2hop__494659_5385",
+    "hop": 1,
+    "question": "For \"Julian P. Kanter Political Commercial Archive\", identify the following: part of.",
+    "passages": [
+      {
+        "title": "Julian P. Kanter Political Commercial Archive",
+        "text": "The Julian P. Kanter Political Commercial Archive at the University of Oklahoma is a depository for political television and radio commercials. The purpose of the archive is to preserve these materials while making them available for research. The Julian P. Kanter Political Commercial Archive has been designated an official project by Save America's Treasures."
+      },
+      {
+        "title": "Ron Kanter",
+        "text": "Ronald M. Kanter (born February 25, 1948) is a former politician in Ontario, Canada. He served in the Legislative Assembly of Ontario as a Liberal from 1987 to 1990."
+      },
+      {
+        "title": "Political corruption",
+        "text": "Recent research supports Jefferson's claim. Brunetti and Weder found \"evidence of a significant relationship between more press freedom and less corruption in a large cross-section of countries.\" They also presented \"evidence which suggests that the direction of causation runs from higher press freedom to lower corruption.\" Adser\u00e0, Boix, and Payne found that increases in newspaper readership led to increased political accountability and lower corruption in data from roughly 100 countries and from different states in the US."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__494659_5385||2||How many people work in University of Oklahoma ?||w056721,w056562,w024045",
+    "question_id": "2hop__494659_5385",
+    "hop": 2,
+    "question": "How many people work in University of Oklahoma ?",
+    "passages": [
+      {
+        "title": "Oklahoma",
+        "text": "Oklahoma had 598 incorporated places in 2010, including four cities over 100,000 in population and 43 over 10,000. Two of the fifty largest cities in the United States are located in Oklahoma, Oklahoma City and Tulsa, and 65 percent of Oklahomans live within their metropolitan areas, or spheres of economic and social influence defined by the United States Census Bureau as a metropolitan statistical area. Oklahoma City, the state's capital and largest city, had the largest metropolitan area in the state in 2010, with 1,252,987 people, and the metropolitan area of Tulsa had 937,478 residents. Between 2000 and 2010, the cities that led the state in population growth were Blanchard (172.4%), Elgin (78.2%), Jenks (77.0%), Piedmont (56.7%), Bixby (56.6%), and Owasso (56.3%)."
+      },
+      {
+        "title": "Oklahoma City",
+        "text": "As of the 2010 census, there were 579,999 people, 230,233 households, and 144,120 families residing in the city. The population density was 956.4 inhabitants per square mile (321.9/km\u00b2). There were 256,930 housing units at an average density of 375.9 per square mile (145.1/km\u00b2)."
+      },
+      {
+        "title": "Oklahoma",
+        "text": "With an educational system made up of public school districts and independent private institutions, Oklahoma had 638,817 students enrolled in 1,845 public primary, secondary, and vocational schools in 533 school districts as of 2008[update]. Oklahoma has the highest enrollment of Native American students in the nation with 126,078 students in the 2009-10 school year. Ranked near the bottom of states in expenditures per student, Oklahoma spent $7,755 for each student in 2008, 47th in the nation, though its growth of total education expenditures between 1992 and 2002 ranked 22nd."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__494659_5385||2||How many people work in University of Oklahoma ?||w089311,w046941,w024045",
+    "question_id": "2hop__494659_5385",
+    "hop": 2,
+    "question": "How many people work in University of Oklahoma ?",
+    "passages": [
+      {
+        "title": "Oklahoma City",
+        "text": "The University of Oklahoma has several institutions of higher learning in the city and metropolitan area, with OU Medicine and the University of Oklahoma Health Sciences Center campuses located east of downtown in the Oklahoma Health Center district, and the main campus located to the south in the suburb of Norman. The OU Medicine hosting the state's only Level-One trauma center. OU Health Sciences Center is one of the nation's largest independent medical centers, employing more than 12,000 people. OU is one of only four major universities in the nation to operate six medical schools.[clarification needed]"
+      },
+      {
+        "title": "Oklahoma City",
+        "text": "While not in Oklahoma City proper, other large employers within the MSA region include: Tinker Air Force Base (27,000); University of Oklahoma (11,900); University of Central Oklahoma (2,900); and Norman Regional Hospital (2,800)."
+      },
+      {
+        "title": "Oklahoma",
+        "text": "With an educational system made up of public school districts and independent private institutions, Oklahoma had 638,817 students enrolled in 1,845 public primary, secondary, and vocational schools in 533 school districts as of 2008[update]. Oklahoma has the highest enrollment of Native American students in the nation with 126,078 students in the 2009-10 school year. Ranked near the bottom of states in expenditures per student, Oklahoma spent $7,755 for each student in 2008, 47th in the nation, though its growth of total education expenditures between 1992 and 2002 ranked 22nd."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__47712_25719||1||where were the celts said to have migrated from||w068459,w068460,w015059",
+    "question_id": "2hop__47712_25719",
+    "hop": 1,
+    "question": "where were the celts said to have migrated from",
+    "passages": [
+      {
+        "title": "Celts",
+        "text": "The history of pre-Celtic Europe and the exact relationship between ethnic, linguistic and cultural factors in the Celtic world remains uncertain and controversial. The exact geographic spread of the ancient Celts is disputed; in particular, the ways in which the Iron Age inhabitants of Great Britain and Ireland should be regarded as Celts have become a subject of controversy. According to one theory, the common root of the Celtic languages, the Proto - Celtic language, arose in the Late Bronze Age Urnfield culture of Central Europe, which flourished from around 1200 BC. According to a theory proposed in the 19th century, the first people to adopt cultural characteristics regarded as Celtic were the people of the Iron Age Hallstatt culture in central Europe (c. 800 -- 450 BC), named for the rich grave finds in Hallstatt, Austria. Thus this area is sometimes called the ``Celtic homeland ''. By or during the later La T\u00e8ne period (c. 450 BC up to the Roman conquest), this Celtic culture was supposed to have expanded by trans - cultural diffusion or migration to the British Isles (Insular Celts), France and the Low Countries (Gauls), Bohemia, Poland and much of Central Europe, the Iberian Peninsula (Celtiberians, Celtici, Lusitanians and Gallaeci) and northern Italy (Golasecca culture and Cisalpine Gauls) and, following the Celtic settlement of Eastern Europe beginning in 279 BC, as far east as central Anatolia (Galatians) in modern - day Turkey."
+      },
+      {
+        "title": "Celts",
+        "text": "The history of pre-Celtic Europe remains very uncertain. According to one theory, the common root of the Celtic languages, the Proto - Celtic language, arose in the Late Bronze Age Urnfield culture of Central Europe, which flourished from around 1200 BC. In addition, according to a theory proposed in the 19th century, the first people to adopt cultural characteristics regarded as Celtic were the people of the Iron Age Hallstatt culture in central Europe (c. 800 -- 450 BC), named for the rich grave finds in Hallstatt, Austria. Thus this area is sometimes called the ``Celtic homeland ''. By or during the later La T\u00e8ne period (c. 450 BC up to the Roman conquest), this Celtic culture was supposed to have expanded by trans - cultural diffusion or migration to the British Isles (Insular Celts), France and the Low Countries (Gauls), Bohemia, Poland and much of Central Europe, the Iberian Peninsula (Celtiberians, Celtici, Lusitanians and Gallaeci) and northern Italy (Golasecca culture and Cisalpine Gauls) and, following the Celtic settlement of Eastern Europe beginning in 279 BC, as far east as central Anatolia (Galatians) in modern - day Turkey."
+      },
+      {
+        "title": "Slavs",
+        "text": "The Gorals of southern Poland and northern Slovakia are partially descended from Romance-speaking Vlachs who migrated into the region from the 14th to 17th centuries and were absorbed into the local population. The population of Moravian Wallachia also descend of this population."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__47712_25719||2||At the end of which year did Hallstatt culture in central Europe tribes invade the Roman Empire?||w021117,w015814,w012976",
+    "question_id": "2hop__47712_25719",
+    "hop": 2,
+    "question": "At the end of which year did Hallstatt culture in central Europe tribes invade the Roman Empire?",
+    "passages": [
+      {
+        "title": "Holy Roman Empire",
+        "text": "The Holy Roman Empire (; ) was a multi-ethnic complex of territories in Western and Central Europe that developed during the Early Middle Ages and continued until its dissolution in 1806 during the Napoleonic Wars. The largest territory of the empire after 962 was the Kingdom of Germany, though it also came to include the neighboring Kingdom of Bohemia, the Kingdom of Burgundy, the Kingdom of Italy, and numerous other territories."
+      },
+      {
+        "title": "Roman Empire",
+        "text": "The Roman Empire (Latin: Imperium R\u014dm\u0101num, Classical Latin: (\u026am\u02c8p\u025b. ri. \u0169\u02d0 ro\u02d0\u02c8ma\u02d0. n\u0169\u02d0); Koine and Medieval Greek: \u0392\u03b1\u03c3\u03b9\u03bb\u03b5\u03af\u03b1 \u03c4\u1ff6\u03bd \u1fec\u03c9\u03bc\u03b1\u03af\u03c9\u03bd, tr. Basileia t\u014dn Rh\u014dmai\u014dn) was the post-Roman Republic period of the ancient Roman civilization, with a government headed by emperors and large territorial holdings around the Mediterranean Sea in Europe, Africa and Asia. The city of Rome was the largest city in the world c. 100 BC -- c. AD 400, with Constantinople (New Rome) becoming the largest around AD 500, and the Empire's population grew to an estimated 50 to 90 million inhabitants (roughly 20% of the world's population at the time). The 500 - year - old republic which preceded it had been severely destabilized in a series of civil wars and political conflict, during which Julius Caesar was appointed as perpetual dictator and then assassinated in 44 BC. Civil wars and executions continued, culminating in the victory of Octavian, Caesar's adopted son, over Mark Antony and Cleopatra at the Battle of Actium in 31 BC and the annexation of Egypt. Octavian's power was then unassailable and in 27 BC the Roman Senate formally granted him overarching power and the new title Augustus, effectively marking the end of the Roman Republic."
+      },
+      {
+        "title": "Roman Empire",
+        "text": "The Roman Empire was among the most powerful economic, cultural, political and military forces in the world of its time. It was one of the largest empires in world history. At its height under Trajan, it covered 5 million square kilometres. It held sway over an estimated 70 million people, at that time 21% of the world's entire population. The longevity and vast extent of the empire ensured the lasting influence of Latin and Greek language, culture, religion, inventions, architecture, philosophy, law and forms of government on the empire's descendants. Throughout the European medieval period, attempts were even made to establish successors to the Roman Empire, including the Empire of Romania, a Crusader state; and the Holy Roman Empire. By means of European colonialism following the Renaissance, and their descendant states, Greco - Roman and Judaeo - Christian culture was exported on a worldwide scale, playing a crucial role in the development of the modern world."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__47712_25719||2||At the end of which year did Hallstatt culture in central Europe tribes invade the Roman Empire?||w068460,w068459,w021117",
+    "question_id": "2hop__47712_25719",
+    "hop": 2,
+    "question": "At the end of which year did Hallstatt culture in central Europe tribes invade the Roman Empire?",
+    "passages": [
+      {
+        "title": "Celts",
+        "text": "The history of pre-Celtic Europe remains very uncertain. According to one theory, the common root of the Celtic languages, the Proto - Celtic language, arose in the Late Bronze Age Urnfield culture of Central Europe, which flourished from around 1200 BC. In addition, according to a theory proposed in the 19th century, the first people to adopt cultural characteristics regarded as Celtic were the people of the Iron Age Hallstatt culture in central Europe (c. 800 -- 450 BC), named for the rich grave finds in Hallstatt, Austria. Thus this area is sometimes called the ``Celtic homeland ''. By or during the later La T\u00e8ne period (c. 450 BC up to the Roman conquest), this Celtic culture was supposed to have expanded by trans - cultural diffusion or migration to the British Isles (Insular Celts), France and the Low Countries (Gauls), Bohemia, Poland and much of Central Europe, the Iberian Peninsula (Celtiberians, Celtici, Lusitanians and Gallaeci) and northern Italy (Golasecca culture and Cisalpine Gauls) and, following the Celtic settlement of Eastern Europe beginning in 279 BC, as far east as central Anatolia (Galatians) in modern - day Turkey."
+      },
+      {
+        "title": "Celts",
+        "text": "The history of pre-Celtic Europe and the exact relationship between ethnic, linguistic and cultural factors in the Celtic world remains uncertain and controversial. The exact geographic spread of the ancient Celts is disputed; in particular, the ways in which the Iron Age inhabitants of Great Britain and Ireland should be regarded as Celts have become a subject of controversy. According to one theory, the common root of the Celtic languages, the Proto - Celtic language, arose in the Late Bronze Age Urnfield culture of Central Europe, which flourished from around 1200 BC. According to a theory proposed in the 19th century, the first people to adopt cultural characteristics regarded as Celtic were the people of the Iron Age Hallstatt culture in central Europe (c. 800 -- 450 BC), named for the rich grave finds in Hallstatt, Austria. Thus this area is sometimes called the ``Celtic homeland ''. By or during the later La T\u00e8ne period (c. 450 BC up to the Roman conquest), this Celtic culture was supposed to have expanded by trans - cultural diffusion or migration to the British Isles (Insular Celts), France and the Low Countries (Gauls), Bohemia, Poland and much of Central Europe, the Iberian Peninsula (Celtiberians, Celtici, Lusitanians and Gallaeci) and northern Italy (Golasecca culture and Cisalpine Gauls) and, following the Celtic settlement of Eastern Europe beginning in 279 BC, as far east as central Anatolia (Galatians) in modern - day Turkey."
+      },
+      {
+        "title": "Holy Roman Empire",
+        "text": "The Holy Roman Empire (; ) was a multi-ethnic complex of territories in Western and Central Europe that developed during the Early Middle Ages and continued until its dissolution in 1806 during the Napoleonic Wars. The largest territory of the empire after 962 was the Kingdom of Germany, though it also came to include the neighboring Kingdom of Bohemia, the Kingdom of Burgundy, the Kingdom of Italy, and numerous other territories."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__754753_57816||1||For \"Carlos Alvarez\", identify the following: employer.||w089250,w082698,w083672",
+    "question_id": "2hop__754753_57816",
+    "hop": 1,
+    "question": "For \"Carlos Alvarez\", identify the following: employer.",
+    "passages": [
+      {
+        "title": "Carlos Alvarez (professor)",
+        "text": "Carlos Manuel Alvarez (born 1944) is an associate professor of educational leadership and policy studies at Florida International University who, along with his second wife Elsa, was charged in January 2006 with treason."
+      },
+      {
+        "title": "Aroldis Chapman",
+        "text": "Albert\u00edn Aroldis Chapman de la Cruz (Spanish: (a\u02c8\u027eoldis \u02c8t\u0283apman); born February 28, 1988) is a Cuban - American professional baseball pitcher for the New York Yankees of Major League Baseball (MLB). He previously played in MLB for the Cincinnati Reds and Chicago Cubs and in the Cuban National Series for Holgu\u00edn. Chapman bats and throws left - handed, and is nicknamed the Cuban Missile or the Cuban Flame Thrower"
+      },
+      {
+        "title": "Rafael M\u00e1rquez Lugo",
+        "text": "Rafael M\u00e1rquez Lugo (born November 2, 1981 in Mexico City, Mexico) is a retired football forward and current analyst for Fox Sports Mexico. He is known as M\u00e1rquez Lugo in order to differentiate from another football player, Rafael M\u00e1rquez \u00c1lvarez."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__754753_57816||2||Florida International University law school ranking us news||w089240,w089237,w021046",
+    "question_id": "2hop__754753_57816",
+    "hop": 2,
+    "question": "Florida International University law school ranking us news",
+    "passages": [
+      {
+        "title": "Florida International University College of Law",
+        "text": "The 2017 U.S. News & World Report's ``Best Law School Rankings ''ranked the FIU College of Law at 100 in the United States. This represents an increase of more than 51 spots since 2009."
+      },
+      {
+        "title": "Washington University in St. Louis",
+        "text": "In the 2015 US News & World Report America's Best Graduate Schools, the law school is ranked 18th nationally, out of over 180 law schools. In particular, its Clinical Education Program is currently ranked 4th in the nation. This year, the median score placed the average student in the 96th percentile of test takers. The law school offers a full-time day program, beginning in August, for the J.D. degree. The law school is located in a state-of-the-art building, Anheuser-Busch Hall (opened in 1997). The building combines traditional architecture, a five-story open-stacks library, an integration of indoor and outdoor spaces, and the latest wireless and other technologies. National Jurist ranked Washington University 4th among the \"25 Most Wired Law Schools.\""
+      },
+      {
+        "title": "University of North Dakota School of Law",
+        "text": "In its 2015 ranking of American law schools, U.S. News and World Report ranked UND Law 144 out of approximately 194 accredited law schools."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__123509_5385||1||Which college or university is related with Mark F. Green?||w093849,w093855,w089251",
+    "question_id": "2hop__123509_5385",
+    "hop": 1,
+    "question": "Which college or university is related with Mark F. Green?",
+    "passages": [
+      {
+        "title": "Mark F. Green",
+        "text": "Mark F. Green graduated from the University of Oklahoma with a bachelor's degree in finance in 1975 and the OU College of Law with a Juris Doctorate in 1978. After graduating, Green began working as an Assistant US Attorney for the United States District Court for the Eastern District of Oklahoma's U.S. Attorney's Office out of Muskogee, Oklahoma. Green left the office in 1983 to practice law privately in Muskogee. From 1983 to 1991, Green was a partner in the law firm of Green and Green with former U.S. Attorney Robert \"Bruce\" Green. Since 1991, Mark Green has been a sole practitioner handling a wide array of civil and criminal cases."
+      },
+      {
+        "title": "The Green (Dartmouth College)",
+        "text": "The Green (formally the College Green) is a grass-covered field and common space at the center of Dartmouth College, an Ivy League university located in Hanover, New Hampshire, United States. It was among the first parcels of land obtained by the College upon its founding in 1769, and is the only creation of the 18th century remaining at the center of the campus. After being cleared of pine trees, it initially served as a pasture and later as an athletic field for College sporting events. Today, it is a central location for rallies, celebrations, and demonstrations, and serves as a general, all-purpose recreation area. The College describes the Green as \"historic\" and as the \"emotional center\" of the institution."
+      },
+      {
+        "title": "University of Kansas",
+        "text": "The University of Kansas School of Law was the top law school in the state of Kansas, and 68th nationally, according to the 2014 U.S. News & World Report \"Best Graduate Schools\" edition. Classes are held in Green Hall at W 15th St and Burdick Dr, which is named after former dean James Green."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__123509_5385||2||How many people work in University of Oklahoma ?||w056721,w056562,w024045",
+    "question_id": "2hop__123509_5385",
+    "hop": 2,
+    "question": "How many people work in University of Oklahoma ?",
+    "passages": [
+      {
+        "title": "Oklahoma",
+        "text": "Oklahoma had 598 incorporated places in 2010, including four cities over 100,000 in population and 43 over 10,000. Two of the fifty largest cities in the United States are located in Oklahoma, Oklahoma City and Tulsa, and 65 percent of Oklahomans live within their metropolitan areas, or spheres of economic and social influence defined by the United States Census Bureau as a metropolitan statistical area. Oklahoma City, the state's capital and largest city, had the largest metropolitan area in the state in 2010, with 1,252,987 people, and the metropolitan area of Tulsa had 937,478 residents. Between 2000 and 2010, the cities that led the state in population growth were Blanchard (172.4%), Elgin (78.2%), Jenks (77.0%), Piedmont (56.7%), Bixby (56.6%), and Owasso (56.3%)."
+      },
+      {
+        "title": "Oklahoma City",
+        "text": "As of the 2010 census, there were 579,999 people, 230,233 households, and 144,120 families residing in the city. The population density was 956.4 inhabitants per square mile (321.9/km\u00b2). There were 256,930 housing units at an average density of 375.9 per square mile (145.1/km\u00b2)."
+      },
+      {
+        "title": "Oklahoma",
+        "text": "With an educational system made up of public school districts and independent private institutions, Oklahoma had 638,817 students enrolled in 1,845 public primary, secondary, and vocational schools in 533 school districts as of 2008[update]. Oklahoma has the highest enrollment of Native American students in the nation with 126,078 students in the 2009-10 school year. Ranked near the bottom of states in expenditures per student, Oklahoma spent $7,755 for each student in 2008, 47th in the nation, though its growth of total education expenditures between 1992 and 2002 ranked 22nd."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__123509_5385||2||How many people work in University of Oklahoma ?||w089311,w046941,w024045",
+    "question_id": "2hop__123509_5385",
+    "hop": 2,
+    "question": "How many people work in University of Oklahoma ?",
+    "passages": [
+      {
+        "title": "Oklahoma City",
+        "text": "The University of Oklahoma has several institutions of higher learning in the city and metropolitan area, with OU Medicine and the University of Oklahoma Health Sciences Center campuses located east of downtown in the Oklahoma Health Center district, and the main campus located to the south in the suburb of Norman. The OU Medicine hosting the state's only Level-One trauma center. OU Health Sciences Center is one of the nation's largest independent medical centers, employing more than 12,000 people. OU is one of only four major universities in the nation to operate six medical schools.[clarification needed]"
+      },
+      {
+        "title": "Oklahoma City",
+        "text": "While not in Oklahoma City proper, other large employers within the MSA region include: Tinker Air Force Base (27,000); University of Oklahoma (11,900); University of Central Oklahoma (2,900); and Norman Regional Hospital (2,800)."
+      },
+      {
+        "title": "Oklahoma",
+        "text": "With an educational system made up of public school districts and independent private institutions, Oklahoma had 638,817 students enrolled in 1,845 public primary, secondary, and vocational schools in 533 school districts as of 2008[update]. Oklahoma has the highest enrollment of Native American students in the nation with 126,078 students in the 2009-10 school year. Ranked near the bottom of states in expenditures per student, Oklahoma spent $7,755 for each student in 2008, 47th in the nation, though its growth of total education expenditures between 1992 and 2002 ranked 22nd."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__445963_6063||1||For \"Francis Watson\", identify the following: place of birth.||w095326,w095332,w013217",
+    "question_id": "2hop__445963_6063",
+    "hop": 1,
+    "question": "For \"Francis Watson\", identify the following: place of birth.",
+    "passages": [
+      {
+        "title": "Francis Watson (cricketer)",
+        "text": "The son of a clergyman, Watson was born on a ship in the bay at Saint Helena. He grew up in India before his family moved to Tasmania. He moved to New Zealand, where he worked as a schoolteacher, becoming headmaster of the Campbell Street School in Palmerston North."
+      },
+      {
+        "title": "Arthur Christopher Watson",
+        "text": "Arthur Christopher Watson , (2 January 1927 \u2013 7 May 2001) Watson was born in China, and educated at St Catharine's College, Cambridge. He was a British civil servant."
+      },
+      {
+        "title": "Clare Francis",
+        "text": "Francis was born in Thames Ditton in Surrey and spent summer holidays on the Isle of Wight, where she learnt to sail. She was educated at the Royal Ballet School, then gained a degree in Economics at University College London."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__315072_120259||1||For \"Merewalh\", identify the following: country of citizenship.||w002894,w091335,w054424",
+    "question_id": "2hop__315072_120259",
+    "hop": 1,
+    "question": "For \"Merewalh\", identify the following: country of citizenship.",
+    "passages": [
+      {
+        "title": "Myanmar",
+        "text": "The Rohingya people have consistently faced human rights abuses by the Burmese regime that has refused to acknowledge them as Burmese citizens (despite some of them having lived in Burma for over three generations)\u2014the Rohingya have been denied Burmese citizenship since the enactment of a 1982 citizenship law. The law created three categories of citizenship: citizenship, associate citizenship, and naturalised citizenship. Citizenship is given to those who belong to one of the national races such as Kachin, Kayah (Karenni), Karen, Chin, Burman, Mon, Rakhine, Shan, Kaman, or Zerbadee. Associate citizenship is given to those who cannot prove their ancestors settled in Myanmar before 1823, but can prove they have one grandparent, or pre-1823 ancestor, who was a citizen of another country, as well as people who applied for citizenship in 1948 and qualified then by those laws. Naturalized citizenship is only given to those who have at least one parent with one of these types of Burmese citizenship or can provide \"conclusive evidence\" that their parents entered and resided in Burma prior to independence in 1948. The Burmese regime has attempted to forcibly expel Rohingya and bring in non-Rohingyas to replace them\u2014this policy has resulted in the expulsion of approximately half of the 800,000 Rohingya from Burma, while the Rohingya people have been described as \"among the world's least wanted\" and \"one of the world's most persecuted minorities.\" But the origin of \u2018most persecuted minority\u2019 statement is unclear."
+      },
+      {
+        "title": "Idries Shah",
+        "text": "Idries Shah was born in Simla, India, to an Afghan-Indian father, Sirdar Ikbal Ali Shah, a writer and diplomat, and a Scottish mother, Saira Elizabeth Luiza Shah. His family on the paternal side were Musavi Sayyids. Their ancestral home was near the Paghman Gardens of Kabul. His paternal grandfather, Sayed Amjad Ali Shah, was the \"nawab\" of Sardhana in the North-Indian state of Uttar Pradesh, a hereditary title the family had gained thanks to the services an earlier ancestor, Jan-Fishan Khan, had rendered to the British."
+      },
+      {
+        "title": "Dikwal",
+        "text": "Dikwal is a village in Malvan Taluka of district Sindhudurg, Maharashtra, India. It is a cool, quiet and beautiful historical area surrounded by hills on three sides, about from the Arabian Sea. Its total area covered about 560 hectares. The Gawade family settled here from the village of Chowke and prior to that had come from the Gauda district of Karnataka. The local spoken language is Malvani."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__315072_120259||1||For \"Merewalh\", identify the following: country of citizenship.||w090425,w090424,w090420",
+    "question_id": "2hop__315072_120259",
+    "hop": 1,
+    "question": "For \"Merewalh\", identify the following: country of citizenship.",
+    "passages": [
+      {
+        "title": "Mildburh",
+        "text": "Mildburh was a daughter of Merewalh, King of the Mercian sub-kingdom of Magonsaete, and Domne Eafe. She was the older sister of Saint Mildrith and Saint Mildgytha. The three sisters have been likened to the three theological virtues: Milburh to faith, Mildgytha to hope, and Mildrith to charity."
+      },
+      {
+        "title": "Mildrith",
+        "text": "Mildrith was the daughter of King Merewalh of Magonsaete, a sub-kingdom of Mercia, and Domne Eafe (also sometimes named as Saint Eormenburga), herself the great granddaughter of King \u00c6thelberht of Kent, and as such appearing in the so-called Kentish Royal Legend."
+      },
+      {
+        "title": "Mildgyth",
+        "text": "Saint Mildgyth (or Mildgytha) () (died 676) was the youngest daughter of Merewalh, king of Mercia and Saint Eormenburh. She was the youngest sister of Saint Mildburh of Wenlock and Saint Mildrith. The three sisters have been likened to the three theological virtues: Mildburh to faith, Mildgyth to hope, and Mildrith to charity."
+      }
+    ],
+    "reason": "p5_hop1_recovery"
+  },
+  {
+    "context_key": "2hop__315072_120259||2||When was Mercia abolished?||w090403,w003493,w014432",
+    "question_id": "2hop__315072_120259",
+    "hop": 2,
+    "question": "When was Mercia abolished?",
+    "passages": [
+      {
+        "title": "Mercian Supremacy",
+        "text": "The Mercian Supremacy was the period of Anglo-Saxon history between 600 and 900, when the kingdom of Mercia dominated the Anglo-Saxon Heptarchy. Sir Frank Stenton apparently coined the phrase, arguing that Offa of Mercia who ruled 757\u2013796 achieved the unification of England south of the Humber estuary. Scholastic opinion on the relationship between the kingdoms of Wessex and Mercia at this time remains divided."
+      },
+      {
+        "title": "Valencia",
+        "text": "Ferdinand refused and went to Valencia instead of Madrid. Here, on 17 April, General Elio invited the King to reclaim his absolute rights and put his troops at the King's disposition. The king abolished the Constitution of 1812. He followed this act by dissolving the two chambers of the Spanish Parliament on 10 May. Thus began six years (1814\u20131820) of absolutist rule, but the constitution was reinstated during the Trienio Liberal, a period of three years of liberal government in Spain from 1820\u20131823."
+      },
+      {
+        "title": "Abolition of monarchy",
+        "text": "In 1858 the Mughal Empire came to an end after losing a war against Britain, and its Emperor, Bahadur Shah II, lost his throne. Between 1859 and 1861, four monarchies in Southern Europe ceased to exist: Parma, Modena, Tuscany and the Two Sicilies, when they all became part of the new Kingdom of Italy. The Second Mexican Empire collapsed in 1867, and its Emperor, Maximilian I of Mexico, was executed. The Second French Empire came to an end in 1870 after it had lost the war against Prussia, causing Emperor Napoleon III to lose his throne. He was the last monarch of France."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__315072_120259||2||When was Mercia abolished?||w090405,w090403,w035383",
+    "question_id": "2hop__315072_120259",
+    "hop": 2,
+    "question": "When was Mercia abolished?",
+    "passages": [
+      {
+        "title": "Mercia",
+        "text": "When \u00c6thelfl\u00e6d died in 918, \u00c6lfwynn, her daughter by \u00c6thelred, succeeded as 'Second Lady of the Mercians', but within six months Edward had deprived her of all authority in Mercia and taken her into Wessex."
+      },
+      {
+        "title": "Mercian Supremacy",
+        "text": "The Mercian Supremacy was the period of Anglo-Saxon history between 600 and 900, when the kingdom of Mercia dominated the Anglo-Saxon Heptarchy. Sir Frank Stenton apparently coined the phrase, arguing that Offa of Mercia who ruled 757\u2013796 achieved the unification of England south of the Humber estuary. Scholastic opinion on the relationship between the kingdoms of Wessex and Mercia at this time remains divided."
+      },
+      {
+        "title": "Namaland",
+        "text": "Namaland, like other homelands in South West Africa, was abolished in May 1989 at the start of the transition to independence."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__510679_57816||1||For \"Abraham Lavender\", identify the following: employer.||w018320,w007789,w017853",
+    "question_id": "2hop__510679_57816",
+    "hop": 1,
+    "question": "For \"Abraham Lavender\", identify the following: employer.",
+    "passages": [
+      {
+        "title": "Abraham Lavender",
+        "text": "Abraham D. Lavender (born 1940) is a professor of Sociology at Florida International University in Miami, Florida, where his special areas of interest include ethnic relations, Judaica, political sociology, urban sociology, the sociology of sexuality, and social deviance. He is Editor in Chief of the 'Journal of Spanish, Portuguese, and Italian Crypto Jews', and is past president of the Society for Crypto-Judaic Studies. He has previously been a professor of sociology at St. Mary's College in Maryland, and at the University of Miami. He has taught at FIU since 1990."
+      },
+      {
+        "title": "Employer Identification Number",
+        "text": "The Employer Identification Number (EIN), also known as the Federal Employer Identification Number (FEIN) or the Federal Tax Identification Number, is a unique nine - digit number assigned by the Internal Revenue Service (IRS) to business entities operating in the United States for the purposes of identification. When the number is used for identification rather than employment tax reporting, it is usually referred to as a Taxpayer Identification Number (TIN), and when used for the purposes of reporting employment taxes, it is usually referred to as an EIN. These numbers are used for tax administration and must be not used for any other purpose. For example, the EIN should not be used in tax lien auction or sales, lotteries, etc."
+      },
+      {
+        "title": "Denton Offutt",
+        "text": "Denton Offutt was a 19th-century American general store operator who hired future President Abraham Lincoln for his first job as an adult in New Salem, Illinois."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__510679_57816||2||Florida International University law school ranking us news||w089240,w089237,w021046",
+    "question_id": "2hop__510679_57816",
+    "hop": 2,
+    "question": "Florida International University law school ranking us news",
+    "passages": [
+      {
+        "title": "Florida International University College of Law",
+        "text": "The 2017 U.S. News & World Report's ``Best Law School Rankings ''ranked the FIU College of Law at 100 in the United States. This represents an increase of more than 51 spots since 2009."
+      },
+      {
+        "title": "Washington University in St. Louis",
+        "text": "In the 2015 US News & World Report America's Best Graduate Schools, the law school is ranked 18th nationally, out of over 180 law schools. In particular, its Clinical Education Program is currently ranked 4th in the nation. This year, the median score placed the average student in the 96th percentile of test takers. The law school offers a full-time day program, beginning in August, for the J.D. degree. The law school is located in a state-of-the-art building, Anheuser-Busch Hall (opened in 1997). The building combines traditional architecture, a five-story open-stacks library, an integration of indoor and outdoor spaces, and the latest wireless and other technologies. National Jurist ranked Washington University 4th among the \"25 Most Wired Law Schools.\""
+      },
+      {
+        "title": "University of North Dakota School of Law",
+        "text": "In its 2015 ranking of American law schools, U.S. News and World Report ranked UND Law 144 out of approximately 194 accredited law schools."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__669837_31270||1||For \"Felix Ives Batson\", identify the following: place of death.||w096465,w015030,w025128",
+    "question_id": "2hop__669837_31270",
+    "hop": 1,
+    "question": "For \"Felix Ives Batson\", identify the following: place of death.",
+    "passages": [
+      {
+        "title": "Felix Ives Batson",
+        "text": "Born in Dickson County, Tennessee, he later moved to Clarksville, Arkansas and established a law practice. He was admitted to the bar in 1841 and was one of the first attorneys in Johnson County. From 1853 to 1858 he was a circuit judge for the Fourth Judicial Circuit of Arkansas. In 1858 he served as a justice of the Arkansas Supreme Court, a position he resigned in 1860. Batson as a delegate to Arkansas Secession Convention prior to the Civil War in 1861 and voted for secession. During the American Civil War, he represented the First Congressional District of northwest Arkansas in the First Confederate Congress and the Second Confederate Congress House of Representatives. Batson defeated well known Arkansas politician Hugh French Thomason to win election in November 1861."
+      },
+      {
+        "title": "Felix Booth",
+        "text": "Sir Felix Booth, 1st Baronet, FRS (16 July 1780 Clerkenwell \u2013 24 January 1850 Brighton, Sussex) was a wealthy British gin distiller, and promoter of Arctic exploration, with various places in Nunavut, Canada being named after him."
+      },
+      {
+        "title": "Adrien Bertrand",
+        "text": "Adrien Bertrand (4 August 1888, Nyons \u2013 18 November 1917) was a French novelist whose short career was punctuated by a series of striking surrealist anti-war novels, written as Bertrand lay dying from complications involved in a wound he suffered whilst serving with the French Army in the First World War."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__669837_31270||1||For \"Felix Ives Batson\", identify the following: place of death.||w096465,w023605,w003919",
+    "question_id": "2hop__669837_31270",
+    "hop": 1,
+    "question": "For \"Felix Ives Batson\", identify the following: place of death.",
+    "passages": [
+      {
+        "title": "Felix Ives Batson",
+        "text": "Born in Dickson County, Tennessee, he later moved to Clarksville, Arkansas and established a law practice. He was admitted to the bar in 1841 and was one of the first attorneys in Johnson County. From 1853 to 1858 he was a circuit judge for the Fourth Judicial Circuit of Arkansas. In 1858 he served as a justice of the Arkansas Supreme Court, a position he resigned in 1860. Batson as a delegate to Arkansas Secession Convention prior to the Civil War in 1861 and voted for secession. During the American Civil War, he represented the First Congressional District of northwest Arkansas in the First Confederate Congress and the Second Confederate Congress House of Representatives. Batson defeated well known Arkansas politician Hugh French Thomason to win election in November 1861."
+      },
+      {
+        "title": "Alexander Graham Bell",
+        "text": "Bell died of complications arising from diabetes on August 2, 1922, at his private estate, Beinn Bhreagh, Nova Scotia, at age 75. Bell had also been afflicted with pernicious anemia. His last view of the land he had inhabited was by moonlight on his mountain estate at 2:00 a.m.[N 29][N 30] While tending to him after his long illness, Mabel, his wife, whispered, \"Don't leave me.\" By way of reply, Bell traced the sign for \"no\" in the air \u2014and then he died."
+      },
+      {
+        "title": "Pataliputra",
+        "text": "Two important early Buddhist councils are recorded in early Buddhist texts as being held here, the First Buddhist council immediately following the death of the Buddha and the Second Buddhist council in the reign of Ashoka. Jain and Brahmanical sources identify Udayabhadra, son of Ajatashatru, as the king who first established Pataliputra as the capital of Magadha."
+      }
+    ],
+    "reason": "p5_hop1_recovery"
+  },
+  {
+    "context_key": "2hop__445963_6098||1||For \"Francis Watson\", identify the following: place of birth.||w095326,w095332,w013217",
+    "question_id": "2hop__445963_6098",
+    "hop": 1,
+    "question": "For \"Francis Watson\", identify the following: place of birth.",
+    "passages": [
+      {
+        "title": "Francis Watson (cricketer)",
+        "text": "The son of a clergyman, Watson was born on a ship in the bay at Saint Helena. He grew up in India before his family moved to Tasmania. He moved to New Zealand, where he worked as a schoolteacher, becoming headmaster of the Campbell Street School in Palmerston North."
+      },
+      {
+        "title": "Arthur Christopher Watson",
+        "text": "Arthur Christopher Watson , (2 January 1927 \u2013 7 May 2001) Watson was born in China, and educated at St Catharine's College, Cambridge. He was a British civil servant."
+      },
+      {
+        "title": "Clare Francis",
+        "text": "Francis was born in Thames Ditton in Surrey and spent summer holidays on the Isle of Wight, where she learnt to sail. She was educated at the Royal Ballet School, then gained a degree in Economics at University College London."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__813461_31270||1||For \"Mark Day\", identify the following: place of birth.||w047806,w096454,w000347",
+    "question_id": "2hop__813461_31270",
+    "hop": 1,
+    "question": "For \"Mark Day\", identify the following: place of birth.",
+    "passages": [
+      {
+        "title": "Mark Stock",
+        "text": "Mark Stock (August 4, 1951 - March 26, 2014) was born in Frankfurt, Germany in 1951. The son of an Army officer, Stock lived in many states across America before settling in St. Petersburg, Florida. He received his Bachelor of Arts Degree from the University of South Florida in Tampa where he studied under Theo Wujcik. Upon graduating in 1976, Stock was hired to work at Gemini G.E.L. in Los Angeles as a lithographer. While there, he printed for notable artists such as Jasper Johns, David Hockney, Robert Rauschenberg, and Roy Lichtenstein before leaving to paint full-time."
+      },
+      {
+        "title": "Mark Day (racing driver)",
+        "text": "Mark Day (born September 21, 1961 in Clarksville, Tennessee) is a former NASCAR driver, racing for a number of years in NASCAR's higher division. In addition, his family currently owns the #05 31-W Racing Chevy in the Busch Series. That team races in that series on a part-time basis and full-time in the ARCA RE/MAX Series."
+      },
+      {
+        "title": "Kenneth Sandford",
+        "text": "Kenneth Sandford was born Kenneth Parkin in Godalming, Surrey and raised in Sheffield, where his father became landlord of a pub. Sandford hoped to be an artist, studying painting at the College of Arts and Crafts in Sheffield, where he won a scholarship to the Royal College of Art in London. After he returned from service in the Royal Air Force during World War II, he attended that college, but he took up singing and became intrigued by the theatre. He began to perform in musicals, concerts and oratorios and switched to opera school. At this time he adopted his mother's maiden name as his professional surname, believing that Parkin \"hardly rang with theatrical overtones.\""
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__813461_31270||2||What distance in miles is Clarksville, Tennessee , TN from Nashville?||w059765,w009972,w096402",
+    "question_id": "2hop__813461_31270",
+    "hop": 2,
+    "question": "What distance in miles is Clarksville, Tennessee , TN from Nashville?",
+    "passages": [
+      {
+        "title": "Clarksville, Arkansas",
+        "text": "Clarksville is a city in Johnson County, Arkansas, United States. As of the 2010 census the population was 9,178, up from 7,719 in 2000. As of 2016, the estimated population was 9,524. The city is the county seat of Johnson County. It is nestled between the Arkansas River and the foothills of the Ozark Mountains, and Interstate 40 and US Highway 64 intersect within the city limits. Clarksville-Johnson County is widely known for its peaches, scenic byways and abundance of natural outdoor recreational activities."
+      },
+      {
+        "title": "Clarksville, Florida",
+        "text": "Clarksville is an unincorporated community in Calhoun County, Florida, United States. The community is located at the intersection of Florida State Road 20 and Florida State Road 73 west of Blountstown. Clarksville has a post office with ZIP code 32430."
+      },
+      {
+        "title": "Nolensville, Tennessee",
+        "text": "Nolensville is a town in Williamson County, Tennessee. The population was 5,861 at the 2010 census. It was established in 1797 by William Nolen, a veteran of the American Revolutionary War. Located in Middle Tennessee, it is about 22 miles southeast of Nashville, Tennessee. The town was re-incorporated in 1996."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__813461_31270||2||What distance in miles is Clarksville, Tennessee , TN from Nashville?||w096403,w096467,w089209",
+    "question_id": "2hop__813461_31270",
+    "hop": 2,
+    "question": "What distance in miles is Clarksville, Tennessee , TN from Nashville?",
+    "passages": [
+      {
+        "title": "Tennessee",
+        "text": "The capital is Nashville, though Knoxville, Kingston, and Murfreesboro have all served as state capitals in the past. Memphis has the largest population of any city in the state. Nashville's 13-county metropolitan area has been the state's largest since c. 1990. Chattanooga and Knoxville, both in the eastern part of the state near the Great Smoky Mountains, each has approximately one-third of the population of Memphis or Nashville. The city of Clarksville is a fifth significant population center, some 45 miles (72 km) northwest of Nashville. Murfreesboro is the sixth-largest city in Tennessee, consisting of some 108,755 residents."
+      },
+      {
+        "title": "Chattanooga, Tennessee",
+        "text": "Chattanooga is a city in the U.S. state of Tennessee, with a population of 177,571 in 2016. The fourth - largest Tennessee city, it is the seat of Hamilton County. Located in southeastern Tennessee, on the Tennessee River, served by multiple railroads and Interstate highways, Chattanooga is a transit hub. Chattanooga lies 120 miles (190 km) northwest of Atlanta, Georgia, 120 miles (190 km) southwest of Knoxville, Tennessee, 135 miles (217 km) southeast of Nashville, Tennessee, 120 miles (190 km) northeast of Huntsville, Alabama, and 148 miles (238 km) northeast of Birmingham, Alabama."
+      },
+      {
+        "title": "Cumberland River",
+        "text": "Although the Cumberland River basin is predominantly rural, there are also some large cities on the river, including Nashville and Clarksville, both in Tennessee. In addition, the river system has been extensively developed for flood control, with major dams impounding both the main stem and many of its important tributaries."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__35566_17873||1||Who did Martha Ann Ricks present the famed Liberian coffee tree to?||w101135,w071750,w091712",
+    "question_id": "2hop__35566_17873",
+    "hop": 1,
+    "question": "Who did Martha Ann Ricks present the famed Liberian coffee tree to?",
+    "passages": [
+      {
+        "title": "Liberia",
+        "text": "Liberia has a long, rich history in textile arts and quilting, as the settlers brought with them their sewing and quilting skills. Liberia hosted National Fairs in 1857 and 1858 in which prizes were awarded for various needle arts. One of the most well-known Liberian quilters was Martha Ann Ricks, who presented a quilt featuring the famed Liberian coffee tree to Queen Victoria in 1892. When President Ellen Johnson Sirleaf moved into the Executive Mansion, she reportedly had a Liberian-made quilt installed in her presidential office."
+      },
+      {
+        "title": "Vicki Funk",
+        "text": "Vicki Ann Funk (born 1947) is a Senior Research Botanist and Curator at the Smithsonian's National Museum of Natural History. She is known for her work on members of the composite family (Asteraceae) including collecting plants in many parts of the world, as well as her synthetic work on phylogenetics and biogeography."
+      },
+      {
+        "title": "Melville J. Herskovits",
+        "text": "Melville Jean Herskovits (September 10, 1895 \u2013 February 25, 1963) was an American anthropologist who helped establish African and African-American studies in American academia. He is known for exploring the cultural continuity from African cultures as expressed in African-American communities. He worked with his wife Frances (Shapiro) Herskovits, also an anthropologist, in the field in South America, the Caribbean and Africa. They jointly wrote several books and monographs together."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__35566_17873||2||What happened to Buckingham after Queen Victoria left?||w009863,w101298,w101034",
+    "question_id": "2hop__35566_17873",
+    "hop": 2,
+    "question": "What happened to Buckingham after Queen Victoria left?",
+    "passages": [
+      {
+        "title": "Buckingham Palace",
+        "text": "Widowed in 1861, the grief-stricken Queen withdrew from public life and left Buckingham Palace to live at Windsor Castle, Balmoral Castle and Osborne House. For many years the palace was seldom used, even neglected. In 1864, a note was found pinned to the fence of Buckingham Palace, saying: \"These commanding premises to be let or sold, in consequence of the late occupant's declining business.\" Eventually, public opinion forced the Queen to return to London, though even then she preferred to live elsewhere whenever possible. Court functions were still held at Windsor Castle, presided over by the sombre Queen habitually dressed in mourning black, while Buckingham Palace remained shuttered for most of the year."
+      },
+      {
+        "title": "Buckingham Palace",
+        "text": "Buckingham Palace finally became the principal royal residence in 1837, on the accession of Queen Victoria, who was the first monarch to reside there; her predecessor William IV had died before its completion. While the state rooms were a riot of gilt and colour, the necessities of the new palace were somewhat less luxurious. For one thing, it was reported the chimneys smoked so much that the fires had to be allowed to die down, and consequently the court shivered in icy magnificence. Ventilation was so bad that the interior smelled, and when a decision was taken to install gas lamps, there was a serious worry about the build-up of gas on the lower floors. It was also said that staff were lax and lazy and the palace was dirty. Following the queen's marriage in 1840, her husband, Prince Albert, concerned himself with a reorganisation of the household offices and staff, and with the design faults of the palace. The problems were all rectified by the close of 1840. However, the builders were to return within the decade."
+      },
+      {
+        "title": "St James's Palace",
+        "text": "George III found St James's increasingly unsuitable. The Tudor palace was regarded as uncomfortable and too cramped for his ever - growing family. In 1762 George purchased Buckingham House -- the predecessor to Buckingham Palace -- for his queen, Charlotte of Mecklenburg - Strelitz The royal family began to spend the majority of their time at Buckingham House, with St James's being used for only the most formal of occasions; thrice - weekly lev\u00e9es and public audiences were still held there. In the late 18th century, George III refurbished the state apartments but neglected the living quarters. Queen Victoria formalised the move in 1837, ending St James's status as the primary residence of the monarch. It was nevertheless where Victoria married her husband, Prince Albert, in 1840, and where, eighteen years later, Victoria and Albert's eldest child, Princess Victoria, married her husband, Prince Frederick of Prussia."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__35566_17873||2||What happened to Buckingham after Queen Victoria left?||w094758,w003422,w101298",
+    "question_id": "2hop__35566_17873",
+    "hop": 2,
+    "question": "What happened to Buckingham after Queen Victoria left?",
+    "passages": [
+      {
+        "title": "Queen Victoria",
+        "text": "Victoria's self-imposed isolation from the public diminished the popularity of the monarchy, and encouraged the growth of the republican movement. She did undertake her official government duties, yet chose to remain secluded in her royal residences\u2014Windsor Castle, Osborne House, and the private estate in Scotland that she and Albert had acquired in 1847, Balmoral Castle. In March 1864, a protester stuck a notice on the railings of Buckingham Palace that announced \"these commanding premises to be let or sold in consequence of the late occupant's declining business\". Her uncle Leopold wrote to her advising her to appear in public. She agreed to visit the gardens of the Royal Horticultural Society at Kensington and take a drive through London in an open carriage."
+      },
+      {
+        "title": "Queen Victoria",
+        "text": "At the time of her accession, the government was led by the Whig prime minister Lord Melbourne, who at once became a powerful influence on the politically inexperienced Queen, who relied on him for advice. Charles Greville supposed that the widowed and childless Melbourne was \"passionately fond of her as he might be of his daughter if he had one\", and Victoria probably saw him as a father figure. Her coronation took place on 28 June 1838 at Westminster Abbey. Over 400,000 visitors came to London for the celebrations. She became the first sovereign to take up residence at Buckingham Palace and inherited the revenues of the duchies of Lancaster and Cornwall as well as being granted a civil list allowance of \u00a3385,000 per year. Financially prudent, she paid off her father's debts."
+      },
+      {
+        "title": "Buckingham Palace",
+        "text": "Buckingham Palace finally became the principal royal residence in 1837, on the accession of Queen Victoria, who was the first monarch to reside there; her predecessor William IV had died before its completion. While the state rooms were a riot of gilt and colour, the necessities of the new palace were somewhat less luxurious. For one thing, it was reported the chimneys smoked so much that the fires had to be allowed to die down, and consequently the court shivered in icy magnificence. Ventilation was so bad that the interior smelled, and when a decision was taken to install gas lamps, there was a serious worry about the build-up of gas on the lower floors. It was also said that staff were lax and lazy and the palace was dirty. Following the queen's marriage in 1840, her husband, Prince Albert, concerned himself with a reorganisation of the household offices and staff, and with the design faults of the palace. The problems were all rectified by the close of 1840. However, the builders were to return within the decade."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__156700_63853||1||What is Kraai River a tributary of?||w095867,w023936,w070818",
+    "question_id": "2hop__156700_63853",
+    "hop": 1,
+    "question": "What is Kraai River a tributary of?",
+    "passages": [
+      {
+        "title": "Kraai River",
+        "text": "The Kraai River originates in the mountains south of Lesotho and flows westward from the confluence of the Bell River and the Sterkspruit at Moshesh's Ford at all the way to Aliwal North, where it joins the Orange River at ."
+      },
+      {
+        "title": "Kizir River",
+        "text": "The Kizir River (\u041a\u0438\u0437\u0438\u0440) is a right tributary of the Kazyr River. It flows for about through the Eastern Sayan Mountains in the Krasnoyarsk Krai of Russia. Its source is located in the Kryzhina Ridge. The river contains many cataracts which make it popular with Siberian rafters. Another tourist attraction is the Kinzelyuk Waterfall, one of the highest in Asia."
+      },
+      {
+        "title": "Red River (British Columbia)",
+        "text": "The Red River is a tributary of the Kechika River in the far north of British Columbia, Canada, flowing east to meet the Kechika from headwaters in the Cassiar Mountains. In its middle reaches it forms the boundary between the Dease Plateau (N) and the Cassiar Mountains (S) and for its final stretch it crosses part of the Liard Plain. It is crossed by an unnamed road about upstream from its confluence with the Kechika, and is just to the north of Aeroplane Lake."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__56806_7298||1||who was the one that got away written about||w029719,w029549,w080418",
+    "question_id": "2hop__56806_7298",
+    "hop": 1,
+    "question": "who was the one that got away written about",
+    "passages": [
+      {
+        "title": "The One That Got Away (Katy Perry song)",
+        "text": "\"The One That Got Away\" is a song by American singer Katy Perry for her third studio album, \"Teenage Dream\" (2010). The song was produced by Dr. Luke and Max Martin, both of whom also co-wrote the song with Perry. The song is a mid-tempo pop ballad about a lost love. It features references to the rock band Radiohead as well as the relationship of Johnny Cash and June Carter Cash to express the strength of the relationship. The song was released in October 2011 by Capitol Records as the album's sixth single."
+      },
+      {
+        "title": "The One That Got Away (Katy Perry song)",
+        "text": "Originally titled ``In Another Life '', the song was produced by Dr. Luke and Max Martin, both of whom co-wrote it with Perry. It is a midtempo pop song positioned on the piece of E major and has a tempo of 134 beats per minute. Joanna Holcombe from Yahoo! Music noted that the song is about first loves. Leah Greenblatt from Entertainment Weekly, said that the song is`` a midtempo ode to a summer - after - high - school love with whom she recalls sharing Mustang makeout sessions to Radiohead '''. Michael Wood from Spin magazine said that the song is one of the album's quieter cuts and that it recall (s) ``Perry's singer - songwriter days at L.A.'s Hotel Caf\u00e9 ''. The song follows the chord progression of E -- G \u266f m -- C \u266f m -- A, and Perry's vocal range spans from B to E. Kitty Empire noticed that Perry's vocal is wistful throughout the song and that the references to June and Johnny Cash were unexpected. Rob Sheffield from Rolling Stone stated that when Perry sings,' I was June, and you were my Johnny Cash, '`` it's understood that she's thinking of the scrubbed - up Hollywood version of June and Johnny, from Walk the Line.'' In 2017, the singer revealed that ``The One That Got Away ''was about Josh Groban."
+      },
+      {
+        "title": "One L",
+        "text": "One L: The Turbulent True Story of a First Year at Harvard Law School is an autobiographical narrative by Scott Turow."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__56806_7298||2||Along with Josh Groban , what notable pop artist started out his career on adult contemporary radio?||w096446,w000214,w088912",
+    "question_id": "2hop__56806_7298",
+    "hop": 2,
+    "question": "Along with Josh Groban , what notable pop artist started out his career on adult contemporary radio?",
+    "passages": [
+      {
+        "title": "Adult contemporary music",
+        "text": "While most artists became established in other formats before moving to adult contemporary, Michael Bubl\u00e9 and Josh Groban started out as AC artists. Throughout this decade, artists such as Nick Lachey, James Blunt, John Mayer, Bruno Mars, Jason Mraz, Kelly Clarkson, Adele, Clay Aiken and Susan Boyle have become successful thanks to a ballad heavy sound. Much as some hot AC and modern rock artists have crossed over into each other, so too has soft AC crossed with country music in this decade. Country musicians such as Faith Hill, Shania Twain, LeAnn Rimes and Carrie Underwood have had success on both charts."
+      },
+      {
+        "title": "Adult contemporary music",
+        "text": "Mainstream AC itself has evolved in a similar fashion over the years; traditional AC artists like Barbra Streisand, the Carpenters, Dionne Warwick, Barry Manilow, John Denver, and Olivia Newton-John found it harder to have major Top 40 hits as the 1980s wore on, and due to the influence of MTV, artists who were staples of the Contemporary Hit Radio format, such as Richard Marx, Michael Jackson, Bonnie Tyler, George Michael, Phil Collins, and Laura Branigan began crossing over to the AC charts with greater frequency. Collins has been described by AllMusic as \"one of the most successful pop and adult contemporary singers of the '80s and beyond\". However, with the combination of MTV and AC radio, adult contemporary appeared harder to define as a genre, with established soft-rock artists of the past still charting pop hits and receiving airplay alongside mainstream radio fare from newer artists at the time."
+      },
+      {
+        "title": "Adult contemporary music",
+        "text": "Artists contributing to this format include mainly soft rock/pop singers such as, Andy Williams, Johnny Mathis, Nana Mouskouri, Celine Dion, Julio Iglesias, Frank Sinatra, Barry Manilow, Engelbert Humperdinck, and Marc Anthony."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__75207_53316||1||where do fuser and alberto meet the indigenous couple who were traveling to look for work||w046547,w062129,w018058",
+    "question_id": "2hop__75207_53316",
+    "hop": 1,
+    "question": "where do fuser and alberto meet the indigenous couple who were traveling to look for work",
+    "passages": [
+      {
+        "title": "Matt Saracen",
+        "text": "Julie visits Matt in Chicago on her way back to college after an incident with her History TA. Even though Julie says that she does not fit in Matt's life anymore, the two quickly resume their relationship. Before Julie leaves, Matt tells her that they will figure out a way to make things work. Matt surprises Julie and his grandmother by returning home for Christmas. He tells Julie that he wants to be with her forever and proposes, in front of the Alamo Freeze. Despite worries from Coach Taylor and Tami, the young couple convinces them that they are making the right choice. In the final moments of the series, which occurs eight months later, the two are shown happily living together in Chicago."
+      },
+      {
+        "title": "The Motorcycle Diaries (film)",
+        "text": "During their expedition, Guevara and Granado encounter the poverty of the indigenous peasants, and the movie assumes a greater seriousness once the men gain a better sense of the disparity between the ``haves ''(to which they belong) and the obviously exploited`` have - nots'' (who make up the majority of those they encounter) by traveling on foot. In Chile, for instance, they encounter a penniless and persecuted couple forced onto the road because of their communist beliefs. In a fire - lit scene, Guevara and Granado ashamedly admit to the couple that they are not out looking for work as well. The duo then accompanies the couple to the Chuquicamata copper mine, where Guevara becomes angry at the treatment of the workers."
+      },
+      {
+        "title": "List of McLeod's Daughters characters",
+        "text": "Tess and Nick eventually rekindle their relationship and get married. Not long after, Nick takes a job on a farm in Argentina, and they leave Drover's. Tess returns after a year, announcing that she's pregnant. While expecting Nick to follow her home shortly, Tess learns that his plane has gone missing and he is assumed dead. Tess begins to mourn him, but Nick is found alive and returns to Drover's. They decide to return to Argentina for another three years, and Tess is not seen on the show again, though she and Nick are referenced by other characters periodically."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__75207_53316||1||where do fuser and alberto meet the indigenous couple who were traveling to look for work||w062129,w046547,w010304",
+    "question_id": "2hop__75207_53316",
+    "hop": 1,
+    "question": "where do fuser and alberto meet the indigenous couple who were traveling to look for work",
+    "passages": [
+      {
+        "title": "The Motorcycle Diaries (film)",
+        "text": "During their expedition, Guevara and Granado encounter the poverty of the indigenous peasants, and the movie assumes a greater seriousness once the men gain a better sense of the disparity between the ``haves ''(to which they belong) and the obviously exploited`` have - nots'' (who make up the majority of those they encounter) by traveling on foot. In Chile, for instance, they encounter a penniless and persecuted couple forced onto the road because of their communist beliefs. In a fire - lit scene, Guevara and Granado ashamedly admit to the couple that they are not out looking for work as well. The duo then accompanies the couple to the Chuquicamata copper mine, where Guevara becomes angry at the treatment of the workers."
+      },
+      {
+        "title": "Matt Saracen",
+        "text": "Julie visits Matt in Chicago on her way back to college after an incident with her History TA. Even though Julie says that she does not fit in Matt's life anymore, the two quickly resume their relationship. Before Julie leaves, Matt tells her that they will figure out a way to make things work. Matt surprises Julie and his grandmother by returning home for Christmas. He tells Julie that he wants to be with her forever and proposes, in front of the Alamo Freeze. Despite worries from Coach Taylor and Tami, the young couple convinces them that they are making the right choice. In the final moments of the series, which occurs eight months later, the two are shown happily living together in Chicago."
+      },
+      {
+        "title": "Indigenous peoples of the Americas",
+        "text": "The \"General Law of Linguistic Rights of the Indigenous Peoples\" grants all indigenous languages spoken in Mexico, regardless of the number of speakers, the same validity as Spanish in all territories in which they are spoken, and indigenous peoples are entitled to request some public services and documents in their native languages. Along with Spanish, the law has granted them \u2014 more than 60 languages \u2014 the status of \"national languages\". The law includes all indigenous languages of the Americas regardless of origin; that is, it includes the indigenous languages of ethnic groups non-native to the territory. As such the National Commission for the Development of Indigenous Peoples recognizes the language of the Kickapoo, who immigrated from the United States, and recognizes the languages of the Guatemalan indigenous refugees. The Mexican government has promoted and established bilingual primary and secondary education in some indigenous rural communities. Nonetheless, of the indigenous peoples in Mexico, only about 67% of them (or 5.4% of the country's population) speak an indigenous language and about a sixth do not speak Spanish (1.2% of the country's population)."
+      }
+    ],
+    "reason": "p5_hop1_recovery"
+  },
+  {
+    "context_key": "2hop__76402_653666||1||who founded the mormon faith in new york||w088103,w088104,w100011",
+    "question_id": "2hop__76402_653666",
+    "hop": 1,
+    "question": "who founded the mormon faith in new york",
+    "passages": [
+      {
+        "title": "History of The Church of Jesus Christ of Latter-day Saints",
+        "text": "The Church of Jesus Christ of Latter - day Saints traces its origins to western New York, where Joseph Smith, founder of the Latter Day Saint movement, was raised. Joseph Smith gained a small following in the late 1820s as he was dictating the Book of Mormon, which he said was a translation of words found on a set of ``golden plates ''that had been buried near his home in western New York by an indigenous American prophet. On April 6, 1830, in western New York, Smith organized the religion's first legal church entity, the Church of Christ. The church rapidly gained a following, who viewed Smith as their prophet. The main body of the church moved first to Kirtland, Ohio in the early 1830s, then to Missouri in 1838, where the 1838 Mormon War with other Missouri settlers ensued, culminating in adherents being expelled from the state under Missouri Executive Order 44 signed by the governor of Missouri. After Missouri, Smith built the city of Nauvoo, Illinois, near which Smith was killed. After Smith's death, a succession crisis ensued, and the majority voted to accept the Quorum of the Twelve, led by Brigham Young, as the church's leading body."
+      },
+      {
+        "title": "Joseph Smith",
+        "text": "Joseph Smith Jr. (December 23, 1805 -- June 27, 1844) was an American religious leader and founder of Mormonism and the Latter Day Saint movement. When he was twenty - four, Smith published the Book of Mormon. By the time of his death fourteen years later, he had attracted tens of thousands of followers and founded a religious culture that continues to the present."
+      },
+      {
+        "title": "The Church of Jesus Christ of Latter-day Saints",
+        "text": "The Church of Jesus Christ of Latter - day Saints (known as the LDS Church or, informally, the Mormon Church) is a Christian restorationist church that is considered by its members to be the restoration of the original church founded by Jesus Christ. The church is headquartered in Salt Lake City, Utah, and has established congregations and built temples worldwide. According to the church, it has over 70,000 missionaries and a membership of nearly 16 million. It is ranked by the National Council of Churches as the fourth - largest Christian denomination in the United States. It is the largest denomination in the Latter Day Saint movement founded by Joseph Smith during the period of religious revival known as the Second Great Awakening."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__76402_653666||2||For \"Joseph Smith\", identify the following: mother.||w088093,w038973,w082135",
+    "question_id": "2hop__76402_653666",
+    "hop": 2,
+    "question": "For \"Joseph Smith\", identify the following: mother.",
+    "passages": [
+      {
+        "title": "History of Joseph Smith by His Mother",
+        "text": "History of Joseph Smith by His Mother is a biography of Joseph Smith, founder of the Latter Day Saint movement, according to his mother, Lucy Mack Smith. It was originally titled Biographical Sketches of Joseph Smith, the Prophet, and His Progenitors for Many Generations and was published by Orson Pratt in Liverpool in 1853."
+      },
+      {
+        "title": "Julia Murdock Smith",
+        "text": "Julia Murdock Smith Dixon Middleton (May 1, 1831 \u2013 September 12, 1880) was an early member of the Latter Day Saint movement and the eldest surviving child and only daughter of Joseph Smith and Emma Hale Smith. She was adopted by the Smiths."
+      },
+      {
+        "title": "Saint Joseph",
+        "text": "Joseph (Hebrew: \u05d9\u05d5\u05b9\u05e1\u05b5\u05e3 \u200e, translit. Yosef; Greek: \u1f38\u03c9\u03c3\u03ae\u03c6, translit. Ios\u00e9ph) is a figure in the Gospels who was married to Mary, Jesus' mother, and, in the Christian tradition, was Jesus's legal father. Joseph is venerated as Saint Joseph in the Catholic Church, Orthodox Church, Oriental Orthodox Church, Anglican Communion, Lutheranism, and Methodism. Some differing views are due to theological interpretations versus historical views."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__591435_51329||1||For \"Knock on Any Door\", identify the following: cast member.||w088532,w065564,w000757",
+    "question_id": "2hop__591435_51329",
+    "hop": 1,
+    "question": "For \"Knock on Any Door\", identify the following: cast member.",
+    "passages": [
+      {
+        "title": "Knock on Any Door",
+        "text": "Knock on Any Door is a 1949 American courtroom trial film noir directed by Nicholas Ray and starring Humphrey Bogart. The picture gave actor John Derek a break in developing his film career and was based on the 1947 novel of the same name by Willard Motley."
+      },
+      {
+        "title": "Knock Knock (2015 film)",
+        "text": "Knock Knock is a 2015 American erotic horror - thriller film directed by Eli Roth, who also co-wrote the script with Guillermo Amoedo and Nicol\u00e1s L\u00f3pez. The film stars Keanu Reeves, Lorenza Izzo, and Ana de Armas. The film was released on October 9, 2015, by Lionsgate Premiere. Knock Knock is a remake of the 1977 film Death Game, which was directed by Peter S. Traynor and starred Sondra Locke and Colleen Camp. All three individuals had a hand in the production of Knock Knock, while Camp also had a cameo in the newer film."
+      },
+      {
+        "title": "The Sign on the Door",
+        "text": "The Sign on the Door is a 1921 American silent drama film starring Norma Talmadge and Lew Cody. The film was directed and written by Herbert Brenon, and based upon the play of the same name by Channing Pollock. A copy of this film is in the Library of Congress film archive."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__591435_51329||2||with what movie did John Derek win his only oscar||w087278,w033804,w096904",
+    "question_id": "2hop__591435_51329",
+    "hop": 2,
+    "question": "with what movie did John Derek win his only oscar",
+    "passages": [
+      {
+        "title": "Prisoner of the Volga",
+        "text": "Prisoner of the Volga is a 1959 adventure film starring John Derek. He plays an officer in the time of the Tsar who is sentenced to Siberia."
+      },
+      {
+        "title": "Academy Award for Best Director",
+        "text": "Wins Director John Ford Frank Capra William Wyler Frank Borzage Clint Eastwood Milo\u0161 Forman Alejandro G. I\u00f1\u00e1rritu Elia Kazan David Lean Ang Lee Frank Lloyd Joseph L. Mankiewicz Leo McCarey Lewis Milestone Steven Spielberg George Stevens Oliver Stone Billy Wilder Robert Wise Fred Zinnemann"
+      },
+      {
+        "title": "Walter Huston",
+        "text": "Huston played Howard in \"The Treasure of the Sierra Madre\" (1948), directed by his son, John Huston. The film was based on B. Traven's novel, which told the story of three gold diggers in 1920s post-revolution Mexico. Walter Huston won the Golden Globe Award and the Academy Award for Best Supporting Actor for the film, while John Huston won the Best Director Academy Award, thus making them the first father and son to win at the same ceremony. His last film was the western \"The Furies\" (1950) with Barbara Stanwyck, where his final lines are \"there will never be another one like me\"."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__591435_51329||2||with what movie did John Derek win his only oscar||w087278,w086594,w012117",
+    "question_id": "2hop__591435_51329",
+    "hop": 2,
+    "question": "with what movie did John Derek win his only oscar",
+    "passages": [
+      {
+        "title": "Prisoner of the Volga",
+        "text": "Prisoner of the Volga is a 1959 adventure film starring John Derek. He plays an officer in the time of the Tsar who is sentenced to Siberia."
+      },
+      {
+        "title": "The Omen",
+        "text": "Released theatrically by 20th Century Fox in June 1976, \"The Omen\" received acclaim from critics and was a commercial success, grossing over $60 million at the box office and becoming one of the highest-grossing films of 1976. The film earned two Oscar nominations, and won for Best Original Score for Jerry Goldsmith, his only Oscar win. A scene from the film appeared at #16 on Bravo's The 100 Scariest Movie Moments. The film spawned a franchise, starting with \"\", released two years later, and followed by a third installment, \"\", in 1981. A remake was released in 2006."
+      },
+      {
+        "title": "Evel Knievel",
+        "text": "Knievel, 29, used his own money to have actor / director John Derek produce a film of the Caesars jump. To keep costs low, Derek employed his then - wife Linda Evans as one of the camera operators. It was Evans who filmed Knievel's famous landing."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__73615_16848||1||who abolished the dual system of government in bengal||w005148,w089901,w034467",
+    "question_id": "2hop__73615_16848",
+    "hop": 1,
+    "question": "who abolished the dual system of government in bengal",
+    "passages": [
+      {
+        "title": "Partition of Bengal (1905)",
+        "text": "Due to these political protests, the two parts of Bengal were reunited on 12 December 1911. A new partition which divided the province on linguistic, rather than religious grounds followed, with the Hindi, Oriya and Assamese areas separated to form separate administrative units: Bihar and Orissa Province was created to the west, and Assam Province to the east. The administrative capital of British India was moved from Calcutta to New Delhi as well."
+      },
+      {
+        "title": "Nawabs of Bengal and Murshidabad",
+        "text": "The break - up of the centralised Mughal empire by 1750, led to the creation of numerous semi-independent kingdoms (all provinces of the former Mughal empire). Nawab Siraj ud - Daulah was defeated by the British forces of Sir Robert Clive in the Battle of Plassey in 1757. Thereafter the Nawab of Bengal became a ``puppet ruler ''depending on military support from British East India company to secure their throne. Siraj - ud - Daulah was replaced by Mir Jaffer. He was personally led to the throne by Robert Clive, after triumph of the British in the battle. He briefly tried to re-assert his power by allying with the Dutch, but this plan was ended by the Battle of Chinsurah. After the defeat at Battle of Buxar and grant of the Diwani (revenue collection) of Bengal by the then Mughal Emperor Shah Alam II, to the British East India Company in August 1765 and the appointment of Warren Hastings by the East India Company as their first Governor General of Bengal in 1773, the Nawabs authority became restricted. By 1773, British East India company asserted much authority and formed the Bengal Presidency over areas ruled by the Nawabs i.e. the Bengal subah, along with some other regions and abolished the system of Dual Government. In 1793 (during Nawab Mubarak ud - Daulah's reign), the Nizamat (military power, civil and criminal justice) was abolished, British East India company thus annexed this former Mughal province as part of their empire and took complete control of the region, and the Nawabs of Bengal became mere pensioners of the British East India Company. All the Diwan offices except the Diwan Ton were also abolished."
+      },
+      {
+        "title": "History of Bangladesh",
+        "text": "Following the decline of the Mughal Empire in the early 1700s, Bengal became a semi-independent state under the Nawabs of Bengal, before it was conquered by the British East India Company at the Battle of Plassey in 1757, directly contributing to the Industrial Revolution in Britain and to deindustrialization and famines in Bengal. The Bengali city of Calcutta served as the capital city of British India up until the early 20th century."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__73615_16848||2||What happened to the assets of Warren Hastings after it was removed from power?||w020652,w095066,w058831",
+    "question_id": "2hop__73615_16848",
+    "hop": 2,
+    "question": "What happened to the assets of Warren Hastings after it was removed from power?",
+    "passages": [
+      {
+        "title": "Warren Hastings",
+        "text": "Warren Hastings (6 December 1732\u00a0\u2013 22 August 1818), an English statesman, was the first Governor of the Presidency of Fort William (Bengal), the head of the Supreme Council of Bengal, and thereby the first \"de facto\" Governor-General of India from 1774 to 1785. In 1787, he was accused of corruption and impeached, but after a long trial, he was acquitted in 1795. He was made a Privy Counsellor in 1814."
+      },
+      {
+        "title": "Impeachment of Warren Hastings",
+        "text": "The impeachment of Warren Hastings was a failed attempt between 1788 and 1795 to impeach the first Governor - General of India in the Parliament of Great Britain. Hastings was accused of misconduct during his time in Calcutta particularly relating to mismanagement and personal corruption. The prosecution was led by Edmund Burke and became a wider debate about the role of the East India Company and the expanding empire in India."
+      },
+      {
+        "title": "Royal Dutch Shell",
+        "text": "Over the course of 2013, the corporation began the sale of its US shale gas assets and cancelled a US$20 billion gas project that was to be constructed in the US state of Louisiana. A new CEO Ben van Beurden was appointed in January 2014, prior to the announcement that the corporation's overall performance in 2013 was 38 per cent lower than 2012\u2014the value of Shell's shares fell by 3 per cent as a result. Following the sale of the majority of its Australian assets in February 2014, the corporation plans to sell a further US$15 billion worth of assets in the period leading up to 2015, with deals announced in Australia, Brazil and Italy."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  }
+]

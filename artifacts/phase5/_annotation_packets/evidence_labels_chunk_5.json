@@ -1,0 +1,466 @@
+[
+  {
+    "context_key": "2hop__132969_417697||2||For \"Mohamed Atta's Nissan\", identify the following: instance of.||w084506,w091424,w028213",
+    "question_id": "2hop__132969_417697",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Mohamed Atta's Nissan passage states that the vehicle is a 2001 Nissan Altima, a blue rental car. That identifies the instance type asked for.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__7906_78851||1||Where was Jim Foster when he came up with the idea for arena football?||w092027,w092030,w002190",
+    "question_id": "2hop__7906_78851",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Arena Football League passage says Jim Foster conceived of indoor football while watching an indoor soccer match at Madison Square Garden in 1981.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__7906_78851||2||which professional sports team would you not see play a home game in Madison Square Garden||w082304,w025915,w003087",
+    "question_id": "2hop__7906_78851",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages name teams that do play at Madison Square Garden, such as the Knicks and Liberty, and say the Nets play at Barclays Center. They never identify a single team that would not play a home game there.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__14121_15463||1||Who initiated a successful price war among PC manufacturers in 1994?||w085892,w006556,w085920",
+    "question_id": "2hop__14121_15463",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Macintosh passage states that Compaq initiated a successful price war in 1994 among PC manufacturers.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__14121_15463||2||What company did Compaq merge with in 2002?||w006556,w014791,w094986",
+    "question_id": "2hop__14121_15463",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Dell passage states that in 2002 Compaq merged with Hewlett Packard.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__554167_451128||1||For \"Victim of Romance\", identify the following: performer.||w084793,w084228,w011120",
+    "question_id": "2hop__554167_451128",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Victim of Romance passage states that the album is Michelle Phillips' first and only solo album, identifying her as the performer.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__554167_451128||2||For \"Michelle Phillips\", identify the following: child.||w084793,w084788,w088400",
+    "question_id": "2hop__554167_451128",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Wilson Phillips passage names Chynna Phillips among the daughters of John and Michelle Phillips, stating a child of Michelle Phillips.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__846388_19320||1||For \"Pedro Ramírez Vázquez\", identify the following: educated at.||w087517,w087529,w076423",
+    "question_id": "2hop__846388_19320",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The Pedro Ramírez Vázquez passage says he founded and served as rector of Universidad Autónoma Metropolitana, was on the UNAM faculty, and received honorary degrees. None of that states where he was educated.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__846388_19320||1||For \"Pedro Ramírez Vázquez\", identify the following: educated at.||w087517,w076423,w087520",
+    "question_id": "2hop__846388_19320",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The Pedro Ramírez Vázquez passage mentions faculty work, honorary degrees, and founding a university, but it does not state an institution where he was educated.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__32541_85460||1||What witness wrote that these people are staunch to the bone and won't quit?||w006972,w018254,w094342",
+    "question_id": "2hop__32541_85460",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The passages discuss The Bone People and Jehovah's Witnesses, but they do not contain the quoted sentence or name a witness who wrote it.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__32541_85460||1||What witness wrote that these people are staunch to the bone and won't quit?||w094565,w071438,w097743",
+    "question_id": "2hop__32541_85460",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The Blitz passage attributes the quote only to an unnamed American witness. An unnamed entity is not enough to establish the answer.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__32541_85460||2||what is the average salary of a working American witness||w068250,w094346,w072344",
+    "question_id": "2hop__32541_85460",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages give congressional salaries, Jehovah's Witnesses membership counts, and construction pay figures. None states the average salary of a working American.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__32541_85460||2||what is the average salary of a working American witness||w020961,w025909,w025910",
+    "question_id": "2hop__32541_85460",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages cover Jehovah's Witnesses abuse cases and sports salary caps. They do not state an average salary for a working American.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__39954_80940||1||Where is it estimated that a hunter spends fifty to one hundred times that of the average ecotourist?||w055066,w029178,w014724",
+    "question_id": "2hop__39954_80940",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Hunting passage states that in Tanzania a safari hunter is estimated to spend fifty to one hundred times that of the average ecotourist.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__39954_80940||2||which is the largest national park in Tanzania||w079861,w088641,w084588",
+    "question_id": "2hop__39954_80940",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Ruaha National Park passage states that Ruaha National Park is the largest national park in Tanzania.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__62951_64006||1||who did the us help with the marshall plan||w045676,w045677,w081414",
+    "question_id": "2hop__62951_64006",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Marshall Plan passages state that the United States gave economic assistance to rebuild Western Europe, and the Aftermath of World War II passage likewise says the funds were for the reconstruction of Western Europe.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__62951_64006||2||as a result of the black death it is estimated that the population of Western Europe was reduced by||w081363,w075310,w075281",
+    "question_id": "2hop__62951_64006",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages give death-rate ranges for Europe as a whole, such as 30% to 65% or 30-60%, and world-population figures. They do not state a reduction specifically for Western Europe.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__620853_22458||1||For \"Haiti national football team\", identify the following: member of.||w096822,w039920,w085052",
+    "question_id": "2hop__620853_22458",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The Alain Gustave passage says he plays for the Haiti national football team, but none of the passages state an organization that the team is a member of.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__620853_22458||2||What does Alain Gustave stand for?||w096822,w037851,w047872",
+    "question_id": "2hop__620853_22458",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The Alain Gustave passage identifies him as a Haitian soccer player. The passages never say that the name is an abbreviation or what it stands for.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__423972_540249||1||For \"Nannina de' Medici\", identify the following: mother.||w011680,w011691,w011684",
+    "question_id": "2hop__423972_540249",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Nannina de' Medici passage states that she was the second daughter of Piero di Cosimo de' Medici and Lucrezia Tornabuoni, naming her mother.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__423972_540249||2||For \"Lucrezia Tornabuoni\", identify the following: child.||w005362,w078322,w011680",
+    "question_id": "2hop__423972_540249",
+    "hop": 2,
+    "label": "ambiguous",
+    "justification": "The Nannina de' Medici passage names Nannina as a daughter of Lucrezia Tornabuoni and also identifies Lorenzo de' Medici as Nannina's brother. More than one child is supported, and the question does not pick a single child.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__46376_158105||1||who's the highest paid person in the world||w095152,w078143,w028579",
+    "question_id": "2hop__46376_158105",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The passages are lists of highest-earning film actors and do not state who the highest paid person in the world is. Salary and total-income figures on those lists also point to different actors.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__46376_158105||1||who's the highest paid person in the world||w023301,w033863,w095152",
+    "question_id": "2hop__46376_158105",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The Forbes passages rank highest-paid athletes, with Cristiano Ronaldo first on that list, while the film-actor list shows higher totals such as Keanu Reeves. Neither list establishes the highest paid person in the world.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__46376_158105||2||Which two features were played up by Cristiano Ronaldo||w007010,w007031,w070288",
+    "question_id": "2hop__46376_158105",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The Cristiano Ronaldo passages list biography, trophies, and scoring records. They do not state any two features that he played up.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__46376_158105||2||Which two features were played up by Cristiano Ronaldo||w007031,w007010,w070288",
+    "question_id": "2hop__46376_158105",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "These Cristiano Ronaldo passages again give career summaries and records, with no statement of two features he played up.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__857585_14251||1||For \"Southern Roses\", identify the following: cast member.||w089506,w039386,w033399",
+    "question_id": "2hop__857585_14251",
+    "hop": 1,
+    "label": "ambiguous",
+    "justification": "The Southern Roses passage says the film stars George Robey, Gina Malo and Chili Bouchier. Three equally supported cast members are named, and the question does not identify one.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__857585_14251||2||What George Robey line is believed to have started the archie nickname?||w002261,w096803,w052447",
+    "question_id": "2hop__857585_14251",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Anti-aircraft warfare passage states that the nickname archie is believed to derive from George Robey's line \"Archibald, certainly not!\"",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__434218_29898||1||For \"Don Newman\", identify the following: employer.||w028393,w096198,w003337",
+    "question_id": "2hop__434218_29898",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The Don Newman passage says his daily politics program is based at the CBC Ottawa bureau, but it never states that CBC or any other organization is his employer.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__434218_29898||2||Which affiliate left CBC Ottawa bureau due to an agreement with CHBC?||w025062,w060417,w092686",
+    "question_id": "2hop__434218_29898",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The CBC Television passage says CFJC-TV disaffiliated from the CBC because of an agreement with CHBC. It does not say that any affiliate left the CBC Ottawa bureau.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__434218_29898||1||For \"Don Newman\", identify the following: employer.||w096198,w007789,w034923",
+    "question_id": "2hop__434218_29898",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The Don Newman passage mentions the CBC Ottawa bureau as the base of his daily politics program, but the employer relation itself is not stated.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__78756_198548||1||who does the voice of smokey the bear||w088260,w088271,w037470",
+    "question_id": "2hop__78756_198548",
+    "hop": 1,
+    "label": "ambiguous",
+    "justification": "The Smokey Bear passage names several voices, including Jackson Weaver as the primary voice until 1992, Jim Cummings, Roger C. Carmel, Jack Angel, George Walsh, Gene Moss, and Sam Elliott in 2008. More than one equally supported voice is stated.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__78756_198548||2||For \"Sam Elliott\", identify the following: spouse.||w088298,w085802,w030770",
+    "question_id": "2hop__78756_198548",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The Sam Elliott biography lists roles and traits but does not name a spouse. The other passages are about unrelated people.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__78756_198548||2||For \"Sam Elliott\", identify the following: spouse.||w088298,w088268,w088291",
+    "question_id": "2hop__78756_198548",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The Sam Elliott passage does not name a spouse. Murder in Texas lists Katharine Ross as a co-star, which does not establish a marriage.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__636597_480615||1||For \"Qiantong\", identify the following: located in the administrative territorial entity.||w085388,w053137,w087723",
+    "question_id": "2hop__636597_480615",
+    "hop": 1,
+    "label": "ambiguous",
+    "justification": "The Qiantong passage says the town is in Ninghai County in eastern Zhejiang province, China. Several administrative entities are stated, and the question does not identify a single level.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__636597_480615||2||For \"Ninghai County\", identify the following: located in the administrative territorial entity.||w002132,w022007,w100187",
+    "question_id": "2hop__636597_480615",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages describe Cangxi County, Nanjiang County, and Piang Luang. None of them locates Ninghai County in an administrative entity.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__636597_480615||2||For \"Ninghai County\", identify the following: located in the administrative territorial entity.||w000740,w000732,w085389",
+    "question_id": "2hop__636597_480615",
+    "hop": 2,
+    "label": "ambiguous",
+    "justification": "The Hu Sanxing passage says Ninghai is the current Ninghai County of Ningbo, Zhejiang Province. Both Ningbo and Zhejiang are stated as containing entities, and the question does not pick one.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__557284_160249||1||For \"Antigone\", identify the following: spouse.||w086936,w050832,w009422",
+    "question_id": "2hop__557284_160249",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The passages discuss Sophocles' Antigone, Honegger's opera, and Basemath. None names a spouse of Antigone.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__557284_160249||1||For \"Antigone\", identify the following: spouse.||w092523,w075223,w086936",
+    "question_id": "2hop__557284_160249",
+    "hop": 1,
+    "label": "ambiguous",
+    "justification": "The Ptolemy passage names Antigone as the first wife of Pyrrhus of Epirus, while the Civil disobedience passage refers to the Theban Antigone of Sophocles. The question and passages do not identify a single Antigone.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__62369_84616||1||who sang moon river in the movie breakfast at tiffany||w091849,w000340,w086548",
+    "question_id": "2hop__62369_84616",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Moon River passages state that the song was originally performed by Audrey Hepburn in Breakfast at Tiffany's and that Holly Golightly, played by Hepburn, sings it in the film.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__62369_84616||2||what did Audrey Hepburn won a tony for||w084668,w091900,w096706",
+    "question_id": "2hop__62369_84616",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The awards passage states that Audrey Hepburn won the 1954 Tony Award for Best Performance by a Leading Actress in a Play in Ondine.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__32887_235620||1||What dynasty can the oldest wooden buildings in China be dated to?||w092541,w092575,w098876",
+    "question_id": "2hop__32887_235620",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Han dynasty passage states that the oldest surviving wooden halls in China date to the Tang dynasty.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__32887_235620||2||For \"Emperor Ai of Tang dynasty\", identify the following: father.||w092546,w086089,w092542",
+    "question_id": "2hop__32887_235620",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Empress He passage states that she was the wife of Emperor Zhaozong of Tang and the mother of Emperor Ai of Tang, identifying Zhaozong as the father.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__32887_235620||1||What dynasty can the oldest wooden buildings in China be dated to?||w092541,w053643,w092575",
+    "question_id": "2hop__32887_235620",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Han dynasty passage states that the oldest surviving wooden halls in China date to the Tang dynasty.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__57638_88526||1||who has the highest point average in nba history||w023489,w023472,w095176",
+    "question_id": "2hop__57638_88526",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The passages give Wilt Chamberlain's single-season points-per-game record and Kobe Bryant's career averages. They do not state who holds the highest career point average in NBA history.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__57638_88526||2||who was picked before Wilt Chamberlain in the nba draft||w029764,w023862,w029769",
+    "question_id": "2hop__57638_88526",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages discuss the 1984 and 2007 drafts and high-school draftees. They do not mention Wilt Chamberlain or who was picked before him.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__57638_88526||1||who has the highest point average in nba history||w023489,w087134,w023298",
+    "question_id": "2hop__57638_88526",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Michael Jordan passage states that he holds the NBA record for highest career regular season scoring average, 30.12 points per game.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__57638_88526||2||who was picked before Wilt Chamberlain in the nba draft||w022338,w095179,w000549",
+    "question_id": "2hop__57638_88526",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages list first overall picks and 2008 draftees, and mention Wilt Chamberlain as a 76ers player. They do not say who was picked before him in the draft.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__88372_83837||1||who sings you can crash my party anytime||w094451,w095571,w017324",
+    "question_id": "2hop__88372_83837",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The Crash My Party passage identifies Luke Bryan's album and title-track single, but it never quotes the line \"you can crash my party anytime\" or states who sings that lyric.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__88372_83837||2||who sings home alone tonight with Luke Bryan||w021893,w094479,w023163",
+    "question_id": "2hop__88372_83837",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Home Alone Tonight passage states that Luke Bryan recorded the song as a duet with Karen Fairchild of Little Big Town.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__195917_575657||1||For \"William W. Blair\", identify the following: place of birth.||w084655,w017760,w010609",
+    "question_id": "2hop__195917_575657",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The William W. Blair passage states that Blair was born in Holley, New York.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__195917_575657||2||For \"Holley, New York\", identify the following: located in the administrative territorial entity.||w084657,w056842,w012380",
+    "question_id": "2hop__195917_575657",
+    "hop": 2,
+    "label": "ambiguous",
+    "justification": "The Holley passage says the village is in the town of Murray in Orleans County, New York, United States. Several administrative entities are stated, and the question does not identify one level.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__310456_846599||1||For \"Tihomir of Serbia\", identify the following: followed by.||w085019,w093756,w053059",
+    "question_id": "2hop__310456_846599",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Stracimir Zavidović passage states that Stefan Nemanja overthrew Tihomir and became ruler of All Serbia, naming the successor who followed him.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__310456_846599||2||For \"Stracimir and Miroslav\", identify the following: child.||w005362,w085019,w042157",
+    "question_id": "2hop__310456_846599",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The Stracimir Zavidović passage discusses Tihomir, Stracimir, and Miroslav as brothers, but it does not name any child of Stracimir and Miroslav.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__310456_846599||1||For \"Tihomir of Serbia\", identify the following: followed by.||w085024,w093756,w085019",
+    "question_id": "2hop__310456_846599",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Stracimir Zavidović passage states that Stefan Nemanja overthrew Tihomir and became ruler of All Serbia, identifying who followed Tihomir.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__310456_846599||2||For \"Stracimir\", identify the following: child.||w048553,w099514,w009646",
+    "question_id": "2hop__310456_846599",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages are about a given name, a violin, and a settlement. None mentions Stracimir or a child of Stracimir.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__310456_846599||2||For \"Stracimir\", identify the following: child.||w085019,w042157,w092996",
+    "question_id": "2hop__310456_846599",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The Stracimir Zavidović passage names Stracimir as a brother of Tihomir and Miroslav, but it does not state any child of Stracimir.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__611538_152907||1||For \"Three Strangers in Rome\", identify the following: cast member.||w093222,w066246,w042955",
+    "question_id": "2hop__611538_152907",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Three Strangers in Rome passage states that the film stars Claudia Cardinale, naming a cast member.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__611538_152907||2||What city is Claudia Cardinale from?||w093198,w093186,w076099",
+    "question_id": "2hop__611538_152907",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Claudia Cardinale passage states that she was born in La Goulette, a neighborhood of Tunis. Tunis is the city named for her birthplace.",
+    "provenance": "coding_agent_provisional"
+  }
+]

@@ -1,0 +1,466 @@
+[
+  {
+    "context_key": "2hop__265989_531490||2||For \"Lawrence Lasker\", identify the following: mother.||w092487,w021938,w018895",
+    "question_id": "2hop__265989_531490",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Lawrence Lasker passage states that he is the son of actress Jane Greer and producer Edward Lasker, which names his mother. The award and Winnifred Huck passages do not name a competing mother.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__265989_531490||2||For \"Lawrence Lasker\", identify the following: mother.||w092487,w045809,w026815",
+    "question_id": "2hop__265989_531490",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Lawrence Lasker passage states that he is the son of actress Jane Greer and producer Edward Lasker. The other passages name mothers of Namie Amuro and Martin Scorsese, not of Lasker.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__481809_184805||1||For \"Tompion\", identify the following: father.||w020937,w072881,w096977",
+    "question_id": "2hop__481809_184805",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Tompion passage states that Tompion was the son of the Hall of Fame horse Tom Fool. The Ignatius and Kampioen passages do not mention Tompion or a father.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__142443_768138||1||What is the name of the performer that released the album Nothin' My Love Can't Fix?||w004107,w030100,w034062",
+    "question_id": "2hop__142443_768138",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Nothin' My Love Can't Fix passage identifies the recording as a single from American actor and singer Joey Lawrence and the first single from his self-titled debut album. The other passages concern Miley Cyrus and Anastacia.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__142443_768138||2||For \"Joey Lawrence\", identify the following: sibling.||w088597,w007649,w088585",
+    "question_id": "2hop__142443_768138",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages mention Joey Potter, a Family Guy sibling episode, and the sitcom Melissa & Joey starring Joey Lawrence, but none names a sibling of Joey Lawrence.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__142443_768138||2||For \"Joey Lawrence\", identify the following: sibling.||w088591,w088585,w093094",
+    "question_id": "2hop__142443_768138",
+    "hop": 2,
+    "label": "ambiguous",
+    "justification": "The Jumping Ship passage states that the film stars brothers Joey Lawrence, Matthew Lawrence, and Andy Lawrence. Two siblings are named, and the question does not identify which sibling is the target.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__28287_89399||1||What do annelids' larvae live like?||w016545,w081312,w013644",
+    "question_id": "2hop__28287_89399",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The first Annelid passage states that fertilized eggs develop into trochophore larvae, which live as plankton. The other Annelid passages discuss ecology and polychaete reproduction without giving a different general answer.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__28287_89399||2||who does plankton 's voice in spongebob squarepants||w087082,w087072,w087084",
+    "question_id": "2hop__28287_89399",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "Both Sponge Out of Water cast lists state that Mr. Lawrence is the voice of Plankton. The season 1 passage lists Mr. Lawrence among the show's voices but does not name a competing Plankton actor.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__158010_58067||1||What is the highest award a citizen without military experiencecan achieve in India?||w086501,w086491,w094328",
+    "question_id": "2hop__158010_58067",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Orders, decorations, and medals of India passage and the Bharat Ratna passage both state that the Bharat Ratna is the highest civilian award of India, open without distinction of occupation. The Ashoka Chakra passage is a military-decoration recipient list.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__158010_58067||2||who was honoured with Bharat Ratna before he became president of india||w086500,w086491,w086501",
+    "question_id": "2hop__158010_58067",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The Bharat Ratna passages name early recipients such as C. Rajagopalachari, Sarvepalli Radhakrishnan, and C.V. Raman, but they never state that any recipient later became president of India.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__158010_58067||2||who was honoured with Bharat Ratna before he became president of india||w085262,w086500,w018884",
+    "question_id": "2hop__158010_58067",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages list Bharat Ratna recipients and describe Jawaharlal Nehru as prime minister, but none states that a named recipient later became president of India.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__73717_653666||1||found gold plates engraved with sacred writings that became the book of mormon||w088111,w028572,w014897",
+    "question_id": "2hop__73717_653666",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Golden plates passages state that Joseph Smith said he found the plates and translated them as the Book of Mormon. The Book of Mormon passage likewise names Joseph Smith as the 1830 publisher.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__73717_653666||2||For \"Joseph Smith\", identify the following: mother.||w088093,w038973,w082135",
+    "question_id": "2hop__73717_653666",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The History of Joseph Smith by His Mother passage identifies the biography as written according to his mother, Lucy Mack Smith. The other passages concern Julia Murdock Smith and Saint Joseph.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__22885_36240||1||What religious scripture can be fit into a large, loose definition of legal literature?||w092360,w092377,w010732",
+    "question_id": "2hop__22885_36240",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Literature passage states that the early parts of the Bible could be seen as legal literature. The church-and-state passages discuss the U.S. Constitution and do not name another religious scripture as legal literature.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__22885_36240||2||What specific part the Bible does this document reference for Mary ?||w046144,w085661,w085639",
+    "question_id": "2hop__22885_36240",
+    "hop": 2,
+    "label": "ambiguous",
+    "justification": "The hop question refers to \"this document\" without naming it, and the Mary passages cite several Bible parts, including Luke 1, Matthew 1, and Numbers and Exodus. The passages do not identify a single document or a single referenced part.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__22885_36240||2||What specific part the Bible does this document reference for Mary ?||w085661,w046144,w046492",
+    "question_id": "2hop__22885_36240",
+    "hop": 2,
+    "label": "ambiguous",
+    "justification": "The hop question does not name \"this document,\" and the Mary passages cite Luke, Matthew, Isaiah 7:14, Numbers, and Exodus. More than one Bible part is stated, so a single target is not identified.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__363214_590899||1||For \"Psycho Donuts\", identify the following: located in the administrative territorial entity.||w090765,w031195,w008138",
+    "question_id": "2hop__363214_590899",
+    "hop": 1,
+    "label": "ambiguous",
+    "justification": "The Psycho Donuts passage states that the shop is in Campbell, California, so both the city and the state are named as locations. The question does not specify which administrative entity is the target.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__363214_590899||2||For \"Campbell, California\", identify the following: located in the administrative territorial entity.||w090766,w052874,w045062",
+    "question_id": "2hop__363214_590899",
+    "hop": 2,
+    "label": "ambiguous",
+    "justification": "The Campbell passage states that Campbell is a city in Santa Clara County, California, and part of Silicon Valley in the San Francisco Bay Area. Several containing entities are stated, and the question does not pick one.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__161915_78851||1||Where was the last place Cream performed?||w000895,w060577,w069297",
+    "question_id": "2hop__161915_78851",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The Eric Clapton passage says Cream reunited at the Royal Albert Hall and later performed at Madison Square Garden, but it never states that either venue was the last place Cream performed. The other passages are unrelated.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__161915_78851||2||which professional sports team would you not see play a home game in Madison Square Garden||w082304,w025915,w003087",
+    "question_id": "2hop__161915_78851",
+    "hop": 2,
+    "label": "ambiguous",
+    "justification": "The passages say the Knicks and Liberty play at Madison Square Garden and that the Nets play at Barclays Center, but they never uniquely identify one professional team that would not play a home game at the Garden.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__71034_343058||1||who sang holding out for a hero in shrek 2||w082203,w016729,w011421",
+    "question_id": "2hop__71034_343058",
+    "hop": 1,
+    "label": "ambiguous",
+    "justification": "The Holding Out for a Hero passage states that Jennifer Saunders recorded the song for Shrek 2 and that Frou Frou also recorded a version for Shrek 2 that appears during the film credits. Two singers are equally stated.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__71034_343058||2||For \"Jennifer Saunders\", identify the following: spouse.||w085249,w086840,w007633",
+    "question_id": "2hop__71034_343058",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The Jennifer Saunders passage lists her birth date and awards but does not name a spouse. Absolutely Fabulous and the This Is Us character list do not supply that relation.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__71034_343058||2||For \"Jennifer Saunders\", identify the following: spouse.||w085249,w034916,w086840",
+    "question_id": "2hop__71034_343058",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "Jennifer Saunders is identified as a comedian and as a writer or star of Jam & Jerusalem and Absolutely Fabulous, but no passage states her spouse.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__20685_712629||1||Who is the British Queen?||w050729,w004755,w004759",
+    "question_id": "2hop__20685_712629",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Elizabeth II passage states that she has been Queen of the United Kingdom since 6 February 1952. The Queen Mother passages say she was queen or queen consort only until 1952 and later died in 2002.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__20685_712629||2||For \"Elizabeth II\", identify the following: spouse.||w004760,w004757,w094770",
+    "question_id": "2hop__20685_712629",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "Both Elizabeth II infobox passages list Spouse Philip, Duke of Edinburgh (m. 1947). The family table names spouses of her children, not a competing spouse of Elizabeth II.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__829358_754719||1||For \"Darley Ramon Torres\", identify the following: place of birth.||w092385,w062235,w018765",
+    "question_id": "2hop__829358_754719",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Darley Ramon Torres passage states that he was born 15 December 1989 in Pedro Leopoldo. The other passages give birthplaces of Diego Torres and Ambrosio Guillen.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__829358_754719||2||For \"Pedro Leopoldo\", identify the following: located in the administrative territorial entity.||w070671,w028471,w062102",
+    "question_id": "2hop__829358_754719",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages describe Granados, Chalatenango, and Aguachica. None of them mentions Pedro Leopoldo or an administrative entity that contains it.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__829358_754719||2||For \"Pedro Leopoldo\", identify the following: located in the administrative territorial entity.||w000740,w092384,w084476",
+    "question_id": "2hop__829358_754719",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Chico Xavier passage states that Xavier was born in the city of Pedro Leopoldo, State of Minas Gerais, which places Pedro Leopoldo in Minas Gerais. The Bogotá and Minsk Region passages are unrelated.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__403580_37168||1||For \"Said Ashour\", identify the following: employer.||w092917,w027742,w093898",
+    "question_id": "2hop__403580_37168",
+    "hop": 1,
+    "label": "ambiguous",
+    "justification": "The Said Ashour passage states that he was a professor at Cairo University and chaired sections at Cairo University, Beirut Arab University, and Kuwait University, and that he taught at Alexandria University. Several employers are named, and the question does not identify one.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__403580_37168||2||According to QS World University Rankings where does Cairo University rank?||w092869,w019293,w007538",
+    "question_id": "2hop__403580_37168",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Egypt passage states that Cairo University is ranked 551-600 according to QS World University Rankings. The London and al-Qarawiyyin passages do not give a competing Cairo University QS rank.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__159215_779396||1||Who wrote about the rioting being a dividing factor within Birmingham?||w085716,w045796,w085715",
+    "question_id": "2hop__159215_779396",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Priestley Riots passage states that industrialist James Watt wrote that the riots divided Birmingham into two parties who hate one another mortally. The other passages concern later riots and do not name a competing writer of that statement.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__159215_779396||2||For \"James Watt\", identify the following: educated at.||w085722,w053814,w041254",
+    "question_id": "2hop__159215_779396",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The James Watt passage says he worked as an instrument maker at the University of Glasgow, which is employment rather than a stated place of education. The other passages discuss steam engines and do not name a school.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__159215_779396||2||For \"James Watt\", identify the following: educated at.||w085722,w018455,w053818",
+    "question_id": "2hop__159215_779396",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The James Watt passage mentions work at the University of Glasgow but does not say he was educated there. The James Jupp education statement is about a different person.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__807257_590611||1||For \"Michael Knight\", identify the following: present in work.||w088250,w020377,w002040",
+    "question_id": "2hop__807257_590611",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Michael Knight passage states that he is the protagonist of the 1980s television series Knight Rider. The other passages concern Christopher Knight and a BBC documentary, not a competing work for Michael Knight.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__144763_599630||1||What is the city of birth of Zhu Qinan?||w012954,w077933,w012951",
+    "question_id": "2hop__144763_599630",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Zhu Qinan passage states that he was born November 15, 1984 in Wenzhou, Zhejiang. The other passages give birthplaces of Qin Shi Huang and Zhu De.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__144763_599630||2||For \"Wenzhou\", identify the following: contains administrative territorial entity.||w053137,w087723,w012145",
+    "question_id": "2hop__144763_599630",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages discuss Fujian, Zhejiang, and Nanjing. None of them names an administrative entity that Wenzhou contains.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__144763_599630||2||For \"Wenzhou\", identify the following: contains administrative territorial entity.||w000740,w096551,w084476",
+    "question_id": "2hop__144763_599630",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The Sanjiang Church passage places a church in Yongjia County near Wenzhou and describes Wenzhou as a port city, but it does not state that Wenzhou contains Yongjia or any other administrative entity.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__223823_29905||1||For \"Canadian Broadcasting Centre\", identify the following: owned by.||w096186,w082107,w092687",
+    "question_id": "2hop__223823_29905",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The passages state owners of CKRD-FM and CKXC-FM and discuss CBC-owned television stations, but none mentions the Canadian Broadcasting Centre or its owner.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__61752_54024||1||who was on the throne when macbeth was written||w011383,w033363,w095730",
+    "question_id": "2hop__61752_54024",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Macbeth play passage states that Shakespeare wrote the play during the reign of James I, who was patron of Shakespeare's company. The Lulach and plot passages concern the historical or fictional Scottish throne, not the time of writing.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__161151_42352||1||Where can bison antiquus be found?||w075267,w085417,w064441",
+    "question_id": "2hop__161151_42352",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The first Bison antiquus passage states that the species lived in North America. The second passage adds midcontinent North America and the La Brea tar pits, which are locations within that stated range.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__161151_42352||1||Where can bison antiquus be found?||w075267,w085417,w061244",
+    "question_id": "2hop__161151_42352",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Bison antiquus passages state that the species lived in North America and became abundant in midcontinent North America. The Cooper Bison Kill Site passage mentions bison hunts but does not name a competing range for Bison antiquus.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__207597_63853||1||For \"Caledon River\", identify the following: mouth of the watercourse.||w090468,w095935,w016510",
+    "question_id": "2hop__207597_63853",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The passages describe the River Plym, the Yukon River, and the Capel River. None of them mentions the Caledon River or its mouth.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__207597_63853||1||For \"Caledon River\", identify the following: mouth of the watercourse.||w020680,w023722,w016510",
+    "question_id": "2hop__207597_63853",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The Orange River passage lists the Caledon River as a right tributary, and the Upper Orange passage includes it among major rivers of that area, but neither names the Caledon River's mouth. Tributary listing is not a stated mouth.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__434218_29905||1||For \"Don Newman\", identify the following: employer.||w028393,w096198,w003337",
+    "question_id": "2hop__434218_29905",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The Don Newman passage says his daily politics program is based at the CBC Ottawa bureau, but it never states that CBC or any other organization is his employer. The other passages are unrelated.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__434218_29905||2||How many of CBC Ottawa bureau 's mandatory transmitters were updated before the deadline?||w092675,w092676,w092679",
+    "question_id": "2hop__434218_29905",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The CBC Television passages give national transmitter and market conversion counts, such as 15 of 28 markets, but they never state how many mandatory transmitters of the CBC Ottawa bureau were updated before the deadline.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__434218_29905||1||For \"Don Newman\", identify the following: employer.||w096198,w007789,w034923",
+    "question_id": "2hop__434218_29905",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The Don Newman passage mentions the CBC Ottawa bureau as the base of his daily politics program, but the employer relation itself is not stated. The other passages concern EINs and a fictional Newman.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__122565_37168||1||What is the name university that educated Mohamed Abu Hamed?||w049185,w007538,w093942",
+    "question_id": "2hop__122565_37168",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Mohamed Abu Hamed passage states that he graduated from the Accounting Department, Faculty of Commerce, Cairo University in 1995. The other passages concern unrelated universities and a different scholar.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__122565_37168||2||According to QS World University Rankings where does Cairo University rank?||w092869,w019293,w007538",
+    "question_id": "2hop__122565_37168",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Egypt passage states that Cairo University is ranked 551-600 according to QS World University Rankings. The other passages do not give a competing Cairo University QS rank.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__124807_135019||1||What is Nephalion's father's name?||w088881,w092496,w087204",
+    "question_id": "2hop__124807_135019",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Nephalion passage states that Nephalion was one of the four sons of Minos. The other passages name fathers of Neoptolemus and Alexios II Komnenos.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__124807_135019||2||Who is Minos 's mother?||w088880,w037268,w004277",
+    "question_id": "2hop__124807_135019",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Minos passage states that Minos was the son of Zeus and Europa, which names Europa as his mother. The other passages concern Mary and Ko Yong-hui.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__124807_135019||1||What is Nephalion's father's name?||w088881,w092496,w086399",
+    "question_id": "2hop__124807_135019",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Nephalion passage states that Nephalion was one of the four sons of Minos. The Neoptolemus and Michael Gerald Ford passages name other people's fathers.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__10122_18974||1||Min dialects are spoken on the border where?||w078002,w010782,w087675",
+    "question_id": "2hop__10122_18974",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The Hokkien passage says Hokkien is a Min Nan group and that other Min dialects exist in Fujian, but none of the passages states a border where Min dialects are spoken.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__10122_18974||1||Min dialects are spoken on the border where?||w070593,w000566,w087675",
+    "question_id": "2hop__10122_18974",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Zhejiang passage states that Min dialects are spoken on the border with Fujian. The Dialect and Hokkien passages do not name a competing border.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__17827_54024||1||Who sold off part of the Crown Freehold?||w095725,w065568,w094753",
+    "question_id": "2hop__17827_54024",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The first Buckingham Palace passage states that James I sold off part of the Crown freehold. The other passages discuss Crownhill Fort and later palace ownership without naming another seller.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__17827_54024||2||who is king James I who translated the bible||w089040,w017351,w006200",
+    "question_id": "2hop__17827_54024",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The King James Version passages state that King James I convened the Hampton Court Conference for a new translation, but they do not identify him beyond that name or state that he personally translated the Bible.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__554145_88622||1||For \"NSA in popular culture\", identify the following: main subject.||w089017,w007146,w003785",
+    "question_id": "2hop__554145_88622",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The National Security Agency in popular culture passage is about the National Security Agency (NSA) and its depictions in spy fiction. The Madonna and Culture passages do not name a competing main subject for that title.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__554145_88622||2||who is the head of NSA||w023900,w079781,w092344",
+    "question_id": "2hop__554145_88622",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages describe the National Security Advisor role without naming an incumbent, name Dan Coats as Director of National Intelligence, and name Jeff Sessions as Attorney General. None states the head of the NSA.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__554145_88622||2||who is the head of NSA||w079781,w023900,w020889",
+    "question_id": "2hop__554145_88622",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages name Dan Coats as Director of National Intelligence and describe the National Security Advisor and Homeland Security secretary posts, but none names the head of the NSA.",
+    "provenance": "coding_agent_provisional"
+  }
+]

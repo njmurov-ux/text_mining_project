@@ -1,0 +1,685 @@
+[
+  {
+    "answer_id": "2hop__157285_556157::insufficient evidence",
+    "question_id": "2hop__157285_556157",
+    "question": "What river is the mouth of the watercourse that turns into the Mtetengwe?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Limpopo River",
+    "answer_aliases": [
+      "Limpopo"
+    ],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__159902_362941::insufficient evidence",
+    "question_id": "2hop__159902_362941",
+    "question": "Where was the person featured on the Chester Arthur coin born?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Mount Laurel Township",
+    "answer_aliases": [],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__159902_362941::Paulsdale",
+    "question_id": "2hop__159902_362941",
+    "question": "Where was the person featured on the Chester Arthur coin born?",
+    "final_answer": "Paulsdale",
+    "reference_answer": "Mount Laurel Township",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__35137_22943::below the Sun",
+    "question_id": "2hop__35137_22943",
+    "question": "Where did the author of The Canon of Medicine think Venus was in relation to the sun?",
+    "final_answer": "below the Sun",
+    "reference_answer": "below the Sun",
+    "answer_aliases": [
+      "the Sun",
+      "Sol",
+      "Sun"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__35137_22943::Ibn S\u012bn\u0101 thought Venus was below the Sun in relation to the Sun.",
+    "question_id": "2hop__35137_22943",
+    "question": "Where did the author of The Canon of Medicine think Venus was in relation to the sun?",
+    "final_answer": "Ibn S\u012bn\u0101 thought Venus was below the Sun in relation to the Sun.",
+    "reference_answer": "below the Sun",
+    "answer_aliases": [
+      "the Sun",
+      "Sol",
+      "Sun"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__35137_22943::insufficient evidence",
+    "question_id": "2hop__35137_22943",
+    "question": "Where did the author of The Canon of Medicine think Venus was in relation to the sun?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "below the Sun",
+    "answer_aliases": [
+      "the Sun",
+      "Sol",
+      "Sun"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__832795_350510::The Jackson 5",
+    "question_id": "2hop__832795_350510",
+    "question": "What group was the performer of Be the One a member of?",
+    "final_answer": "The Jackson 5",
+    "reference_answer": "Jackson 5",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__832795_350510::member of The Jackson 5",
+    "question_id": "2hop__832795_350510",
+    "question": "What group was the performer of Be the One a member of?",
+    "final_answer": "member of The Jackson 5",
+    "reference_answer": "Jackson 5",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__57638_72467::insufficient evidence",
+    "question_id": "2hop__57638_72467",
+    "question": "What team picked the highest point average holder in NBA history in the NBA draft?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Seattle SuperSonics",
+    "answer_aliases": [
+      "Sonics"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__215124_83837::Karen Fairchild",
+    "question_id": "2hop__215124_83837",
+    "question": "Who sings Home Alone Tonight with the Rain is a Good Thing singer?",
+    "final_answer": "Karen Fairchild",
+    "reference_answer": "Karen Fairchild",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__748182_78303::Cordell Walker",
+    "question_id": "2hop__748182_78303",
+    "question": "What was the name of one of Top Dog's cast members in the Walker, Texas Ranger?",
+    "final_answer": "Cordell Walker",
+    "reference_answer": "Cordell Walker",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__373759_136043::insufficient evidence",
+    "question_id": "2hop__373759_136043",
+    "question": "What is the performer of Heartbeat named after?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Natalie Albino",
+    "answer_aliases": [
+      "Nina Sky"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__543853_124498::Louis Chedid",
+    "question_id": "2hop__543853_124498",
+    "question": "Who is the father of the Labo M performer?",
+    "final_answer": "Louis Chedid",
+    "reference_answer": "Louis Chedid",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__65202_712629::insufficient evidence",
+    "question_id": "2hop__65202_712629",
+    "question": "Who is the spouse of the owner of the British Virgin Islands?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Philip Mountbatten",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__532383_768138::Ryder Scanlon",
+    "question_id": "2hop__532383_768138",
+    "question": "Who is the brother of the Nothin' My Love Can't Fix performer?",
+    "final_answer": "Ryder Scanlon",
+    "reference_answer": "Matthew Lawrence",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__532383_768138::Matthew Lawrence",
+    "question_id": "2hop__532383_768138",
+    "question": "Who is the brother of the Nothin' My Love Can't Fix performer?",
+    "final_answer": "Matthew Lawrence",
+    "reference_answer": "Matthew Lawrence",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__307719_121900::Stanford University",
+    "question_id": "2hop__307719_121900",
+    "question": "What college did the 2011 Australian Open - Men's Doubles winner go to?",
+    "final_answer": "Stanford University",
+    "reference_answer": "Stanford University",
+    "answer_aliases": [
+      "Stanford"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__512773_346751::Blaine to the east and Westfield to the north",
+    "question_id": "2hop__512773_346751",
+    "question": "Bancroft's county borders what county?",
+    "final_answer": "Blaine to the east and Westfield to the north",
+    "reference_answer": "Haliburton County",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__42578_55840::Helena Bonham Carter",
+    "question_id": "2hop__42578_55840",
+    "question": "Who played the monarch at the end of WW2 in The King's Speech?",
+    "final_answer": "Helena Bonham Carter",
+    "reference_answer": "Colin Firth",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__42578_55840::Colin Firth",
+    "question_id": "2hop__42578_55840",
+    "question": "Who played the monarch at the end of WW2 in The King's Speech?",
+    "final_answer": "Colin Firth",
+    "reference_answer": "Colin Firth",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__44522_58556::insufficient evidence",
+    "question_id": "2hop__44522_58556",
+    "question": "The food safety system of the agency that has the authority to decide if a drug is marketed otc or prescription is known as?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Food Safety Modernization Act (FSMA)",
+    "answer_aliases": [],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__44522_58556::FSMA",
+    "question_id": "2hop__44522_58556",
+    "question": "The food safety system of the agency that has the authority to decide if a drug is marketed otc or prescription is known as?",
+    "final_answer": "FSMA",
+    "reference_answer": "Food Safety Modernization Act (FSMA)",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__275891_55984::Phil Hanseroth",
+    "question_id": "2hop__275891_55984",
+    "question": "Who wrote the song The Story that is sung by the performer of Rhapsody Originals?",
+    "final_answer": "Phil Hanseroth",
+    "reference_answer": "Phil Hanseroth",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__135822_46621::insufficient evidence",
+    "question_id": "2hop__135822_46621",
+    "question": "When was the star to which Solgr\u00e4nd is named after discovered to be the center of the solar system?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "as early as the 3rd century BC",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__44259_747874::insufficient evidence",
+    "question_id": "2hop__44259_747874",
+    "question": "Who is the sibling of the player who won the 2012 U.S. Open Men's Singles final?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Jamie Murray",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__44259_747874::Jamie Murray",
+    "question_id": "2hop__44259_747874",
+    "question": "Who is the sibling of the player who won the 2012 U.S. Open Men's Singles final?",
+    "final_answer": "Jamie Murray",
+    "reference_answer": "Jamie Murray",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__29339_40482::Edmund Bellinger",
+    "question_id": "2hop__29339_40482",
+    "question": "Who did the Huguenots in the state primary Edwards won outside of Georgia buy land from?",
+    "final_answer": "Edmund Bellinger",
+    "reference_answer": "Edmund Bellinger",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__703493_162341::Academy Award for Best Actor",
+    "question_id": "2hop__703493_162341",
+    "question": "What recognition did the Jack Goes Boating director receive?",
+    "final_answer": "Academy Award for Best Actor",
+    "reference_answer": "nominated for an Academy Award for Best Supporting Actor",
+    "answer_aliases": [
+      "Academy Award for Best Supporting Actor"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__414193_176917::insufficient evidence",
+    "question_id": "2hop__414193_176917",
+    "question": "Who is married to the cast member of Carolina Moon?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Dougray Scott",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__701895_752697::insufficient evidence",
+    "question_id": "2hop__701895_752697",
+    "question": "What administrative territorial entity is the owner of Ciudad Deportiva located?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Tamaulipas",
+    "answer_aliases": [],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__59612_42352::insufficient evidence",
+    "question_id": "2hop__59612_42352",
+    "question": "How many people were in British Colonies where does the london broil cut come from ?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "2 million",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__59612_42352::2 million",
+    "question_id": "2hop__59612_42352",
+    "question": "How many people were in British Colonies where does the london broil cut come from ?",
+    "final_answer": "2 million",
+    "reference_answer": "2 million",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__35418_22458::F\u00e9d\u00e9ration Internationale de Football Association",
+    "question_id": "2hop__35418_22458",
+    "question": "What does the acronym of the organization that said there is no historical connection to association football with any other game outside of Europe stand for?",
+    "final_answer": "F\u00e9d\u00e9ration Internationale de Football Association",
+    "reference_answer": "International Federation of Association Football",
+    "answer_aliases": [
+      "FIFA"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__511296_2684::insufficient evidence",
+    "question_id": "2hop__511296_2684",
+    "question": "What was the name of the law passed by the actor from Terminator?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "\"Donda West Law\"",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__147212_60904::Hollywood Property Investments",
+    "question_id": "2hop__147212_60904",
+    "question": "Who owns the rehabilitation center at the place where Hank Moonjean died?",
+    "final_answer": "Hollywood Property Investments",
+    "reference_answer": "Jack Michel",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__276637_126089::insufficient evidence",
+    "question_id": "2hop__276637_126089",
+    "question": "Who was in charge of the area where Pavilion Welgelegen is located?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Johan Remkes",
+    "answer_aliases": [],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__133241_33564::insufficient evidence",
+    "question_id": "2hop__133241_33564",
+    "question": "In what era was the company known as the manufacturer of Agni-V founded?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "From the 1950s to the 1970s",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__57209_67668::Nightwing / Dick Grayson",
+    "question_id": "2hop__57209_67668",
+    "question": "The actor who plays Barney in \"How I Met Your Mother\" plays what character in Batman Under the Red Hood?",
+    "final_answer": "Nightwing / Dick Grayson",
+    "reference_answer": "Nightwing / Dick Grayson",
+    "answer_aliases": [
+      "Nightwing",
+      "Dick Grayson",
+      "Batman",
+      "Robin"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__85931_108632::insufficient evidence",
+    "question_id": "2hop__85931_108632",
+    "question": "Who created the main character of The Godfather?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Mario Puzo",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__85931_108632::Mario Puzo",
+    "question_id": "2hop__85931_108632",
+    "question": "Who created the main character of The Godfather?",
+    "final_answer": "Mario Puzo",
+    "reference_answer": "Mario Puzo",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__249867_557232::Maricopa County",
+    "question_id": "2hop__249867_557232",
+    "question": "Which country is the Desert Forest Golf Club located in?",
+    "final_answer": "Maricopa County",
+    "reference_answer": "Maricopa County",
+    "answer_aliases": [
+      "Maricopa County, Arizona"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__249867_557232::Maricopa County, Arizona",
+    "question_id": "2hop__249867_557232",
+    "question": "Which country is the Desert Forest Golf Club located in?",
+    "final_answer": "Maricopa County, Arizona",
+    "reference_answer": "Maricopa County",
+    "answer_aliases": [
+      "Maricopa County, Arizona"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__30384_30351::The Austrian government",
+    "question_id": "2hop__30384_30351",
+    "question": "Who did Hay work for after being hired by his other notable influence regarding resource distribution other than Max Weber?",
+    "final_answer": "The Austrian government",
+    "reference_answer": "the Austrian government",
+    "answer_aliases": [
+      "Austria",
+      "AT",
+      "at"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__30384_30351::Austrian government",
+    "question_id": "2hop__30384_30351",
+    "question": "Who did Hay work for after being hired by his other notable influence regarding resource distribution other than Max Weber?",
+    "final_answer": "Austrian government",
+    "reference_answer": "the Austrian government",
+    "answer_aliases": [
+      "Austria",
+      "AT",
+      "at"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__819974_129669::Portugal",
+    "question_id": "2hop__819974_129669",
+    "question": "In which state is P\u00f3voa de Santa Iria's municipality located?",
+    "final_answer": "Portugal",
+    "reference_answer": "Lisbon District",
+    "answer_aliases": [
+      "Lisbon"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__40970_90367::The role of God in crossing the Red Sea was to part the sea with Moses' staff and to close the sea again after the Israelites had crossed, drowning",
+    "question_id": "2hop__40970_90367",
+    "question": "What was the role of God in the Biblical crossing of the sea where herbivorous fishes have been seen feeding on gelatinous zooplankton?",
+    "final_answer": "The role of God in crossing the Red Sea was to part the sea with Moses' staff and to close the sea again after the Israelites had crossed, drowning",
+    "reference_answer": "the Red Sea was parted by God",
+    "answer_aliases": [
+      "The red sea",
+      "Red Sea"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__40970_90367::role of god in crossing Red Sea",
+    "question_id": "2hop__40970_90367",
+    "question": "What was the role of God in the Biblical crossing of the sea where herbivorous fishes have been seen feeding on gelatinous zooplankton?",
+    "final_answer": "role of god in crossing Red Sea",
+    "reference_answer": "the Red Sea was parted by God",
+    "answer_aliases": [
+      "The red sea",
+      "Red Sea"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__678516_179720::insufficient evidence",
+    "question_id": "2hop__678516_179720",
+    "question": "Who was married to the creator of Ruby Loftus Screwing a Breech Ring?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Harold Knight",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__678516_179720::Harold Knight",
+    "question_id": "2hop__678516_179720",
+    "question": "Who was married to the creator of Ruby Loftus Screwing a Breech Ring?",
+    "final_answer": "Harold Knight",
+    "reference_answer": "Harold Knight",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__46862_68042::insufficient evidence",
+    "question_id": "2hop__46862_68042",
+    "question": "When did the political party that favored harsh punishment of southern states after the Civil War, gain control of the House?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "the 2010 election",
+    "answer_aliases": [],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__95970_456836::La Goulette",
+    "question_id": "2hop__95970_456836",
+    "question": "Where was the person who acted in the film Sous les pieds des femmes born?",
+    "final_answer": "La Goulette",
+    "reference_answer": "La Goulette",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__126188_396277::insufficient evidence",
+    "question_id": "2hop__126188_396277",
+    "question": "The author of Abel's Island wrote what 1982 book featuring a mouse-dentist?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Doctor De Soto",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__126188_396277::Shrek!",
+    "question_id": "2hop__126188_396277",
+    "question": "The author of Abel's Island wrote what 1982 book featuring a mouse-dentist?",
+    "final_answer": "Shrek!",
+    "reference_answer": "Doctor De Soto",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__75781_512508::participant in: the Tube Alloys project, the Manhattan Project, the Quebec Agreement, the Trinity nuclear test, the United Nations Atomic Energy Commission, and Big Science",
+    "question_id": "2hop__75781_512508",
+    "question": "What was the person who provided evidence to suggest the existence of the neutron a participant of?",
+    "final_answer": "participant in: the Tube Alloys project, the Manhattan Project, the Quebec Agreement, the Trinity nuclear test, the United Nations Atomic Energy Commission, and Big Science",
+    "reference_answer": "Manhattan Project",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__75781_512508::participant in: the discovery of the neutron",
+    "question_id": "2hop__75781_512508",
+    "question": "What was the person who provided evidence to suggest the existence of the neutron a participant of?",
+    "final_answer": "participant in: the discovery of the neutron",
+    "reference_answer": "Manhattan Project",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__48033_90973::Lacey Chabert",
+    "question_id": "2hop__48033_90973",
+    "question": "Who did the original voice of the character Mila Kunis plays on family Guy?",
+    "final_answer": "Lacey Chabert",
+    "reference_answer": "Lacey Chabert",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__596188_297986::Royal Borough of Greenwich",
+    "question_id": "2hop__596188_297986",
+    "question": "What administrative territorial entity contains the place where Mycenae House is located?",
+    "final_answer": "Royal Borough of Greenwich",
+    "reference_answer": "Royal Borough of Greenwich",
+    "answer_aliases": [
+      "Greenwich"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__13106_158105::ease of use and enhanced support for Plug and Play (PnP)",
+    "question_id": "2hop__13106_158105",
+    "question": "Which two features were played up the Microsoft executive who announced IPTV in 2007?",
+    "final_answer": "ease of use and enhanced support for Plug and Play (PnP)",
+    "reference_answer": "ease of use and enhanced support for Plug and Play",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__13106_158105::The passages do not specify which two features were played up by Bill Gates. Therefore, the answer cannot be established from the provided information.",
+    "question_id": "2hop__13106_158105",
+    "question": "Which two features were played up the Microsoft executive who announced IPTV in 2007?",
+    "final_answer": "The passages do not specify which two features were played up by Bill Gates. Therefore, the answer cannot be established from the provided information.",
+    "reference_answer": "ease of use and enhanced support for Plug and Play",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__517145_367341::insufficient evidence",
+    "question_id": "2hop__517145_367341",
+    "question": "Who is the child of the cast member of Green Ice?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Tatum O'Neal",
+    "answer_aliases": [],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__562154_69048::insufficient evidence",
+    "question_id": "2hop__562154_69048",
+    "question": "Who is the Chief Judge in the place where DeltaWomen's headquarters in located?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Honorable Justice Abiodun Smith",
+    "answer_aliases": [],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__6745_6731::Northwestern Catalan and Valencian",
+    "question_id": "2hop__6745_6731",
+    "question": "What two dialects does the /u/ remaining distinct in this form of Catalan include?",
+    "final_answer": "Northwestern Catalan and Valencian",
+    "reference_answer": "Northwestern Catalan and Valencian",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__608902_653666::Emma Hale Smith",
+    "question_id": "2hop__608902_653666",
+    "question": "Who is the mother of Katharine Smith Salisbury's brother?",
+    "final_answer": "Emma Hale Smith",
+    "reference_answer": "Lucy Mack Smith",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__608902_653666::Lucy Mack Smith",
+    "question_id": "2hop__608902_653666",
+    "question": "Who is the mother of Katharine Smith Salisbury's brother?",
+    "final_answer": "Lucy Mack Smith",
+    "reference_answer": "Lucy Mack Smith",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__67660_67223::insufficient evidence",
+    "question_id": "2hop__67660_67223",
+    "question": "Who married the narrator of How I Met Your Mother?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Tracy Mosby",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__161151_50883::insufficient evidence",
+    "question_id": "2hop__161151_50883",
+    "question": "Which section of the emergency response guidebook of the continent where bison antiquus are found contains the response guides?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "The fourth section, with orange page borders",
+    "answer_aliases": [
+      "Fourth"
+    ],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__16581_16569::Kalb tribe",
+    "question_id": "2hop__16581_16569",
+    "question": "What tribe did the wife of the person who first brought postal service to Umayyad lands belong to?",
+    "final_answer": "Kalb tribe",
+    "reference_answer": "Kalb",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__35173_17335::insufficient evidence",
+    "question_id": "2hop__35173_17335",
+    "question": "When did the person who ended the Archaemenid Empire by conquest in 330 BC die?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "323 BC",
+    "answer_aliases": [],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__35173_17335::10 / 11 June 323 BC",
+    "question_id": "2hop__35173_17335",
+    "question": "When did the person who ended the Archaemenid Empire by conquest in 330 BC die?",
+    "final_answer": "10 / 11 June 323 BC",
+    "reference_answer": "323 BC",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__35173_17335::10 or 11 June 323 BC",
+    "question_id": "2hop__35173_17335",
+    "question": "When did the person who ended the Archaemenid Empire by conquest in 330 BC die?",
+    "final_answer": "10 or 11 June 323 BC",
+    "reference_answer": "323 BC",
+    "answer_aliases": [],
+    "terminated": false
+  }
+]

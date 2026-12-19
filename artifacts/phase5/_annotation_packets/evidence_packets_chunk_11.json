@@ -1,0 +1,1220 @@
+[
+  {
+    "context_key": "2hop__88406_83289||2||Ariana Grande, Savan Kotecha one last time guy in video||w013006,w090518,w090541",
+    "question_id": "2hop__88406_83289",
+    "hop": 2,
+    "question": "Ariana Grande, Savan Kotecha one last time guy in video",
+    "passages": [
+      {
+        "title": "One Last Time (Ariana Grande song)",
+        "text": "The music video was filmed in early January 2015 and it also stars Matt Bennett, who was also Grande's co-star from the Nickelodeon sitcom Victorious. Max Landis also confirmed that one of the voices of the news reporters in the beginning of the video was actress Elizabeth Gillies, who also co-starred in Victorious with Grande and Bennett. Gillies previously appeared Grande's music video for her single ``Right There ''(2013). Around that time, Max Landis revealed`` One Last Time'' as Grande's next single after tweeting, ``Earth will pass catastrophically through the tail of the comet Eurydice in one week. Gather family and lovers close, one... last... time ''. The lyric video for`` One Last Time'' was released on Grande's official Vevo on February 6, 2015, at the same time it was announced that the music video was finished. On February 12, 2015, three days before the release of the music video, Grande released a teaser of the music video via Instagram. The music video was visually presented as a found footage, similar to Landis' previous work Chronicle. The ``One Last Time ''music video was released on February 15, 2015 on Vevo. It surpassed 100 million views on June 8, making it Grande's sixth Vevo - certified music video after`` Love Me Harder''."
+      },
+      {
+        "title": "No Tears Left to Cry",
+        "text": "``No Tears Left to Cry ''is a song by American singer Ariana Grande from her upcoming fourth studio album, Sweetener. Written by Grande, Savan Kotecha and its producers Max Martin and Ilya, it was released by Republic Records as the album's lead single on April 20, 2018, alongside its music video. Commercially, the song has topped the charts in Australia, the Czech Republic, Hungary, Ireland, Malaysia, Norway, Portugal, Serbia, Singapore, and Slovakia and reached the top five in Austria, Canada, Germany, Finland, Latvia, the Netherlands, New Zealand, Switzerland, the United Kingdom, and the United States, as well as the top ten in Belgium, Denmark, Italy, Spain, and Sweden."
+      },
+      {
+        "title": "One Last Time (Ariana Grande song)",
+        "text": "\"One Last Time\" is a song recorded by American singer Ariana Grande for her second studio album \"My Everything\". It was written by David Guetta, Savan Kotecha, Giorgio Tuinfort, Rami Yacoub, and Carl Falk. The song was produced by the latter two, with Tuinfort serving as a co-producer and Ilya serving both as a co-producer and vocal producer. \"One Last Time\" was first released on the iTunes Store on August 22, 2014 as the second promotional single from the album. On February 10, 2015, the song was sent to contemporary hit radio as the fifth and final single from the album. A French version of the song featuring French singer Kendji Girac, alternatively titled \"Attends-moi\", was released on February 16, 2015 in France, Belgium and Switzerland. It is also included on the deluxe version of Girac's debut studio album \"Kendji\" (2015). An Italian version of the song featuring Italian rapper Fedez was released on May 26, 2015 only in Italy."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__108336_772156||1||Which was the creator of Allegory of Isabella d'Este's Coronation?||w089772,w009892,w093378",
+    "question_id": "2hop__108336_772156",
+    "hop": 1,
+    "question": "Which was the creator of Allegory of Isabella d'Este's Coronation?",
+    "passages": [
+      {
+        "title": "Allegory of Isabella d'Este's Coronation",
+        "text": "The Allegory of Isabella d'Este's Coronation is a painting by the Italian Renaissance painter Lorenzo Costa the Elder, dating to about 1505-1506. It is displayed in the Louvre Museum of Paris, France."
+      },
+      {
+        "title": "Allegory of Fortune",
+        "text": "Allegory of Fortune, sometimes also named La Fortuna, is an oil painting on canvas, that was created around 1658 or 1659, by the Italian baroque painter Salvator Rosa, which caused uproar when first exhibited publicly and almost got the painter jailed and excommunicated. Bearing initials but undated, it measures . Rosa was known for his landscape paintings, but also worked in the sphere of mythology, witchcraft, portraits, and satire. Since 1978 it has been in the J. Paul Getty Museum in Malibu, California."
+      },
+      {
+        "title": "Isabella of France",
+        "text": "Isabella of France (1295\u00a0\u2013 22 August 1358), sometimes described as the She-Wolf of France, was Queen of England as the wife of Edward II, and regent of England from 1327 until 1330. She was the youngest surviving child and only surviving daughter of Philip IV of France and Joan I of Navarre. Isabella was notable in her lifetime for her diplomatic skills, intelligence, and beauty. She became a \"femme fatale\" figure in plays and literature over the years, usually portrayed as a beautiful but cruel and manipulative figure."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__108336_772156||2||For \"Lorenzo Costa the Elder\", identify the following: place of death.||w037810,w087879,w056430",
+    "question_id": "2hop__108336_772156",
+    "hop": 2,
+    "question": "For \"Lorenzo Costa the Elder\", identify the following: place of death.",
+    "passages": [
+      {
+        "title": "Lorenzo Costa the Younger",
+        "text": "Lorenzo Costa the Younger (1537\u20131583) was an Italian painter of the Renaissance period, active in his native city of Mantua."
+      },
+      {
+        "title": "Lorenzo d'Alessandro",
+        "text": "Lorenzo , (San Severino Marche circa 1455\u20131503) was an Italian painter and interpreter of late gothic style. He is known by different authorities and authors by different names, including:"
+      },
+      {
+        "title": "Silvio Spaventa",
+        "text": "Spaventa died in Rome on 20 June 1893. He was given a state funeral and buried in the cemetery of Verano in Rome."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__108336_772156||2||For \"Lorenzo Costa the Elder\", identify the following: place of death.||w037810,w089772,w099573",
+    "question_id": "2hop__108336_772156",
+    "hop": 2,
+    "question": "For \"Lorenzo Costa the Elder\", identify the following: place of death.",
+    "passages": [
+      {
+        "title": "Lorenzo Costa the Younger",
+        "text": "Lorenzo Costa the Younger (1537\u20131583) was an Italian painter of the Renaissance period, active in his native city of Mantua."
+      },
+      {
+        "title": "Allegory of Isabella d'Este's Coronation",
+        "text": "The Allegory of Isabella d'Este's Coronation is a painting by the Italian Renaissance painter Lorenzo Costa the Elder, dating to about 1505-1506. It is displayed in the Louvre Museum of Paris, France."
+      },
+      {
+        "title": "Martin of Aragon",
+        "text": "Martin the Humane (29 July 1356 \u2013 31 May 1410), also called the Elder and the Ecclesiastic, was King of Aragon, Valencia, Sardinia and Corsica and Count of Barcelona from 1396 and King of Sicily from 1409 (as Martin II). He failed to secure the accession of his illegitimate grandson, Frederic, Count of Luna, and with him the rule of the House of Barcelona came to an end."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__388523_75487||1||For \"James Rajotte\", identify the following: member of political party.||w093291,w074630,w085073",
+    "question_id": "2hop__388523_75487",
+    "hop": 1,
+    "question": "For \"James Rajotte\", identify the following: member of political party.",
+    "passages": [
+      {
+        "title": "James Rajotte",
+        "text": "As a member of the Conservative Party of Canada in the House of Commons of Canada, Rajotte was chair of Parliament's Standing Committee on Finance. Previously he was chair of the Standing Committee on Industry, Science and Technology. He represented the riding of Edmonton Southwest from 2000 to 2004. In the 2004 federal election he was elected in the newly created riding of Edmonton-Leduc. He was re-elected in Edmonton-Leduc in the 2006 and 2008 federal elections. He was first elected as a Canadian Alliance MP in 2000, and was also one of four Alliance MPs who agreed to sit with the Progressive Conservative caucus after the December 9, 2003 creation of the Conservative Party, as the Alliance and Progressive Conservative parliamentary caucuses were not officially merged into a single caucus until a few weeks later."
+      },
+      {
+        "title": "Jim McGovern (British politician)",
+        "text": "James McGovern (born 17 November 1956) is a Scottish Labour Party politician who was the Member of Parliament (MP) for Dundee West from 2005 to 2015."
+      },
+      {
+        "title": "Dilipkumar Gandhi",
+        "text": "Dilipkumar Mansukhlal Gandhi (born 9 May 1951) is an Indian politician and a member of the Bharatiya Janata Party (BJP) political party. He is a current member of the 16th Lok Sabha of India."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__388523_75487||2||federal leader of Conservative Party of Canada||w093289,w093309,w017151",
+    "question_id": "2hop__388523_75487",
+    "hop": 2,
+    "question": "federal leader of Conservative Party of Canada",
+    "passages": [
+      {
+        "title": "2017 Conservative Party of Canada leadership election",
+        "text": "The 2017 Conservative Party of Canada leadership election was held on May 27, 2017. Party members chose Andrew Scheer as leader, replacing Stephen Harper, who led the Conservative Party of Canada as its leader from 2004 following the merger of the Canadian Alliance and Progressive Conservative parties. Harper led the party through five federal elections: the party increased its seat count in the House of Commons in 2004, formed two minority governments in 2006, and 2008, and then a majority government in 2011. Following the defeat of the party in the 2015 federal election on October 19, Harper tendered his resignation as party leader. In a statement, Conservative Party President Harry Walsh said he had spoken to Harper, ``and he has instructed me to reach out to the newly elected parliamentary caucus to appoint an Interim Leader and to implement the leadership selection process. ''"
+      },
+      {
+        "title": "Leader of the Official Opposition (Canada)",
+        "text": "The position is currently held by Andrew Scheer, leader of the Conservative Party, having been elected by the Conservative caucus on May 27, 2017."
+      },
+      {
+        "title": "Prime Minister of Canada",
+        "text": "The Prime Minister of Canada (French: Premier ministre du Canada) is the primary minister of the Crown, chairman of the Cabinet, and thus head of the Government of Canada, charged with advising the Canadian monarch or federal viceroy on the exercise of the executive powers vested in them by the constitution. Not outlined in any constitutional document, the office exists only as per long - established convention (originating in Canada's former colonial power, the United Kingdom) that stipulates the monarch's representative, the governor general, must select as prime minister the person most likely to command the confidence of the elected House of Commons; this individual is typically the leader of the political party that holds the largest number of seats in that chamber. Canadian prime ministers are styled as The Right Honourable (French: Le Tr\u00e8s Honorable), a privilege maintained for life."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__63214_319330||1||who was president the prohibition of alcohol went into effect||w092367,w094844,w081795",
+    "question_id": "2hop__63214_319330",
+    "hop": 1,
+    "question": "who was president the prohibition of alcohol went into effect",
+    "passages": [
+      {
+        "title": "Prohibition in the United States",
+        "text": "On October 28, 1919, Congress passed the Volstead Act, the popular name for the National Prohibition Act, over President Woodrow Wilson's veto. The act established the legal definition of intoxicating liquors as well as penalties for producing them. Although the Volstead Act prohibited the sale of alcohol, the federal government lacked resources to enforce it."
+      },
+      {
+        "title": "Prohibition in the United States",
+        "text": "Prohibition in the United States was a nationwide constitutional ban on the production, importation, transportation, and sale of alcoholic beverages from 1920 to 1933."
+      },
+      {
+        "title": "Eighteenth Amendment to the United States Constitution",
+        "text": "The Eighteenth Amendment (Amendment XVIII) of the United States Constitution effectively established the prohibition of alcoholic beverages in the United States by declaring the production, transport, and sale of alcohol (though not the consumption or private possession) illegal. The separate Volstead Act set down methods for enforcing the Eighteenth Amendment, and defined which ``intoxicating liquors ''were prohibited, and which were excluded from prohibition (e.g., for medical and religious purposes). The Amendment was the first to set a time delay before it would take effect following ratification, and the first to set a time limit for its ratification by the states. The requisite number of states had ratified it by January 16, 1919, with the amendment taking effect on January 16, 1920."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__63214_319330||2||For \"Woodrow Wilson\", identify the following: child.||w094892,w001453,w094839",
+    "question_id": "2hop__63214_319330",
+    "hop": 2,
+    "question": "For \"Woodrow Wilson\", identify the following: child.",
+    "passages": [
+      {
+        "title": "Woodrow Wilson",
+        "text": "Woodrow Wilson Woodrow Wilson in 1919 28th President of the United States In office March 4, 1913 -- March 4, 1921 Vice President Thomas R. Marshall Preceded by William Howard Taft Succeeded by Warren G. Harding 34th Governor of New Jersey In office January 17, 1911 -- March 1, 1913 Preceded by John Franklin Fort Succeeded by James Fielder (acting) 13th President of Princeton University In office 1902 -- 1910 Preceded by Francis Patton Succeeded by John Aikman Stewart (acting) Personal details Thomas Woodrow Wilson (1856 - 12 - 28) December 28, 1856 Staunton, Virginia, U.S. February 3, 1924 (1924 - 02 - 03) (aged 67) Washington, D.C., U.S. Cause of death Stroke Resting place Washington National Cathedral Political party Democratic Spouse (s) Ellen Axson (m. 1885; d. 1914) Edith Bolling (m. 1915) Children Margaret, Jessie, and Eleanor Parents Joseph Ruggles Wilson Jessie Janet Woodrow Education Davidson College Princeton University Johns Hopkins University Profession Academic Historian Political scientist Awards Nobel Peace Prize Signature"
+      },
+      {
+        "title": "Woodrow Wilson",
+        "text": "Thomas Woodrow Wilson (December 28, 1856 -- February 3, 1924) was an American statesman and academic who served as the 28th President of the United States from 1913 to 1921. A member of the Democratic Party, Wilson served as the President of Princeton University from 1902 to 1910, and as Governor of New Jersey from 1911 to 1913, before winning the 1912 presidential election. As president, he oversaw the passage of progressive legislative policies unparalleled until the New Deal in 1933. He also led the United States during World War I, establishing an activist foreign policy known as ``Wilsonianism. ''He was one of the three key leaders at the 1919 Paris Peace Conference, where he championed a new League of Nations, but he was unable to win Senate approval for U.S. participation in the League."
+      },
+      {
+        "title": "Jessie Woodrow Wilson Sayre",
+        "text": "Jessie Woodrow Wilson Sayre (August 28, 1887 \u2013 January 15, 1933) was a daughter of US President Woodrow Wilson and Ellen Louise Axson. She was a political activist, and \"She worked vigorously for women's suffrage, social issues, and to promote her father's call for a League of Nations, and emerged as a force in the Massachusetts Democratic Party.\""
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__8496_21567||1||There is no evidence of a Slavic settlement where before c. 600 AD?||w054118,w067744,w016622",
+    "question_id": "2hop__8496_21567",
+    "hop": 1,
+    "question": "There is no evidence of a Slavic settlement where before c. 600 AD?",
+    "passages": [
+      {
+        "title": "Slavs",
+        "text": "The earliest mentions of Slavic raids across the lower River Danube may be dated to the first half of the 6th century, yet no archaeological evidence of a Slavic settlement in the Balkans could be securely dated before c. 600 AD."
+      },
+      {
+        "title": "Slavs",
+        "text": "Around the 6th century, Slavs appeared on Byzantine borders in great numbers.[page needed] The Byzantine records note that grass would not regrow in places where the Slavs had marched through, so great were their numbers. After a military movement even the Peloponnese and Asia Minor were reported to have Slavic settlements. This southern movement has traditionally been seen as an invasive expansion. By the end of the 6th century, Slavs had settled the Eastern Alps regions."
+      },
+      {
+        "title": "Slavs",
+        "text": "Around the 6th century, Slavs appeared on Byzantine borders in great numbers. The Byzantine records note that grass would not regrow in places where the Slavs had marched through, so great were their numbers. After a military movement even the Peloponnese and Asia Minor were reported to have Slavic settlements. This southern movement has traditionally been seen as an invasive expansion. By the end of the 6th century, Slavs had settled the Eastern Alps regions."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__8496_21567||2||Who introduced a system of musical notation used in the Balkans in the 14th century?||w095346,w011733,w022357",
+    "question_id": "2hop__8496_21567",
+    "hop": 2,
+    "question": "Who introduced a system of musical notation used in the Balkans in the 14th century?",
+    "passages": [
+      {
+        "title": "Hampartsoum Limondjian",
+        "text": "Using his own system, Hampartsoum Limondjian transcribed most of 18th century Turkish music compositions in a collection of six books, which he presented to Selim III. Only two of the originals survive to date and are preserved at the Istanbul Municipal Conservatory Library. As the dominant notation for Turkish and Armenian music, the Hamparsum notation was instrumental in the transcription and survival of thousands of pieces of music, and was surpassed only in modern times in its use for Turkish classical music. The notation system is still in use by the Armenian Apostolic Church."
+      },
+      {
+        "title": "Late Middle Ages",
+        "text": "The main representatives of the new style, often referred to as ars nova as opposed to the ars antiqua, were the composers Philippe de Vitry and Guillaume de Machaut. In Italy, where the Proven\u00e7al troubadours had also found refuge, the corresponding period goes under the name of trecento, and the leading composers were Giovanni da Cascia, Jacopo da Bologna and Francesco Landini. Prominent reformer of Orthodox Church music from the first half of 14th century was John Kukuzelis; he also introduced a system of notation widely used in the Balkans in the following centuries."
+      },
+      {
+        "title": "Musical notation",
+        "text": "Over the past three centuries, hundreds of music notation systems have been proposed as alternatives to traditional western music notation. Many of these systems seek to improve upon traditional notation by using a ``chromatic staff ''in which each of the 12 pitch classes has its own unique place on the staff. Examples are the Ailler - Brennink notation, Jacques - Daniel Rochat's Dodeka music notation, Tom Reed's Twinline notation, Russell Ambrose's Ambrose Piano Tabs, Paul Morris' Clairnote, John Keller's Express Stave, and Jos\u00e9 A. Sotorrio's Bilinear Music Notation. These notation systems do not require the use of standard key signatures, accidentals, or clef signs. They also represent interval relationships more consistently and accurately than traditional notation. The Music Notation Project (formerly known as the Music Notation Modernization Association) has a website with information on many of these notation systems."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__142621_225454||1||Which artist is Permission to Fly co-written and recorded by?||w055187,w046752,w032116",
+    "question_id": "2hop__142621_225454",
+    "hop": 1,
+    "question": "Which artist is Permission to Fly co-written and recorded by?",
+    "passages": [
+      {
+        "title": "Permission to Fly",
+        "text": "Permission to Fly is the second and final studio album by American singer-songwriter Jordan Pruitt. On July 22, 2008, the album was released to all Limited Too stores only and in September the album was released on iTunes. On August 26, 2008 the album was given a physical release. The worldwide premiere of the album was broadcast over Radio Disney on July 19, 2008 at 4:00\u00a0p.m. Pacific Time and 7:00\u00a0p.m. Eastern Time. The encore also aired on July 21, 2008 at 10:00\u00a0a.m. Pacific Time and 1:00\u00a0p.m. Eastern Time. For unknown reasons, the album was removed from the iTunes Store on September 19, 2008."
+      },
+      {
+        "title": "Fly Like a Bird",
+        "text": "\"Fly Like a Bird\" is a song by American singer and songwriter Mariah Carey, first released on February 13, 2006 by Island Records as the sixth single from her tenth studio album, \"The Emancipation of Mimi\" (2005). Written and produced by Carey and James \"Big Jim\" Wright, the song is influenced by Gospel, soul, and R&B music genres. Its arrangement is built on piano chords and guitar melodies, and features Carey's pastor Clarence Keaton, who recites two Biblical verses during the song's introduction and bridge. Carey described \"Fly Like a Bird\" as the most personal and religious track from \"The Emancipation of Mimi\", with its lyrics featuring a veritable prayer to God: \"Fly like a bird, take to the sky, I need you now Lord, carry me high!\"."
+      },
+      {
+        "title": "Fly (Maddie & Tae song)",
+        "text": "\"Fly\" is a song recorded by American country music duo Maddie & Tae. It was released in January 2015 as the second single from their debut studio album, \"Start Here\". The song, written by the duo and Tiffany Vartanyan, is an inspirational anthem about a girl wanting to find success. It garnered a positive reception from critics praising the production and the girls' vocal performances for elevating the overall theme of the song."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__60229_38663||1||when did the first cake mix come out||w089463,w023558,w026928",
+    "question_id": "2hop__60229_38663",
+    "hop": 1,
+    "question": "when did the first cake mix come out",
+    "passages": [
+      {
+        "title": "Cake",
+        "text": "During the Great Depression, there was a surplus of molasses and the need to provide easily made food to millions of economically depressed people in the United States. One company patented a cake - bread mix in order to deal with this economic situation, and thereby established the first line of cake in a box. In so doing, cake as it is known today became a mass - produced good rather than a home - or bakery - made specialty."
+      },
+      {
+        "title": "Dairy Queen",
+        "text": "The company's products expanded to include malts and milkshakes in 1950, banana splits in 1951, Dilly Bars in 1955, Mr. Misty slush treats in 1961 (later renamed Misty Slush, then again to Arctic Rush; as of 2017, DQ again calls them Misty Slush, as seen on dairyqueen.com), Jets, Curly Tops, Freezes in 1964, and a range of hamburgers and other cooked foods under the Brazier banner in 1958. In 1971, the Peanut Buster Parfait, consisting of peanuts, hot fudge, and vanilla soft serve, was introduced. In 1995, the Chicken Strip Basket was introduced, consisting of chicken strips, Texas toast (only in the US), fries, and cream gravy (gravy in Canada). Other items include sundaes and the blended coffee drink, the MooLatte."
+      },
+      {
+        "title": "Aunt Jemima",
+        "text": "Aunt Jemima is a brand of pancake mix, syrup, and other breakfast foods owned by the Quaker Oats Company of Chicago, a subsidiary of PepsiCo. The trademark dates to 1893, although Aunt Jemima pancake mix debuted in 1889. The Quaker Oats Company first registered the Aunt Jemima trademark in April 1937. Aunt Jemima originally came from a minstrel show as one of their pantheon of stereotypical Black characters. The character appears to have been a Reconstruction era addition to that cast."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__2150_78851||1||At what venue does the Amateur Boxing Golden Gloves take place?||w043819,w024927,w092004",
+    "question_id": "2hop__2150_78851",
+    "hop": 1,
+    "question": "At what venue does the Amateur Boxing Golden Gloves take place?",
+    "passages": [
+      {
+        "title": "Copper Box Arena",
+        "text": "The Copper Box Arena is a multi-sport venue in the Hackney Wick area of Hackney and was used for the 2012 Summer Olympics, located in the Queen Elizabeth Olympic Park in London, England. Previously known as the Handball Arena, it was renamed because, aside from handball, it hosted modern pentathlon (fencing, shooting, swimming, horse jumping and running) during the Olympics and was the goalball venue for the 2012 Summer Paralympics."
+      },
+      {
+        "title": "Jimmy McNeece",
+        "text": "Jimmy McNeece was a professional American Lightweight boxer from Oakdale, Long Island, New York. As an amateur boxer, McNeece won the 1976 New York Golden Gloves 112\u00a0lb. Open Championship. McNeece defeated amateur standout and future professional boxing star Paul Devorce in the finals at Madison Square Garden."
+      },
+      {
+        "title": "2013 European Amateur Boxing Championships",
+        "text": "The Men's 2013 European Amateur Boxing Championships were held in Minsk, Belarus from June 1 to June 8, 2013. It is the 40th edition of this biennial competition organised by the European governing body for amateur boxing, the EUBC."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__2150_78851||1||At what venue does the Amateur Boxing Golden Gloves take place?||w081532,w030776,w024927",
+    "question_id": "2hop__2150_78851",
+    "hop": 1,
+    "question": "At what venue does the Amateur Boxing Golden Gloves take place?",
+    "passages": [
+      {
+        "title": "New York City",
+        "text": "The annual United States Open Tennis Championships is one of the world's four Grand Slam tennis tournaments and is held at the National Tennis Center in Flushing Meadows-Corona Park, Queens. The New York Marathon is one of the world's largest, and the 2004\u20132006 events hold the top three places in the marathons with the largest number of finishers, including 37,866 finishers in 2006. The Millrose Games is an annual track and field meet whose featured event is the Wanamaker Mile. Boxing is also a prominent part of the city's sporting scene, with events like the Amateur Boxing Golden Gloves being held at Madison Square Garden each year. The city is also considered the host of the Belmont Stakes, the last, longest and oldest of horse racing's Triple Crown races, held just over the city's border at Belmont Park on the first or second Sunday of June. The city also hosted the 1932 U.S. Open golf tournament and the 1930 and 1939 PGA Championships, and has been host city for both events several times, most notably for nearby Winged Foot Golf Club."
+      },
+      {
+        "title": "Anthony Joshua vs. Wladimir Klitschko",
+        "text": "Anthony Joshua vs. Wladimir Klitschko was a professional boxing match contested between Anthony Joshua and Wladimir Klitschko. The event took place on 29 April 2017 at Wembley Stadium in London, England, with Joshua's IBF and the vacant WBA (Super) and IBO heavyweight titles on the line. Joshua won the match via technical knockout in the 11th round. Klitschko announced his retirement from boxing a few months after the fight."
+      },
+      {
+        "title": "Jimmy McNeece",
+        "text": "Jimmy McNeece was a professional American Lightweight boxer from Oakdale, Long Island, New York. As an amateur boxer, McNeece won the 1976 New York Golden Gloves 112\u00a0lb. Open Championship. McNeece defeated amateur standout and future professional boxing star Paul Devorce in the finals at Madison Square Garden."
+      }
+    ],
+    "reason": "p5_hop1_recovery"
+  },
+  {
+    "context_key": "2hop__137061_45752||1||Which place is Step Up Revolution in?||w073452,w058774,w008273",
+    "question_id": "2hop__137061_45752",
+    "hop": 1,
+    "question": "Which place is Step Up Revolution in?",
+    "passages": [
+      {
+        "title": "Step Up Revolution",
+        "text": "Step Up Revolution (also known as Step Up 4: Miami Heat, and previously titled Step Up 4Ever) is a 2012 American 3D dance film and the fourth installment in the \"Step Up\" film series. It was released on July 27, 2012. The film was directed by Scott Speer and stars Ryan Guzman and Kathryn McCormick, the latter from the sixth season of \"So You Think You Can Dance\". The film features choreography by Jamal Sims, Christopher Scott, Chuck Maldonado and Travis Wall. The production design was created by Carlos A. Menendez. Unlike the first three films, produced by Touchstone Pictures and distributed by Walt Disney Studios Motion Pictures, this film was produced by Summit Entertainment and Offspring Entertainment without Disney's involvement and distributed by Lionsgate. This is also the first Summit Entertainment film after being acquired by Lionsgate in January 2012."
+      },
+      {
+        "title": "Up-Park Camp",
+        "text": "Up-Park Camp (often Up Park Camp) was the headquarters of the British Army in Jamaica from the late 18th century to independence in 1962. From that date, it has been the headquarters of the Jamaica Defence Force. It is located in the heart of Kingston. There is a heliport there which is used by the Jamaica Defence Force."
+      },
+      {
+        "title": "Feelin' Up",
+        "text": "Feelin' Up (also known as Getting Together) is a 1976 comedy film written and directed by David Secter and distributed by Troma Entertainment."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__22885_160040||1||What religious scripture can be fit into a large, loose definition of legal literature?||w092360,w092377,w010732",
+    "question_id": "2hop__22885_160040",
+    "hop": 1,
+    "question": "What religious scripture can be fit into a large, loose definition of legal literature?",
+    "passages": [
+      {
+        "title": "Literature",
+        "text": "Law offers more ambiguity. Some writings of Plato and Aristotle, the law tables of Hammurabi of Babylon, or even the early parts of the Bible could be seen as legal literature. Roman civil law as codified in the Corpus Juris Civilis during the reign of Justinian I of the Byzantine Empire has a reputation as significant literature. The founding documents of many countries, including Constitutions and Law Codes, can count as literature; however, most legal writings rarely exhibit much literary merit, as they tend to be rather Written by Samuel Dean."
+      },
+      {
+        "title": "Separation of church and state in the United States",
+        "text": "Some scholars and organizations disagree with the notion of \"separation of church and state\", or the way the Supreme Court has interpreted the constitutional limitation on religious establishment. Such critics generally argue that the phrase misrepresents the textual requirements of the Constitution, while noting that many aspects of church and state were intermingled at the time the Constitution was ratified. These critics argue that the prevalent degree of separation of church and state could not have been intended by the constitutional framers. Some of the intermingling between church and state include religious references in official contexts, and such other founding documents as the United States Declaration of Independence, which references the idea of a \"Creator\" and \"Nature's God\", though these references did not ultimately appear in the Constitution nor do they mention any particular religious view of a \"Creator\" or \"Nature's God.\""
+      },
+      {
+        "title": "Separation of church and state in the United States",
+        "text": "The first amendment to the US Constitution states \"Congress shall make no law respecting an establishment of religion, or prohibiting the free exercise thereof\" The two parts, known as the \"establishment clause\" and the \"free exercise clause\" respectively, form the textual basis for the Supreme Court's interpretations of the \"separation of church and state\" doctrine. Three central concepts were derived from the 1st Amendment which became America's doctrine for church-state separation: no coercion in religious matters, no expectation to support a religion against one's will, and religious liberty encompasses all religions. In sum, citizens are free to embrace or reject a faith, any support for religion - financial or physical - must be voluntary, and all religions are equal in the eyes of the law with no special preference or favoritism."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__22885_160040||2||Who is the guy defending this stuff from the Bible ?||w090803,w001265,w044955",
+    "question_id": "2hop__22885_160040",
+    "hop": 2,
+    "question": "Who is the guy defending this stuff from the Bible ?",
+    "passages": [
+      {
+        "title": "Criticism of Christianity",
+        "text": "The 16th-century Jewish theologian Isaac ben Abraham, who lived in Trakai, Lithuania, penned a work called Chizzuk Emunah (Faith Strengthened) that attempted to refute the ideas that Jesus was the Messiah prophesied in the Old Testament and that Christianity was the \"New Covenant\" of God. He systematically identified a number of inconsistencies in the New Testament, contradictions between the New Testament and the Old Testament, and Old Testament prophesies which remained unfulfilled in Jesus' lifetime. In addition, he questioned a number of Christian practices, such as Sunday Sabbath. Written originally for Jews to persuade them not to convert to Christianity, the work was eventually read by Christians. While the well-known Christian Hebraist Johann Christoph Wagenseil attempted an elaborate refutation of Abraham's arguments, Wagenseil's Latin translation of it only increased interest in the work and inspired later Christian freethinkers. Chizzuk Emunah was praised as a masterpiece by Voltaire.On the other hand, Blaise Pascal believed that \"[t]he prophecies are the strongest proof of Jesus Christ\". He wrote that Jesus was foretold, and that the prophecies came from a succession of people over a span of four thousand years. Apologist Josh McDowell defends the fulfillment of Old Testament prophecy as supporting Christianity, arguing that prophecies fulfilled by Christ include ones relating to his ancestral line, birthplace, virgin birth, miracles, manner of death, and resurrection. He says that even the timing of the Messiah in years and in relation to events is predicted, and that the Jewish Talmud (not accepting Jesus as the Messiah, see also Rejection of Jesus) laments that the Messiah had not appeared despite the scepter being taken away from Judah."
+      },
+      {
+        "title": "Athanasius of Alexandria",
+        "text": "Throughout most of his career, Athanasius had many detractors. Classical scholar Timothy Barnes relates contemporary allegations against Athanasius: from defiling an altar, to selling Church grain that had been meant to feed the poor for his own personal gain, and even violence and murder to suppress dissent. Athanasius used \"Arian\" to describe both followers of Arius, and as a derogatory polemical term for Christians who disagreed with his formulation of the Trinity. Athanasius called many of his opponents \"Arian\", except for Miletus."
+      },
+      {
+        "title": "Nathan Phelps",
+        "text": "Phelps has been criticized by members of his family still active in the Westboro Baptist Church. His sister Shirley Phelps-Roper, a prominent spokesperson for the Church, said \"Nathan Phelps is a rebel against God. He has nothing to look forward to except sorrow, misery, death, and hell\", and stated that he \"left when he was a raging disobedient rebel with selective memory\". His only encounter with his father since 1980 was on a radio talk program, on which Fred Phelps was highly critical of his son."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__22885_160040||2||Who is the guy defending this stuff from the Bible ?||w090803,w088592,w087178",
+    "question_id": "2hop__22885_160040",
+    "hop": 2,
+    "question": "Who is the guy defending this stuff from the Bible ?",
+    "passages": [
+      {
+        "title": "Criticism of Christianity",
+        "text": "The 16th-century Jewish theologian Isaac ben Abraham, who lived in Trakai, Lithuania, penned a work called Chizzuk Emunah (Faith Strengthened) that attempted to refute the ideas that Jesus was the Messiah prophesied in the Old Testament and that Christianity was the \"New Covenant\" of God. He systematically identified a number of inconsistencies in the New Testament, contradictions between the New Testament and the Old Testament, and Old Testament prophesies which remained unfulfilled in Jesus' lifetime. In addition, he questioned a number of Christian practices, such as Sunday Sabbath. Written originally for Jews to persuade them not to convert to Christianity, the work was eventually read by Christians. While the well-known Christian Hebraist Johann Christoph Wagenseil attempted an elaborate refutation of Abraham's arguments, Wagenseil's Latin translation of it only increased interest in the work and inspired later Christian freethinkers. Chizzuk Emunah was praised as a masterpiece by Voltaire.On the other hand, Blaise Pascal believed that \"[t]he prophecies are the strongest proof of Jesus Christ\". He wrote that Jesus was foretold, and that the prophecies came from a succession of people over a span of four thousand years. Apologist Josh McDowell defends the fulfillment of Old Testament prophecy as supporting Christianity, arguing that prophecies fulfilled by Christ include ones relating to his ancestral line, birthplace, virgin birth, miracles, manner of death, and resurrection. He says that even the timing of the Messiah in years and in relation to events is predicted, and that the Jewish Talmud (not accepting Jesus as the Messiah, see also Rejection of Jesus) laments that the Messiah had not appeared despite the scepter being taken away from Judah."
+      },
+      {
+        "title": "Nathan's Hot Dog Eating Contest",
+        "text": "The contest has gained public attention in recent years due to the stardom of Takeru Kobayashi and Joey Chestnut. The defending men's champion is Joey Chestnut, who ate 74 hot dogs in the 2018 contest. The defending women's champion is Miki Sudo, who ate 37 hot dogs in the 2018 contest."
+      },
+      {
+        "title": "Heresy",
+        "text": "In his work \"On the Jews and Their Lies\" (1543), German Reformation leader Martin Luther claims that Jewish history was \"assailed by much heresy\", and that Christ the logos swept away the Jewish heresy and goes on to do so, \"as it still does daily before our eyes.\" He stigmatizes Jewish Prayer as being \"blasphemous\" (sic) and a lie, and vilifies Jews in general as being spiritually \"blind\" and \"surely possessed by all devils.\" Luther calls the members of the Orthodox Catholic Church \"papists\" and heretics, and has a special spiritual problem with Jewish circumcision."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__704217_82341||1||For \"Sean Hampton\", identify the following: place of birth.||w096651,w009704,w047758",
+    "question_id": "2hop__704217_82341",
+    "hop": 1,
+    "question": "For \"Sean Hampton\", identify the following: place of birth.",
+    "passages": [
+      {
+        "title": "Sean Hampton",
+        "text": "Born in Ocala, Florida, Hampton is the youngest of five children of a dentist father and a professional model mother. After graduating high school, Hampton enrolled at Stetson University to pursue a career in law. While in school he not only joined Sigma Nu fraternity (Delta Mu chapter), but caught onto acting. After college he married his current wife Jennifer and the two moved to Los Angeles where they currently reside."
+      },
+      {
+        "title": "Stuart Woods",
+        "text": "Stuart Woods was born in Manchester, Georgia and graduated in 1959 from the University of Georgia, with a Bachelor of Arts in sociology. After graduation he enrolled in the Air National Guard, spending two months in basic training before moving to New York, where he began a career in the advertising industry. Towards the end of the 1960s, Woods emigrated to England and lived in Knightsbridge, London while continuing to work in advertising. After three years in London, Woods decided to write a novel, based on an old family story which had been told to him when he was a child, and moved to Ireland. He moved into a converted barn on the grounds of Lough Cutra Castle near Gort, County Galway, and lived a near-solitary existence, except for spending two days a week in Dublin writing television commercials and print adverts."
+      },
+      {
+        "title": "Ike Hampton",
+        "text": "Isaac Bernard Hampton (born August 22, 1951 in Camden, South Carolina) is a former Major League Baseball catcher. He was signed by the New York Mets as an amateur free agent on August 22, 1970 and played for the Mets (1974) and the California Angels (1975\u20131979)."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__704217_82341||2||where is Ocala, Florida in the state of florida||w096531,w011133,w060606",
+    "question_id": "2hop__704217_82341",
+    "hop": 2,
+    "question": "where is Ocala, Florida in the state of florida",
+    "passages": [
+      {
+        "title": "Ocala, Florida",
+        "text": "Ocala (/ o\u028a \u02c8k\u00e6l\u0259 / oh - KAL - \u0259) is a city located in Northern Florida. As of the 2013 census, its population, estimated by the United States Census Bureau, was 57,468, making it the 45th most populated city in Florida."
+      },
+      {
+        "title": "Florida",
+        "text": "Florida i/\u02c8fl\u0252r\u026ad\u0259/ (Spanish for \"flowery land\") is a state located in the southeastern region of the United States. The state is bordered to the west by the Gulf of Mexico, to the north by Alabama and Georgia, to the east by the Atlantic Ocean, and to the south by the Straits of Florida and the sovereign state of Cuba. Florida is the 22nd most extensive, the 3rd most populous, and the 8th most densely populated of the United States. Jacksonville is the most populous city in Florida, and the largest city by area in the contiguous United States. The Miami metropolitan area is the eighth-largest metropolitan area in the United States. Tallahassee is the state capital."
+      },
+      {
+        "title": "Florida State Road 500",
+        "text": "State Road 500 (SR 500) is a major state highway running through Florida as a mostly unsigned route under several U.S. Highways. From Chiefland to Williston it is U.S. Highway 27 Alternate. From Williston to Ocala, it is U.S. Highway 27. From Ocala to Kissimmee, it is U.S. Highway 441. From Kissimmee to Indialantic it is U.S. Highway 192."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__161872_21567||1||Where did Jack participate in a covert mission?||w035077,w015925,w040931",
+    "question_id": "2hop__161872_21567",
+    "hop": 1,
+    "question": "Where did Jack participate in a covert mission?",
+    "passages": [
+      {
+        "title": "Where's Jack?",
+        "text": "Where's Jack? is a 1969 film recounting the exploits of notorious 18th-century criminal Jack Sheppard and London \"Thief-Taker General\" Jonathan Wild."
+      },
+      {
+        "title": "Jack Bauer",
+        "text": "Jack Bauer is a fictional character and the lead protagonist of the Fox television series \"24\". His character has worked in various capacities on the show, often as a member of the Counter Terrorist Unit (CTU) based in Los Angeles, and working with the FBI in Washington, D.C. during season 7."
+      },
+      {
+        "title": "Jack Thompson (activist)",
+        "text": "John Bruce Thompson (born July 25, 1951) is an American activist and disbarred attorney, based in Coral Gables, Florida. Thompson is known for his role as an anti-video-game activist, particularly against violence and sex in video games. During his time as an attorney, Thompson focused his legal efforts against what he perceives as obscenity in modern culture. This included rap music, broadcasts by shock jock Howard Stern, the content of computer and video games and their alleged effects on children."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__161872_21567||1||Where did Jack participate in a covert mission?||w017186,w095344,w026971",
+    "question_id": "2hop__161872_21567",
+    "hop": 1,
+    "question": "Where did Jack participate in a covert mission?",
+    "passages": [
+      {
+        "title": "24 (TV series)",
+        "text": "Season 1 begins at midnight on the day of the California presidential primary. Jack Bauer's protocol is to protect Senator David Palmer from an assassination plot and rescue his own family from those responsible, who seek retribution for Jack and Palmer's involvement with a covert American mission in the Balkans."
+      },
+      {
+        "title": "A Good Day to Die Hard",
+        "text": "Jai Courtney as John ``Jack ''McClane, Jr., the son of the senior McClane and a CIA operative on a mission in Russia."
+      },
+      {
+        "title": "Happy Gilmore",
+        "text": "Allen Covert as Otto, a homeless man who becomes Happy's caddy for the tour. The character is unnamed in the film (although his name is revealed in a deleted scene and is listed in the end credits). Covert reprises the role in Sandler's 2011 film Jack and Jill."
+      }
+    ],
+    "reason": "p5_hop1_recovery"
+  },
+  {
+    "context_key": "2hop__488811_30110||1||For \"Erich Zakowski\", identify the following: place of birth.||w086681,w006805,w061725",
+    "question_id": "2hop__488811_30110",
+    "hop": 1,
+    "question": "For \"Erich Zakowski\", identify the following: place of birth.",
+    "passages": [
+      {
+        "title": "Erich Zakowski",
+        "text": "Erich Zakowski (born 25 November 1934 in East Prussia) is a German master mechanic, and the founder and longtime head of the Zakspeed racing team."
+      },
+      {
+        "title": "R\u00fcdiger Kuhlbrodt",
+        "text": "R\u00fcdiger Kuhlbrodt was born in Hamburg, Germany, on 20 November 1942. After high school, he studied performing arts at the Hochschule f\u00fcr Musik und Theater Hamburg"
+      },
+      {
+        "title": "Zbigniew Brzezinski",
+        "text": "Zbigniew Brzezinski was born in Warsaw, Poland, on March 28, 1928. His family came from Brze\u017cany in Galicia in the Tarnopol Voivodeship (administrative region) of then eastern Poland (now in Ukraine). The town of Brze\u017cany is thought to be the source of the family name. Brzezinski's parents were Leonia (\"n\u00e9e\" Roman) Brzezi\u0144ska and Tadeusz Brzezi\u0144ski, a Polish diplomat who was posted to Germany from 1931 to 1935; Zbigniew Brzezinski thus spent some of his earliest years witnessing the rise of the Nazis. From 1936 to 1938, Tadeusz Brzezi\u0144ski was posted to the Soviet Union during Joseph Stalin's Great Purge, and was later praised by Israel for his work helping Jews escape from the Nazis."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__488811_30110||2||What happened to the Curonians who lived in the area in East Prussia ?||w051454,w012372,w007364",
+    "question_id": "2hop__488811_30110",
+    "hop": 2,
+    "question": "What happened to the Curonians who lived in the area in East Prussia ?",
+    "passages": [
+      {
+        "title": "East Prussia",
+        "text": "A similar fate befell the Curonians who lived in the area around the Curonian Lagoon. While many fled from the Red Army during the evacuation of East Prussia, Curonians that remained behind were subsequently expelled by the Soviet Union. Only 219 lived along the Curonian Spit in 1955. Many had German names such as Fritz or Hans, a cause for anti-German discrimination. The Soviet authorities considered the Curonians fascists. Because of this discrimination, many immigrated to West Germany in 1958, where the majority of Curonians now live."
+      },
+      {
+        "title": "East Prussia",
+        "text": "Representatives of the Polish government officially took over the civilian administration of the southern part of East Prussia on 23 May 1945. Subsequently Polish expatriates from Polish lands annexed by the Soviet Union as well as Ukrainians and Lemkos from southern Poland, expelled in Operation Vistula in 1947, were settled in the southern part of East Prussia, now the Polish Warmian-Masurian Voivodeship. In 1950 the Olsztyn Voivodeship counted 689,000 inhabitants, 22.6% of them coming from areas annexed by the Soviet Union, 10% Ukrainians, and 18.5% of them pre-war inhabitants. The remaining pre-war population was treated as Germanized Poles and a policy of re-Polonization was pursued throughout the country Most of these \"Autochthones\" chose to emigrate to West Germany from the 1950s through 1970s (between 1970 and 1988 55,227 persons from Warmia and Masuria moved to Western Germany). Local toponyms were Polonised by the Polish Commission for the Determination of Place Names."
+      },
+      {
+        "title": "East Prussia",
+        "text": "After the expulsion of the German population ethnic Russians, Belarusians, and Ukrainians were settled in the northern part. In the Soviet part of the region, a policy of eliminating all remnants of German history was pursued. All German place names were replaced by new Russian names. The exclave was a military zone, which was closed to foreigners; Soviet citizens could only enter with special permission. In 1967 the remnants of K\u00f6nigsberg Castle were demolished on the orders of Leonid Brezhnev to make way for a new \"House of the Soviets\"."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__256553_617289||1||For \"Liu Bin\", identify the following: father.||w009662,w009660,w086118",
+    "question_id": "2hop__256553_617289",
+    "hop": 1,
+    "question": "For \"Liu Bin\", identify the following: father.",
+    "passages": [
+      {
+        "title": "Liu Feng",
+        "text": "Liu Feng (died 220) was an adopted son of Liu Bei, a warlord who lived in the late Eastern Han dynasty and founded the state of Shu Han in the Three Kingdoms period of China. He traced his lineage to a certain marquis whose family name was \"Kou\" (\u5bc7). He was also related to the House of Liu \u2013 the imperial clan of the Han dynasty from which Liu Bei descended \u2013 albeit not directly. He served as a general in his adoptive father's military forces."
+      },
+      {
+        "title": "Liu Can",
+        "text": "Liu Can was Liu Cong's son by his first wife, Empress Huyan, but was not created crown prince when Liu Cong became emperor in 310 after seizing the throne from his brother Liu He (after Liu He had tried to have him and the other brothers killed and successfully killed two), because Liu Cong had promised to and did make his brother Liu Ai (\u5289\u4e42), the son of his father Liu Yuan's second wife Empress Dan, crown prince. Liu Can was, however, created the Prince of He'nei and given a substantial military command. He was one of Han Zhao's major generals early in Liu Cong's reign, along with his father's cousin Liu Yao the Prince of Shi'an, Wang Mi (\u738b\u5f4c), and Shi Le. He appeared to be a competent general, although not as capable as Liu Yao or Shi Le, and he had mild successes in battle, although his campaigns were largely inconclusive. His mother Empress Huyan died in 312."
+      },
+      {
+        "title": "Liu Yin (Han Zhao)",
+        "text": "Liu Yin (\u5289\u80e4) (died 329), courtesy name Yisun (\u7fa9\u5b6b), was an imperial prince of the Chinese/Xiongnu state Han Zhao, who, following his father Liu Yao's capture by rival Later Zhao, tried to maintain the state with his brother, the crown prince Liu Xi, but was unsuccessful and killed by Later Zhao."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__256553_617289||1||For \"Liu Bin\", identify the following: father.||w005134,w086132,w062469",
+    "question_id": "2hop__256553_617289",
+    "hop": 1,
+    "question": "For \"Liu Bin\", identify the following: father.",
+    "passages": [
+      {
+        "title": "Ibrahim ibn Muhammad",
+        "text": "Ibrahim ibn Muhammad () was the male child of the Islamic prophet Muhammad and Maria al-Qibtiyya. He was born in the last month of the year 8 AH, equivalent of ca 630 AD. His mother was an Egyptian slave who was sent as a gift from Muqawqis, a Byzantine official, to Muhammad in 628. The child was named after Ibrahim, the Islamic Prophet and common ancestor of the Arabs and Hebrews. The child was placed in the care of a wet nurse called Umm Sayf, wife of Abu Sayf, the blacksmith, in the tradition of the Arabs of the time, to whom Muhammad gave some goats to complement her milk supply."
+      },
+      {
+        "title": "Abdul Rahman bin Faisal",
+        "text": "Abdul Rahman bin Faisal Al Saud (1845\u20131928) ( / ALA-LC: \"\u2018Abd ar Ra\u1e25man bin Fay\u1e63al\") was the last ruler of the Emirate of Nejd, Second Saudi State. He was the youngest son of Faisal bin Turki bin Abdullah Al Saud and the father of Ibn Saud, who founded the modern Saudi Arabia."
+      },
+      {
+        "title": "Jia Chong",
+        "text": "Jia Chong's father, Jia Kui, was a military general in Wei and was considered an epitome of faithfulness to the state. He did not have a son until late in his life; when Jia Chong was born, he was very pleased. Jia Chong's mother was Lady Liu (\u67f3\u6c0f). Jia Chong inherited his father's marquis title after the latter's death. He later served under the regent Sima Shi, and then under Sima Shi's younger brother and successor, Sima Zhao. In 257, Sima Zhao sent him to probe the general Zhuge Dan's intentions should he decided to usurp the Wei throne. Zhuge Dan rebuked Jia Chong when the latter incessantly praised Sima Zhao in front of him. After Jia Chong returned to the capital Luoyang, he warned Sima Zhao that Zhuge Dan would most likely be unwilling to submit to his regency. Sima Zhao therefore summoned Zhuge Dan back to the capital, forcing him to start a rebellion that was quickly crushed. After the incident, Jia Chong became even more highly regarded by Sima Zhao."
+      }
+    ],
+    "reason": "p5_hop1_recovery"
+  },
+  {
+    "context_key": "2hop__538735_3299||1||For \"Addicted\", identify the following: performer.||w088166,w015672,w089436",
+    "question_id": "2hop__538735_3299",
+    "hop": 1,
+    "question": "For \"Addicted\", identify the following: performer.",
+    "passages": [
+      {
+        "title": "Jane's Addiction",
+        "text": "Jane's Addiction is an American rock band from Los Angeles, formed in 1985. The band consists of vocalist Perry Farrell, guitarist Dave Navarro, drummer Stephen Perkins and bassist Chris Chaney."
+      },
+      {
+        "title": "Addicted (Ace Young song)",
+        "text": "\"Addicted\" is Ace Young's second single, after his 2006 song \"Scattered\". \"Addicted\" is the first and only single from his self-titled 2008 CD. The song was written by Desmond Child and Andreas Carlsson, who was part of the team who wrote for the Backstreet Boys. It was produced by Desmond Child."
+      },
+      {
+        "title": "Addicted to a Dollar",
+        "text": "\"Addicted to a Dollar\" is a song co-written and recorded by American country music singer Doug Stone, who wrote it along with Ray Hood, Kim Tribble and Ray Maddox. It was released in February 1994 as the second single from his album \"More Love\". The song was a number four country hit in the US, and number one in Canada."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__538735_3299||2||Which season was Ace Young on?||w030916,w055311,w021159",
+    "question_id": "2hop__538735_3299",
+    "hop": 2,
+    "question": "Which season was Ace Young on?",
+    "passages": [
+      {
+        "title": "Atlanta (TV series)",
+        "text": "Atlanta is an American comedy - drama television series created by and starring Donald Glover, who also serves as a writer and director. Atlanta portrays two cousins navigating the Atlanta rap scene in an effort to improve their lives and the lives of their families. FX ordered the pilot to a 10 - episode season in October 2015. Two weeks after the series premiered on September 6, 2016, FX renewed the series for a second season. The second season, titled Atlanta: Robbin 'Season, premiered on March 1, 2018."
+      },
+      {
+        "title": "Ang TV",
+        "text": "Ang TV (English: The TV) is a youth-oriented comedy variety show in the Philippines. The show's format was inspired by its predecessor \"Kaluskos Musmos\", (a popular Philippine kiddie gag show in the 1970s) and its foreign counterpart \"The Mickey Mouse Club\". Prior to 1992, Raymund Pilada, a Filipino director, enlisted a group of kids and pre-teens to create the first ever youth-oriented variety show in the Philippines."
+      },
+      {
+        "title": "Mark L. Young",
+        "text": "Mark L. Young (born Markell V. Efimoff January 1, 1991) is an American actor. Attended LaSalle University in the United States."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__538735_3299||2||Which season was Ace Young on?||w088156,w015672,w048972",
+    "question_id": "2hop__538735_3299",
+    "hop": 2,
+    "question": "Which season was Ace Young on?",
+    "passages": [
+      {
+        "title": "American Idol",
+        "text": "Phillips became the winner, beating Sanchez. Prior to the announcement of the winner, season five finalist Ace Young proposed marriage to season three runner-up Diana DeGarmo on stage \u2013 which she accepted."
+      },
+      {
+        "title": "Addicted (Ace Young song)",
+        "text": "\"Addicted\" is Ace Young's second single, after his 2006 song \"Scattered\". \"Addicted\" is the first and only single from his self-titled 2008 CD. The song was written by Desmond Child and Andreas Carlsson, who was part of the team who wrote for the Backstreet Boys. It was produced by Desmond Child."
+      },
+      {
+        "title": "Miami Vice",
+        "text": "Miami Vice is an American television crime drama series created by Anthony Yerkovich and executive produced by Michael Mann for NBC. The series starred Don Johnson as James \"Sonny\" Crockett and Philip Michael Thomas as Ricardo \"Rico\" Tubbs, two Metro-Dade Police Department detectives working undercover in Miami. The series ran for five seasons on NBC from 1984 to 1989. The USA Network began airing reruns in 1988, and broadcast an originally unaired episode during its syndication run of the series on January 25, 1990."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__51760_122023||1||who did mel brooks play in mr peabody and sherman||w075073,w096122,w096879",
+    "question_id": "2hop__51760_122023",
+    "hop": 1,
+    "question": "who did mel brooks play in mr peabody and sherman",
+    "passages": [
+      {
+        "title": "Mr. Peabody & Sherman",
+        "text": "In addition to Leonardo da Vinci, King Agamemnon, and King Tut, the film features other historical figures including Albert Einstein (Mel Brooks), Mona Lisa (Lake Bell), Marie Antoinette (Lauri Fraser), Maximilien de Robespierre (Guillaume Aretos), George Washington, Abraham Lincoln, Bill Clinton, Isaac Newton (all voiced by Jess Harnell), Odysseus (Tom McGrath), Ajax the Lesser (Al Rodrigo) and Spartacus (Walt Dohrn). There are also cameos with no words by Benjamin Franklin, Mahatma Gandhi, William Shakespeare, Ludwig van Beethoven, Vincent van Gogh, the Wright Brothers, Jackie Robinson and baby Moses."
+      },
+      {
+        "title": "Mr. Peabody & Sherman",
+        "text": "Mr. Peabody & Sherman Theatrical release poster Directed by Rob Minkoff Produced by Alex Schwartz Denise Nolan Cascino Screenplay by Craig Wright Based on Peabody's Improbable History by Ted Key Starring Ty Burrell Max Charles Ariel Winter Stephen Colbert Leslie Mann Allison Janney Music by Danny Elfman Edited by Michael Andrews Production company DreamWorks Animation Pacific Data Images Bullwinkle Studios Distributed by 20th Century Fox Release date February 7, 2014 (2014 - 02 - 07) (United Kingdom) March 7, 2014 (2014 - 03 - 07) (United States) Running time 92 minutes Country United States Language English Budget $145 million Box office $275.7 million"
+      },
+      {
+        "title": "Albert Brooks",
+        "text": "Albert Lawrence Brooks (born Albert Lawrence Einstein; July 22, 1947) is an American actor, filmmaker, author, and comedian. He received an Academy Award nomination for Best Supporting Actor for 1987's Broadcast News and was widely praised for his performance in the 2011 film Drive. His voice acting credits include Marlin in Finding Nemo (2003) and Finding Dory (2016), and recurring guest voices for The Simpsons, including Russ Cargill in The Simpsons Movie (2007). He has directed, written, and starred in several comedy films, such as Modern Romance (1981), Lost in America (1985), and Defending Your Life (1991). He is also the author of 2030: The Real Story of What Happens to America (2011)."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__51760_122023||2||What is the name of university that educated Albert Einstein ?||w037955,w084678,w037948",
+    "question_id": "2hop__51760_122023",
+    "hop": 2,
+    "question": "What is the name of university that educated Albert Einstein ?",
+    "passages": [
+      {
+        "title": "Einsteinhaus",
+        "text": "The Einsteinhaus (Einstein House) is a museum and a former residence of Albert Einstein. It is located on Kramgasse No. 49 in Bern, Switzerland. A flat on the second floor of the house was occupied by Einstein, his wife Mileva Mari\u0107, and their son Hans Einstein from 1903 to 1905. The \"Annus Mirabilis\" papers, which presented Einstein's theory of relativity and contributed substantially to the foundation of modern physics, were written here and published in the \"Annalen der Physik\". During this time Einstein worked at the Federal Institute of Intellectual Property."
+      },
+      {
+        "title": "Hans Albert Einstein",
+        "text": "Hans Albert Einstein ( ; May 14, 1904 \u2013 July 26, 1973) was a Swiss-American engineer and educator, the second child and first son of Albert Einstein and Mileva Mari\u0107. Hans A. Einstein was a long-time professor of Hydraulic Engineering at the University of California, Berkeley."
+      },
+      {
+        "title": "Alfred Kleiner",
+        "text": "Alfred Kleiner (April 24, 1849 \u2013 July 3, 1916) was a Swiss physicist and Professor of Experimental Physics at the University of Zurich. He was Albert Einstein's doctoral advisor or Doktorvater. Initially Einstein's advisor was Heinrich F. Weber.  However, they had a major falling out, and Einstein chose to switch to Kleiner."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__51760_122023||1||who did mel brooks play in mr peabody and sherman||w075073,w096122,w096111",
+    "question_id": "2hop__51760_122023",
+    "hop": 1,
+    "question": "who did mel brooks play in mr peabody and sherman",
+    "passages": [
+      {
+        "title": "Mr. Peabody & Sherman",
+        "text": "In addition to Leonardo da Vinci, King Agamemnon, and King Tut, the film features other historical figures including Albert Einstein (Mel Brooks), Mona Lisa (Lake Bell), Marie Antoinette (Lauri Fraser), Maximilien de Robespierre (Guillaume Aretos), George Washington, Abraham Lincoln, Bill Clinton, Isaac Newton (all voiced by Jess Harnell), Odysseus (Tom McGrath), Ajax the Lesser (Al Rodrigo) and Spartacus (Walt Dohrn). There are also cameos with no words by Benjamin Franklin, Mahatma Gandhi, William Shakespeare, Ludwig van Beethoven, Vincent van Gogh, the Wright Brothers, Jackie Robinson and baby Moses."
+      },
+      {
+        "title": "Mr. Peabody & Sherman",
+        "text": "Mr. Peabody & Sherman Theatrical release poster Directed by Rob Minkoff Produced by Alex Schwartz Denise Nolan Cascino Screenplay by Craig Wright Based on Peabody's Improbable History by Ted Key Starring Ty Burrell Max Charles Ariel Winter Stephen Colbert Leslie Mann Allison Janney Music by Danny Elfman Edited by Michael Andrews Production company DreamWorks Animation Pacific Data Images Bullwinkle Studios Distributed by 20th Century Fox Release date February 7, 2014 (2014 - 02 - 07) (United Kingdom) March 7, 2014 (2014 - 03 - 07) (United States) Running time 92 minutes Country United States Language English Budget $145 million Box office $275.7 million"
+      },
+      {
+        "title": "Wayback Machine",
+        "text": "The name Wayback Machine was chosen as a droll reference to a plot device in an animated cartoon series, The Rocky and Bullwinkle Show. In one of the animated cartoon's component segments, Peabody's Improbable History, lead characters Mr. Peabody and Sherman routinely used a time machine called the \"WABAC machine\" (pronounced way-back) to witness, participate in, and, more often than not, alter famous events in history."
+      }
+    ],
+    "reason": "p5_hop1_recovery"
+  },
+  {
+    "context_key": "2hop__159816_37168||1||Where did Hawass graduate from university?||w092896,w046151,w028071",
+    "question_id": "2hop__159816_37168",
+    "hop": 1,
+    "question": "Where did Hawass graduate from university?",
+    "passages": [
+      {
+        "title": "Zahi Hawass",
+        "text": "Hawass was born in a small village near Damietta, Egypt. Although he originally dreamed of becoming an attorney, he obtained a bachelor of arts degree in Greek and Roman Archaeology from Alexandria University in Alexandria, Egypt in 1967.  In 1979, Hawass earned a diploma in Egyptology from Cairo University.  Hawass then worked at the Great Pyramids as an inspector\u2014a combination of administrator and archaeologist.  When he was 33 years old, Hawass was awarded a Fulbright Fellowship to attend the University of Pennsylvania in Philadelphia to study Egyptology, earning a master of arts degree in Egyptology and Syro-Palestinian Archaeology in 1983, and his PhD in Egyptology in 1987 from the Graduate Group in the Art and Archaeology of the Mediterranean World (AAMW), concentrating on \"The Funerary Establishments of Khufu, Khafra and Menkaura During the Old Kingdom.\""
+      },
+      {
+        "title": "Hage Geingob",
+        "text": "In 1964 Geingob left for the United States to study at Temple University in Philadelphia, Pennsylvania, where he was granted a scholarship. Subsequently, he obtained a BA degree from Fordham University in New York City in 1970 and an MA degree in International Relations from the Graduate Faculty of The New School, New York in 1974."
+      },
+      {
+        "title": "Paul Claes",
+        "text": "Born in Leuven, Claes graduated in classical literature and Germanic philology (Dutch and English). He obtained a PhD in 1981, with a dissertation \"De mot zit in de mythe\" on references to classical texts in the works of Hugo Claus. He worked at the Katholieke Universiteit Leuven and the Catholic University of Nijmegen."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__159816_37168||2||According to QS World University Rankings where does Alexandria University rank?||w092869,w068145,w087532",
+    "question_id": "2hop__159816_37168",
+    "hop": 2,
+    "question": "According to QS World University Rankings where does Alexandria University rank?",
+    "passages": [
+      {
+        "title": "Egypt",
+        "text": "Cairo University is ranked as 401-500 according to the Academic Ranking of World Universities (Shanghai Ranking) and 551-600 according to QS World University Rankings. American University in Cairo is ranked as 360 according to QS World University Rankings and Al-Azhar University, Alexandria University and Ain Shams University fall in the 701+ range. Egypt is currently opening new research institutes for the aim of modernising research in the nation, the most recent example of which is Zewail City of Science and Technology."
+      },
+      {
+        "title": "Karary University",
+        "text": "In 2011, according to \"Centro de Ciencias Humanas y Sociales\", Madrid, the university ranked 10,494 in the world, fourth in Sudan. In Sudan, it ranked behind the University of Khartoum, Sudan University of Science and Technology, National Ribat University and ahead of the International University of Africa."
+      },
+      {
+        "title": "Harvard University",
+        "text": "Harvard has been highly ranked by many university rankings. In particular, it has consistently topped the Academic Ranking of World Universities (ARWU) since 2003, and the THE World Reputation Rankings since 2011, when the first time such league tables were published. When the QS and Times were published in partnership as the THE-QS World University Rankings during 2004-2009, Harvard had also been regarded the first in every year. The University's undergraduate program has been continuously among the top two in the U.S. News & World Report. In 2014, Harvard topped the University Ranking by Academic Performance (URAP). It was ranked 8th on the 2013-2014 PayScale College Salary Report and 14th on the 2013 PayScale College Education Value Rankings. From a poll done by The Princeton Review, Harvard is the second most commonly named \"dream college\", both for students and parents in 2013, and was the first nominated by parents in 2009. In 2011, the Mines ParisTech : Professional Ranking World Universities ranked Harvard 1st university in the world in terms of number of alumni holding CEO position in Fortune Global 500 companies."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__347652_47134||1||For \"Memorial Union\", identify the following: owned by.||w089743,w014117,w002786",
+    "question_id": "2hop__347652_47134",
+    "hop": 1,
+    "question": "For \"Memorial Union\", identify the following: owned by.",
+    "passages": [
+      {
+        "title": "Memorial Union (Oregon State University)",
+        "text": "The Memorial Union (MU) is the student activity center at Oregon State University in Corvallis, Oregon, United States. It contains a ballroom, cafeteria, bowling alley, shops, and study areas. It was designed by Oregon Agricultural College (a predecessor of OSU) graduate Lee Arden Thomas."
+      },
+      {
+        "title": "University of Kansas",
+        "text": "The first union was built on campus in 1926 as a campus community center. The unions are still the \"living rooms\" of campus today and include three locations \u2013 the Kansas Union and Burge Union at the Lawrence Campus and Jayhawk Central at the Edwards Campus. The KU Memorial Unions Corporation manages the KU Bookstore (with seven locations). The KU Bookstore is the official bookstore of KU. The Corporation also includes KU Dining Services, with more than 20 campus locations, including The Market (inside the Kansas Union) and The Underground (located in Wescoe Hall). The KU Bookstore and KU Dining Services are not-for-profit, with proceeds going back to support student programs, such as Student Union Activities."
+      },
+      {
+        "title": "Memorial Fountain and Statue",
+        "text": "Memorial Fountain and Statue are a historic fountain and statue located in Memorial Square at Chambersburg in Franklin County, Pennsylvania. They were installed in 1878, and built of cast iron. The fountain basin is hexagonal and 30 feet in diameter. It features eight flower vases positioned around it. The central shaft is 26 feet high and topped by a turned finial. At the base of the shaft are four cherubs riding dolphins. Water projects from each of the dolphin's mouths. The statue is of a uniformed soldier with rifle, standing 6 feet tall."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__135029_712629||1||Who is the mother of Prince Edward, Earl of Wessex?||w024861,w086885,w094766",
+    "question_id": "2hop__135029_712629",
+    "hop": 1,
+    "question": "Who is the mother of Prince Edward, Earl of Wessex?",
+    "passages": [
+      {
+        "title": "Prince Edward, Earl of Wessex",
+        "text": "Prince Edward, Earl of Wessex, (Edward Antony Richard Louis; born 10 March 1964) is the youngest of four children and the third son of Queen Elizabeth II and Prince Philip, Duke of Edinburgh. At the time of his birth, he was third in line of succession to the British throne; he is 11th. The Earl is a full-time working member of the British royal family and supports the Queen in her official duties \u2013 often alongside his wife, the Countess of Wessex \u2013 as well as undertaking public engagements for a large number of his own charities. In particular he has assumed many duties from his father, the Duke of Edinburgh, who retired from public life in 2017. Prince Edward succeeded Prince Philip as president of the Commonwealth Games Federation (vice-patron since 2006) and opened the 1990 Commonwealth Games in New Zealand and the 1998 Commonwealth Games in Malaysia. He has also taken over the Duke's role in the Duke of Edinburgh's Award Scheme."
+      },
+      {
+        "title": "Lady Louise Windsor",
+        "text": "Lady Louise Windsor (Louise Alice Elizabeth Mary Mountbatten-Windsor; born 8 November 2003) is the elder child and only daughter of Prince Edward, Earl of Wessex, and Sophie, Countess of Wessex. She is the youngest granddaughter of Queen Elizabeth II and Prince Philip, Duke of Edinburgh. She is 13th in the line of succession to the British throne."
+      },
+      {
+        "title": "Sophie, Countess of Wessex",
+        "text": "While working at Capital Radio, Sophie met Prince Edward, the youngest son of the Queen and the Duke of Edinburgh, for the first time in 1987 when he was dating her friend. She met Prince Edward again at a charity event in 1993, and the two began their relationship soon afterwards. Their engagement was announced on 6 January 1999. Edward proposed to Sophie with an engagement ring featuring a two-carat oval diamond flanked by two heart-shaped gemstones set in 18-carat white gold. The ring was made by Asprey and Garrard (now Garrard & Co) and is worth an estimated \u00a3105,000. Sophie, who was reportedly close to the Queen from the beginning of her relationship with Edward, was allowed to use the royal apartments at Buckingham Palace prior to her engagement. The wedding took place on 19 June of the same year at St George's Chapel at Windsor Castle, a break from the weddings of Edward's older siblings, which were large, formal events at Westminster Abbey or St Paul's Cathedral. On the day of their marriage, Prince Edward was created a hereditary peer as Earl of Wessex with the subsidiary title of Viscount Severn (derived from the Welsh roots of the Countess's family). It is understood that he will be elevated as Duke of Edinburgh when that title reverts to the Crown. The couple spent their honeymoon at Balmoral Castle. Following their union, the Earl and Countess moved to Bagshot Park, their home in Surrey. While their private residence is Bagshot Park, their office and official London residence is based at Buckingham Palace. Due to renovations at Buckingham Palace in 2018, the couple temporarily moved their offices to St James's Palace."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__390055_82341||1||For \"Rosalie King\", identify the following: place of death.||w096648,w090327,w050982",
+    "question_id": "2hop__390055_82341",
+    "hop": 1,
+    "question": "For \"Rosalie King\", identify the following: place of death.",
+    "passages": [
+      {
+        "title": "Rosalie King",
+        "text": "Rosalie King (born Rosa Lea Frances Stephens, August 23, 1902, Jacksonville, Florida \u2013 died June 11, 1997, Ocala, Florida), also known as Rosalie Simpson, was an American character actress and singer."
+      },
+      {
+        "title": "Queen Victoria",
+        "text": "Following a custom she maintained throughout her widowhood, Victoria spent the Christmas of 1900 at Osborne House on the Isle of Wight. Rheumatism in her legs had rendered her lame, and her eyesight was clouded by cataracts. Through early January, she felt \"weak and unwell\", and by mid-January she was \"drowsy ... dazed, [and] confused\". She died on Tuesday, 22 January 1901, at half past six in the evening, at the age of 81. Her son and successor King Edward VII, and her eldest grandson, Emperor Wilhelm II of Germany, were at her deathbed. Her favourite pet Pomeranian, Turri, was laid upon her deathbed as a last request."
+      },
+      {
+        "title": "Elizabeth I of England",
+        "text": "The Queen's health remained fair until the autumn of 1602, when a series of deaths among her friends plunged her into a severe depression. In February 1603, the death of Catherine Carey, Countess of Nottingham, the niece of her cousin and close friend Lady Knollys, came as a particular blow. In March, Elizabeth fell sick and remained in a \"settled and unremovable melancholy\", and sat motionless on a cushion for hours on end. When Robert Cecil told her that she must go to bed, she snapped: \"Must is not a word to use to princes, little man.\" She died on 24 March 1603 at Richmond Palace, between two and three in the morning. A few hours later, Cecil and the council set their plans in motion and proclaimed James King of England.While it has become normative to record the death of the Queen as occurring in 1603, following English calendar reform in the 1750s, at the time England observed New Year's Day on 25 March, commonly known as Lady Day. Thus Elizabeth died on the last day of the year 1602 in the old calendar. The modern convention is to use the old calendar for the date and month while using the new for the year."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__390055_82341||2||where is Ocala, Florida in the state of florida||w096531,w011133,w060606",
+    "question_id": "2hop__390055_82341",
+    "hop": 2,
+    "question": "where is Ocala, Florida in the state of florida",
+    "passages": [
+      {
+        "title": "Ocala, Florida",
+        "text": "Ocala (/ o\u028a \u02c8k\u00e6l\u0259 / oh - KAL - \u0259) is a city located in Northern Florida. As of the 2013 census, its population, estimated by the United States Census Bureau, was 57,468, making it the 45th most populated city in Florida."
+      },
+      {
+        "title": "Florida",
+        "text": "Florida i/\u02c8fl\u0252r\u026ad\u0259/ (Spanish for \"flowery land\") is a state located in the southeastern region of the United States. The state is bordered to the west by the Gulf of Mexico, to the north by Alabama and Georgia, to the east by the Atlantic Ocean, and to the south by the Straits of Florida and the sovereign state of Cuba. Florida is the 22nd most extensive, the 3rd most populous, and the 8th most densely populated of the United States. Jacksonville is the most populous city in Florida, and the largest city by area in the contiguous United States. The Miami metropolitan area is the eighth-largest metropolitan area in the United States. Tallahassee is the state capital."
+      },
+      {
+        "title": "Florida State Road 500",
+        "text": "State Road 500 (SR 500) is a major state highway running through Florida as a mostly unsigned route under several U.S. Highways. From Chiefland to Williston it is U.S. Highway 27 Alternate. From Williston to Ocala, it is U.S. Highway 27. From Ocala to Kissimmee, it is U.S. Highway 441. From Kissimmee to Indialantic it is U.S. Highway 192."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__269766_43945||1||For \"The Age of Reason\", identify the following: author.||w089159,w046531,w069765",
+    "question_id": "2hop__269766_43945",
+    "hop": 1,
+    "question": "For \"The Age of Reason\", identify the following: author.",
+    "passages": [
+      {
+        "title": "The Age of Reason",
+        "text": "The Age of Reason; Being an Investigation of True and Fabulous Theology is a work by English and American political activist Thomas Paine, arguing for the philosophical position of Deism. It follows in the tradition of eighteenth-century British deism, and challenges institutionalized religion and the legitimacy of the Bible. It was published in three parts in 1794, 1795, and 1807."
+      },
+      {
+        "title": "Humanism",
+        "text": "Davies identifies Paine's The Age of Reason as \"the link between the two major narratives of what Jean-Fran\u00e7ois Lyotard calls the narrative of legitimation\": the rationalism of the 18th-century Philosophes and the radical, historically based German 19th-century Biblical criticism of the Hegelians David Friedrich Strauss and Ludwig Feuerbach. \"The first is political, largely French in inspiration, and projects 'humanity as the hero of liberty'. The second is philosophical, German, seeks the totality and autonomy of knowledge, and stresses understanding rather than freedom as the key to human fulfilment and emancipation. The two themes converged and competed in complex ways in the 19th century and beyond, and between them set the boundaries of its various humanisms. Homo homini deus est (\"The human being is a god to humanity\" or \"god is nothing [other than] the human being to himself\"), Feuerbach had written."
+      },
+      {
+        "title": "James Reasoner",
+        "text": "James Reasoner (5 June 1953) is an American writer. He is the author of more than 350 novels and many short stories in a career spanning more than thirty years. Reasoner has used at least nineteen pseudonyms, in addition to his own name: Jim Austin; Peter Danielson; Terrance Duncan; Tom Early; Wesley Ellis; Tabor Evans; Jake Foster; William Grant; Matthew Hart; Livia James; Mike Jameson; Justin Ladd; Jake Logan; Hank Mitchum; Lee Morgan; J.L. Reasoner (with his wife); Dana Fuller Ross; Adam Rutledge; and Jon Sharpe. Since most of Reasoner's books were written as part of various existing Western fiction series, many of his pseudonyms were publishing \"house\" names that may have been used by other authors who contributed to those series."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__269766_43945||2||common sense which was written by Thomas Paine was an important work because it||w089149,w060195,w089159",
+    "question_id": "2hop__269766_43945",
+    "hop": 2,
+    "question": "common sense which was written by Thomas Paine was an important work because it",
+    "passages": [
+      {
+        "title": "Common sense",
+        "text": "Common Sense is a pamphlet written by Thomas Paine in 1775 -- 76 advocating independence from Great Britain to people in the Thirteen Colonies. Written in clear and persuasive prose, Paine marshaled moral and political arguments to encourage common people in the Colonies to fight for egalitarian government. It was published anonymously on January 10, 1776, at the beginning of the American Revolution, and became an immediate sensation."
+      },
+      {
+        "title": "Thomas Paine",
+        "text": "Born in Thetford in the English county of Norfolk, Paine migrated to the British American colonies in 1774 with the help of Benjamin Franklin, arriving just in time to participate in the American Revolution. Virtually every rebel read (or listened to a reading of) his powerful pamphlet Common Sense (1776), proportionally the all - time best - selling American title, which crystallized the rebellious demand for independence from Great Britain. His The American Crisis (1776 -- 83) was a pro-revolutionary pamphlet series. Common Sense was so influential that John Adams said, ``Without the pen of the author of Common Sense, the sword of Washington would have been raised in vain. ''"
+      },
+      {
+        "title": "The Age of Reason",
+        "text": "The Age of Reason; Being an Investigation of True and Fabulous Theology is a work by English and American political activist Thomas Paine, arguing for the philosophical position of Deism. It follows in the tradition of eighteenth-century British deism, and challenges institutionalized religion and the legitimacy of the Bible. It was published in three parts in 1794, 1795, and 1807."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__373544_80420||1||For \"Robert Khayat\", identify the following: educated at.||w089694,w009931,w032006",
+    "question_id": "2hop__373544_80420",
+    "hop": 1,
+    "question": "For \"Robert Khayat\", identify the following: educated at.",
+    "passages": [
+      {
+        "title": "Robert Khayat",
+        "text": "Robert Conrad \"Bob\" Khayat (born April 18, 1938) was the 15th Chancellor of the University of Mississippi. He was appointed in 1995. Khayat, a former student of the University of Mississippi, is the only Chancellor of the university to be a member of the Student Hall of Fame there. He has B.A. and J.D. degrees from the University of Mississippi and a LL.M. degree from Yale University."
+      },
+      {
+        "title": "Idwal Robling",
+        "text": "Robling was born in Ynyshir in the Rhondda Valley, where he attended the local grammar school. His education was interrupted by the Second World War, and upon being called up was accepted for service in the Royal Navy. However, he was selected by ballot to become a Bevin Boy so instead of going to the Navy he was conscripted to work in the coal mines. After the war, he resumed his education and qualified as a teacher after attending Caerleon College and Loughborough University, although instead of teaching he decided on a different career and became a manager at the Lovell's sweet factory in Newport, Monmouthshire."
+      },
+      {
+        "title": "Geoffrey Kingscott",
+        "text": "Educated at Long Eaton Grammar School and University College London, where he took a BA degree in French in 1958."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__373544_80420||2||who was the first african american student to attend University of Mississippi||w091717,w091691,w024028",
+    "question_id": "2hop__373544_80420",
+    "hop": 2,
+    "question": "who was the first african american student to attend University of Mississippi",
+    "passages": [
+      {
+        "title": "James Meredith",
+        "text": "James Howard Meredith (born June 25, 1933) is an African - American Civil Rights Movement figure, writer, political adviser and Air Force veteran. In 1962, he became the first African - American student admitted to the segregated University of Mississippi, after the intervention of the federal government, an event that was a flashpoint in the Civil Rights Movement. Inspired by President John F. Kennedy's inaugural address, Meredith decided to exercise his constitutional rights and apply to the University of Mississippi. His goal was to put pressure on the Kennedy administration to enforce civil rights for African Americans."
+      },
+      {
+        "title": "James Meredith",
+        "text": "James Howard Meredith (born June 25, 1933) is a Civil Rights Movement figure, writer, political adviser and Air Force veteran. In 1962, he became the first African - American student admitted to the segregated University of Mississippi, after the intervention of the federal government, an event that was a flashpoint in the Civil Rights Movement. Inspired by President John F. Kennedy's inaugural address, Meredith decided to exercise his constitutional rights and apply to the University of Mississippi. His goal was to put pressure on the Kennedy administration to enforce civil rights for African Americans."
+      },
+      {
+        "title": "History of the University of South Carolina",
+        "text": "The legislature established a normal school to train teachers for the lower grades on the campus of the University as well as a preparatory school, since most black students of the state had been deprived of strong academic training in years past. In addition, to encourage enrollment by blacks, tuition and other fees were abolished. On October 7, 1873, Henry E. Hayne, the Secretary of State of South Carolina, became the first black student when he registered for the fall session in the medical college of the University. As a result of his enrollment, three professors resigned, and some white students left."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__157285_556157||1||What river does Mtetengwe River turn into?||w083518,w055989,w101683",
+    "question_id": "2hop__157285_556157",
+    "hop": 1,
+    "question": "What river does Mtetengwe River turn into?",
+    "passages": [
+      {
+        "title": "Mtetengwe River",
+        "text": "The Mtetengwe River is a tributary of the Mzingwane River in Beitbridge District, Zimbabwe. There are two dams on its tributaries: Tongwe Dam on the Tongwe River, which provides water for an irrigation scheme, and Giraffe Dam which supplies water for cattle."
+      },
+      {
+        "title": "Achwa River",
+        "text": "The Achwa River is a river of Uganda in eastern Africa. It flows through the northern central part of the country, draining much of Uganda's northern plateau and northeastern highlands, before crossing the border into South Sudan where it joins the White Nile. In South Sudan it is known as the Aswa River."
+      },
+      {
+        "title": "Nambucca River",
+        "text": "Nambucca River rises below Killiekrankie Mountain on the Dorrigo Plateau, part of the Great Dividing Range, and flows generally east southeast, joined by four tributaries including Taylors Arm, before reaching its mouth at the Tasman Sea of the South Pacific Ocean, at Nambucca Heads. The river descends over its course; adjacent to the towns of Bowraville, Macksville and Nambucca Heads."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__159902_362941||1||Who does the Chester arthur coin feature?||w085516,w085514,w023855",
+    "question_id": "2hop__159902_362941",
+    "hop": 1,
+    "question": "Who does the Chester arthur coin feature?",
+    "passages": [
+      {
+        "title": "Five pounds (British coin)",
+        "text": "The British five pound (\u00a35) coin is a commemorative denomination of the pound sterling. Its obverse has featured the profile of Queen Elizabeth II since the coin's introduction in 1990. Two different portraits of the Queen have graced the coin, with the latest design by Ian Rank - Broadley being introduced in 1998. The coin has no standard reverse; instead it is altered each year to commemorate important events. Variant obverses have also been used on occasion."
+      },
+      {
+        "title": "One pound (British coin)",
+        "text": "The British one pound (\u00a31) coin is a denomination of the pound sterling. Its obverse bears the Latin engraving DG REG ``Dei Gratia Regina ''meaning,`` By the grace of God, Queen'' and FD meaning Fidei defensor, Defender of the Faith. It has featured the profile of Queen Elizabeth II since the coin's introduction on 21 April 1983. Four different portraits of the Queen have been used, with the latest design by Jody Clark being introduced in 2015. The design on the reverse side of the new 2017 coin features four emblems to represent each of the nations of the United Kingdom -- the English rose, the leek for Wales, the Scottish thistle, and the shamrock for Northern Ireland -- emerging from a single stem within a crown."
+      },
+      {
+        "title": "Five pence (British coin)",
+        "text": "The British decimal five pence (5p) coin -- often pronounced five pee -- is a unit of currency equaling five one - hundredths of a pound sterling. Its obverse has featured the profile of Queen Elizabeth II since the coin's introduction on 23 April 1968, replacing the shilling in preparation for decimalisation in 1971. A smaller version of the coin was introduced in June 1990 with the older coins being withdrawn on 31 December 1990. Four different portraits of the Queen have been used, with the latest design by Jody Clark being introduced in 2015. The second and current reverse, featuring a segment of the Royal Shield, was introduced in 2008."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__159902_362941||1||Who does the Chester arthur coin feature?||w005816,w085514,w023855",
+    "question_id": "2hop__159902_362941",
+    "hop": 1,
+    "question": "Who does the Chester arthur coin feature?",
+    "passages": [
+      {
+        "title": "List of First Ladies of the United States",
+        "text": "In 2007, the United States Mint began releasing a set of half-ounce $10 gold coins under the First Spouse Program with engravings of portraits of the First Ladies on the obverse. When a President served without a spouse, a gold coin was issued that bears an obverse image emblematic of Liberty as depicted on a circulating coin of that era and a reverse image emblematic of themes of that President's life. This is true for the coins for Thomas Jefferson, Andrew Jackson, Martin Van Buren, and James Buchanan's First Ladies, but not the coin for Chester A. Arthur's First Lady, which instead depicts suffragette Alice Paul."
+      },
+      {
+        "title": "One pound (British coin)",
+        "text": "The British one pound (\u00a31) coin is a denomination of the pound sterling. Its obverse bears the Latin engraving DG REG ``Dei Gratia Regina ''meaning,`` By the grace of God, Queen'' and FD meaning Fidei defensor, Defender of the Faith. It has featured the profile of Queen Elizabeth II since the coin's introduction on 21 April 1983. Four different portraits of the Queen have been used, with the latest design by Jody Clark being introduced in 2015. The design on the reverse side of the new 2017 coin features four emblems to represent each of the nations of the United Kingdom -- the English rose, the leek for Wales, the Scottish thistle, and the shamrock for Northern Ireland -- emerging from a single stem within a crown."
+      },
+      {
+        "title": "Five pence (British coin)",
+        "text": "The British decimal five pence (5p) coin -- often pronounced five pee -- is a unit of currency equaling five one - hundredths of a pound sterling. Its obverse has featured the profile of Queen Elizabeth II since the coin's introduction on 23 April 1968, replacing the shilling in preparation for decimalisation in 1971. A smaller version of the coin was introduced in June 1990 with the older coins being withdrawn on 31 December 1990. Four different portraits of the Queen have been used, with the latest design by Jody Clark being introduced in 2015. The second and current reverse, featuring a segment of the Royal Shield, was introduced in 2008."
+      }
+    ],
+    "reason": "p5_hop1_recovery"
+  },
+  {
+    "context_key": "2hop__35137_22943||1||Who wrote The Canon of Medicine?||w092980,w092939,w093974",
+    "question_id": "2hop__35137_22943",
+    "hop": 1,
+    "question": "Who wrote The Canon of Medicine?",
+    "passages": [
+      {
+        "title": "Avicenna",
+        "text": "George Sarton, the author of The History of Science, described Ibn S\u012bn\u0101 as \"one of the greatest thinkers and medical scholars in history\" and called him \"the most famous scientist of Islam and one of the most famous of all races, places, and times.\" He was one of the Islamic world's leading writers in the field of medicine. Along with Rhazes, Abulcasis, Ibn al-Nafis, and al-Ibadi, Ibn S\u012bn\u0101 is considered an important compiler of early Muslim medicine. He is remembered in the Western history of medicine as a major historical figure who made important contributions to medicine and the European Renaissance. His medical texts were unusual in that where controversy existed between Galen and Aristotle's views on medical matters (such as anatomy), he preferred to side with Aristotle, where necessary updating Aristotle's position to take into account post-Aristotelian advances in anatomical knowledge. Aristotle's dominant intellectual influence among medieval European scholars meant that Avicenna's linking of Galen's medical writings with Aristotle's philosophical writings in the Canon of Medicine (along with its comprehensive and logical organisation of knowledge) significantly increased Avicenna's importance in medieval Europe in comparison to other Islamic writers on medicine. His influence following translation of the Canon was such that from the early fourteenth to the mid-sixteenth centuries he was ranked with Hippocrates and Galen as one of the acknowledged authorities, princeps medicorum (\"prince of physicians\")."
+      },
+      {
+        "title": "History of science",
+        "text": "Ibn Sina (Avicenna) is regarded as the most influential philosopher of Islam. He pioneered the science of experimental medicine and was the first physician to conduct clinical trials. His two most notable works in medicine are the Kit\u0101b al-shif\u0101\u02be (\"Book of Healing\") and The Canon of Medicine, both of which were used as standard medicinal texts in both the Muslim world and in Europe well into the 17th century. Amongst his many contributions are the discovery of the contagious nature of infectious diseases, and the introduction of clinical pharmacology."
+      },
+      {
+        "title": "Pharmacy",
+        "text": "In Ancient Greece, Diocles of Carystus (4th century BC) was one of several men studying the medicinal properties of plants. He wrote several treatises on the topic. The Greek physician Pedanius Dioscorides is famous for writing a five volume book in his native Greek \u03a0\u03b5\u03c1\u03af \u03cd\u03bb\u03b7\u03c2 \u03b9\u03b1\u03c4\u03c1\u03b9\u03ba\u03ae\u03c2 in the 1st century AD. The Latin translation De Materia Medica (Concerning medical substances) was used a basis for many medieval texts, and was built upon by many middle eastern scientists during the Islamic Golden Age. The title coined the term materia medica."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__35137_22943||2||Where did Ibn S\u012bn\u0101 think Venus was in relation to the sun?||w082730,w000117,w092980",
+    "question_id": "2hop__35137_22943",
+    "hop": 2,
+    "question": "Where did Ibn S\u012bn\u0101 think Venus was in relation to the sun?",
+    "passages": [
+      {
+        "title": "Avicenna",
+        "text": "Avicenna's astronomical writings had some influence on later writers, although in general his work could be considered less developed than Alhazen or Al-Biruni. One important feature of his writing is that he considers mathematical astronomy as a separate discipline to astrology. He criticized Aristotle's view of the stars receiving their light from the Sun, stating that the stars are self-luminous, and believed that the planets are also self-luminous. He claimed to have observed Venus as a spot on the Sun. This is possible, as there was a transit on May 24, 1032, but Avicenna did not give the date of his observation, and modern scholars have questioned whether he could have observed the transit from his location at that time; he may have mistaken a sunspot for Venus. He used his transit observation to help establish that Venus was, at least sometimes, below the Sun in Ptolemaic cosmology, i.e. the sphere of Venus comes before the sphere of the Sun when moving out from the Earth in the prevailing geocentric model."
+      },
+      {
+        "title": "Avicenna",
+        "text": "Ibn S\u012bn\u0101 wrote extensively on early Islamic philosophy, especially the subjects logic, ethics, and metaphysics, including treatises named Logic and Metaphysics. Most of his works were written in Arabic \u2013 then the language of science in the Middle East \u2013 and some in Persian. Of linguistic significance even to this day are a few books that he wrote in nearly pure Persian language (particularly the Danishnamah-yi 'Ala', Philosophy for Ala' ad-Dawla'). Ibn S\u012bn\u0101's commentaries on Aristotle often criticized the philosopher,[citation needed] encouraging a lively debate in the spirit of ijtihad."
+      },
+      {
+        "title": "Avicenna",
+        "text": "George Sarton, the author of The History of Science, described Ibn S\u012bn\u0101 as \"one of the greatest thinkers and medical scholars in history\" and called him \"the most famous scientist of Islam and one of the most famous of all races, places, and times.\" He was one of the Islamic world's leading writers in the field of medicine. Along with Rhazes, Abulcasis, Ibn al-Nafis, and al-Ibadi, Ibn S\u012bn\u0101 is considered an important compiler of early Muslim medicine. He is remembered in the Western history of medicine as a major historical figure who made important contributions to medicine and the European Renaissance. His medical texts were unusual in that where controversy existed between Galen and Aristotle's views on medical matters (such as anatomy), he preferred to side with Aristotle, where necessary updating Aristotle's position to take into account post-Aristotelian advances in anatomical knowledge. Aristotle's dominant intellectual influence among medieval European scholars meant that Avicenna's linking of Galen's medical writings with Aristotle's philosophical writings in the Canon of Medicine (along with its comprehensive and logical organisation of knowledge) significantly increased Avicenna's importance in medieval Europe in comparison to other Islamic writers on medicine. His influence following translation of the Canon was such that from the early fourteenth to the mid-sixteenth centuries he was ranked with Hippocrates and Galen as one of the acknowledged authorities, princeps medicorum (\"prince of physicians\")."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__832795_350510||1||For \"Be the One\", identify the following: performer.||w084888,w030118,w096992",
+    "question_id": "2hop__832795_350510",
+    "hop": 1,
+    "question": "For \"Be the One\", identify the following: performer.",
+    "passages": [
+      {
+        "title": "Be the One (album)",
+        "text": "Be the One is the second studio album by Jackie Jackson, released on September 9, 1989. The musicians included Paul Jackson, Jr., Jeff Lorber, Robert Brookins and Gerald Albright."
+      },
+      {
+        "title": "He Could Be the One",
+        "text": "\"He Could Be the One\" is a pop song by American recording artist and actress Miley Cyrus, performing as Hannah Montana \u2013 the alter ego of Miley Stewart \u2013 a character she played on the Disney Channel television series \"Hannah Montana\". The song was co-written and co-produced by Kara DioGuardi and Mitch Allan. \"He Could Be the One\" was released to Radio Disney on June 12, 2009 as promotion for an episode of the same title and the series' third soundtrack, \"Hannah Montana 3\". A karaoke version is available in \"Disney's Karaoke Series: Hannah Montana 3\". The song contains country pop elements in its music."
+      },
+      {
+        "title": "I'm the One (DJ Khaled song)",
+        "text": "``I'm the One ''is a song written and recorded by American musician DJ Khaled featuring Canadian singer Justin Bieber and American rappers Quavo, Chance the Rapper, and Lil Wayne. The song was released on April 28, 2017 by We the Best and Epic Records as the second single from Khaled's tenth studio album Grateful."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__832795_350510||2||For \"Jackie Jackson\", identify the following: member of.||w084896,w101320,w101324",
+    "question_id": "2hop__832795_350510",
+    "hop": 2,
+    "question": "For \"Jackie Jackson\", identify the following: member of.",
+    "passages": [
+      {
+        "title": "Jackie Jackson (album)",
+        "text": "Jackie Jackson is the self-titled debut album from Jackie Jackson, the eldest member of The Jackson 5, released on Motown Records. It was arranged by Eddy Manson, Gene Page and The Corporation."
+      },
+      {
+        "title": "The Jackson 5",
+        "text": "The Jackson 5, or Jackson Five, currently known as the Jacksons, are an American family music group. Formed in 1964, the founding members were elder brothers Jackie, Tito and Jermaine. Younger brothers Marlon and Michael would join soon after. They participated in talent shows and performed in clubs on the Chitlin 'Circuit. They entered the professional music scene in 1967, signing with Steeltown Records and releasing two singles with the Steeltown label. In 1969, the group left Steeltown Records and signed with Motown."
+      },
+      {
+        "title": "Jackson family",
+        "text": "The Jackson family is an American family of singers who originated in Gary, Indiana. Performing as members of The Jackson 5 and as solo artists, the children of Joseph Walter and Katherine Esther Jackson were very successful in the field of popular music from the late 1960s onwards. As a group, the eldest sons Jackie, Tito, Jermaine, Marlon, Randy and Michael, made the family's reputation, facilitating the subsequent success of siblings Rebbie, La Toya, and Janet. The Jackson 5 became known as the ``First Family of Soul ''(a title first held by the Five Stairsteps). The continued success of Michael and Janet's careers as solo artists led the Jacksons to become known as the`` Royal Family of Pop''. All nine of the Jackson siblings have gold records to their credits with La Toya holding the distinction of being the first Jackson sister to attain one (awarded by France's SNEP for ``Reggae Night '', a song she co-wrote for Jimmy Cliff)."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__57638_72467||1||who has the highest point average in nba history||w023489,w023472,w095176",
+    "question_id": "2hop__57638_72467",
+    "hop": 1,
+    "question": "who has the highest point average in nba history",
+    "passages": [
+      {
+        "title": "List of National Basketball Association annual scoring leaders",
+        "text": "Wilt Chamberlain holds the all - time records for total points scored (4,029) and points per game (50.4) in a season; both records were achieved in the 1961 -- 62 season. He also holds the rookie records for points per game when he averaged 37.6 points in the 1959 -- 60 season. Among active players, Kevin Durant has the highest point total (2,593) and the highest scoring average (32.0) in a season; both were achieved in the 2013 -- 14 season."
+      },
+      {
+        "title": "Wilt Chamberlain's 100-point game",
+        "text": "Wilt Chamberlain set the single - game scoring record in the National Basketball Association (NBA) by scoring 100 points for the Philadelphia Warriors in a 169 -- 147 win over the New York Knicks on March 2, 1962, at Hershey Sports Arena in Hershey, Pennsylvania. It is widely considered one of the greatest records in basketball. Chamberlain set five other league records that game including most free throws made, a notable achievement, as he was regarded as a poor free throw shooter. The teams broke the record for most combined points in a game (316). That season, Chamberlain averaged a record 50.4 points per game, and he had broken the NBA single - game scoring record (71) earlier in the season in December with 78 points. The third - year center had already set season scoring records in his first two seasons. In the fourth quarter, the Knicks began fouling other players to keep the ball away from Chamberlain, and they also became deliberate on offense to reduce the number of possessions for Philadelphia. The Warriors countered by committing fouls of their own to get the ball back."
+      },
+      {
+        "title": "Kobe Bryant",
+        "text": "With career averages of 25.0 points, 5.2 rebounds, 4.7 assists, and 1.4 steals per game, he is considered one of the most complete players in NBA history. He was the first player in NBA history to have at least 30,000 career points and 6,000 career assists, and is one of only four players with 25,000 points, 6,000 rebounds and 6,000 assists. Bryant led the NBA in scoring during the 2005 -- 06 and 2006 -- 07 seasons. His 81 - point performance against Toronto in 2006 was the second - highest in NBA history, behind only Chamberlain's 100. He has scored at least 50 points 24 times in his career, which is third in league history behind Jordan (31) and Chamberlain (118); six times Bryant scored at least 60. He was just the third player in NBA history to average 40 points in a calendar month, which he has accomplished four times. Bryant was voted the league MVP in 2008 and led his team to the 2008 NBA Finals as the first seed in the Western Conference. In the 2008 Summer Olympics, he won a gold medal as a member of the U.S. men's basketball team, occasionally referred to as ``The Redeem Team ''. He won another gold medal at the 2012 Summer Olympics. He led the Lakers to two more championships in 2009 and 2010, winning the Finals MVP award on both occasions."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__57638_72467||2||where did Wilt Chamberlain go in the nba draft||w029764,w095169,w023864",
+    "question_id": "2hop__57638_72467",
+    "hop": 2,
+    "question": "where did Wilt Chamberlain go in the nba draft",
+    "passages": [
+      {
+        "title": "1984 NBA draft",
+        "text": "The Houston Rockets used their first pick to draft Akeem Olajuwon, a junior center from the University of Houston. The Nigerian - born Olajuwon became the second foreign - born player to be drafted first overall, after Mychal Thompson from the Bahamas in 1978. The Portland Trail Blazers used the second overall pick to draft Sam Bowie from the University of Kentucky. The Chicago Bulls used the third pick to draft Naismith and Wooden College Player of the Year Michael Jordan from the University of North Carolina. Jordan went on to win the Rookie of the Year Award and was also selected to the All - NBA Second Team in his rookie season. Jordan's teammate at North Carolina, Sam Perkins, was drafted fourth by the Dallas Mavericks. Charles Barkley, a junior forward from Auburn University, was drafted fifth by the Philadelphia 76ers."
+      },
+      {
+        "title": "2016 NBA draft",
+        "text": "The 2016 NBA draft was held on June 23, 2016, at Barclays Center in Brooklyn. It was televised nationally in the U.S. by ESPN, and was live streamed for the first time in NBA draft history by The Vertical. National Basketball Association (NBA) teams took turns selecting amateur U.S. college basketball players and other eligible players, including international players. The draft lottery took place during the playoffs, on May 17, 2016. This was the first time since the lottery system was introduced in 1985 that all NBA teams that missed out on the playoffs remained in the exact spots they were designated, meaning the 10 - win / 72 - loss Philadelphia 76ers received the No. 1 pick, the Los Angeles Lakers kept the No. 2 pick, the Boston Celtics via the Brooklyn Nets got the No. 3 pick, and everyone else stayed in their same spots based on the regular season standings from the 2015 -- 16 season."
+      },
+      {
+        "title": "2018 NBA draft",
+        "text": "The 2018 NBA draft was held on June 21, 2018, at Barclays Center in Brooklyn, New York. National Basketball Association (NBA) teams took turns selecting amateur United States college basketball players and other eligible players, including international players. It was televised nationally by ESPN. This draft was the last to use the original weighted lottery system that gave teams near the bottom of the NBA draft better odds at the top three picks of the draft while teams higher up had worse odds in the process; the rule was agreed upon by the NBA on September 28, 2017, but would not be implemented until the 2019 draft. It was also considered the final year where undrafted college underclassmen were forced to begin their professional careers early; on August 8, 2018, the NCAA announced that players who declared for the NBA draft and were not selected would have the opportunity to return to their school for at least another year. With the last year of what was, at the time, the most recent lottery system (with the NBA draft lottery being held in Chicago instead of in New York), the Phoenix Suns won the first overall pick on May 15, 2018, with the Sacramento Kings at the second overall pick and the Atlanta Hawks at third overall pick. The Suns' selection was their first No. 1 overall selection in franchise history. They used the selection on the Bahamian center Deandre Ayton from the nearby University of Arizona."
+      }
+    ],
+    "reason": "p5_hop2_ordinary"
+  },
+  {
+    "context_key": "2hop__57638_72467||1||who has the highest point average in nba history||w023489,w087134,w023298",
+    "question_id": "2hop__57638_72467",
+    "hop": 1,
+    "question": "who has the highest point average in nba history",
+    "passages": [
+      {
+        "title": "List of National Basketball Association annual scoring leaders",
+        "text": "Wilt Chamberlain holds the all - time records for total points scored (4,029) and points per game (50.4) in a season; both records were achieved in the 1961 -- 62 season. He also holds the rookie records for points per game when he averaged 37.6 points in the 1959 -- 60 season. Among active players, Kevin Durant has the highest point total (2,593) and the highest scoring average (32.0) in a season; both were achieved in the 2013 -- 14 season."
+      },
+      {
+        "title": "List of National Basketball Association annual scoring leaders",
+        "text": "At 21 years and 197 days, Durant is the youngest scoring leader in NBA history, averaging 30.1 points in the 2009 -- 10 season. Russell Westbrook led the league with an average of 31.6 points in the 2016 -- 17 season, when he also became the second NBA player to average a triple - double in a season. The most recent champion is James Harden."
+      },
+      {
+        "title": "Michael Jordan",
+        "text": "Jordan's individual accolades and accomplishments include six NBA Finals Most Valuable Player (MVP) Awards, ten scoring titles (both all - time records), five MVP Awards, ten All - NBA First Team designations, nine All - Defensive First Team honors, fourteen NBA All - Star Game selections, three All - Star Game MVP Awards, three steals titles, and the 1988 NBA Defensive Player of the Year Award. He holds the NBA records for highest career regular season scoring average (30.12 points per game) and highest career playoff scoring average (33.45 points per game). In 1999, he was named the greatest North American athlete of the 20th century by ESPN, and was second to Babe Ruth on the Associated Press' list of athletes of the century. Jordan is a two - time inductee into the Naismith Memorial Basketball Hall of Fame, having been enshrined in 2009 for his individual career, and again in 2010 as part of the group induction of the 1992 United States men's Olympic basketball team (``The Dream Team ''). He became a member of the FIBA Hall of Fame in 2015."
+      }
+    ],
+    "reason": "p5_hop1_recovery"
+  },
+  {
+    "context_key": "2hop__57638_72467||2||where did Wilt Chamberlain go in the nba draft||w023860,w095169,w023864",
+    "question_id": "2hop__57638_72467",
+    "hop": 2,
+    "question": "where did Wilt Chamberlain go in the nba draft",
+    "passages": [
+      {
+        "title": "2018 NBA draft",
+        "text": "The 2018 NBA draft will be held on June 21, 2018 at the Barclays Center in Brooklyn, New York. National Basketball Association (NBA) teams will take turns selecting amateur U.S. college basketball players and other eligible players, including international players. It will be televised nationally by ESPN. This draft will be the last to use the original weighted lottery system that gives teams near the bottom of the NBA draft better odds at the top three picks of the draft while teams higher up had worse odds in the process; the rule was agreed upon by the NBA on September 28, 2017, but would not be implemented until the 2019 draft. With the last year of what was, at the time, the most recent lottery system (with the NBA draft lottery being held in Chicago instead of in New York), the Phoenix Suns won the first overall pick on May 15, 2018, with the Sacramento Kings at the second overall pick and the Atlanta Hawks at third overall pick. The Suns' selection is their first No. 1 overall selection in franchise history."
+      },
+      {
+        "title": "2016 NBA draft",
+        "text": "The 2016 NBA draft was held on June 23, 2016, at Barclays Center in Brooklyn. It was televised nationally in the U.S. by ESPN, and was live streamed for the first time in NBA draft history by The Vertical. National Basketball Association (NBA) teams took turns selecting amateur U.S. college basketball players and other eligible players, including international players. The draft lottery took place during the playoffs, on May 17, 2016. This was the first time since the lottery system was introduced in 1985 that all NBA teams that missed out on the playoffs remained in the exact spots they were designated, meaning the 10 - win / 72 - loss Philadelphia 76ers received the No. 1 pick, the Los Angeles Lakers kept the No. 2 pick, the Boston Celtics via the Brooklyn Nets got the No. 3 pick, and everyone else stayed in their same spots based on the regular season standings from the 2015 -- 16 season."
+      },
+      {
+        "title": "2018 NBA draft",
+        "text": "The 2018 NBA draft was held on June 21, 2018, at Barclays Center in Brooklyn, New York. National Basketball Association (NBA) teams took turns selecting amateur United States college basketball players and other eligible players, including international players. It was televised nationally by ESPN. This draft was the last to use the original weighted lottery system that gave teams near the bottom of the NBA draft better odds at the top three picks of the draft while teams higher up had worse odds in the process; the rule was agreed upon by the NBA on September 28, 2017, but would not be implemented until the 2019 draft. It was also considered the final year where undrafted college underclassmen were forced to begin their professional careers early; on August 8, 2018, the NCAA announced that players who declared for the NBA draft and were not selected would have the opportunity to return to their school for at least another year. With the last year of what was, at the time, the most recent lottery system (with the NBA draft lottery being held in Chicago instead of in New York), the Phoenix Suns won the first overall pick on May 15, 2018, with the Sacramento Kings at the second overall pick and the Atlanta Hawks at third overall pick. The Suns' selection was their first No. 1 overall selection in franchise history. They used the selection on the Bahamian center Deandre Ayton from the nearby University of Arizona."
+      }
+    ],
+    "reason": "p5_hop2_recovery"
+  },
+  {
+    "context_key": "2hop__215124_83837||1||For \"Rain Is a Good Thing\", identify the following: performer.||w094446,w090928,w040627",
+    "question_id": "2hop__215124_83837",
+    "hop": 1,
+    "question": "For \"Rain Is a Good Thing\", identify the following: performer.",
+    "passages": [
+      {
+        "title": "Rain Is a Good Thing",
+        "text": "\"Rain Is a Good Thing\" is a song co-written and recorded by American country music artist Luke Bryan. It was released in January 2010 as the second single from his 2009 album \"Doin' My Thing\". The song became Bryan's first number one hit on the US \"Billboard\" Hot Country Songs chart for the weeks of July 24 and 31, 2010. Bryan wrote this song with Dallas Davidson."
+      },
+      {
+        "title": "You're the Best Thing That Ever Happened to Me",
+        "text": "``You're the Best Thing That Ever Happened To Me ''-- also known simply as`` Best Thing That Ever Happened To Me'' -- is a song written by Jim Weatherly, and enjoyed two runs of popularity, each by an artist in a different genre."
+      },
+      {
+        "title": "Make It Rain (Foy Vance song)",
+        "text": "``Make It Rain ''is a song by Northern Irish musician Foy Vance. It was made famous by Ed Sheeran in 2014 when it was used in the television series Sons of Anarchy."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__215124_83837||2||who sings home alone tonight with Luke Bryan||w021893,w094479,w023163",
+    "question_id": "2hop__215124_83837",
+    "hop": 2,
+    "question": "who sings home alone tonight with Luke Bryan",
+    "passages": [
+      {
+        "title": "Home Alone Tonight",
+        "text": "``Home Alone Tonight ''is a song recorded by American country music artist Luke Bryan as a duet with Karen Fairchild of American country music group Little Big Town for his fifth studio album, Kill the Lights (2015). Upon the release of the album, the song entered the Billboard Hot Country Songs chart at number 33 on the strength of digital downloads. It was serviced to American country radio on November 23, 2015 as the album's third official single."
+      },
+      {
+        "title": "I Don't Want This Night to End",
+        "text": "\"I Don't Want This Night to End\" is a song co-written and recorded by American country music artist Luke Bryan. It was released in September 2011 as the second single from his album \"Tailgates & Tanlines\". The song, written by Bryan, Rhett Akins, Dallas Davidson and Ben Hayslip, is a \"guy meets girl\" love story."
+      },
+      {
+        "title": "Home Alone",
+        "text": "Home Alone is a 1990 American comedy film written and produced by John Hughes and directed by Chris Columbus. The film stars Macaulay Culkin as Kevin McCallister, a boy who is mistakenly left behind when his family flies to Paris for their Christmas vacation. Kevin initially relishes being home alone, but soon has to contend with two would - be burglars played by Joe Pesci and Daniel Stern. The film also features Catherine O'Hara and John Heard as Kevin's parents."
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__748182_78303||1||For \"Top Dog\", identify the following: cast member.||w093424,w027286,w096092",
+    "question_id": "2hop__748182_78303",
+    "hop": 1,
+    "question": "For \"Top Dog\", identify the following: cast member.",
+    "passages": [
+      {
+        "title": "Top Dog (1995 film)",
+        "text": "Top Dog is a 1995 buddy cop action comedy film directed by Aaron Norris and starring Chuck Norris. Written by Aaron Norris and Tim Grayem, it was Norris' last film to release theatrically before he shifted to direct-to-video films for several years."
+      },
+      {
+        "title": "Val Lehman",
+        "text": "Valerie Kathleen Lehman (n\u00e9e Willis) (born 15 March 1943), known as Val Lehman, is an Australian actress and director, best known for her role as the protagonist ``Top Dog ''Bea Smith in the Australian TV series Prisoner (known internationally as Prisoner: Cell Block H)."
+      },
+      {
+        "title": "A Dog's Purpose (film)",
+        "text": "Dennis Quaid as Ethan Montgomery (adult) KJ Apa as teenage Ethan Montgomery Bryce Gheisar as eight - year old Ethan Montgomery"
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__748182_78303||2||what was Chuck Norris name in walker texas ranger||w093400,w046954,w030864",
+    "question_id": "2hop__748182_78303",
+    "hop": 2,
+    "question": "what was Chuck Norris name in walker texas ranger",
+    "passages": [
+      {
+        "title": "Walker, Texas Ranger",
+        "text": "Name Portrayed by Occupation Seasons Pilot 5 6 7 8 Cordell Walker Chuck Norris Texas Ranger Main James Trivette Clarence Gilyard Texas Ranger Main Alexandra Cahill Sheree J. Wilson Assistant District Attorney Main CD Parker Gailard Sartain former Texas Ranger, bar owner Main Noble Willingham Main Raymond Firewalker Floyd Westerman, Apesanahkwat Walker's uncle Main Guest Trent Malloy Jimmy Wlcek karate instructor, private detective Recurring Main Carlos Sandoval Marco Sanchez police detective Recurring Main Francis Gage Judson Mills Texas Ranger Main Sydney Cooke Nia Peeples Texas Ranger Main"
+      },
+      {
+        "title": "Jason Lee Scott",
+        "text": "Jason Lee Scott is a fictional major character in the Power Rangers franchise, played by actor Austin St. John. Jason is best remembered as the original Red Ranger from the first entry of the franchise, Mighty Morphin Power Rangers, as well as the leader of the original team of Power Rangers. He later becomes the second Gold Ranger in Power Rangers Zeo."
+      },
+      {
+        "title": "Forest Warrior",
+        "text": "Forest Warrior is a 1996 American adventure film starring Chuck Norris and directed by Norris's brother Aaron Norris. The film was released on direct-to-video in the United States on November 5, 1996. The film is perhaps best known since late 2011 as the source of a scene in which Chuck (a ubiquitous Internet meme himself) stops a chainsaw by grabbing it with his bare hand. The scene has been reposted numerous times on YouTube with views totaling several million, as well as made into an animated GIF for use on Internet forums and message boards. (Another memorable scene features a logger who air guitars with his chainsaw.)"
+      }
+    ],
+    "reason": "r00_calibration"
+  },
+  {
+    "context_key": "2hop__373759_136043||1||For \"Heartbeat\", identify the following: performer.||w024675,w063706,w038019",
+    "question_id": "2hop__373759_136043",
+    "hop": 1,
+    "question": "For \"Heartbeat\", identify the following: performer.",
+    "passages": [
+      {
+        "title": "Heartbeat (Don Johnson song)",
+        "text": "\"Heartbeat\" is a 1986 song by Don Johnson. It was released as a single and included on the album of the same name. It became an international hit, peaking at number five on the \"Billboard\" Hot 100, and charting highly in many European countries."
+      },
+      {
+        "title": "Heartbeat Radio",
+        "text": "Heartbeat Radio is the fifth album by Norwegian singer-songwriter and guitarist Sondre Lerche. The album was released in the U.S. on September 8, 2009 and in Europe on September 14. The album was released on Rounder Records, and is distributed digitally, on CD and on vinyl LP."
+      },
+      {
+        "title": "Heartbeat Song (Kelly Clarkson song)",
+        "text": "\"Heartbeat Song\" is a song by American singer Kelly Clarkson from her seventh studio album, \"Piece by Piece\" (2015). Written by Mitch Allan, Audra Mae, Kara DioGuardi, and Jason Evigan, the song is an uptempo synthpop track produced by Greg Kurstin. Lyrically, it sings of meeting a person who restores someone's faith in love. Inspired by 1980s synthpop music, \"Heartbeat Song\" was released by RCA Records as the album's lead single on January 12, 2015."
+      }
+    ],
+    "reason": "r00_calibration"
+  }
+]

@@ -1,0 +1,700 @@
+[
+  {
+    "answer_id": "2hop__233551_746883::10,000 marks",
+    "question_id": "2hop__233551_746883",
+    "question": "Who does William Clito's father follow?",
+    "final_answer": "10,000 marks",
+    "reference_answer": "William the Conqueror",
+    "answer_aliases": [
+      "William I"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__742831_156034::insufficient evidence",
+    "question_id": "2hop__742831_156034",
+    "question": "Of which river is the river Kichi Sipi Bridge crosses a tributary?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Hudson's Bay",
+    "answer_aliases": [
+      "Hudson Bay",
+      "HB"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__499003_853511::insufficient evidence",
+    "question_id": "2hop__499003_853511",
+    "question": "What is the record label for the band which performed Pythons?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Kanine Records",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__499003_853511::Sire Records",
+    "question_id": "2hop__499003_853511",
+    "question": "What is the record label for the band which performed Pythons?",
+    "final_answer": "Sire Records",
+    "reference_answer": "Kanine Records",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__763840_144857::Clatskanie",
+    "question_id": "2hop__763840_144857",
+    "question": "What city was the author of Neighbors born in?",
+    "final_answer": "Clatskanie",
+    "reference_answer": "Clatskanie",
+    "answer_aliases": [
+      "Clatskanie, Oregon"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__85713_84469::Bob",
+    "question_id": "2hop__85713_84469",
+    "question": "In A League of Their Own, who played the husband of the actress who played Thelma in Thelma and Louise?",
+    "final_answer": "Bob",
+    "reference_answer": "Bill Pullman",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__85713_84469::insufficient evidence",
+    "question_id": "2hop__85713_84469",
+    "question": "In A League of Their Own, who played the husband of the actress who played Thelma in Thelma and Louise?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Bill Pullman",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__391873_88622::insufficient evidence",
+    "question_id": "2hop__391873_88622",
+    "question": "Who is the head of the agency that created MYSTIC?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "ADM Michael S. Rogers",
+    "answer_aliases": [
+      "Michael S. Rogers"
+    ],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__56307_604644::insufficient evidence",
+    "question_id": "2hop__56307_604644",
+    "question": "What is the record label of the Hey Now, You're A Rockstar singer?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "429 Records",
+    "answer_aliases": [],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__171254_383727::Sir Geoffrey Boleyn",
+    "question_id": "2hop__171254_383727",
+    "question": "Who fathered the father of Alice Clere?",
+    "final_answer": "Sir Geoffrey Boleyn",
+    "reference_answer": "Geoffrey Boleyn",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__439614_349102::instance of: female giant panda",
+    "question_id": "2hop__439614_349102",
+    "question": "What type of animal is Xiao Liwu's mother?",
+    "final_answer": "instance of: female giant panda",
+    "reference_answer": "panda",
+    "answer_aliases": [
+      "giant panda",
+      "Giant panda"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__487706_40501::insufficient evidence",
+    "question_id": "2hop__487706_40501",
+    "question": "How many refugees emigrated to the participant of Battle of Kentish Knock?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "75,000 to 100,000",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__683835_709167::insufficient evidence",
+    "question_id": "2hop__683835_709167",
+    "question": "What award did the author of The Red Tree receive?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Academy Award for Best Animated Short Film",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__17854_17873::insufficient evidence",
+    "question_id": "2hop__17854_17873",
+    "question": "What happened to Buckingham Palace after the first monarch to reside there left?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "palace was seldom used, even neglected",
+    "answer_aliases": [
+      "palace",
+      "Palace"
+    ],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__43579_289940::insufficient evidence",
+    "question_id": "2hop__43579_289940",
+    "question": "What sports team is the person who had the most sacks in the NFL this season a member of?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "New England Patriots",
+    "answer_aliases": [
+      "Patriots",
+      "The New England Patriots",
+      "Arizona Cardinals"
+    ],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__472486_97805::Winter War",
+    "question_id": "2hop__472486_97805",
+    "question": "Which war did the operator of the Fabian Wrede-class training ship serve in?",
+    "final_answer": "Winter War",
+    "reference_answer": "Winter War",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__472486_97805::World War II",
+    "question_id": "2hop__472486_97805",
+    "question": "Which war did the operator of the Fabian Wrede-class training ship serve in?",
+    "final_answer": "World War II",
+    "reference_answer": "Winter War",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__780652_93362::insufficient evidence",
+    "question_id": "2hop__780652_93362",
+    "question": "What film features Anil Devgan's sibling?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Yeh Raaste Hain Pyaar Ke",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__780652_93362::Yeh Raaste Hain Pyaar Ke",
+    "question_id": "2hop__780652_93362",
+    "question": "What film features Anil Devgan's sibling?",
+    "final_answer": "Yeh Raaste Hain Pyaar Ke",
+    "reference_answer": "Yeh Raaste Hain Pyaar Ke",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__475070_532404::insufficient evidence",
+    "question_id": "2hop__475070_532404",
+    "question": "Where was the spouse of Frances Tupper born?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Amherst",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__424294_19033::Great American Bash",
+    "question_id": "2hop__424294_19033",
+    "question": "Where did the author of A Lion's Tale: Around the World in Spandex win in 2008?",
+    "final_answer": "Great American Bash",
+    "reference_answer": "Great American Bash",
+    "answer_aliases": [
+      "The Great American Bash"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__424294_19033::insufficient evidence",
+    "question_id": "2hop__424294_19033",
+    "question": "Where did the author of A Lion's Tale: Around the World in Spandex win in 2008?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Great American Bash",
+    "answer_aliases": [
+      "The Great American Bash"
+    ],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__1667_40501::75,000 to 100,000",
+    "question_id": "2hop__1667_40501",
+    "question": "How many refugees emigrated to the nation that founded New Amsterdam?",
+    "final_answer": "75,000 to 100,000",
+    "reference_answer": "75,000 to 100,000",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__10620_79092::insufficient evidence",
+    "question_id": "2hop__10620_79092",
+    "question": "The volcano, named after the legendary King featured in Historia Regum Britanniae, last erupted when?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "lava samples have been dated at 341 to 335 million years old",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__684287_78303::insufficient evidence",
+    "question_id": "2hop__684287_78303",
+    "question": "what was the name of the producer of Forest Warrior walker texas ranger?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Cordell Walker",
+    "answer_aliases": [],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__574419_270105::insufficient evidence",
+    "question_id": "2hop__574419_270105",
+    "question": "What is the seat of the county where Van Hook Township is located?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Stanley",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__95773_51329::insufficient evidence",
+    "question_id": "2hop__95773_51329",
+    "question": "What movie did the person who acted in the comedy film Crime School win his only Oscar for?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "The African Queen",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__739909_807845::insufficient evidence",
+    "question_id": "2hop__739909_807845",
+    "question": "What publisher was formed from the owner of the The Daily News?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Digital First Media",
+    "answer_aliases": [
+      "MediaNews Group"
+    ],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__491195_265959::Lena Olin",
+    "question_id": "2hop__491195_265959",
+    "question": "Who is the mother of the composer of Jag tror p\u00e5 sommaren?",
+    "final_answer": "Lena Olin",
+    "reference_answer": "Lena Olin",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__6827_86319::Brian Thomas Moynihan",
+    "question_id": "2hop__6827_86319",
+    "question": "Who is the CEO of FleetBoston Financial's purchaser?",
+    "final_answer": "Brian Thomas Moynihan",
+    "reference_answer": "Brian Thomas Moynihan",
+    "answer_aliases": [
+      "Brian Moynihan"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__189094_612080::insufficient evidence",
+    "question_id": "2hop__189094_612080",
+    "question": "What league does the team that occupies the Rabat Ajax Football Ground belong to?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Maltese Premier League",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__189094_612080::Maltese Premier League",
+    "question_id": "2hop__189094_612080",
+    "question": "What league does the team that occupies the Rabat Ajax Football Ground belong to?",
+    "final_answer": "Maltese Premier League",
+    "reference_answer": "Maltese Premier League",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__635185_141338::City University of New York",
+    "question_id": "2hop__635185_141338",
+    "question": "What company is the employer of Marie Rutkoski part of?",
+    "final_answer": "City University of New York",
+    "reference_answer": "City University of New York",
+    "answer_aliases": [
+      "The City University of New York"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__635185_141338::insufficient evidence",
+    "question_id": "2hop__635185_141338",
+    "question": "What company is the employer of Marie Rutkoski part of?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "City University of New York",
+    "answer_aliases": [
+      "The City University of New York"
+    ],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__81682_707195::Sydney Harbour",
+    "question_id": "2hop__81682_707195",
+    "question": "The island where they filmed ninja warrior in Australia is located in what harbor?",
+    "final_answer": "Sydney Harbour",
+    "reference_answer": "Sydney Harbour",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__132969_417697::insufficient evidence",
+    "question_id": "2hop__132969_417697",
+    "question": "What model of car was Mohammed Atta's vehicle that is from the company that makes Datsun Sports?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Nissan Altima",
+    "answer_aliases": [
+      "ALTIMA"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__132969_417697::1N4DL01D81C212547",
+    "question_id": "2hop__132969_417697",
+    "question": "What model of car was Mohammed Atta's vehicle that is from the company that makes Datsun Sports?",
+    "final_answer": "1N4DL01D81C212547",
+    "reference_answer": "Nissan Altima",
+    "answer_aliases": [
+      "ALTIMA"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__7906_78851::Brooklyn Nets",
+    "question_id": "2hop__7906_78851",
+    "question": "Which professional sports team would you not see play a home game where Jim Foster came up with the idea for arena football?",
+    "final_answer": "Brooklyn Nets",
+    "reference_answer": "Brooklyn Nets NBA",
+    "answer_aliases": [
+      "Brooklyn"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__14121_15463::Hewlett-Packard",
+    "question_id": "2hop__14121_15463",
+    "question": "What company did the company that initiated a successful price war among PC manufacturers in 1994 merge with in 2002?",
+    "final_answer": "Hewlett-Packard",
+    "reference_answer": "Hewlett Packard",
+    "answer_aliases": [
+      "Hewlett-Packard"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__554167_451128::Chynna Phillips",
+    "question_id": "2hop__554167_451128",
+    "question": "Who is the child of the Victim of Romance performer?",
+    "final_answer": "Chynna Phillips",
+    "reference_answer": "Chynna Phillips",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__554167_451128::Michelle Phillips",
+    "question_id": "2hop__554167_451128",
+    "question": "Who is the child of the Victim of Romance performer?",
+    "final_answer": "Michelle Phillips",
+    "reference_answer": "Chynna Phillips",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__846388_19320::insufficient evidence",
+    "question_id": "2hop__846388_19320",
+    "question": "What worldwide ranking does the university that Pedro Ramirez Vasquez attended hold?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "74th",
+    "answer_aliases": [],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__32541_85460::insufficient evidence",
+    "question_id": "2hop__32541_85460",
+    "question": "What is the median household income for people today of the same country as the witness to the Blitz?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "$59,039",
+    "answer_aliases": [],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__39954_80940::Ruaha National Park",
+    "question_id": "2hop__39954_80940",
+    "question": "What is the largest national park in the country where hunters are estimated to spend fifty to one hundred times that of the average ecotourist?",
+    "final_answer": "Ruaha National Park",
+    "reference_answer": "Ruaha National Park",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__62951_64006::30% to 65%",
+    "question_id": "2hop__62951_64006",
+    "question": "As a result of the Black Death, how much was the population reduced in the place that the US helped with the Marshall Plan?",
+    "final_answer": "30% to 65%",
+    "reference_answer": "30% to 65%",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__620853_22458::insufficient evidence",
+    "question_id": "2hop__620853_22458",
+    "question": "What does the name of the organization the Haiti national football team belongs to stand for?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "International Federation of Association Football",
+    "answer_aliases": [
+      "FIFA"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__423972_540249::Nannina de' Medici",
+    "question_id": "2hop__423972_540249",
+    "question": "Who was the sibling of Nannina de' Medici?",
+    "final_answer": "Nannina de' Medici",
+    "reference_answer": "Giuliano de' Medici",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__423972_540249::Giuliano de' Medici",
+    "question_id": "2hop__423972_540249",
+    "question": "Who was the sibling of Nannina de' Medici?",
+    "final_answer": "Giuliano de' Medici",
+    "reference_answer": "Giuliano de' Medici",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__46376_158105::insufficient evidence",
+    "question_id": "2hop__46376_158105",
+    "question": "Which two features were played up by the highest paid person in the world?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "ease of use and enhanced support for Plug and Play",
+    "answer_aliases": [],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__857585_14251::George Robey's line \"Archibald, certainly not!\"",
+    "question_id": "2hop__857585_14251",
+    "question": "What line by the Southern Roses cast member is believed to have started the Archie nickname?",
+    "final_answer": "George Robey's line \"Archibald, certainly not!\"",
+    "reference_answer": "\"Archibald, certainly not!\"",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__857585_14251::George Robey's line \"Archibald, certainly not!\" is believed to have started the archie nickname.",
+    "question_id": "2hop__857585_14251",
+    "question": "What line by the Southern Roses cast member is believed to have started the Archie nickname?",
+    "final_answer": "George Robey's line \"Archibald, certainly not!\" is believed to have started the archie nickname.",
+    "reference_answer": "\"Archibald, certainly not!\"",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__434218_29898::insufficient evidence",
+    "question_id": "2hop__434218_29898",
+    "question": "Which affiliate left the employer of Don Newman due to an agreement with CHBC?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "CFJC-TV in Kamloops",
+    "answer_aliases": [
+      "Kamloops"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__78756_198548::insufficient evidence",
+    "question_id": "2hop__78756_198548",
+    "question": "Who is the spouse of the person who voices Smokey the bear?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Katharine Ross",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__636597_480615::insufficient evidence",
+    "question_id": "2hop__636597_480615",
+    "question": "What city is located in the county containing Qiantong?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Ningbo",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__636597_480615::Zhejiang province, China",
+    "question_id": "2hop__636597_480615",
+    "question": "What city is located in the county containing Qiantong?",
+    "final_answer": "Zhejiang province, China",
+    "reference_answer": "Ningbo",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__636597_480615::Zhejiang Province",
+    "question_id": "2hop__636597_480615",
+    "question": "What city is located in the county containing Qiantong?",
+    "final_answer": "Zhejiang Province",
+    "reference_answer": "Ningbo",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__557284_160249::insufficient evidence",
+    "question_id": "2hop__557284_160249",
+    "question": "Which years did the war with Antigone's spouse occur?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "323\u2013272 BC",
+    "answer_aliases": [],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__62369_84616::The 1954 Tony Award for Best Performance by a Leading Actress in a Play in Ondine",
+    "question_id": "2hop__62369_84616",
+    "question": "What did the singer of \"Moon River\" in the movie Breakfast at Tiffany win a Tony for?",
+    "final_answer": "The 1954 Tony Award for Best Performance by a Leading Actress in a Play in Ondine",
+    "reference_answer": "for Best Performance by a Leading Actress in a Play in Ondine",
+    "answer_aliases": [
+      "leading role",
+      "star",
+      "leading actress",
+      "lead"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__62369_84616::Audrey Hepburn won a Tony Award for Best Performance by a Leading Actress in a Play for her performance in Ondine.",
+    "question_id": "2hop__62369_84616",
+    "question": "What did the singer of \"Moon River\" in the movie Breakfast at Tiffany win a Tony for?",
+    "final_answer": "Audrey Hepburn won a Tony Award for Best Performance by a Leading Actress in a Play for her performance in Ondine.",
+    "reference_answer": "for Best Performance by a Leading Actress in a Play in Ondine",
+    "answer_aliases": [
+      "leading role",
+      "star",
+      "leading actress",
+      "lead"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__32887_235620::Li Jie/Li Ye",
+    "question_id": "2hop__32887_235620",
+    "question": "Who fathered Emperor Ai of the Chinese dynasty with the oldest remaining wooden buildings?",
+    "final_answer": "Li Jie/Li Ye",
+    "reference_answer": "Emperor Zhaozong of Tang",
+    "answer_aliases": [
+      "Li Jie",
+      "Li Ye"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__57638_88526::insufficient evidence",
+    "question_id": "2hop__57638_88526",
+    "question": "Who was picked in the NBA draft before the player with the highest point average in NBA history?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Greg Oden",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__88372_83837::Karen Fairchild",
+    "question_id": "2hop__88372_83837",
+    "question": "Who sings home alone tonight with the singer of you can crash my party anytime?",
+    "final_answer": "Karen Fairchild",
+    "reference_answer": "Karen Fairchild",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__88372_83837::insufficient evidence",
+    "question_id": "2hop__88372_83837",
+    "question": "Who sings home alone tonight with the singer of you can crash my party anytime?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Karen Fairchild",
+    "answer_aliases": [],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__195917_575657::Orleans County",
+    "question_id": "2hop__195917_575657",
+    "question": "In what county is William W. Blair's birthplace located?",
+    "final_answer": "Orleans County",
+    "reference_answer": "Orleans County",
+    "answer_aliases": [
+      "Orleans County, New York"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__195917_575657::Orleans County, New York",
+    "question_id": "2hop__195917_575657",
+    "question": "In what county is William W. Blair's birthplace located?",
+    "final_answer": "Orleans County, New York",
+    "reference_answer": "Orleans County",
+    "answer_aliases": [
+      "Orleans County, New York"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__310456_846599::insufficient evidence",
+    "question_id": "2hop__310456_846599",
+    "question": "Who is the child of the person who followed Tihomir of Serbia?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Saint Sava",
+    "answer_aliases": [],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__611538_152907::La Goulette",
+    "question_id": "2hop__611538_152907",
+    "question": "What city is the star of 'Three Strangers in Rome' from?",
+    "final_answer": "La Goulette",
+    "reference_answer": "La Goulette",
+    "answer_aliases": [
+      "Tunis",
+      "Rome",
+      "Roma"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__611538_152907::Tunis",
+    "question_id": "2hop__611538_152907",
+    "question": "What city is the star of 'Three Strangers in Rome' from?",
+    "final_answer": "Tunis",
+    "reference_answer": "La Goulette",
+    "answer_aliases": [
+      "Tunis",
+      "Rome",
+      "Roma"
+    ],
+    "terminated": false
+  },
+  {
+    "answer_id": "2hop__107185_64006::insufficient evidence",
+    "question_id": "2hop__107185_64006",
+    "question": "As a result of the black death it is estimated that the population of the country for B\u00e2ton \u00e0 feu was reduced by how much?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "30% to 65%",
+    "answer_aliases": [],
+    "terminated": true
+  },
+  {
+    "answer_id": "2hop__124933_653666::Emma Hale Smith",
+    "question_id": "2hop__124933_653666",
+    "question": "Who is the mother of the father of Julia Murdock Smith?",
+    "final_answer": "Emma Hale Smith",
+    "reference_answer": "Lucy Mack Smith",
+    "answer_aliases": [],
+    "terminated": false
+  }
+]

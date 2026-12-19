@@ -1,0 +1,466 @@
+[
+  {
+    "context_key": "2hop__249867_557232||1||For \"Desert Forest Golf Club\", identify the following: located in the administrative territorial entity.||w092815,w099235,w065262",
+    "question_id": "2hop__249867_557232",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Desert Forest Golf Club passage states that the club is located in Carefree, Arizona. The Prescott National Forest and Desert Beach passages concern other places.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__249867_557232||2||For \"Carefree, Arizona\", identify the following: located in the administrative territorial entity.||w092816,w100361,w101092",
+    "question_id": "2hop__249867_557232",
+    "hop": 2,
+    "label": "ambiguous",
+    "justification": "The Carefree passage states that Carefree is a town in Maricopa County, Arizona, United States. County, state, and country are all named as containing entities, and the question does not specify which administrative level is the target.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__30384_30351||1||Other than Max Weber, who was a notable influence to Hayek's statements regarding resource distribution?||w087619,w087615,w087614",
+    "question_id": "2hop__30384_30351",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The first Hayek passage states that Hayek's argument about distribution of resources built on the earlier work of Ludwig von Mises, while noting that Max Weber first proposed the argument. The other passages discuss Hayek's later influence and Carl Menger without tying Menger to those resource-distribution statements.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__30384_30351||2||For whom did Hayek work upon being hired by Ludwig von Mises ?||w087610,w087617,w087619",
+    "question_id": "2hop__30384_30351",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Hayek passage states that he was hired by Ludwig von Mises as a specialist for the Austrian government working on the Treaty of Saint Germain. The other passages discuss later posts and economic arguments without naming a different employer for that hiring.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__30384_30351||1||Other than Max Weber, who was a notable influence to Hayek's statements regarding resource distribution?||w087619,w030604,w087617",
+    "question_id": "2hop__30384_30351",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The first Hayek passage states that Hayek's argument about distribution of resources built on the earlier work of Ludwig von Mises, other than the argument first proposed by Max Weber. The Baumgarten passage concerns an influence on Weber, and the remaining Hayek passage names Menger and Wieser without connecting them to the resource-distribution statements.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__819974_129669||1||For \"Póvoa de Santa Iria\", identify the following: located in the administrative territorial entity.||w085636,w016346,w060217",
+    "question_id": "2hop__819974_129669",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The only related passage locates the successor parish Póvoa de Santa Iria e Forte da Casa in Vila Franca de Xira and says it was formed by merging the former parish Póvoa de Santa Iria. It does not state the administrative location of Póvoa de Santa Iria itself.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__819974_129669||2||In which state is Vila Franca de Xira located?||w085599,w090807,w040992",
+    "question_id": "2hop__819974_129669",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The Vila Franca de Xira passage states that the municipality is in the Lisbon District in Portugal. No state is named, and treating Portugal or the district as a state would go beyond the stated text.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__40970_90367||1||Where have herbivorous fishes been seen feeding on gelatinous zooplankton?||w100899,w100896,w100895",
+    "question_id": "2hop__40970_90367",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The first Ctenophora passage states that herbivorous fishes were observed deliberately feeding on gelatinous zooplankton during blooms in the Red Sea. The other passages discuss ctenophore predation and grazing without naming another place for that observation.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__40970_90367||2||role of god in crossing Red Sea||w100897,w038990,w100413",
+    "question_id": "2hop__40970_90367",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Crossing the Red Sea passage states that, according to Exodus, Moses held out his staff and the Red Sea was parted by God. The other passages discuss the lack of archaeological confirmation and the geography of the Red Sea.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__678516_179720||1||For \"Ruby Loftus Screwing a Breech Ring\", identify the following: creator.||w088632,w028080,w082418",
+    "question_id": "2hop__678516_179720",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Ruby Loftus Screwing a Breech Ring passage states that the 1943 painting is by the British painter Laura Knight. The other passages name creators of unrelated paintings.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__678516_179720||2||For \"Laura Knight\", identify the following: spouse.||w054258,w005815,w088627",
+    "question_id": "2hop__678516_179720",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Staithes group passage states that Laura Knight kept a studio in the village with her husband and fellow painter Harold Knight. The Laura Tobin passage names a different Laura and a different spouse.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__46862_68042||1||political party that favored harsh punishment of southern states after civil war||w005318,w012533,w034363",
+    "question_id": "2hop__46862_68042",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The North Carolina and Tennessee passages describe Reconstruction politics and later party alignments, but they do not state which party favored harsh punishment of the southern states. The alternate-history passage likewise names no such party.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__95970_456836||1||Who has acted in the film Sous les pieds des femmes?||w089793,w082627,w005041",
+    "question_id": "2hop__95970_456836",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Sous les pieds des femmes passage states that the film starred Claudia Cardinale. The other passages concern a different film and an actress whose listed roles do not include this film.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__95970_456836||2||For \"Claudia Cardinale\", identify the following: place of birth.||w093198,w093186,w076099",
+    "question_id": "2hop__95970_456836",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Claudia Cardinale passage states that she was born in La Goulette, a neighborhood of Tunis, in the French protectorate of Tunisia. The other passages mention La Goulette or a different Claudia without giving another birthplace for Cardinale.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__126188_396277||1||Who was Abel's Island illustrated by?||w055159,w040278,w031104",
+    "question_id": "2hop__126188_396277",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Abel's Island passage states that the novel was written and illustrated by William Steig. The other passages concern unrelated books and a painting.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__126188_396277||2||For \"William Steig\", identify the following: notable work.||w005714,w031093,w098665",
+    "question_id": "2hop__126188_396277",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages discuss a painting by William Holman Hunt, a pottery collector named William Alfred Ismay, and recordings by Maurice Steger. None of them names a work by William Steig.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__126188_396277||2||For \"William Steig\", identify the following: notable work.||w090308,w082205,w082200",
+    "question_id": "2hop__126188_396277",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Shrek! passage states that William Steig published the picture book Shrek! in 1990, and the other passages likewise attribute the book or character Shrek to him. The DreamWorks films are described as based on that book rather than as additional works by Steig.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__75781_512508||1||who provided evidence to suggest the existence of the neutron||w092842,w046994,w092836",
+    "question_id": "2hop__75781_512508",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Neutron passage states that James Chadwick's experiments showed the new radiation consisted of uncharged particles that were neutrons, and the Discovery of the neutron passage likewise credits Chadwick with the 1932 discovery. Earlier work by Bothe, Becker, and the Joliot-Curies is described as not identifying the particles as neutrons.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__75781_512508||2||For \"Chadwick\", identify the following: participant in.||w046993,w046999,w092831",
+    "question_id": "2hop__75781_512508",
+    "hop": 2,
+    "label": "ambiguous",
+    "justification": "The passages concern three different people named Chadwick, and the James Chadwick passage names several projects, including Tube Alloys, the Manhattan Project, and the Trinity test. The question does not identify a single Chadwick or a single event.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__48033_90973||1||who does mila kunis voice in family guy||w038128,w038133,w084945",
+    "question_id": "2hop__48033_90973",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Family Guy cast passages state that Mila Kunis is the voice of Meg Griffin, and the Meg Griffin passage likewise lists Mila Kunis as a voice of the character. No other Family Guy role for Kunis is named.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__48033_90973||2||who did the original voice of Meg Griffin||w087538,w087550,w037466",
+    "question_id": "2hop__48033_90973",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Meg Griffin passages state that the character was originally voiced by Lacey Chabert during the first season and later by Mila Kunis. Cree Summer is mentioned only as having been offered the role and dismissed.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__596188_297986||1||For \"Mycenae House\", identify the following: location.||w090281,w090280,w052046",
+    "question_id": "2hop__596188_297986",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Mycenae House passage states that the community centre is in Mycenae Road, in the Westcombe Park area of Greenwich, London. The other passages concern a New York hamlet and Hatfield House.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__596188_297986||2||For \"Westcombe Park area of Greenwich, London\", identify the following: located in the administrative territorial entity.||w090281,w032562,w037500",
+    "question_id": "2hop__596188_297986",
+    "hop": 2,
+    "label": "ambiguous",
+    "justification": "The Mycenae House passage places Westcombe Park in Greenwich, London, while the Maze Hill passage refers to the Westcombe Park area of Blackheath and says Maze Hill is part of the Royal Borough of Greenwich. The question does not identify a single administrative entity.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__13106_158105||1||Which Microsoft executive announced IPTV as \"soon\" in 2007?||w089836,w072315,w084016",
+    "question_id": "2hop__13106_158105",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The Xbox 360 passage says Microsoft announced that IPTV services would soon be available, without naming the executive who made that \"soon\" announcement. Bill Gates is named for a 2007 statement that IPTV was expected by the holiday season, which is a different claim.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__13106_158105||2||Which two features were played up by Bill Gates||w092965,w039686,w066390",
+    "question_id": "2hop__13106_158105",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Windows 98 passage states that Bill Gates was highlighting the operating system's ease of use and enhanced support for Plug and Play. The other passages mention Bill Gates or other people named Gates without naming two played-up features.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__13106_158105||2||Which two features were played up by Bill Gates||w092965,w066390,w039685",
+    "question_id": "2hop__13106_158105",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Windows 98 passage states that Bill Gates was highlighting ease of use and enhanced support for Plug and Play. The Bill Gates biography passage discusses Altair BASIC and does not name two played-up features.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__517145_367341||1||For \"Green Ice\", identify the following: cast member.||w085847,w094539,w089669",
+    "question_id": "2hop__517145_367341",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Green Ice soundtrack passage states that the 1981 film Green Ice starred Ryan O'Neal. The other passages list casts of unrelated films.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__562154_69048||1||For \"DeltaWomen\", identify the following: headquarters location.||w084691,w097768,w065881",
+    "question_id": "2hop__562154_69048",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The DeltaWomen passage says the organization works to enable women of Delta State, Nigeria, but it does not state a headquarters location. The other passages give headquarters for Delta DMD and the Woman's Christian Temperance Union.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__562154_69048||1||For \"DeltaWomen\", identify the following: headquarters location.||w084691,w030457,w081194",
+    "question_id": "2hop__562154_69048",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The DeltaWomen passage describes the organization's work in Delta State, Nigeria, without naming a headquarters. The other passages give headquarters of the United Nations and the fictional Order of the Phoenix.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__6745_6731||1||/u/ remaining distinct is like what form of Catalan?||w091003,w034537,w034529",
+    "question_id": "2hop__6745_6731",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The second Catalan language passage states that in Majorcan, /u/ remains distinct, as in Western Catalan. The other Catalan passages discuss pronouns and dialect blocks without contradicting that comparison.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__6745_6731||2||What two dialects does Western Catalan include?||w034549,w034529,w087673",
+    "question_id": "2hop__6745_6731",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The first Catalan language passage states that Western Catalan comprises the two dialects of Northwestern Catalan and Valencian. The other passages describe the Eastern and Western blocks without naming a different pair.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__608902_653666||1||For \"Katharine Smith Salisbury\", identify the following: sibling.||w090091,w022938,w063918",
+    "question_id": "2hop__608902_653666",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Katharine Smith Salisbury passage states that she was a sister to Joseph Smith. The other passages concern unrelated families and do not name another sibling of Salisbury.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__608902_653666||2||For \"Joseph Smith\", identify the following: mother.||w088093,w038973,w082135",
+    "question_id": "2hop__608902_653666",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The History of Joseph Smith by His Mother passage states that the biography is according to his mother, Lucy Mack Smith. The Saint Joseph passage concerns a different Joseph, and the Julia Murdock Smith passage names Emma Hale Smith as a parent of an adopted daughter rather than as Joseph Smith's mother.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__608902_653666||1||For \"Katharine Smith Salisbury\", identify the following: sibling.||w090091,w004215,w090099",
+    "question_id": "2hop__608902_653666",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Katharine Smith Salisbury passage states that she was a sister to Joseph Smith. The Adolescence and Harare passages do not name any sibling of Salisbury.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__67660_67223||1||who is the narrator on how i met your mother||w090167,w090155,w090168",
+    "question_id": "2hop__67660_67223",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The How I Met Your Mother passages state that the show is narrated by Future Ted, and the Ted Mosby passage states that Ted serves as the show's narrator from the future. Bob Saget is identified as the voice of that narrator rather than as a separate narrator.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__67660_67223||2||who married Bob Saget in how i met your mother||w090176,w015124,w090201",
+    "question_id": "2hop__67660_67223",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages identify Bob Saget as the voice of Future Ted telling his children how he met their mother, but they do not state that Bob Saget or Future Ted married anyone. Mentions of Marshall and Lily's engagement concern other characters.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__67660_67223||2||who married Bob Saget in how i met your mother||w015124,w090168,w066804",
+    "question_id": "2hop__67660_67223",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages say Future Ted, voiced by Bob Saget, tells how he met the mother, Tracy McConnell, but they never state a marriage. Meeting the mother is not a stated marriage.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__161151_50883||1||Where can bison antiquus be found?||w075267,w085417,w064441",
+    "question_id": "2hop__161151_50883",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The first Bison antiquus passage states that the species lived in North America. The second passage adds midcontinent North America and the La Brea tar pits as places within that range, and the saiga passage is about a different animal.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__161151_50883||1||Where can bison antiquus be found?||w075267,w085417,w061244",
+    "question_id": "2hop__161151_50883",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Bison antiquus passages state that the species lived in North America and became abundant in parts of midcontinent North America. The Cooper Bison Kill Site passage mentions bison hunts without identifying the species as Bison antiquus.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__16581_16569||1||Who first brought a postal service into Umayyad lands?||w025104,w022065,w086404",
+    "question_id": "2hop__16581_16569",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The first Umayyad Caliphate passage states that Mu'awiyah introduced postal service and that Abd al-Malik later extended it. The other passages discuss the dynasty's founding without naming a different introducer of the post.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__16581_16569||2||What tribe did Mu'awiyah 's wife belong to?||w086407,w067087,w022065",
+    "question_id": "2hop__16581_16569",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The second Umayyad Caliphate passage states that Muawiyah married Maysum, the daughter of the chief of the Kalb tribe. The Mu'awiya ibn Hisham passage concerns a different person and does not name a wife.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__35173_17335||1||Who ended the Archaemenid Empire by conquest in 330 BC?||w082739,w076621,w082463",
+    "question_id": "2hop__35173_17335",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The passages discuss the end of the Hellenistic era, the Roman annexation of Egypt in 30 BC, and the fall of Constantinople. None of them names the Archaemenid Empire or a conquest of it in 330 BC.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__35173_17335||1||Who ended the Archaemenid Empire by conquest in 330 BC?||w064509,w076227,w093764",
+    "question_id": "2hop__35173_17335",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Iran passage states that the Achaemenid Empire collapsed in 330 BC following the conquests of Alexander the Great. The Greece passage likewise states that Alexander conquered the Persian Empire by 330 BC.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__82270_177869||1||who was the first african american presidential candidate nominated||w064844,w086255,w080289",
+    "question_id": "2hop__82270_177869",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The passages state that Shirley Chisholm was the first African-American major party candidate and a candidate for the Democratic nomination, and that Frederick Douglass received one convention vote and was nominally a candidate. None of them states that either person was nominated as a presidential candidate.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__82270_177869||2||For \"Shirley Chisholm\", identify the following: spouse.||w063826,w035522,w064844",
+    "question_id": "2hop__82270_177869",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The Shirley Chisholm passages give her biography and 1972 candidacy but do not name a spouse. The Shirley Dinsdale passage is about a different person.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__82270_177869||2||For \"Shirley Chisholm\", identify the following: spouse.||w063826,w064844,w038310",
+    "question_id": "2hop__82270_177869",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The Shirley Chisholm passages describe her congressional and presidential campaigns without naming a spouse. The Francis Dickens passage is unrelated.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__126306_396277||1||Who was Sylvester and the Magic Pebble illustrated by?||w089075,w055164,w016954",
+    "question_id": "2hop__126306_396277",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The Sylvester and the Magic Pebble passage states that the book was written and illustrated by William Steig. The other passages name illustrators of unrelated children's books.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__126306_396277||2||For \"William Steig\", identify the following: notable work.||w005714,w031093,w098665",
+    "question_id": "2hop__126306_396277",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages discuss a painting by William Holman Hunt, a pottery collector named William Alfred Ismay, and recordings by Maurice Steger. None of them names a work by William Steig.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__126306_396277||2||For \"William Steig\", identify the following: notable work.||w090308,w082205,w082200",
+    "question_id": "2hop__126306_396277",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Shrek! passage states that William Steig published the picture book Shrek! in 1990, and the other passages likewise attribute the book or character Shrek to him. The DreamWorks films are described as based on that book rather than as additional works by Steig.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__128945_47686||1||What town or city does CKIS-FM serve?||w030711,w096185,w082107",
+    "question_id": "2hop__128945_47686",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The CKIS-FM passage states that the station broadcasts in Toronto, Ontario, and is licensed to the city of Toronto. The other passages concern stations in Amherst and Kingston.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__128945_47686||2||where do greyhound buses leave from in Toronto||w096244,w096247,w081938",
+    "question_id": "2hop__128945_47686",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Toronto Coach Terminal passage states that the terminal is the central bus station for inter-city services in Toronto, at 610 Bay Street, and that it was leased to Coach Canada and Greyhound Canada. The Philadelphia passage describes a Greyhound terminal in another city.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__199513_801817||1||For \"São José dos Campos\", identify the following: named after.||w073143,w085648,w034705",
+    "question_id": "2hop__199513_801817",
+    "hop": 1,
+    "label": "sufficient",
+    "justification": "The São José dos Campos passage states that the city name means Saint Joseph of the Fields. The other passages concern unrelated films and a football club.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__199513_801817||2||For \"Saint Joseph of the Fields\", identify the following: place of birth.||w032445,w037224,w001758",
+    "question_id": "2hop__199513_801817",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The passages give biographies of Joseph Fields, Joseph Masters, and Joseph-Marie Timon-David. None of them identifies Saint Joseph of the Fields or states a birthplace for that figure.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__199513_801817||2||For \"Saint Joseph of the Fields\", identify the following: place of birth.||w073143,w070653,w001758",
+    "question_id": "2hop__199513_801817",
+    "hop": 2,
+    "label": "insufficient",
+    "justification": "The São José dos Campos passage only says the city name means Saint Joseph of the Fields. The other passages give birthplaces for Barbara J. Fields and Joseph-Marie Timon-David, not for Saint Joseph of the Fields.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__55552_158105||1||who developed the first version of windows operating system in 1983||w069727,w092286,w008801",
+    "question_id": "2hop__55552_158105",
+    "hop": 1,
+    "label": "insufficient",
+    "justification": "The Microsoft Windows version history passage states that Windows was announced by Bill Gates on November 10, 1983, but it does not say who developed the first version. The other passages discuss Windows 8 and MS-DOS without naming a 1983 Windows developer.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__55552_158105||2||Which two features were played up by Bill Gates||w092965,w039686,w066390",
+    "question_id": "2hop__55552_158105",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Windows 98 passage states that Bill Gates was highlighting the operating system's ease of use and enhanced support for Plug and Play. The other passages mention Bill Gates or other people named Gates without naming two played-up features.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__55552_158105||2||Which two features were played up by Bill Gates||w092965,w066390,w039685",
+    "question_id": "2hop__55552_158105",
+    "hop": 2,
+    "label": "sufficient",
+    "justification": "The Windows 98 passage states that Bill Gates was highlighting ease of use and enhanced support for Plug and Play. The Bill Gates biography passage discusses Altair BASIC and does not name two played-up features.",
+    "provenance": "coding_agent_provisional"
+  },
+  {
+    "context_key": "2hop__265989_531490||1||For \"WarGames\", identify the following: screenwriter.||w092490,w101213,w032412",
+    "question_id": "2hop__265989_531490",
+    "hop": 1,
+    "label": "ambiguous",
+    "justification": "The WarGames passage states that the film was written by Lawrence Lasker and Walter F. Parkes. Two equally supported screenwriters are named, and the question does not identify a single one.",
+    "provenance": "coding_agent_provisional"
+  }
+]
