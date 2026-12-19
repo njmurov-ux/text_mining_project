@@ -1,0 +1,123 @@
+[
+  {
+    "question_id": "2hop__159005_88700",
+    "trajectory": "R11",
+    "label": "insufficient",
+    "justification": "The gravity-assist passage mentions Voyager flybys of Jupiter and Saturn, and the Jupiter passage names Pioneer 10 as a visitor, but none of the passages state that a named spacecraft used Jupiter's gravitational pull."
+  },
+  {
+    "question_id": "2hop__129098_83815",
+    "trajectory": "R11",
+    "label": "sufficient",
+    "justification": "The Campbell Hill passage states that Campbell Hill, at 1,550 feet, is the highest point in elevation in the U.S. state of Ohio."
+  },
+  {
+    "question_id": "2hop__756789_61463",
+    "trajectory": "R11",
+    "label": "sufficient",
+    "justification": "The Fame passage states that the David Bowie song Fame was written by Bowie, Carlos Alomar and John Lennon, identifying the song Lennon co-wrote for Bowie."
+  },
+  {
+    "question_id": "2hop__136275_240540",
+    "trajectory": "R11",
+    "label": "ambiguous",
+    "justification": "The quoted sentence names both Russell's teapot and Bertrand Russell, so the requested child has no single target; a passage does name John Conrad Russell as Bertrand Russell's eldest son, but that does not resolve whose child is asked for."
+  },
+  {
+    "question_id": "2hop__64129_25092",
+    "trajectory": "R11",
+    "label": "sufficient",
+    "justification": "The Supreme court passage states that in Brazil the Supreme Federal Tribunal is the highest court."
+  },
+  {
+    "question_id": "2hop__180158_92444",
+    "trajectory": "R11",
+    "label": "sufficient",
+    "justification": "The Baby song passage states that after the second verse Ludacris comes in with the verse-rap."
+  },
+  {
+    "question_id": "2hop__3880_85088",
+    "trajectory": "R11",
+    "label": "insufficient",
+    "justification": "The Brahmaputra River passage gives the Tibetan name Yarlung Tsangpo, but none of the passages give the name used in Bangladesh."
+  },
+  {
+    "question_id": "2hop__152290_5303",
+    "trajectory": "R11",
+    "label": "insufficient",
+    "justification": "The Sony Music passage says Peter Edge became CEO of the RCA Records unit, but no passage names a CEO of Chameleon Entertainment or of both companies together."
+  },
+  {
+    "question_id": "2hop__656795_55584",
+    "trajectory": "R11",
+    "label": "sufficient",
+    "justification": "The Parliament of Ghana infobox lists Aaron Mike Oquaye as Speaker since 7 January 2017, while the other passages name earlier speakers with completed terms."
+  },
+  {
+    "question_id": "2hop__14167_1094",
+    "trajectory": "R11",
+    "label": "insufficient",
+    "justification": "The Macintosh passages mention Motorola, Umax, and Power Computing as clone makers, and the iPod passage gives an Apple battery-replacement price, but no passage states a replacement-battery price from those three companies."
+  },
+  {
+    "question_id": "2hop__131380_555599",
+    "trajectory": "R11",
+    "label": "ambiguous",
+    "justification": "The Robinson passage places the community in both Delaware County and Iowa, so the administrative slot is not unique.",
+    "review_correction": true
+  },
+  {
+    "question_id": "2hop__230279_47336",
+    "trajectory": "R11",
+    "label": "insufficient",
+    "justification": "The passages list Manitoba provincial opposition leaders and unrelated politicians, and none mention Winnipeg Beach or two leaders of the opposition there."
+  },
+  {
+    "question_id": "2hop__666244_6660",
+    "trajectory": "R11",
+    "label": "insufficient",
+    "justification": "The Spain passage locates Spain on the Iberian Peninsula, and the Catalan-language passages say Catalan is mostly situated there, but none of the passages state where Catalonia is located."
+  },
+  {
+    "question_id": "2hop__466197_55630",
+    "trajectory": "R11",
+    "label": "insufficient",
+    "justification": "The governors list gives the salary of the Governor of Mississippi as $122,160 in 2013, but no passage gives a salary for a governor of Gulfport\u2013Biloxi."
+  },
+  {
+    "question_id": "2hop__199053_161358",
+    "trajectory": "R11",
+    "label": "sufficient",
+    "justification": "The Megadeth passage states that Megadeth has sold over 38 million records worldwide."
+  },
+  {
+    "question_id": "2hop__665127_66282",
+    "trajectory": "R11",
+    "label": "insufficient",
+    "justification": "The East India Company passages say the Queen granted a royal charter on 31 December 1600, but they do not name the monarch or state during whose reign the company was founded."
+  },
+  {
+    "question_id": "2hop__642226_492916",
+    "trajectory": "R11",
+    "label": "sufficient",
+    "justification": "The On Christmas Day and Maria Arredondo album passages identify Maria Arredondo as a Norwegian singer, establishing Norway as her country."
+  },
+  {
+    "question_id": "2hop__589629_54210",
+    "trajectory": "R11",
+    "label": "sufficient",
+    "justification": "The Finnish markka passage states that the markka was Finland's currency until it was replaced by the euro."
+  },
+  {
+    "question_id": "2hop__146459_42277",
+    "trajectory": "R11",
+    "label": "sufficient",
+    "justification": "The Warsaw flora passage states that Kabaty Forest is by the southern city border."
+  },
+  {
+    "question_id": "2hop__3444_71986",
+    "trajectory": "R11",
+    "label": "sufficient",
+    "justification": "The American Idol season 3 passages state that the season was won by Fantasia Barrino and that the season also featured Jennifer Hudson."
+  }
+]

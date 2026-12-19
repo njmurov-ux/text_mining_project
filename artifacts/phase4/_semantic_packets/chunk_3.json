@@ -1,0 +1,312 @@
+[
+  {
+    "answer_id": "2hop__665127_66282::Queen Elizabeth I",
+    "question_id": "2hop__665127_66282",
+    "question": "During the reign of which monarch, was the company that once employed Saunders Alexius Abbot founded in London?",
+    "final_answer": "Queen Elizabeth I",
+    "reference_answer": "Queen Elizabeth I",
+    "reference_aliases": []
+  },
+  {
+    "answer_id": "2hop__666244_6660::Catalonia, Spain",
+    "question_id": "2hop__666244_6660",
+    "question": "On what peninsula is the region containing the mountain Punta Senyalada?",
+    "final_answer": "Catalonia, Spain",
+    "reference_answer": "Iberian Peninsula",
+    "reference_aliases": [
+      "Iberia"
+    ]
+  },
+  {
+    "answer_id": "2hop__666244_6660::insufficient evidence",
+    "question_id": "2hop__666244_6660",
+    "question": "On what peninsula is the region containing the mountain Punta Senyalada?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Iberian Peninsula",
+    "reference_aliases": [
+      "Iberia"
+    ]
+  },
+  {
+    "answer_id": "2hop__666244_6660::northeastern Spain and adjoining parts of France",
+    "question_id": "2hop__666244_6660",
+    "question": "On what peninsula is the region containing the mountain Punta Senyalada?",
+    "final_answer": "northeastern Spain and adjoining parts of France",
+    "reference_answer": "Iberian Peninsula",
+    "reference_aliases": [
+      "Iberia"
+    ]
+  },
+  {
+    "answer_id": "2hop__677070_87112::190,884",
+    "question_id": "2hop__677070_87112",
+    "question": "What is the population of Helaman Ferguson's birth city?",
+    "final_answer": "190,884",
+    "reference_answer": "190,884",
+    "reference_aliases": []
+  },
+  {
+    "answer_id": "2hop__677070_87112::insufficient evidence",
+    "question_id": "2hop__677070_87112",
+    "question": "What is the population of Helaman Ferguson's birth city?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "190,884",
+    "reference_aliases": []
+  },
+  {
+    "answer_id": "2hop__680238_39199::insufficient evidence",
+    "question_id": "2hop__680238_39199",
+    "question": "When did the military branch that Arthur Bliss served in invade the island?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "1773",
+    "reference_aliases": []
+  },
+  {
+    "answer_id": "2hop__713863_65075::insufficient evidence",
+    "question_id": "2hop__713863_65075",
+    "question": "When was the last time the state where KHWI is located was hit by a hurricane?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "August 2018",
+    "reference_aliases": []
+  },
+  {
+    "answer_id": "2hop__72949_62561::mid-February",
+    "question_id": "2hop__72949_62561",
+    "question": "When does the school year end in the Land of Morning Calm?",
+    "final_answer": "mid-February",
+    "reference_answer": "mid-July",
+    "reference_aliases": []
+  },
+  {
+    "answer_id": "2hop__735172_86395::1 August 1973",
+    "question_id": "2hop__735172_86395",
+    "question": "When did the country using Guyanese dollar join caricom?",
+    "final_answer": "1 August 1973",
+    "reference_answer": "1 August 1973",
+    "reference_aliases": []
+  },
+  {
+    "answer_id": "2hop__735172_86395::4 July 1995",
+    "question_id": "2hop__735172_86395",
+    "question": "When did the country using Guyanese dollar join caricom?",
+    "final_answer": "4 July 1995",
+    "reference_answer": "1 August 1973",
+    "reference_aliases": []
+  },
+  {
+    "answer_id": "2hop__737534_93486::Sophia Akuffo",
+    "question_id": "2hop__737534_93486",
+    "question": "What is the name of the Chief Justice of the country the Awutu Senya District is located?",
+    "final_answer": "Sophia Akuffo",
+    "reference_answer": "Sophia Akuffo",
+    "reference_aliases": []
+  },
+  {
+    "answer_id": "2hop__74152_68700::insufficient evidence",
+    "question_id": "2hop__74152_68700",
+    "question": "In The Passion of the Christ, who plays the character who once said \"consider the lilies of the field\" ?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "James Patrick Caviezel",
+    "reference_aliases": [
+      "Jim Caviezel"
+    ]
+  },
+  {
+    "answer_id": "2hop__752834_90536::Rafael Ben\u00edtez",
+    "question_id": "2hop__752834_90536",
+    "question": "Who was manager when the team that Albert Ferrer played for won Champion's League?",
+    "final_answer": "Rafael Ben\u00edtez",
+    "reference_answer": "Roberto Di Matteo",
+    "reference_aliases": []
+  },
+  {
+    "answer_id": "2hop__752834_90536::insufficient evidence",
+    "question_id": "2hop__752834_90536",
+    "question": "Who was manager when the team that Albert Ferrer played for won Champion's League?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Roberto Di Matteo",
+    "reference_aliases": []
+  },
+  {
+    "answer_id": "2hop__756789_61463::Fame",
+    "question_id": "2hop__756789_61463",
+    "question": "What's the David Bowie song co-written by the writer of Meat?",
+    "final_answer": "Fame",
+    "reference_answer": "``Fame ''",
+    "reference_aliases": []
+  },
+  {
+    "answer_id": "2hop__756789_61463::insufficient evidence",
+    "question_id": "2hop__756789_61463",
+    "question": "What's the David Bowie song co-written by the writer of Meat?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "``Fame ''",
+    "reference_aliases": []
+  },
+  {
+    "answer_id": "2hop__793983_75878::26 November 2001",
+    "question_id": "2hop__793983_75878",
+    "question": "What album did the performer of Dance of Death make that is the subject of a documentary?",
+    "final_answer": "26 November 2001",
+    "reference_answer": "Classic Albums: Iron Maiden -- The Number of the Beast",
+    "reference_aliases": [
+      "Iron Maiden"
+    ]
+  },
+  {
+    "answer_id": "2hop__793983_75878::insufficient evidence",
+    "question_id": "2hop__793983_75878",
+    "question": "What album did the performer of Dance of Death make that is the subject of a documentary?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Classic Albums: Iron Maiden -- The Number of the Beast",
+    "reference_aliases": [
+      "Iron Maiden"
+    ]
+  },
+  {
+    "answer_id": "2hop__796602_52453::insufficient evidence",
+    "question_id": "2hop__796602_52453",
+    "question": "Who led the US movement to take over the island where Arnond Vongvanij was born?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "John L. Stevens",
+    "reference_aliases": []
+  },
+  {
+    "answer_id": "2hop__797175_31296::General James Longstreet",
+    "question_id": "2hop__797175_31296",
+    "question": "Which Confederate general failed to capture the Union fort at the city where the Southern Sociological Society is located?",
+    "final_answer": "General James Longstreet",
+    "reference_answer": "James Longstreet",
+    "reference_aliases": []
+  },
+  {
+    "answer_id": "2hop__797175_31296::James Longstreet",
+    "question_id": "2hop__797175_31296",
+    "question": "Which Confederate general failed to capture the Union fort at the city where the Southern Sociological Society is located?",
+    "final_answer": "James Longstreet",
+    "reference_answer": "James Longstreet",
+    "reference_aliases": []
+  },
+  {
+    "answer_id": "2hop__798439_64689::Sonoma County",
+    "question_id": "2hop__798439_64689",
+    "question": "In what part of California is Russian River Brewing Company located?",
+    "final_answer": "Sonoma County",
+    "reference_answer": "Sonoma County",
+    "reference_aliases": [
+      "Sonoma County, California"
+    ]
+  },
+  {
+    "answer_id": "2hop__80508_313216::Nova Scotia",
+    "question_id": "2hop__80508_313216",
+    "question": "In which municipality is Dean in the country where the TV show Jesse Stone is filmed?",
+    "final_answer": "Nova Scotia",
+    "reference_answer": "Halifax Regional Municipality",
+    "reference_aliases": [
+      "Halifax"
+    ]
+  },
+  {
+    "answer_id": "2hop__80584_158749::insufficient evidence",
+    "question_id": "2hop__80584_158749",
+    "question": "What was the population in 1900 of the state with walnut grove?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "1.7 million",
+    "reference_aliases": []
+  },
+  {
+    "answer_id": "2hop__823272_297038::Humbe region of southern Angola",
+    "question_id": "2hop__823272_297038",
+    "question": "In what location was the German campaign in the country where the urban district of Rangel is found?",
+    "final_answer": "Humbe region of southern Angola",
+    "reference_answer": "Portuguese Angola",
+    "reference_aliases": []
+  },
+  {
+    "answer_id": "2hop__841732_701819::insufficient evidence",
+    "question_id": "2hop__841732_701819",
+    "question": "Riviere-Verte in the province where Newcastle is located shares a border with what?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Edmundston",
+    "reference_aliases": []
+  },
+  {
+    "answer_id": "2hop__85475_8322::insufficient evidence",
+    "question_id": "2hop__85475_8322",
+    "question": "Who was the first person buried in Westminster Abbey by the only non royal ruler of Britain?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Admiral Robert Blake",
+    "reference_aliases": []
+  },
+  {
+    "answer_id": "2hop__92702_731379::Ohio",
+    "question_id": "2hop__92702_731379",
+    "question": "What state is the downtown of where Killing of a Sacred Deer was filmed located in?",
+    "final_answer": "Ohio",
+    "reference_answer": "Ohio",
+    "reference_aliases": [
+      "OH"
+    ]
+  },
+  {
+    "answer_id": "2hop__95552_417288::Haylie Duff",
+    "question_id": "2hop__95552_417288",
+    "question": "Who is the sister of the star of The Wedding Pact?",
+    "final_answer": "Haylie Duff",
+    "reference_answer": "Hilary Duff",
+    "reference_aliases": []
+  },
+  {
+    "answer_id": "2hop__95552_417288::Haylie Duff and Chris Soldevilla",
+    "question_id": "2hop__95552_417288",
+    "question": "Who is the sister of the star of The Wedding Pact?",
+    "final_answer": "Haylie Duff and Chris Soldevilla",
+    "reference_answer": "Hilary Duff",
+    "reference_aliases": []
+  },
+  {
+    "answer_id": "2hop__96782_94210::Giorgio Vasari",
+    "question_id": "2hop__96782_94210",
+    "question": "Who designed the place where Portrait of Francesco delle Opere can be found?",
+    "final_answer": "Giorgio Vasari",
+    "reference_answer": "Giorgio Vasari",
+    "reference_aliases": [
+      "Buontalenti",
+      "Alfonso Parigi",
+      "Vasari",
+      "vasari",
+      "Bernardo Buontalenti"
+    ]
+  },
+  {
+    "answer_id": "2hop__96782_94210::insufficient evidence",
+    "question_id": "2hop__96782_94210",
+    "question": "Who designed the place where Portrait of Francesco delle Opere can be found?",
+    "final_answer": "insufficient evidence",
+    "reference_answer": "Giorgio Vasari",
+    "reference_aliases": [
+      "Buontalenti",
+      "Alfonso Parigi",
+      "Vasari",
+      "vasari",
+      "Bernardo Buontalenti"
+    ]
+  },
+  {
+    "answer_id": "2hop__99245_15014::The continental limit of Antarctica is not explicitly stated in the provided passages. However, based on the context, Antarctica is described as being \"situated in the Antarctic",
+    "question_id": "2hop__99245_15014",
+    "question": "What is the continental limit of the continent where Jacobsen Head is located?",
+    "final_answer": "The continental limit of Antarctica is not explicitly stated in the provided passages. However, based on the context, Antarctica is described as being \"situated in the Antarctic",
+    "reference_answer": "60th parallel south",
+    "reference_aliases": []
+  },
+  {
+    "answer_id": "2hop__99245_15014::The continental limit of Antarctica is not explicitly stated in the provided passages. However, it is described as being \"situated in the Antarctic region of the Southern Hemisphere",
+    "question_id": "2hop__99245_15014",
+    "question": "What is the continental limit of the continent where Jacobsen Head is located?",
+    "final_answer": "The continental limit of Antarctica is not explicitly stated in the provided passages. However, it is described as being \"situated in the Antarctic region of the Southern Hemisphere",
+    "reference_answer": "60th parallel south",
+    "reference_aliases": []
+  }
+]

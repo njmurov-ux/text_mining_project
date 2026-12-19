@@ -1,0 +1,212 @@
+[
+  {
+    "answer_id": "2hop__157763_297392::insufficient evidence",
+    "question_id": "2hop__157763_297392",
+    "label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence."
+  },
+  {
+    "answer_id": "2hop__159005_88700::Mariner 10",
+    "question_id": "2hop__159005_88700",
+    "label": "incorrect",
+    "justification": "Mariner 10 does not match the reference spacecraft, the Voyager probes."
+  },
+  {
+    "answer_id": "2hop__159005_88700::Voyager 2",
+    "question_id": "2hop__159005_88700",
+    "label": "partial_ambiguous",
+    "justification": "Voyager 2 is one of the reference Voyager probes, so the answer is only partially complete."
+  },
+  {
+    "answer_id": "2hop__159005_88700::Voyager probes",
+    "question_id": "2hop__159005_88700",
+    "label": "correct",
+    "justification": "The final answer matches the reference Voyager probes."
+  },
+  {
+    "answer_id": "2hop__178405_748934::New Jersey",
+    "question_id": "2hop__178405_748934",
+    "label": "incorrect",
+    "justification": "The question asks for a township, and New Jersey is the state rather than Sparta Township."
+  },
+  {
+    "answer_id": "2hop__178405_748934::Sussex County, New Jersey",
+    "question_id": "2hop__178405_748934",
+    "label": "incorrect",
+    "justification": "The question asks for a township, and Sussex County is the county rather than Sparta Township."
+  },
+  {
+    "answer_id": "2hop__180158_92444::Ludacris",
+    "question_id": "2hop__180158_92444",
+    "label": "correct",
+    "justification": "The final answer matches the reference rapper Ludacris."
+  },
+  {
+    "answer_id": "2hop__189261_178527::Sun Prairie, Middleton, McFarland, and Fitchburg",
+    "question_id": "2hop__189261_178527",
+    "label": "incorrect",
+    "justification": "The listed Wisconsin cities do not match the reference bordering county Gage County."
+  },
+  {
+    "answer_id": "2hop__189261_178527::insufficient evidence",
+    "question_id": "2hop__189261_178527",
+    "label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence."
+  },
+  {
+    "answer_id": "2hop__197516_181429::insufficient evidence",
+    "question_id": "2hop__197516_181429",
+    "label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence."
+  },
+  {
+    "answer_id": "2hop__199053_161358::38 million",
+    "question_id": "2hop__199053_161358",
+    "label": "correct",
+    "justification": "The final answer matches the reference sales figure 38 million."
+  },
+  {
+    "answer_id": "2hop__20858_20779::May 1997",
+    "question_id": "2hop__20858_20779",
+    "label": "correct",
+    "justification": "The final answer matches the reference date May 1997."
+  },
+  {
+    "answer_id": "2hop__20875_261307::Andrew Morton",
+    "question_id": "2hop__20875_261307",
+    "label": "correct",
+    "justification": "The final answer matches the reference author Andrew Morton."
+  },
+  {
+    "answer_id": "2hop__20875_261307::Carol Gnojewski",
+    "question_id": "2hop__20875_261307",
+    "label": "incorrect",
+    "justification": "Carol Gnojewski does not match the reference author Andrew Morton."
+  },
+  {
+    "answer_id": "2hop__20875_261307::insufficient evidence",
+    "question_id": "2hop__20875_261307",
+    "label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence."
+  },
+  {
+    "answer_id": "2hop__230279_47336::insufficient evidence",
+    "question_id": "2hop__230279_47336",
+    "label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence."
+  },
+  {
+    "answer_id": "2hop__250315_64214::insufficient evidence",
+    "question_id": "2hop__250315_64214",
+    "label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence."
+  },
+  {
+    "answer_id": "2hop__251426_55948::September 29, 2013",
+    "question_id": "2hop__251426_55948",
+    "label": "incorrect",
+    "justification": "September 29, 2013 does not match the reference date October 6."
+  },
+  {
+    "answer_id": "2hop__251426_55948::insufficient evidence",
+    "question_id": "2hop__251426_55948",
+    "label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence."
+  },
+  {
+    "answer_id": "2hop__25478_69291::insufficient evidence",
+    "question_id": "2hop__25478_69291",
+    "label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence."
+  },
+  {
+    "answer_id": "2hop__26947_59695::insufficient evidence",
+    "question_id": "2hop__26947_59695",
+    "label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence."
+  },
+  {
+    "answer_id": "2hop__274688_23198::36",
+    "question_id": "2hop__274688_23198",
+    "label": "correct",
+    "justification": "The numeral 36 is the same count as the reference thirty-six."
+  },
+  {
+    "answer_id": "2hop__302269_78714::insufficient evidence",
+    "question_id": "2hop__302269_78714",
+    "label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence."
+  },
+  {
+    "answer_id": "2hop__323991_47102::insufficient evidence",
+    "question_id": "2hop__323991_47102",
+    "label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence."
+  },
+  {
+    "answer_id": "2hop__33326_81382::Spanish outpost in the Pacific Ocean east of the Philippines",
+    "question_id": "2hop__33326_81382",
+    "label": "partial_ambiguous",
+    "justification": "The answer describes Spanish colonial status in related terms but is not equivalent to the reference 'a key part of the Spanish Empire'."
+  },
+  {
+    "answer_id": "2hop__33326_81382::insufficient evidence",
+    "question_id": "2hop__33326_81382",
+    "label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence."
+  },
+  {
+    "answer_id": "2hop__336142_565667::insufficient evidence",
+    "question_id": "2hop__336142_565667",
+    "label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence."
+  },
+  {
+    "answer_id": "2hop__3444_71986::Fantasia Barrino",
+    "question_id": "2hop__3444_71986",
+    "label": "correct",
+    "justification": "The final answer matches the reference winner Fantasia Barrino."
+  },
+  {
+    "answer_id": "2hop__377365_61952::1973",
+    "question_id": "2hop__377365_61952",
+    "label": "correct",
+    "justification": "The final answer matches the reference year 1973."
+  },
+  {
+    "answer_id": "2hop__382303_14960::14,000,000 square kilometres",
+    "question_id": "2hop__382303_14960",
+    "label": "correct",
+    "justification": "The final answer matches the reference size 14,000,000 square kilometres."
+  },
+  {
+    "answer_id": "2hop__3880_85088::Yarlung Tsangpo",
+    "question_id": "2hop__3880_85088",
+    "label": "partial_ambiguous",
+    "justification": "Yarlung Tsangpo covers only one of the names implied by the reference Tsangpo - Brahmaputra for Bangladesh and the other country."
+  },
+  {
+    "answer_id": "2hop__414653_90697::Jane Aceng",
+    "question_id": "2hop__414653_90697",
+    "label": "correct",
+    "justification": "The final answer matches the reference minister Jane Aceng."
+  },
+  {
+    "answer_id": "2hop__414653_90697::insufficient evidence",
+    "question_id": "2hop__414653_90697",
+    "label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence."
+  },
+  {
+    "answer_id": "2hop__415111_47465::4",
+    "question_id": "2hop__415111_47465",
+    "label": "correct",
+    "justification": "The final answer matches the reference count of 4 congressional districts."
+  },
+  {
+    "answer_id": "2hop__441183_4192::insufficient evidence",
+    "question_id": "2hop__441183_4192",
+    "label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence."
+  }
+]

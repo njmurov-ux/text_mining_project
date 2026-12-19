@@ -1,0 +1,212 @@
+[
+  {
+    "answer_id": "2hop__103706_52230::20 October 1952",
+    "question_id": "2hop__103706_52230",
+    "label": "correct",
+    "justification": "The final answer matches the reference date 20 October 1952 exactly."
+  },
+  {
+    "answer_id": "2hop__104387_58554::Ruth Ellis",
+    "question_id": "2hop__104387_58554",
+    "label": "incorrect",
+    "justification": "The answer names Ruth Ellis, while the reference last-hanged woman is Annie Walsh."
+  },
+  {
+    "answer_id": "2hop__104387_58554::insufficient evidence",
+    "question_id": "2hop__104387_58554",
+    "label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence."
+  },
+  {
+    "answer_id": "2hop__104870_93486::insufficient evidence",
+    "question_id": "2hop__104870_93486",
+    "label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence."
+  },
+  {
+    "answer_id": "2hop__105143_62561::mid-February",
+    "question_id": "2hop__105143_62561",
+    "label": "incorrect",
+    "justification": "The answer gives mid-February, which does not match the reference school-year end of mid-July."
+  },
+  {
+    "answer_id": "2hop__106197_35376::insufficient evidence",
+    "question_id": "2hop__106197_35376",
+    "label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence."
+  },
+  {
+    "answer_id": "2hop__106299_159597::Finnish",
+    "question_id": "2hop__106299_159597",
+    "label": "correct",
+    "justification": "The final answer matches the reference language Finnish."
+  },
+  {
+    "answer_id": "2hop__106652_36388::1809",
+    "question_id": "2hop__106652_36388",
+    "label": "correct",
+    "justification": "The final answer matches the reference year 1809."
+  },
+  {
+    "answer_id": "2hop__106652_36388::Finland did not join the Russian Empire. The Grand Duchy of Finland was part of the Russian Empire from 1809 to 191",
+    "question_id": "2hop__106652_36388",
+    "label": "malformed",
+    "justification": "The output is truncated mid-year at '191' and is therefore unusable as a complete answer."
+  },
+  {
+    "answer_id": "2hop__107159_91469::1842",
+    "question_id": "2hop__107159_91469",
+    "label": "correct",
+    "justification": "The final answer matches the reference year 1842."
+  },
+  {
+    "answer_id": "2hop__115618_120682::1920",
+    "question_id": "2hop__115618_120682",
+    "label": "correct",
+    "justification": "The final answer matches the reference year 1920."
+  },
+  {
+    "answer_id": "2hop__115618_120682::insufficient evidence",
+    "question_id": "2hop__115618_120682",
+    "label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence."
+  },
+  {
+    "answer_id": "2hop__128804_351187::New Mexico",
+    "question_id": "2hop__128804_351187",
+    "label": "partial_ambiguous",
+    "justification": "New Mexico is the correct state but is coarser than the reference region Bernalillo County, New Mexico."
+  },
+  {
+    "answer_id": "2hop__128804_351187::insufficient evidence",
+    "question_id": "2hop__128804_351187",
+    "label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence."
+  },
+  {
+    "answer_id": "2hop__129041_58935::1993",
+    "question_id": "2hop__129041_58935",
+    "label": "incorrect",
+    "justification": "The answer gives 1993, which does not match the reference year 1999."
+  },
+  {
+    "answer_id": "2hop__129041_58935::1995",
+    "question_id": "2hop__129041_58935",
+    "label": "incorrect",
+    "justification": "The answer gives 1995, which does not match the reference year 1999."
+  },
+  {
+    "answer_id": "2hop__129098_83815::Campbell Hill",
+    "question_id": "2hop__129098_83815",
+    "label": "correct",
+    "justification": "The final answer matches the reference highest point Campbell Hill."
+  },
+  {
+    "answer_id": "2hop__129451_61167::1848",
+    "question_id": "2hop__129451_61167",
+    "label": "incorrect",
+    "justification": "The answer gives 1848, which does not match the reference date October 31, 1864."
+  },
+  {
+    "answer_id": "2hop__129451_61167::insufficient evidence",
+    "question_id": "2hop__129451_61167",
+    "label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence."
+  },
+  {
+    "answer_id": "2hop__129597_66008::northern Iowa",
+    "question_id": "2hop__129597_66008",
+    "label": "incorrect",
+    "justification": "The answer locates the Dakota in northern Iowa, while the reference is central Minnesota."
+  },
+  {
+    "answer_id": "2hop__130689_768304::Oneida County, Wisconsin",
+    "question_id": "2hop__130689_768304",
+    "label": "correct",
+    "justification": "The answer matches the listed alias Oneida County, Wisconsin for the reference Oneida County."
+  },
+  {
+    "answer_id": "2hop__131380_555599::Delaware County, Iowa",
+    "question_id": "2hop__131380_555599",
+    "label": "correct",
+    "justification": "The answer matches the listed alias Delaware County, Iowa for the reference Delaware County."
+  },
+  {
+    "answer_id": "2hop__131380_555599::Iowa",
+    "question_id": "2hop__131380_555599",
+    "label": "incorrect",
+    "justification": "The question asks for a county, and Iowa is the state rather than Delaware County."
+  },
+  {
+    "answer_id": "2hop__131631_599261::Crestones",
+    "question_id": "2hop__131631_599261",
+    "label": "partial_ambiguous",
+    "justification": "Crestones names a related subrange of Humboldt Peak, but it is not equivalent to the reference Sangre de Cristo Range."
+  },
+  {
+    "answer_id": "2hop__134180_278446::insufficient evidence",
+    "question_id": "2hop__134180_278446",
+    "label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence."
+  },
+  {
+    "answer_id": "2hop__136166_23249::insufficient evidence",
+    "question_id": "2hop__136166_23249",
+    "label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence."
+  },
+  {
+    "answer_id": "2hop__136275_240540::John Conrad Russell",
+    "question_id": "2hop__136275_240540",
+    "label": "incorrect",
+    "justification": "John Conrad Russell is a different person from the reference child Conrad Russell."
+  },
+  {
+    "answer_id": "2hop__136275_240540::insufficient evidence",
+    "question_id": "2hop__136275_240540",
+    "label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence."
+  },
+  {
+    "answer_id": "2hop__14167_1094::insufficient evidence",
+    "question_id": "2hop__14167_1094",
+    "label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence."
+  },
+  {
+    "answer_id": "2hop__14202_53794::January 3, 1996",
+    "question_id": "2hop__14202_53794",
+    "label": "correct",
+    "justification": "The final answer matches the reference date January 3, 1996."
+  },
+  {
+    "answer_id": "2hop__144908_351187::New Mexico",
+    "question_id": "2hop__144908_351187",
+    "label": "partial_ambiguous",
+    "justification": "New Mexico is the correct state but is coarser than the reference location Bernalillo County, New Mexico."
+  },
+  {
+    "answer_id": "2hop__146459_42277::Kabaty Forest",
+    "question_id": "2hop__146459_42277",
+    "label": "correct",
+    "justification": "Kabaty Forest is a harmless fuller name for the reference forest Kabaty."
+  },
+  {
+    "answer_id": "2hop__152290_5303::Peter Edge",
+    "question_id": "2hop__152290_5303",
+    "label": "correct",
+    "justification": "The final answer matches the reference CEO Peter Edge."
+  },
+  {
+    "answer_id": "2hop__152290_5303::insufficient evidence",
+    "question_id": "2hop__152290_5303",
+    "label": "abstention",
+    "justification": "The system explicitly declined to answer with insufficient evidence."
+  },
+  {
+    "answer_id": "2hop__157763_297392::Ashanti Region",
+    "question_id": "2hop__157763_297392",
+    "label": "incorrect",
+    "justification": "Ashanti Region is not the parliament named in the reference, Kumasi Metropolitan Assembly."
+  }
+]

@@ -1,0 +1,502 @@
+[
+  {
+    "question_id": "2hop__336142_565667",
+    "trajectory": "R11",
+    "same_context_as_ordinary": false,
+    "subquestion": "For \"Kassel, Germany\", identify the following: shares border with.",
+    "passages": [
+      {
+        "title": "Baranya County",
+        "text": "The county lies in southern Hungary, on the border with Croatia. The River Drava forms part of its southern border, and the River Danube its eastern border. It shares borders with the Hungarian counties Somogy, Tolna, and B\u00e1cs-Kiskun. The capital of Baranya county is P\u00e9cs."
+      },
+      {
+        "title": "Kassel",
+        "text": "Kassel (; spelled Cassel until 1928) is a city located on the Fulda River in northern Hesse, Germany. It is the administrative seat of the Regierungsbezirk Kassel and the district of the same name and had 200,507 inhabitants in December 2015. The former capital of the state of Hesse-Kassel has many palaces and parks, including the Bergpark Wilhelmsh\u00f6he, which is a UNESCO World Heritage Site. Kassel is also known for the \"documenta\" exhibitions of contemporary art. Kassel has a public university with 25,000 students (2018) and a multicultural population (39% of the citizens in 2017 had a migration background)."
+      },
+      {
+        "title": "Wingas",
+        "text": "Wingas GmbH is a gas distribution company located in Kassel, Germany. It is a subsidiary of Gazprom, which held its shares through W&G Beteilligungs-GmbH & Co. KG."
+      }
+    ],
+    "passage_ids": [
+      "w083855",
+      "w047825",
+      "w047837"
+    ]
+  },
+  {
+    "question_id": "2hop__80508_313216",
+    "trajectory": "R11",
+    "same_context_as_ordinary": false,
+    "subquestion": "For \"Dean, Nova Scotia\", identify the following: located in the administrative territorial entity.",
+    "passages": [
+      {
+        "title": "Dean, Nova Scotia",
+        "text": "Dean is a small farming & forestry community in the North Branch Musquodoboit in the Musquodoboit Valley along the Halifax Regional Municipality/Colchester County county line, in the Canadian province of Nova Scotia, along Route 336. Other communities in the North Branch include Elmsvale, Greenwood, Upper Musquodoboit, and Moose River Gold Mines, among others."
+      },
+      {
+        "title": "New Edinburgh, Nova Scotia",
+        "text": "New Edinburgh is a community in the Canadian province of Nova Scotia, located in the District of Clare in Digby County. The community was founded by British Loyalists Samuel Gouldsbury and Anthony Stewart in 1783 following the American Revolutionary War."
+      },
+      {
+        "title": "Dartmouth\u2014Cole Harbour",
+        "text": "Dartmouth\u2014Cole Harbour (formerly Dartmouth and Dartmouth\u2014Halifax East) is a federal electoral district in Nova Scotia, Canada, that has been represented in the House of Commons of Canada since 2004."
+      }
+    ],
+    "passage_ids": [
+      "w054876",
+      "w054971",
+      "w055008"
+    ]
+  },
+  {
+    "question_id": "2hop__80584_158749",
+    "trajectory": "R11",
+    "same_context_as_ordinary": false,
+    "subquestion": "What was the population of Redwood County, Minnesota by 1900?",
+    "passages": [
+      {
+        "title": "Minnesota",
+        "text": "From fewer than 6,120 white settlers in 1850, Minnesota's official population grew to over 1.7 million by 1900. Each of the next six decades saw a 15 percent increase in population, reaching 3.4 million in 1960. Growth then slowed, rising 11 percent to 3.8 million in 1970, and an average of 9 percent over the next three decades to 4.9 million in the 2000 Census.The United States Census Bureau estimates the population of Minnesota was 5,611,179 on July 1, 2018, a 5.79 percent increase since the 2010 United States Census.  The rate of population change, and age and gender distributions, approximate the national average. Minnesota's center of population is in Hennepin County.As of the 2010 Census, the population of Minnesota was 5,303,925. The gender makeup of the state was 49.6% male and 50.4% female. 24.2% of the population were under the age of 18; 9.5% were between the ages of 18 and 24; 26.3% were from 25 to 44; 27.1% were from 45 to 64; and 12.9% were 65 years of age or older.The table below shows the racial composition of Minnesota's population as of 2017."
+      },
+      {
+        "title": "Walnut Grove, Minnesota",
+        "text": "Walnut Grove is a city in Redwood County, Minnesota, United States. The population was 871 at the 2010 census. Another name formerly associated with the area is Walnut Station."
+      },
+      {
+        "title": "Walnut Grove, Minnesota",
+        "text": "Walnut Grove, Minnesota City U.S. Post Office, First State Bank Building, and water tower in Walnut Grove Location of Walnut Grove, Minnesota Coordinates: 44 \u00b0 13 \u2032 25 ''N 95 \u00b0 28 \u2032 8'' W \ufeff / \ufeff 44.22361 \u00b0 N 95.46889 \u00b0 W \ufeff / 44.22361; - 95.46889 Coordinates: 44 \u00b0 13 \u2032 25 ''N 95 \u00b0 28 \u2032 8'' W \ufeff / \ufeff 44.22361 \u00b0 N 95.46889 \u00b0 W \ufeff / 44.22361; - 95.46889 Country United States State Minnesota County Redwood Founded 1874 Incorporated 1879 Area Total 1.06 sq mi (2.75 km) Land 1.06 sq mi (2.75 km) Water 0 sq mi (0 km) Elevation 1,217 ft (371 m) Population (2010) Total 871 Estimate (2016) 813 Density 820 / sq mi (320 / km) Time zone Central (CST) (UTC - 6) Summer (DST) CDT (UTC - 5) ZIP code 56180 Area code (s) 507 FIPS code 27 - 67846 GNIS feature ID 0653743"
+      }
+    ],
+    "passage_ids": [
+      "w044427",
+      "w065531",
+      "w065412"
+    ]
+  },
+  {
+    "question_id": "2hop__104387_58554",
+    "trajectory": "R11",
+    "same_context_as_ordinary": false,
+    "subquestion": "who was the last woman to be hanged in Ireland",
+    "passages": [
+      {
+        "title": "Capital punishment in Ireland",
+        "text": "The only woman executed after independence was Annie Walsh in 1925. She and her nephew blamed each other for the murder of her elderly husband. The press expected only the nephew to be found guilty, but both were. She was hanged aged 31 in spite of the jury recommending clemency."
+      },
+      {
+        "title": "Ruth Ellis",
+        "text": "Ruth Ellis (9 October 1926 -- 13 July 1955) was a British model and nightclub hostess. She was the last woman to be hanged in the United Kingdom, after being convicted of the murder of her lover, David Blakely."
+      },
+      {
+        "title": "Robert McGladdery",
+        "text": "Robert Andrew McGladdery (18 October 1935 -- 20 December 1961) was the last person to be executed in Northern Ireland."
+      }
+    ],
+    "passage_ids": [
+      "w079108",
+      "w070775",
+      "w070776"
+    ]
+  },
+  {
+    "question_id": "2hop__512525_835542",
+    "trajectory": "R11",
+    "same_context_as_ordinary": false,
+    "subquestion": "For \"Jericho, Nairobi\", identify the following: country.",
+    "passages": [
+      {
+        "title": "Jericho, Nairobi",
+        "text": "Jericho (Pronunciation: -'jer-i-\"kO) is an estate in Nairobi, Kenya just east of the Nairobi Province. It is a constituent of Makadara Constituency."
+      },
+      {
+        "title": "Jordan",
+        "text": "Jordan (Arabic: \u0627\u0644\u0652\u0623\u064f\u0631\u0652\u062f\u064f\u0646\u0651 \u200e Al - \u02beUrdunn (al. \u0294ur. dunn)), officially the Hashemite Kingdom of Jordan (Arabic: \u0627\u0644\u0645\u0645\u0644\u0643\u0629 \u0627\u0644\u0623\u0631\u062f\u0646\u064a\u0629 \u0627\u0644\u0647\u0627\u0634\u0645\u064a\u0629 \u200e Al - Mamlakah Al - Urdunn\u012byah Al - H\u0101shim\u012byah), is a sovereign Arab state in Western Asia, on the East Bank of the Jordan River. Jordan is bordered by Saudi Arabia to the south, Iraq to the north - east, Syria to the north, Israel and Palestine to the west. The Dead Sea lies along its western borders and the country has a small shoreline on the Red Sea in its extreme south - west, but is otherwise landlocked. Jordan is strategically located at the crossroads of Asia, Africa and Europe. The capital, Amman, is Jordan's most populous city as well as the country's economic, political and cultural centre."
+      },
+      {
+        "title": "Nairobi",
+        "text": "Nairobi (/ na\u026a\u02c8ro\u028abi /; locally (na\u026a\u02c8ro\u02d0bi)) is the capital and largest city of Kenya. The name comes from the Maasai phrase Enkare Nairobi, which translates to ``cool water '', a reference to the Nairobi River which flows through the city. The city proper has a population of 3,138,369, while the metropolitan area has a population of 6,547,547. The city is popularly referred to as the Green City in the Sun. Nairobi is famous for being the only city in the world that hosts a national park, the Nairobi national Park."
+      }
+    ],
+    "passage_ids": [
+      "w058972",
+      "w083420",
+      "w100129"
+    ]
+  },
+  {
+    "question_id": "2hop__5983_849321",
+    "trajectory": "R11",
+    "same_context_as_ordinary": false,
+    "subquestion": "For \"Charles Dickens\", identify the following: spouse.",
+    "passages": [
+      {
+        "title": "Henry Fielding Dickens",
+        "text": "Sir Henry Fielding Dickens, KC (16 January 1849 \u2013 21 December 1933) was the eighth of ten children born to English author Charles Dickens and his wife Catherine. The most successful of all of Dickens's children, he was a barrister, a KC and Common Serjeant of London, a senior legal office which he held for over 15 years. He was also the last surviving child of Dickens."
+      },
+      {
+        "title": "Alfred D'Orsay Tennyson Dickens",
+        "text": "Alfred D'Orsay Tennyson Dickens (28 October 1845 \u2013 2 January 1912) was the sixth child and fourth son of English novelist Charles Dickens and his wife Catherine. He made lecture tours in Australia, Europe and the United States on his father's life and work."
+      },
+      {
+        "title": "Dora Annie Dickens",
+        "text": "Dora Annie Dickens (16 August 1850 \u2013 14 April 1851) was the infant daughter of English novelist Charles Dickens and his wife Catherine. She was the ninth of their ten children, and the youngest of their three daughters."
+      }
+    ],
+    "passage_ids": [
+      "w038326",
+      "w031002",
+      "w025151"
+    ]
+  },
+  {
+    "question_id": "2hop__131631_599261",
+    "trajectory": "R11",
+    "same_context_as_ordinary": false,
+    "subquestion": "For \"Humboldt Peak (Colorado )\", identify the following: part of.",
+    "passages": [
+      {
+        "title": "Humboldt Peak (Colorado)",
+        "text": "Humboldt Peak is a high mountain summit of the Crestones in the Sangre de Cristo Range of the Rocky Mountains of North America. The fourteener is located in the Sangre de Cristo Wilderness of San Isabel National Forest, south-southwest (bearing 204\u00b0) of the Town of Westcliffe in Custer County, Colorado, United States. The Crestones are a cluster of high summits in the Sangre de Cristo Range, comprising Crestone Peak, Crestone Needle, Kit Carson Peak, Challenger Point, Humboldt Peak, and Columbia Point."
+      },
+      {
+        "title": "Columbia Point",
+        "text": "Columbia Point is a high mountain summit of the Crestones in the Sangre de Cristo Range of the Rocky Mountains of North America. The thirteener is located east by south (bearing 102\u00b0) of the Town of Crestone in Saguache County, Colorado, United States. The Crestones are a cluster of high summits in the Sangre de Cristo Range, comprising Crestone Peak, Crestone Needle, Kit Carson Peak, Challenger Point, Humboldt Peak, and Columbia Point."
+      },
+      {
+        "title": "Colorado Territory",
+        "text": "Colorado Territory was officially organized by Act of Congress on February 28, 1861, out of lands previously part of the Kansas, Nebraska, Utah, and New Mexico territories. Technically the territory was open to slavery under the Dred Scott Decision of 1857, but the question was rendered moot by the impending American Civil War and the majority pro-Union sentiment in the territory. The name \"Colorado\" was chosen for the territory. It had been previously suggested in 1850 by Senator Henry S. Foote as a name for a state to have been created out of present-day California south of 35\u00b0 45'. To the dismay of Denverites, the town of Colorado City was designated the first territorial capital, quickly succeeded by Golden. Denver eventually became the temporary territorial capital, but was not designated the permanent capital until 1881, five years after Colorado became a state."
+      }
+    ],
+    "passage_ids": [
+      "w063022",
+      "w042374",
+      "w043184"
+    ]
+  },
+  {
+    "question_id": "2hop__178405_748934",
+    "trajectory": "R11",
+    "same_context_as_ordinary": false,
+    "subquestion": "For \"Hopewell, Sussex County, New Jersey, United States , New Jersey\", identify the following: located in the administrative territorial entity.",
+    "passages": [
+      {
+        "title": "Hopewell, Sussex County, New Jersey",
+        "text": "Hopewell is an unincorporated community located within Sparta Township in Sussex County, New Jersey, United States. It lies at an elevation of 1,093 feet (333 m)."
+      },
+      {
+        "title": "15th Legislative District (New Jersey)",
+        "text": "New Jersey's 15th Legislative District is one of 40 in the New Jersey Legislature, covering the Hunterdon County municipalities of East Amwell Township, Lambertville City and West Amwell Township; and the Mercer County municipalities of Ewing Township, Hopewell Borough, Hopewell Township, Lawrence Township, Pennington Borough, Trenton City and West Windsor Township."
+      },
+      {
+        "title": "Franklin, New Jersey",
+        "text": "Franklin is a borough in Sussex County, New Jersey, United States. As of the 2010 United States Census, the borough's population was 5,045 reflecting a decline of 115 (-2.2%) from the 5,160 counted in the 2000 Census, which had in turn increased by 183 (+3.7%) from the 4,977 counted in the 1990 Census."
+      }
+    ],
+    "passage_ids": [
+      "w045072",
+      "w083795",
+      "w045071"
+    ]
+  },
+  {
+    "question_id": "2hop__454055_63644",
+    "trajectory": "R11",
+    "same_context_as_ordinary": false,
+    "subquestion": "who sang up where we belong with Joe Cocker",
+    "passages": [
+      {
+        "title": "Up Where We Belong",
+        "text": "``Up Where We Belong ''is a song written by Jack Nitzsche, Buffy Sainte - Marie and Will Jennings that was recorded by Joe Cocker and Jennifer Warnes for the 1982 film An Officer and a Gentleman. It reached record stores in July of that year to coincide with the release of the film. The song is about the belief that love can withstand the struggles of a relationship and make it stronger."
+      },
+      {
+        "title": "Up Where We Belong",
+        "text": "``Up Where We Belong ''is a Platinum - certified, Grammy Award - winning hit song written by Jack Nitzsche, Buffy Sainte - Marie, and Will Jennings. It was recorded by Joe Cocker (lead vocals) and Jennifer Warnes (lead and background vocals) for the smash 1982 film An Officer and a Gentleman."
+      },
+      {
+        "title": "Hymn for My Soul",
+        "text": "Hymn for My Soul is the twentieth studio album by Joe Cocker, released in 2007. It was produced by Ethan Johns. Musicians on these special sessions included Tom Petty & The Heartbreakers' Benmont Tench, legendary drummer Jim Keltner, Mike Finnigan, ace guitarist Albert Lee, Dave Palmer, Greg Leisz, James Gadson, Bob Babbitt and Johns. The songs include Cocker's signatures on George Harrison's \"Beware of Darkness\", Bob Dylan's \"Ring Them Bells\", John Fogerty's \"Long As I Can See The Light\" and Stevie Wonder's \"You Haven't Done Nothin'\"."
+      }
+    ],
+    "passage_ids": [
+      "w017216",
+      "w010322",
+      "w017302"
+    ]
+  },
+  {
+    "question_id": "2hop__823272_297038",
+    "trajectory": "R11",
+    "same_context_as_ordinary": false,
+    "subquestion": "For \"German campaign in Angola\", identify the following: location.",
+    "passages": [
+      {
+        "title": "German campaign in Angola",
+        "text": "Before the official declaration of war between Germany and Portugal (March 1916), German and Portuguese troops clashed several times on the border between German South West Africa and Portuguese Angola. The Germans won most of these clashes and were able to occupy the Humbe region of southern Angola until Portuguese control was restored a few days before the British campaign out of South Africa defeated the Germans."
+      },
+      {
+        "title": "Battle of the Bulge",
+        "text": "The Battle of the Bulge (16 December 1944 -- 25 January 1945) was the last major German offensive campaign on the Western Front during World War II. It was launched through the densely forested Ardennes region of Wallonia in eastern Belgium, northeast France, and Luxembourg, towards the end of World War II. The surprise attack caught the Allied forces completely off guard. American forces bore the brunt of the attack and incurred their highest casualties of any operation during the war. The battle also severely depleted Germany's armored forces, and they were largely unable to replace them. German personnel and, later, Luftwaffe aircraft (in the concluding stages of the engagement) also sustained heavy losses."
+      },
+      {
+        "title": "Togoland Campaign",
+        "text": "The Togoland Campaign (9\u201326 August 1914) was a French and British invasion of the German colony of Togoland in west Africa, which began the West African Campaign of the First World War. German colonial forces withdrew from the capital Lom\u00e9 and the coastal province, to fight delaying actions on the route north to Kamina, where the \"Kamina Funkstation\" (wireless transmitter) linked the government in Berlin to Togoland, the Atlantic and South America. The main British and French force from the neighbouring colonies of Gold Coast and Dahomey, advanced from the coast up the road and railway, as smaller forces converged on Kamina from the north. The German defenders were able to delay the invaders for several days at the battles of Agbeluvhoe and Chra but surrendered the colony on 26 August 1914. In 1916, Togoland was partitioned by the victors and in July 1922, British Togoland and French Togoland were established as League of Nations mandates."
+      }
+    ],
+    "passage_ids": [
+      "w051021",
+      "w057544",
+      "w051022"
+    ]
+  },
+  {
+    "question_id": "2hop__469671_421384",
+    "trajectory": "R11",
+    "same_context_as_ordinary": false,
+    "subquestion": "For \"Hanoi\", identify the following: located in or next to body of water.",
+    "passages": [
+      {
+        "title": "North Vietnam",
+        "text": "Democratic Republic of Vietnam Vi\u1ec7t Nam D\u00e2n ch\u1ee7 C\u1ed9ng h\u00f2a 1945 -- 1976 Flag Emblem Motto ``\u0110\u1ed9c l\u1eadp -- T\u1ef1 do -- H\u1ea1nh ph\u00fac ''(English:`` Independence -- Freedom -- Happiness'') Anthem ``Ti\u1ebfn Qu\u00e2n Ca ''(English:`` Army March'') Location of North Vietnam in Southeast Asia. Capital Hanoi Languages Vietnamese (official) Government Unitary Marxist -- Leninist one - party socialist republic Party Chairman First Secretary 1945 -- 1956 Tr\u01b0\u1eddng Chinh 1956 -- 1960 H\u1ed3 Ch\u00ed Minh 1960 -- 1976 L\u00ea Du\u1ea9n President 1945 -- 1969 H\u1ed3 Ch\u00ed Minh 1969 -- 1976 T\u00f4n \u0110\u1ee9c Th\u1eafng Prime Minister 1945 -- 1955 H\u1ed3 Ch\u00ed Minh 1955 -- 1976 Ph\u1ea1m V\u0103n \u0110\u1ed3ng Historical era Cold War Vietnam War Republic declared September 2, 1945 Viet Minh reenters Hanoi October 10, 1954 PAVN enters Saigon April 30, 1975 North and South Vietnam merged July 2, 1976 Area 1960 157,880 km (60,960 sq mi) Population 1960 est. 15,916,955 Density 101 / km (261 / sq mi) 1974 est. 23,767,300 Density 151 / km (390 / sq mi) Currency \u0111\u1ed3ng cash (until 1948) Preceded by Succeeded by French Indochina Empire of Vietnam Vietnam Today part of Vietnam"
+      },
+      {
+        "title": "Edema",
+        "text": "The term water retention (also known as fluid retention) or hydrops, hydropsy, edema, signifies an abnormal accumulation of clear, watery fluid in the tissues or cavities of the body."
+      },
+      {
+        "title": "Mekong Delta",
+        "text": "The Mekong Delta (Vietnamese: \u0110\u1ed3ng b\u1eb1ng S\u00f4ng C\u1eedu Long, ``Nine Dragon river delta ''or simply Vietnamese: \u0110\u1ed3ng B\u1eb1ng S\u00f4ng M\u00ea K\u00f4ng,`` Mekong river delta''), also known as the Western Region (Vietnamese: Mi\u1ec1n T\u00e2y) or the South - western region (Vietnamese: T\u00e2y Nam B\u1ed9) is the region in southwestern Vietnam where the Mekong River approaches and empties into the sea through a network of distributaries. The Mekong delta region encompasses a large portion of southwestern Vietnam of over 40,500 square kilometres (15,600 sq mi). The size of the area covered by water depends on the season. The region comprises 12 provinces: Long An, \u0110\u1ed3ng Th\u00e1p, Ti\u1ec1n Giang, An Giang, B\u1ebfn Tre, V\u0129nh Long, Tr\u00e0 Vinh, H\u1eadu Giang, Ki\u00ean Giang, S\u00f3c Tr\u0103ng, B\u1ea1c Li\u00eau, and C\u00e0 Mau, along with the province - level municipality of C\u1ea7n Th\u01a1."
+      }
+    ],
+    "passage_ids": [
+      "w035278",
+      "w016968",
+      "w028318"
+    ]
+  },
+  {
+    "question_id": "2hop__603256_8682",
+    "trajectory": "R11",
+    "same_context_as_ordinary": false,
+    "subquestion": "Who's the current Mayor of Southampton, England ?",
+    "passages": [
+      {
+        "title": "Southampton",
+        "text": "The city has a Mayor and is one of the 16 cities and towns in England and Wales to have a ceremonial sheriff who acts as a deputy for the Mayor. The current and 793rd Mayor of Southampton is Linda Norris. Catherine McEwing is the current and 578th sherriff. The town crier from 2004 until his death in 2014 was John Melody, who acted as master of ceremonies in the city and who possessed a cry of 104 decibels."
+      },
+      {
+        "title": "Southampton",
+        "text": "Southampton as a Port and city has had a long history of administrative independence of the surrounding County; as far back as the reign of King John the town and its port were removed from the writ of the King's Sheriff in Hampshire and the rights of custom and toll were granted by the King to the burgesses of Southampton over the port of Southampton and the Port of Portsmouth; this tax farm was granted for an annual fee of \u00a3200 in the charter dated at Orival on 29 June 1199. The definition of the port of Southampton was apparently broader than today and embraced all of the area between Lymington and Langstone. The corporation had resident representatives in Newport, Lymington and Portsmouth. By a charter of Henry VI, granted on 9 March 1446/7 (25+26 Hen. VI, m. 32), the mayor, bailiffs and burgesses of the towns and ports of Southampton and Portsmouth became a County incorporate and separate from Hampshire."
+      },
+      {
+        "title": "Southampton",
+        "text": "The city is home or birthplace to a number of contemporary musicians such as R'n'B singer Craig David, Coldplay drummer Will Champion, former Holloways singer Rob Skipper as well as 1980s popstar Howard Jones. Several rock bands were formed in Southampton, including Band of Skulls, The Delays, Bury Tomorrow, Heart in Hand, Thomas Tantrum (disbanded in 2011) and Kids Can't Fly (disbanded in 2014). James Zabiela, a highly regarded and recognised name in dance music, is also from Southampton."
+      }
+    ],
+    "passage_ids": [
+      "w044089",
+      "w044091",
+      "w044130"
+    ]
+  },
+  {
+    "question_id": "2hop__797175_31296",
+    "trajectory": "R11",
+    "same_context_as_ordinary": false,
+    "subquestion": "Which Confederate general failed to capture the Union fort at Knoxville, Tennessee ?",
+    "passages": [
+      {
+        "title": "Tennessee",
+        "text": "Confederates held East Tennessee despite the strength of Unionist sentiment there, with the exception of extremely pro-Confederate Sullivan County. The Confederates, led by General James Longstreet, did attack General Burnside's Fort Sanders at Knoxville and lost. It was a big blow to East Tennessee Confederate momentum, but Longstreet won the Battle of Bean's Station a few weeks later. The Confederates besieged Chattanooga during the Chattanooga Campaign in early fall 1863, but were driven off by Grant in November. Many of the Confederate defeats can be attributed to the poor strategic vision of General Braxton Bragg, who led the Army of Tennessee from Perryville, Kentucky to another Confederate defeat at Chattanooga."
+      },
+      {
+        "title": "Battle of Hatchie's Bridge",
+        "text": "The Battle of Hatchie's Bridge, also known as Battle of Davis Bridge or Matamora, was fought on October 5, 1862, in Hardeman County and McNairy County, Tennessee, as the final engagement of the Iuka\u2013Corinth Campaign of the American Civil War. Confederate Major General Earl Van Dorn's army successfully evaded capture by the Union Army, following his defeat at the Battle of Corinth."
+      },
+      {
+        "title": "Fort Sumter",
+        "text": "The First Battle of Fort Sumter began on April 12, 1861, when Confederate artillery fired on the Union garrison. These were the first shots of the war and continued all day, watched by many civilians in a celebratory spirit. The fort had been cut off from its supply line and surrendered the next day. The Second Battle of Fort Sumter (September 8, 1863) was a failed attempt by the Union to retake the fort, dogged by a rivalry between army and navy commanders. Although the fort was reduced to rubble, it remained in Confederate hands until it was evacuated as General Sherman marched through South Carolina in February 1865."
+      }
+    ],
+    "passage_ids": [
+      "w038232",
+      "w038237",
+      "w038224"
+    ]
+  },
+  {
+    "question_id": "2hop__274688_23198",
+    "trajectory": "R11",
+    "same_context_as_ordinary": false,
+    "subquestion": "How many states does Nigeria have?",
+    "passages": [
+      {
+        "title": "Nigeria",
+        "text": "Nigeria is divided into thirty-six states and one Federal Capital Territory, which are further sub-divided into 774 Local Government Areas (LGAs). The plethora of states, of which there were only three at independence, reflect the country's tumultuous history and the difficulties of managing such a heterogeneous national entity at all levels of government. In some contexts, the states are aggregated into six geopolitical zones: North West, North East, North Central, South East, South South, and South West."
+      },
+      {
+        "title": "States of Nigeria",
+        "text": "A Nigerian State is a federated political entity, which shares sovereignty with the Federal Government of Nigeria, There are 36 States in Nigeria, which are bound together by a federal agreement. There is also a territory called the Federal Capital Territory (FCT), which is not a state, but a territory, under the direct control of the Federal Government. The States are further divided into a total of 774 Local Government Areas. Under the Nigerian Constitution, states have the power to ratify constitutional amendments."
+      },
+      {
+        "title": "Member states of the Organisation of Islamic Cooperation",
+        "text": "Nigeria -- Federal Republic of Nigeria Capital: Abuja A 1986 A 7008178517000000000 \u2660 178,517,000 A 7005923768000000000 \u2660 923,768 A English (hide) Further details Nigeria is a federation of 36 states and 1 federal territory."
+      }
+    ],
+    "passage_ids": [
+      "w067020",
+      "w084472",
+      "w067296"
+    ]
+  },
+  {
+    "question_id": "2hop__609454_56101",
+    "trajectory": "R11",
+    "same_context_as_ordinary": false,
+    "subquestion": "when was the first electric Rickenbacker 4001CS made",
+    "passages": [
+      {
+        "title": "Solid body",
+        "text": "The origins of the solid body electric guitar are confusing. The first commercially available solid body electric Spanish guitar was produced by the Rickenbacker company in 1931. Les Paul, a guitarist, is often erroneously credited with inventing the first solid body, but Fender is often incorrectly credited as the first to commercially market a solid body electric guitar, which itself was based on a design by Merle Travis. Also it is reported that around the same time (1940) a solid body was created by Jamaican musician and inventor, Hedley Jones. In the 1940s, Les Paul created a guitar called the ``Log, ''which came`` from the 4'' by 4 ''solid block of pine which the guitarist had inserted between the sawed halves of the body that he'd just dismembered. He then carefully re-joined the neck to the pine log, using some metal brackets.'' He then put some pickups that he designed on it. He soon went to companies asking if they would buy his guitar. They turned him down. However, after the Fender Telecaster electric guitar became popular, the Gibson company contacted him and had him endorse a model named after him, The Les Paul guitar. It came out in 1952."
+      },
+      {
+        "title": "Paul D'Amour",
+        "text": "Paul D'Amour (born May 12, 1967) is an American musician and the first bass guitarist for Tool. His bass sound was recognized by the aggressive picked tone he developed with his Chris Squire Signature Rickenbacker 4001CS, which can clearly be heard on Tool's first full-length album, \"Undertow\"."
+      },
+      {
+        "title": "Roger Waters discography",
+        "text": "Roger Waterss primary instrument is the electric bass guitar. He briefly played a H\u00f6fner bass but replaced it with a Rickenbacker RM-1999/4001S, until around 1970 when he switched to Fender Precision basses. He often plays bass using a pick but is also known to play fingerstyle. Not only a bassist and vocalist, Waters has experimented with the EMS Synthi A and VCS 3 synthesisers and has played electric rhythm and acoustic guitars in recordings and in concert. Throughout his career he has used Selmer, WEM, Hiwatt and Ashdown amplifiers, also employing delay, tremolo, chorus, panning and phaser effects in his music."
+      }
+    ],
+    "passage_ids": [
+      "w018791",
+      "w018799",
+      "w015708"
+    ]
+  },
+  {
+    "question_id": "2hop__414653_90697",
+    "trajectory": "R11",
+    "same_context_as_ordinary": false,
+    "subquestion": "who is the current minister of health in Uganda",
+    "passages": [
+      {
+        "title": "Richard Nduhura",
+        "text": "Richard Nduhura, sometimes spelled Richard Nduhuura, is a Ugandan politician, diplomat and veterinarian who currently serves as Uganda's Permanent Representative to the United Nations. He was appointed to that position in August 2012. Prior to that, he served as State Minister for Health (General Duties) in the Ugandan Cabinet. He was appointed to that position on 1 June 2006. In the cabinet reshuffle of 16 February 2009, and that of 27 May 2011, he retained his cabinet post."
+      },
+      {
+        "title": "Ministry of Health (Uganda)",
+        "text": "Ministry of Health Coat of Arms of Uganda Ministry overview Type Ministry Jurisdiction Government of Uganda Headquarters 6 Lourdel Road, Wandegeya Kampala, Uganda Ministry executive Jane Aceng, Minister of Health Website Homepage"
+      },
+      {
+        "title": "Ministry of Education and Sports (Uganda)",
+        "text": "The ministry is overseen by a cabinet minister, currently Janet Museveni, since 6 June 2016. She is assisted by three ministers of state; (a) Rosemary Seninde serves as Minister of State for Primary Education, (b) John Chrysestom Muyingo serves as Minister of State for Secondary Education, and Charles Bakkabulindi serves as Minister of State for sports."
+      }
+    ],
+    "passage_ids": [
+      "w056014",
+      "w051278",
+      "w026451"
+    ]
+  },
+  {
+    "question_id": "2hop__382303_14960",
+    "trajectory": "R11",
+    "same_context_as_ordinary": false,
+    "subquestion": "What is the size of Antarctica ?",
+    "passages": [
+      {
+        "title": "Antarctica",
+        "text": "Antarctica (US English i/\u00e6nt\u02c8\u0251\u02d0rkt\u026ak\u0259/, UK English /\u00e6n\u02c8t\u0251\u02d0kt\u026ak\u0259/ or /\u00e6n\u02c8t\u0251\u02d0t\u026ak\u0259/ or /\u00e6n\u02c8\u0251\u02d0t\u026ak\u0259/)[Note 1] is Earth's southernmost continent, containing the geographic South Pole. It is situated in the Antarctic region of the Southern Hemisphere, almost entirely south of the Antarctic Circle, and is surrounded by the Southern Ocean. At 14,000,000 square kilometres (5,400,000 square miles), it is the fifth-largest continent in area after Asia, Africa, North America, and South America. For comparison, Antarctica is nearly twice the size of Australia. About 98% of Antarctica is covered by ice that averages 1.9 km (1.2 mi; 6,200 ft) in thickness, which extends to all but the northernmost reaches of the Antarctic Peninsula."
+      },
+      {
+        "title": "Antarctica",
+        "text": "Positioned asymmetrically around the South Pole and largely south of the Antarctic Circle, Antarctica is the southernmost continent and is surrounded by the Southern Ocean; alternatively, it may be considered to be surrounded by the southern Pacific, Atlantic, and Indian Oceans, or by the southern waters of the World Ocean. It covers more than 14,000,000 km2 (5,400,000 sq mi), making it the fifth-largest continent, about 1.3 times as large as Europe. The coastline measures 17,968 km (11,165 mi) and is mostly characterized by ice formations, as the following table shows:"
+      },
+      {
+        "title": "Antarctic Circle",
+        "text": "66 \u00b0 34 \u2032 S 0 \u00b0 0 \u2032 E \ufeff / \ufeff 66.567 \u00b0 S 0.000 \u00b0 E \ufeff / - 66.567; 0.000 \ufeff (Prime Meridian) Southern Ocean North of Queen Maud Land and Enderby Land"
+      }
+    ],
+    "passage_ids": [
+      "w016404",
+      "w016398",
+      "w016836"
+    ]
+  },
+  {
+    "question_id": "2hop__96782_94210",
+    "trajectory": "R11",
+    "same_context_as_ordinary": false,
+    "subquestion": "Who was Uffizi Gallery designed by?",
+    "passages": [
+      {
+        "title": "Uffizi",
+        "text": "The Uffizi Gallery (, ) is a prominent art museum located adjacent to the Piazza della Signoria in the Historic Centre of Florence in the region of Tuscany, Italy. One of the most important Italian museums and the most visited, it is also one of the largest and best known in the world and holds a collection of priceless works, particularly from the period of the Italian Renaissance."
+      },
+      {
+        "title": "Uffizi",
+        "text": "The building of Uffizi complex was begun by Giorgio Vasari in 1560 for Cosimo I de' Medici so as to accommodate the offices of the Florentine magistrates, hence the name , \"offices\". The construction was later continued by Alfonso Parigi and Bernardo Buontalenti; it was completed in 1581. The top floor was made into a gallery for the family and their guests and included their collection of Roman sculptures."
+      },
+      {
+        "title": "Madonna of the Pomegranate",
+        "text": "The Madonna of the Pomegranate (\"Madonna della Melagrana\") is a painting by the Italian Renaissance master Sandro Botticelli, circa 1487. It is housed in the Uffizi Gallery of Florence, Italy."
+      }
+    ],
+    "passage_ids": [
+      "w010972",
+      "w010995",
+      "w011452"
+    ]
+  },
+  {
+    "question_id": "2hop__50509_228553",
+    "trajectory": "R11",
+    "same_context_as_ordinary": false,
+    "subquestion": "For \"Billy Joel\", identify the following: member of.",
+    "passages": [
+      {
+        "title": "It's Still Rock and Roll to Me",
+        "text": "Billy Joel - vocals, piano and electric piano Dave Brown - electric guitar Richie Cannata - saxophone solo Liberty DeVitto - drums and percussion Russell Javors - electric guitar Doug Stegmeyer - bass guitar"
+      },
+      {
+        "title": "Billy Joel Band",
+        "text": "The Billy Joel Band is the band that backs singer-songwriter and pianist Billy Joel on both studio and live recordings. The band stabilized around 1975 but underwent several lineup changes in the late 1980s and early 1990s. Joel's touring band as a whole did not begin playing on his records until he recorded the album \"Turnstiles\" in 1976. This line-up included Richie Cannata on saxophones and organ, Liberty DeVitto on drums, Russell Javors on guitar, and Doug Stegmeyer on bass."
+      },
+      {
+        "title": "Christmas in Fallujah",
+        "text": "\"Christmas in Fallujah\" is a single written by Billy Joel and performed by Cass Dillon. A couple of weeks after they recorded it in a studio, Billy Joel introduced Cass Dillon on stage, in Chicago, for a first live performance of the song. It is also Billy Joel's second new song of original material with lyrics he had written since 1993's River of Dreams album."
+      }
+    ],
+    "passage_ids": [
+      "w019071",
+      "w042807",
+      "w043008"
+    ]
+  },
+  {
+    "question_id": "2hop__571268_3983",
+    "trajectory": "R11",
+    "same_context_as_ordinary": false,
+    "subquestion": "Who was the first leader of the independent Democratic Republic of Congo ?",
+    "passages": [
+      {
+        "title": "Republic of the Congo",
+        "text": "The Republic of the Congo received full independence from France on August 15, 1960. Fulbert Youlou ruled as the country's first president until labour elements and rival political parties instigated a three-day uprising that ousted him. The Congolese military took charge of the country briefly and installed a civilian provisional government headed by Alphonse Massamba-D\u00e9bat."
+      },
+      {
+        "title": "Republic of the Congo",
+        "text": "Pascal Lissouba, who became Congo's first elected president (1992\u20131997) during the period of multi-party democracy, attempted to implement economic reforms with IMF backing to liberalise the economy. In June 1996 the IMF approved a three-year SDR69.5m (US$100m) enhanced structural adjustment facility (ESAF) and was on the verge of announcing a renewed annual agreement when civil war broke out in Congo in mid-1997."
+      },
+      {
+        "title": "History of the Democratic Republic of the Congo",
+        "text": "After an uprising by the Congolese people, Belgium surrendered to the independence of the Congo in 1960. However, the Congo remained unstable because tribal leaders had more power than the central government. Prime Minister Patrice Lumumba tried to restore order with the aid of the Soviet Union as part of the Cold War, causing the United States to support a coup led by Colonel Joseph Mobutu in 1965. Mobutu quickly seized complete power of the Congo and renamed the country Zaire. He sought to Africanize the country, changing his own name to Mobutu Sese Seko, and demanded that African citizens change their Western names to traditional African names. Mobutu sought to repress any opposition to his rule, in which he successfully did throughout the 1980s. However, with his regime weakened in the 1990s, Mobutu was forced to agree to a power - sharing government with the opposition party. Mobutu remained the head of state and promised elections within the next two years that never took place."
+      }
+    ],
+    "passage_ids": [
+      "w043297",
+      "w051339",
+      "w000367"
+    ]
+  }
+]

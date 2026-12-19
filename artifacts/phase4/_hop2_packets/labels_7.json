@@ -1,0 +1,123 @@
+[
+  {
+    "question_id": "2hop__26947_59695",
+    "trajectory": "R11",
+    "label": "insufficient",
+    "justification": "The passages discuss Serbo-Croatian grammatical number, the English numero sign, and the dollar sign's origin from Spanish pesos, but none give the Spanish abbreviation for number."
+  },
+  {
+    "question_id": "2hop__628665_44959",
+    "trajectory": "R11",
+    "label": "sufficient",
+    "justification": "The Lorax film passage states that Audrey is voiced by Taylor Swift."
+  },
+  {
+    "question_id": "2hop__144908_351187",
+    "trajectory": "R11",
+    "label": "sufficient",
+    "justification": "The Albuquerque Isotopes and Isotopes Park passages place Albuquerque in New Mexico, identifying New Mexico as the containing administrative entity."
+  },
+  {
+    "question_id": "2hop__737534_93486",
+    "trajectory": "R11",
+    "label": "sufficient",
+    "justification": "The Chief Justice of Ghana passage states that the current Chief Justice is Sophia Akuffo."
+  },
+  {
+    "question_id": "2hop__841732_701819",
+    "trajectory": "R11",
+    "label": "insufficient",
+    "justification": "The passages describe the Canada\u2013United States border and Baranya County's borders, and none mention Rivi\u00e8re-Verte or what it shares a border with."
+  },
+  {
+    "question_id": "2hop__128804_351187",
+    "trajectory": "R11",
+    "label": "insufficient",
+    "justification": "The passages discuss Bogot\u00e1, Minsk Region, and U.S. territories, and none state the administrative territorial entity in which Albuquerque is located."
+  },
+  {
+    "question_id": "2hop__134180_278446",
+    "trajectory": "R11",
+    "label": "insufficient",
+    "justification": "The Collingwood passages say the club was formed in the Melbourne suburb of Collingwood, but they do not state that the club was named after that suburb or any other entity."
+  },
+  {
+    "question_id": "2hop__20875_261307",
+    "trajectory": "R11",
+    "label": "insufficient",
+    "justification": "The Madonna passages mention several authors who wrote about the entertainer, but they do not identify an author of an entity named Madonna."
+  },
+  {
+    "question_id": "2hop__197516_181429",
+    "trajectory": "R11",
+    "label": "insufficient",
+    "justification": "The passages describe Lady Gaga's albums and songs and their writers or producers, but none state who or what founded Lady Gaga."
+  },
+  {
+    "question_id": "2hop__572363_32631",
+    "trajectory": "R11",
+    "label": "sufficient",
+    "justification": "The Blitz passage states that G\u00f6ring refused to make air units available lest the Kriegsmarine gain control of more Luftwaffe units."
+  },
+  {
+    "question_id": "2hop__99245_15014",
+    "trajectory": "R11",
+    "label": "insufficient",
+    "justification": "The Antarctica passages say the continent lies almost entirely south of the Antarctic Circle and is surrounded by the Southern Ocean, but they do not state where the continental limit of Antarctica is."
+  },
+  {
+    "question_id": "2hop__796602_52453",
+    "trajectory": "R11",
+    "label": "insufficient",
+    "justification": "The Hawaii passages describe an overthrow involving foreign residents, American minister John L. Stevens, and businessmen with U.S. military help, but they do not name who led the U.S. movement to take over the island."
+  },
+  {
+    "question_id": "2hop__92702_731379",
+    "trajectory": "R11",
+    "label": "sufficient",
+    "justification": "The Sawyer Point passage places the parks on the riverfront of downtown Cincinnati, Ohio.",
+    "review_correction": true
+  },
+  {
+    "question_id": "2hop__157763_297392",
+    "trajectory": "R11",
+    "label": "sufficient",
+    "justification": "The Tafo passage calls Kumasi the regional capital and the capital of the Ashanti Region, establishing that Kumasi is located in the Ashanti Region."
+  },
+  {
+    "question_id": "2hop__635510_565667",
+    "trajectory": "R11",
+    "label": "insufficient",
+    "justification": "The passages describe borders of Namibia, Amman Governorate, and Baranya County, and none mention Kassel or what Kassel shares a border with."
+  },
+  {
+    "question_id": "2hop__25478_69291",
+    "trajectory": "R11",
+    "label": "insufficient",
+    "justification": "The passages mention a 1897 Charter of Autonomy and the 1898 U.S. acquisition of Puerto Rico, but they do not state that or when Puerto Rico became independent from Spain."
+  },
+  {
+    "question_id": "2hop__106652_36388",
+    "trajectory": "R11",
+    "label": "sufficient",
+    "justification": "The Russian language passage states that the Grand Duchy of Finland was part of the Russian Empire from 1809, and the History of Russia passage says Finland was wrested from Sweden in 1809."
+  },
+  {
+    "question_id": "2hop__107159_91469",
+    "trajectory": "R11",
+    "label": "ambiguous",
+    "justification": "The passages give British rule from 1841, cession of Hong Kong Island in 1842, addition of Kowloon in 1860, and the New Territories lease in 1898, so more than one date is supported for when Hong Kong was taken by the British."
+  },
+  {
+    "question_id": "2hop__653743_20315",
+    "trajectory": "R11",
+    "label": "insufficient",
+    "justification": "The Presbyterianism passage says the largest denomination in Mizoram was brought to the region by Welsh missionaries in 1894, but it does not mention Aizawl district."
+  },
+  {
+    "question_id": "2hop__377365_61952",
+    "trajectory": "R11",
+    "label": "insufficient",
+    "justification": "The Star Wars passage dates a 1971 space-opera plan and 1973 script work later renamed The Star Wars, but it does not state when George Lucas came up with the idea of Star Wars."
+  }
+]

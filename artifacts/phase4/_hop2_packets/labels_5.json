@@ -1,0 +1,125 @@
+[
+  {
+    "question_id": "2hop__336142_565667",
+    "trajectory": "R11",
+    "label": "insufficient",
+    "justification": "The Kassel passage locates the city on the Fulda River in northern Hesse, Germany, but none of the passages state what Kassel shares a border with."
+  },
+  {
+    "question_id": "2hop__80508_313216",
+    "trajectory": "R11",
+    "label": "ambiguous",
+    "justification": "The Dean passage places the community on the Halifax Regional Municipality/Colchester County line in Nova Scotia, so more than one administrative entity is supported.",
+    "review_correction": true
+  },
+  {
+    "question_id": "2hop__80584_158749",
+    "trajectory": "R11",
+    "label": "insufficient",
+    "justification": "The passages give Minnesota's population by 1900 and Walnut Grove's later census counts, but they do not state Redwood County's population in 1900."
+  },
+  {
+    "question_id": "2hop__104387_58554",
+    "trajectory": "R11",
+    "label": "sufficient",
+    "justification": "The Capital punishment in Ireland passage says the only woman executed after independence was Annie Walsh in 1925.",
+    "review_correction": true
+  },
+  {
+    "question_id": "2hop__512525_835542",
+    "trajectory": "R11",
+    "label": "sufficient",
+    "justification": "The Jericho, Nairobi passage states that Jericho is an estate in Nairobi, Kenya."
+  },
+  {
+    "question_id": "2hop__5983_849321",
+    "trajectory": "R11",
+    "label": "sufficient",
+    "justification": "All three passages identify children of Charles Dickens and his wife Catherine, establishing Catherine as his spouse."
+  },
+  {
+    "question_id": "2hop__131631_599261",
+    "trajectory": "R11",
+    "label": "ambiguous",
+    "justification": "The Humboldt Peak passage says the summit is part of the Crestones, the Sangre de Cristo Range, the Rocky Mountains, the Sangre de Cristo Wilderness, and San Isabel National Forest, so more than one \"part of\" answer is supported."
+  },
+  {
+    "question_id": "2hop__178405_748934",
+    "trajectory": "R11",
+    "label": "ambiguous",
+    "justification": "The Hopewell passage says the community is located within Sparta Township in Sussex County, New Jersey, United States, so township, county, state, and country are all supported administrative entities."
+  },
+  {
+    "question_id": "2hop__454055_63644",
+    "trajectory": "R11",
+    "label": "sufficient",
+    "justification": "Both Up Where We Belong passages state that the song was recorded by Joe Cocker and Jennifer Warnes."
+  },
+  {
+    "question_id": "2hop__823272_297038",
+    "trajectory": "R11",
+    "label": "sufficient",
+    "justification": "The German campaign in Angola passage describes clashes on the border with Portuguese Angola and German occupation of the Humbe region of southern Angola."
+  },
+  {
+    "question_id": "2hop__469671_421384",
+    "trajectory": "R11",
+    "label": "insufficient",
+    "justification": "The passages mention Hanoi as capital of North Vietnam and describe the Mekong Delta, but they do not state a body of water that Hanoi is located in or next to."
+  },
+  {
+    "question_id": "2hop__603256_8682",
+    "trajectory": "R11",
+    "label": "sufficient",
+    "justification": "The Southampton passage states that the current and 793rd Mayor of Southampton is Linda Norris."
+  },
+  {
+    "question_id": "2hop__797175_31296",
+    "trajectory": "R11",
+    "label": "sufficient",
+    "justification": "The Tennessee passage states that Confederates led by General James Longstreet attacked Fort Sanders at Knoxville and lost."
+  },
+  {
+    "question_id": "2hop__274688_23198",
+    "trajectory": "R11",
+    "label": "sufficient",
+    "justification": "The Nigeria and States of Nigeria passages both state that Nigeria has 36 states, plus a Federal Capital Territory that is not a state."
+  },
+  {
+    "question_id": "2hop__609454_56101",
+    "trajectory": "R11",
+    "label": "insufficient",
+    "justification": "The passages mention a Rickenbacker 4001CS used by Paul D'Amour and other Rickenbacker instruments, but they do not say when the first electric Rickenbacker 4001CS was made."
+  },
+  {
+    "question_id": "2hop__414653_90697",
+    "trajectory": "R11",
+    "label": "sufficient",
+    "justification": "The Ministry of Health (Uganda) passage lists Jane Aceng as Minister of Health."
+  },
+  {
+    "question_id": "2hop__382303_14960",
+    "trajectory": "R11",
+    "label": "sufficient",
+    "justification": "The Antarctica passages give the continent's area as 14,000,000 square kilometres, or more than 14,000,000 km2."
+  },
+  {
+    "question_id": "2hop__96782_94210",
+    "trajectory": "R11",
+    "label": "ambiguous",
+    "justification": "The Uffizi passage says the building was begun by Giorgio Vasari and later continued by Alfonso Parigi and Bernardo Buontalenti, so more than one person is supported if construction is taken as the design credit, and the passages never say who designed it."
+  },
+  {
+    "question_id": "2hop__50509_228553",
+    "trajectory": "R11",
+    "label": "sufficient",
+    "justification": "The Billy Joel Band passage states that the band backs Billy Joel, which Phase 3b treated as answering the membership slot.",
+    "review_correction": true
+  },
+  {
+    "question_id": "2hop__571268_3983",
+    "trajectory": "R11",
+    "label": "insufficient",
+    "justification": "The Republic of the Congo passages name Fulbert Youlou as that country's first president, and the DRC history passage mentions Prime Minister Patrice Lumumba without stating that he was the first leader of the independent Democratic Republic of Congo."
+  }
+]

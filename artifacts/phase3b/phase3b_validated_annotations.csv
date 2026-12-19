@@ -1,0 +1,401 @@
+dataset,question_id,hop,review_stratum,original_evidence,revised_evidence,human_evidence,human_confidence,human_notes,validated_evidence,label_source,agrees_with_original,agrees_with_revised,binary_label
+calibration,2hop__10001_33297,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__10001_72062,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__100474_35202,1,insufficient,insufficient,insufficient,sufficient,low,"Region of ancient Asia Minor / modern Antalya, Turkey; 'Asia' is inferred, not stated.",sufficient,human_review,0,0,1
+calibration,2hop__101168_14971,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__101267_14960,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__101936_23142,1,insufficient,insufficient,insufficient,sufficient,medium,Elected Senator in Nigeria and member of a Nigerian party; citizenship inferred rather than stated.,sufficient,human_review,0,0,1
+calibration,2hop__103893_55731,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__104438_58128,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__105336_91469,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__105522_374419,1,insufficient,insufficient,insufficient,insufficient,low,"Produced in Bardstown, Kentucky; country not stated and needs outside geographic knowledge (borderline).",insufficient,human_review,1,1,0
+calibration,2hop__106185_374419,1,insufficient,insufficient,insufficient,insufficient,low,Only 'Kentucky' given; country not stated and needs outside geographic knowledge (borderline).,insufficient,human_review,1,1,0
+calibration,2hop__106409_161232,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__106732_79404,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__107450_80674,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__107991_80674,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__108138_62766,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__10814_158398,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__108202_37364,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__109004_170204,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__109105_751489,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__11167_3752,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__117237_536177,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__124719_533073,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__12474_446818,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__127596_34844,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__127786_781580,1,sufficient_sample,sufficient,sufficient,sufficient,high,Passage 1: published in Armenian.,sufficient,human_review,1,1,1
+calibration,2hop__128274_333219,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__128351_351187,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__128759_185321,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__129330_43057,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__129333_55578,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__129394_330515,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__129641_68900,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__129644_83815,1,sufficient_sample,sufficient,sufficient,sufficient,high,"Passage 1: Canton, Ohio.",sufficient,human_review,1,1,1
+calibration,2hop__129906_62851,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__129910_578368,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__130422_639038,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__130545_45142,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__131209_43057,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__131267_62851,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__131318_51957,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__131358_51122,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__131489_52794,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__132318_91253,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__132482_153528,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__136431_40239,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__13647_13640,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__136490_49870,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__136505_4632,1,insufficient,insufficient,ambiguous,ambiguous,medium,Turkish film about the fictional planet G.O.R.A.; unclear whether country of origin or setting is asked.,ambiguous,human_review,0,1,
+calibration,2hop__136565_123863,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__136868_3836,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__136889_52356,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__137051_714072,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__137703_68782,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__13965_14002,1,ambiguous,ambiguous,ambiguous,insufficient,high,No passage states a favourite child; 'Henry' is also unspecified.,insufficient,human_review,0,0,0
+calibration,2hop__139922_750102,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__140330_140916,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__141552_47348,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__142469_127375,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__143039_20122,1,ambiguous,ambiguous,ambiguous,sufficient,high,"Passage 1: Led Zeppelin track credited to Page, Jones and Bonham (Plant added later).",sufficient,human_review,0,0,1
+calibration,2hop__143820_851079,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__144760_75679,1,insufficient,insufficient,insufficient,insufficient,medium,Passage 2 implies Beijing is his hometown; birthplace not stated.,insufficient,human_review,1,1,0
+calibration,2hop__145364_70585,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__145939_90736,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__145957_89481,1,insufficient,insufficient,insufficient,insufficient,high,Born in Havana; place of death not stated.,insufficient,human_review,1,1,0
+calibration,2hop__146459_430,1,sufficient_sample,sufficient,sufficient,sufficient,high,Passage 1: died in Warsaw.,sufficient,human_review,1,1,1
+calibration,2hop__14658_34844,1,sufficient_sample,sufficient,sufficient,sufficient,high,Passage 1: Imperial Japanese Navy Air Service.,sufficient,human_review,1,1,1
+calibration,2hop__146611_63766,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__147087_19309,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__147094_52135,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__14959_51888,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__149881_136477,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__150366_15815,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__150654_15822,1,insufficient,insufficient,insufficient,insufficient,high,Developer (Hudson Soft) and platform given; publisher not stated.,insufficient,human_review,1,1,0
+calibration,2hop__150918_14904,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__15169_90382,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__152961_63766,1,insufficient,insufficient,insufficient,insufficient,high,Prague mentioned only as a tournament venue; home city not stated.,insufficient,human_review,1,1,0
+calibration,2hop__153022_63766,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__156830_89953,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__157254_439812,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__157716_87637,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__15833_653391,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__160277_140895,1,ambiguous,ambiguous,ambiguous,ambiguous,medium,"Anne of Denmark sailed for Scotland, landed in Norway, later returned to Scotland; proxy vs formal marriage and other Annes allow several readings.",ambiguous,human_review,1,1,
+calibration,2hop__161414_54206,1,ambiguous,ambiguous,ambiguous,insufficient,medium,'The creature' is unidentified and no passage links a creature to a US island territory.,insufficient,human_review,0,0,0
+calibration,2hop__161977_65075,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__171922_90536,1,ambiguous,ambiguous,ambiguous,sufficient,medium,Passage 1: member of the Chelsea side; Falkirk and Scotland also mentioned.,sufficient,human_review,0,0,1
+calibration,2hop__176114_45220,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__177131_646483,1,insufficient,insufficient,insufficient,insufficient,high,"Home club (KSV Hessen Kassel) named, but owner not stated.",insufficient,human_review,1,1,0
+calibration,2hop__182957_86794,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__185014_543261,1,insufficient,insufficient,insufficient,insufficient,high,"Death date given, place of death not stated.",insufficient,human_review,1,1,0
+calibration,2hop__185637_92217,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__186145_121880,1,insufficient,insufficient,insufficient,insufficient,high,'Live: Take No Prisoners' not mentioned in any passage.,insufficient,human_review,1,1,0
+calibration,2hop__187802_36388,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__199140_47779,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__199858_77346,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__20139_699691,1,insufficient,insufficient,insufficient,insufficient,high,Concert for the People of Kampuchea not mentioned.,insufficient,human_review,1,1,0
+calibration,2hop__20862_261307,1,insufficient,insufficient,insufficient,insufficient,medium,Describes how EDM became mainstream but names no person or group.,insufficient,human_review,1,1,0
+calibration,2hop__208743_71652,1,sufficient_sample,sufficient,sufficient,sufficient,high,"Passage 1: Sarawak, Malaysia.",sufficient,human_review,1,1,1
+calibration,2hop__215214_2702,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__215486_269657,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__225420_61232,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__231817_781580,1,insufficient,insufficient,insufficient,insufficient,low,Described as Armenian with name in Armenian script; language not explicitly stated (borderline).,insufficient,human_review,1,1,0
+calibration,2hop__2366_39300,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__24408_776856,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__2542_44959,1,insufficient,insufficient,insufficient,insufficient,high,Passages describe West's telethon remarks; no mic-grabbing incident or person named.,insufficient,human_review,1,1,0
+calibration,2hop__254791_82827,1,sufficient_sample,sufficient,sufficient,sufficient,high,Passage 1: single by Whitney Houston.,sufficient,human_review,1,1,1
+calibration,2hop__255953_7672,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__258205_52410,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__264617_351187,1,insufficient,insufficient,insufficient,sufficient,low,"Located in Albuquerque, 'broadcasting to the Albuquerque-Santa Fe area'; city of licence not stated in those words.",sufficient,human_review,0,0,1
+calibration,2hop__26529_42793,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__26571_26548,1,insufficient,insufficient,insufficient,insufficient,medium,Question lacks context; no passage clearly identifies who managed religious and regional political affairs.,insufficient,human_review,1,1,0
+calibration,2hop__27241_79562,1,sufficient_sample,sufficient,sufficient,sufficient,high,Passages 2-3: British East India Company defeated the Nawab of Bengal at Plassey.,sufficient,human_review,1,1,1
+calibration,2hop__273470_92217,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__27670_27669,1,ambiguous,ambiguous,ambiguous,sufficient,high,Passage 1 states St. John's is one of the oldest settlements in North America.,sufficient,human_review,0,0,1
+calibration,2hop__279845_37939,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__281824_126102,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__298197_46031,1,insufficient,insufficient,insufficient,insufficient,high,All passages describe the Dickens novel; no film or screenwriter.,insufficient,human_review,1,1,0
+calibration,2hop__298969_373394,1,ambiguous,ambiguous,ambiguous,ambiguous,high,"Three different Union Townships retrieved (Pennsylvania, South Dakota, Ohio).",ambiguous,human_review,1,1,
+calibration,2hop__300257_5370,1,insufficient,insufficient,insufficient,insufficient,low,Station located in Oklahoma City; community of licence not explicitly stated (borderline).,insufficient,human_review,1,1,0
+calibration,2hop__302535_58057,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__30378_89953,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__304567_556534,1,insufficient,insufficient,ambiguous,ambiguous,medium,Only Ahmed III's birthplace given (Hacıoğlu Pazarcık); unclear that 'Sultan Ahmed' refers to him.,ambiguous,human_review,0,1,
+calibration,2hop__31240_59695,1,insufficient,insufficient,insufficient,sufficient,medium,Passage 3 introduces Pardo among 'Spanish explorers' leading a Spanish colonial expedition; nationality not stated verbatim.,sufficient,human_review,0,0,1
+calibration,2hop__313697_5348,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__314413_92853,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__323052_176951,1,insufficient,insufficient,insufficient,insufficient,high,Zouk Mikael not mentioned in any passage.,insufficient,human_review,1,1,0
+calibration,2hop__324178_83854,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__325458_24352,1,insufficient,insufficient,insufficient,insufficient,medium,"'From Aruba', but place of birth not stated.",insufficient,human_review,1,1,0
+calibration,2hop__326175_85512,1,sufficient_sample,sufficient,sufficient,sufficient,medium,"Passage 1: 'released by Paramount', read as distributor.",sufficient,human_review,1,1,1
+calibration,2hop__33326_79217,1,ambiguous,ambiguous,ambiguous,ambiguous,medium,"Several territories suggested (Guam, US Virgin Islands, Northern Marianas, American Samoa, Puerto Rico); singular question has no unique answer.",ambiguous,human_review,1,1,
+calibration,2hop__333540_52135,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__333874_135138,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__348338_51682,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__348885_2702,1,insufficient,insufficient,insufficient,insufficient,high,Casseurs Flowters not mentioned in any passage.,insufficient,human_review,1,1,0
+calibration,2hop__353907_3315,1,insufficient,insufficient,insufficient,insufficient,high,Passage 1 names the performer only; the writing credit given is for a different song.,insufficient,human_review,1,1,0
+calibration,2hop__35411_62561,1,insufficient,insufficient,insufficient,insufficient,high,The game is not mentioned in any passage.,insufficient,human_review,1,1,0
+calibration,2hop__354184_40916,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__355966_131909,1,ambiguous,ambiguous,ambiguous,ambiguous,high,Passage 1 itself says 'either Ghent or Kassel'.,ambiguous,human_review,1,1,
+calibration,2hop__356225_47169,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__3609_514685,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__365753_77478,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__3756_11140,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__390106_500442,1,insufficient,insufficient,insufficient,insufficient,high,No passage states where Robert Lyon died.,insufficient,human_review,1,1,0
+calibration,2hop__390824_263710,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__406216_58450,1,sufficient_sample,sufficient,sufficient,sufficient,high,Passage 1: single by Amy Grant.,sufficient,human_review,1,1,1
+calibration,2hop__410410_228553,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__411472_21587,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__41221_22303,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__414328_160851,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__414653_161223,1,insufficient,insufficient,insufficient,insufficient,high,Mbarara not mentioned in any passage.,insufficient,human_review,1,1,0
+calibration,2hop__416490_32467,1,insufficient,insufficient,insufficient,insufficient,high,Two Charles P. Snyders retrieved; neither passage gives a birthplace.,insufficient,human_review,1,1,0
+calibration,2hop__421479_84254,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__423929_79175,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__424388_58115,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__429117_321254,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__445594_77937,1,ambiguous,ambiguous,ambiguous,sufficient,medium,Passage 1: Dallas Texans/Kansas City Chiefs and Washington Redskins; multiple teams.,sufficient,human_review,0,0,1
+calibration,2hop__446714_84477,1,sufficient_sample,sufficient,ambiguous,sufficient,high,Passage 1: entered the service of the White Star Line.,sufficient,human_review,1,0,1
+calibration,2hop__450095_42277,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__452247_135703,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__45570_76249,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__455955_84859,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__456823_80884,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__465488_159937,1,insufficient,insufficient,insufficient,insufficient,high,Muharraq Island not mentioned in any passage.,insufficient,human_review,1,1,0
+calibration,2hop__467137_333219,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__469799_699691,1,insufficient,insufficient,insufficient,insufficient,medium,"Album credited to Paul and Linda McCartney, but lyricist not stated; 'Ram' is also unspecific.",insufficient,human_review,1,1,0
+calibration,2hop__470832_93486,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__478983_3814,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__481859_776061,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__482728_224276,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__487591_7643,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__49056_134827,1,insufficient,insufficient,insufficient,ambiguous,medium,"Unclear whether the lyrics or the lyricist is asked; songwriters (Holland-Dozier-Holland) given, lyric text not.",ambiguous,human_review,0,0,
+calibration,2hop__490646_23198,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__500117_4037,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__503331_37261,1,sufficient_sample,sufficient,sufficient,sufficient,high,"Passage 1: Egnatia Street, Thessaloniki.",sufficient,human_review,1,1,1
+calibration,2hop__50951_47314,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__511953_83854,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__533801_81842,1,ambiguous,ambiguous,ambiguous,ambiguous,high,"Wilton, North Dakota and Wilton (Wye Mills, Maryland) both retrieved, plus a Wilton in Maine; question does not specify.",ambiguous,human_review,1,1,
+calibration,2hop__540120_1136,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__544987_61463,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__54630_52870,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__547769_126070,1,insufficient,insufficient,insufficient,insufficient,high,EGREM not mentioned in any passage.,insufficient,human_review,1,1,0
+calibration,2hop__560264_55584,1,insufficient,insufficient,insufficient,sufficient,medium,Passage 1: Jirapa District is in Ghana; assumes Jirapa Municipal is the same entity.,sufficient,human_review,0,0,1
+calibration,2hop__563683_100480,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__565717_77937,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__571018_56101,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__575587_90536,1,insufficient,insufficient,insufficient,insufficient,high,John Hollins not mentioned in any passage.,insufficient,human_review,1,1,0
+calibration,2hop__589356_135304,1,insufficient,insufficient,insufficient,insufficient,high,"Composer, label and film director named; producer not stated.",insufficient,human_review,1,1,0
+calibration,2hop__589649_64689,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__593753_160137,1,insufficient,insufficient,insufficient,insufficient,high,Passage 3 covers his martial arts career; birthplace not stated.,insufficient,human_review,1,1,0
+calibration,2hop__594560_131886,1,insufficient,insufficient,insufficient,insufficient,medium,"Family came from County Antrim, Ireland; his own birthplace not stated.",insufficient,human_review,1,1,0
+calibration,2hop__595405_5365,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__596558_853000,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__5983_43463,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__602420_126084,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__605174_43463,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__614102_126084,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__614608_565667,1,insufficient,insufficient,insufficient,insufficient,high,Born in and returned to Kassel; place of death not stated.,insufficient,human_review,1,1,0
+calibration,2hop__616216_8600,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__616528_64689,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__616822_81633,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__62355_13787,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__62586_109005,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__635510_646483,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__636226_39199,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__641196_62766,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__642638_66204,1,insufficient,insufficient,insufficient,insufficient,high,Anti-Administration Party not mentioned in any passage.,insufficient,human_review,1,1,0
+calibration,2hop__644614_258760,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__645266_1857,1,insufficient,insufficient,insufficient,insufficient,high,"Passages concern a novel, a loggia and a film; 'The Kitchen' itself not covered.",insufficient,human_review,1,1,0
+calibration,2hop__64591_24815,1,insufficient,insufficient,insufficient,insufficient,medium,"Darwin is mentioned regarding emotion and expressions, but the 'pre-verbal' claim is not established.",insufficient,human_review,1,1,0
+calibration,2hop__647199_55257,1,insufficient,insufficient,insufficient,insufficient,high,Willy Taveras not mentioned in any passage.,insufficient,human_review,1,1,0
+calibration,2hop__653338_68183,1,insufficient,insufficient,insufficient,insufficient,high,Teso sub-region not mentioned in any passage.,insufficient,human_review,1,1,0
+calibration,2hop__658536_44760,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__665086_20093,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__666726_378383,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__675122_31296,1,insufficient,insufficient,insufficient,insufficient,high,Two Cal Johnsons retrieved; neither passage states a birthplace.,insufficient,human_review,1,1,0
+calibration,2hop__678787_5111,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__681507_565529,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__68293_20556,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__684093_79175,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__685392_91983,1,ambiguous,ambiguous,ambiguous,sufficient,medium,"Wisconsin (Eau Claire area; studio in Altoona, transmitter in Eau Claire); level of granularity unclear.",sufficient,human_review,0,0,1
+calibration,2hop__688913_86840,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__68999_11125,1,insufficient,insufficient,insufficient,insufficient,medium,"Global ranking lists Mumbai above New Delhi, but no passage names India's fashion capital.",insufficient,human_review,1,1,0
+calibration,2hop__693650_61232,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__694936_91422,1,ambiguous,ambiguous,ambiguous,ambiguous,low,"Notre Dame (college player), Ravens (drafted only) and Texans (coach) all appear; unclear which counts as team membership.",ambiguous,human_review,1,1,
+calibration,2hop__69518_48335,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__702348_162428,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__70561_709757,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__70910_65477,1,ambiguous,ambiguous,ambiguous,ambiguous,medium,'Last year' undefined; Villanova won in 2016 and 2018 but lost in 2017; men's/women's not specified.,ambiguous,human_review,1,1,
+calibration,2hop__71102_23138,1,ambiguous,ambiguous,ambiguous,ambiguous,high,"'Richest' undefined: Nigeria leads total GDP; Seychelles, Equatorial Guinea and Mauritius lead per capita.",ambiguous,human_review,1,1,
+calibration,2hop__711185_705760,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__718356_131909,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__719796_44959,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__722386_263710,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__722744_263710,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__728077_178527,1,sufficient_sample,sufficient,sufficient,sufficient,medium,"Passage 1: Washington County, Kansas; Haddam, Connecticut mentioned only as namesake.",sufficient,human_review,1,1,1
+calibration,2hop__732025_333219,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__734425_46283,1,ambiguous,ambiguous,ambiguous,sufficient,medium,"Passage 1: Michal was David's wife; she was also given to Palti, so a second spouse is implied.",sufficient,human_review,0,0,1
+calibration,2hop__73458_71236,1,ambiguous,ambiguous,ambiguous,ambiguous,medium,'Last' is time-dependent; passages are snapshots from different years (Clemson Jan 2017 vs Alabama Jan 2018).,ambiguous,human_review,1,1,
+calibration,2hop__73808_749335,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__740038_15815,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__740073_52448,1,sufficient_sample,sufficient,sufficient,sufficient,high,Passage 1: song by Miley Cyrus.,sufficient,human_review,1,1,1
+calibration,2hop__74052_52448,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__744038_25910,1,sufficient_sample,sufficient,sufficient,sufficient,high,"Passage 1 states it is in Chongqing, China.",sufficient,human_review,1,1,1
+calibration,2hop__746150_52667,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__746775_84477,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__747380_421384,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__752850_556534,1,insufficient,insufficient,insufficient,insufficient,high,Kashif Ibrahim not mentioned in any passage.,insufficient,human_review,1,1,0
+calibration,2hop__76169_93848,1,ambiguous,ambiguous,ambiguous,ambiguous,medium,"Passages only cover revenue/appropriation bills (House); general bills not addressed, so answer depends on bill type.",ambiguous,human_review,1,1,
+calibration,2hop__764465_126539,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__766079_687470,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__76656_85807,1,insufficient,insufficient,insufficient,insufficient,medium,"Records for individual competitions given (Man Utd league/Shield, Arsenal FA Cup) but no overall trophy leader.",insufficient,human_review,1,1,0
+calibration,2hop__772122_851079,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__772781_3814,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__783828_686699,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__788541_72036,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__78979_77980,1,insufficient,insufficient,insufficient,insufficient,high,No passage mentions the 'white out' tradition.,insufficient,human_review,1,1,0
+calibration,2hop__791841_83854,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__799095_759679,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__799517_599261,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__807692_176951,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__814145_7606,1,ambiguous,ambiguous,ambiguous,sufficient,medium,Passage 1: University of Kansas and Harvard Business School; two institutions.,sufficient,human_review,0,0,1
+calibration,2hop__820059_26382,1,ambiguous,ambiguous,ambiguous,sufficient,medium,"Passage 1: chair at University College London; also Research Director at IFS, so more than one employer.",sufficient,human_review,0,0,1
+calibration,2hop__821002_500443,1,insufficient,insufficient,insufficient,insufficient,medium,Eldorado EP passage names no producer; producers given are for a different work (The Road to El Dorado).,insufficient,human_review,1,1,0
+calibration,2hop__821094_7606,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__821561_63489,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__82421_620955,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__82687_49700,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__82744_71774,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__83144_52251,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__832541_52185,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__836904_501351,1,insufficient,insufficient,insufficient,insufficient,high,Steven King not mentioned in any passage.,insufficient,human_review,1,1,0
+calibration,2hop__84294_47878,1,sufficient_sample,sufficient,sufficient,sufficient,high,"Passage 1: German group originally based in West Germany (members from Jamaica, Montserrat, Aruba).",sufficient,human_review,1,1,1
+calibration,2hop__849185_10690,1,sufficient_sample,sufficient,sufficient,sufficient,high,Passage 1: Praia is a municipality and the capital of Cape Verde.,sufficient,human_review,1,1,1
+calibration,2hop__852082_31296,1,insufficient,insufficient,insufficient,insufficient,medium,"Birthplace and postings (Tennessee, Diocese of Evansville) given; residence not stated.",insufficient,human_review,1,1,0
+calibration,2hop__853662_646483,1,insufficient,insufficient,insufficient,insufficient,high,Passage 2 covers his career only; place of death not stated.,insufficient,human_review,1,1,0
+calibration,2hop__853807_39199,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__858074_496495,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__858276_140822,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__85884_37771,1,ambiguous,ambiguous,ambiguous,ambiguous,low,"Passages name source documents (Virginia Declaration, English Bill of Rights, Magna Carta) but not who proposed the concept; unclear whether a document or a person is wanted.",ambiguous,human_review,1,1,
+calibration,2hop__863824_91422,1,ambiguous,ambiguous,ambiguous,sufficient,high,Passage 1: cornerback for the Houston Texans (drafted by the Bengals).,sufficient,human_review,0,0,1
+calibration,2hop__864135_14971,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__864161_51682,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__87418_71972,1,ambiguous,ambiguous,ambiguous,ambiguous,high,Batter record (Reggie Jackson) vs pitcher record (Nolan Ryan); question does not specify.,ambiguous,human_review,1,1,
+calibration,2hop__87594_278446,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__87722_3430,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__887_41721,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__88865_86706,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__89126_52135,1,insufficient,insufficient,insufficient,sufficient,medium,Passage 1: New Delhi metro station is within walking distance of New Delhi railway station; 'Delhi railway station' could mean Old Delhi.,sufficient,human_review,0,0,1
+calibration,2hop__89253_330515,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__91724_64652,1,ambiguous,ambiguous,ambiguous,sufficient,medium,Passages state a Kansas farm; she later moves to the Emerald City in Oz.,sufficient,human_review,0,0,1
+calibration,2hop__92155_11179,1,insufficient,insufficient,insufficient,insufficient,high,Red Fort hoisting refers to 15 August; nothing stated for 26 January.,insufficient,human_review,1,1,0
+calibration,2hop__92817_16154,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__92817_20957,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__92935_76921,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__93271_93284,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__934_1094,1,insufficient,insufficient,insufficient,insufficient,medium,Apple 'designed and marketed' the iPod; manufacturer never explicitly stated (borderline).,insufficient,human_review,1,1,0
+calibration,2hop__95298_421693,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__95414_420644,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__95494_85856,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+calibration,2hop__983_92923,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+development,2hop__103706_52230,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+development,2hop__104387_58554,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+development,2hop__104870_93486,1,insufficient,insufficient,insufficient,insufficient,medium,Educated in Ghana; citizenship not stated.,insufficient,human_review,1,1,0
+development,2hop__105143_62561,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+development,2hop__106197_35376,1,insufficient,insufficient,insufficient,insufficient,medium,Only says game pies were eaten in the Roman Empire; country of origin not stated.,insufficient,human_review,1,1,0
+development,2hop__106299_159597,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+development,2hop__106652_36388,1,sufficient_sample,sufficient,sufficient,sufficient,medium,Passage 1: Finnish association (Finland); question wording ('released') is odd.,sufficient,human_review,1,1,1
+development,2hop__107159_91469,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+development,2hop__115618_120682,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+development,2hop__128804_351187,1,insufficient,insufficient,insufficient,insufficient,high,KPEK not mentioned in any passage.,insufficient,human_review,1,1,0
+development,2hop__129041_58935,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+development,2hop__129098_83815,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+development,2hop__129451_61167,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+development,2hop__129597_66008,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+development,2hop__130689_768304,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+development,2hop__131380_555599,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+development,2hop__131631_599261,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+development,2hop__134180_278446,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+development,2hop__136166_23249,1,insufficient,insufficient,insufficient,insufficient,medium,"Discovered in Nigeria and first named Nigerite, but the naming origin is never stated.",insufficient,human_review,1,1,0
+development,2hop__136275_240540,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+development,2hop__14167_1094,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+development,2hop__14202_53794,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+development,2hop__144908_351187,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+development,2hop__146459_42277,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+development,2hop__152290_5303,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+development,2hop__157763_297392,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+development,2hop__159005_88700,1,insufficient,insufficient,insufficient,insufficient,medium,Question's subject is unspecified; no passage mentions a minimum mass.,insufficient,human_review,1,1,0
+development,2hop__178405_748934,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+development,2hop__180158_92444,1,ambiguous,ambiguous,ambiguous,sufficient,high,Passage 1: Justin Bieber's tour; supporting acts also named.,sufficient,human_review,0,0,1
+development,2hop__189261_178527,1,ambiguous,ambiguous,ambiguous,ambiguous,high,"Greenleaf, Wisconsin and Greenleaf, Kansas both retrieved; question does not specify.",ambiguous,human_review,1,1,
+development,2hop__197516_181429,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+development,2hop__199053_161358,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+development,2hop__20858_20779,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+development,2hop__20875_261307,1,insufficient,insufficient,insufficient,insufficient,high,No passage mentions anyone growing up listening to Bowie.,insufficient,human_review,1,1,0
+development,2hop__230279_47336,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+development,2hop__250315_64214,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+development,2hop__251426_55948,1,ambiguous,ambiguous,ambiguous,sufficient,medium,"Passage 1 lists teams explicitly (Giants, Patriots, Lions, Bills, Colts, Virginia Destroyers); multiple values.",sufficient,human_review,0,0,1
+development,2hop__25478_69291,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+development,2hop__26947_59695,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+development,2hop__274688_23198,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+development,2hop__302269_78714,1,ambiguous,ambiguous,ambiguous,ambiguous,medium,"Several places associated (Wisconsin, San Diego, Sonoma, 'settled in the United States'); no single residence stated.",ambiguous,human_review,1,1,
+development,2hop__323991_47102,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+development,2hop__33326_81382,1,ambiguous,ambiguous,ambiguous,ambiguous,medium,"Several territories suggested (Guam, US Virgin Islands, Northern Marianas, American Samoa, Puerto Rico); singular question has no unique answer.",ambiguous,human_review,1,1,
+development,2hop__336142_565667,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+development,2hop__3444_71986,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+development,2hop__377365_61952,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+development,2hop__382303_14960,1,ambiguous,ambiguous,ambiguous,ambiguous,high,"Two Leckie Ranges retrieved (Antarctica; British Columbia, Canada).",ambiguous,human_review,1,1,
+development,2hop__3880_85088,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+development,2hop__414653_90697,1,insufficient,insufficient,insufficient,insufficient,high,Mbarara not mentioned in any passage.,insufficient,human_review,1,1,0
+development,2hop__415111_47465,1,ambiguous,ambiguous,ambiguous,ambiguous,high,Two different Elk Rivers retrieved (Kansas; Missouri/Oklahoma); question does not specify which.,ambiguous,human_review,1,1,
+development,2hop__441183_4192,1,insufficient,insufficient,insufficient,insufficient,high,Charles Lawrence not mentioned in any passage.,insufficient,human_review,1,1,0
+development,2hop__454055_63644,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+development,2hop__466197_55630,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+development,2hop__469671_421384,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+development,2hop__47356_66008,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+development,2hop__50509_228553,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+development,2hop__512525_835542,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+development,2hop__571268_3983,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+development,2hop__572363_32631,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+development,2hop__589629_54210,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+development,2hop__593564_86395,1,sufficient_sample,sufficient,sufficient,sufficient,high,"Passage 1: Essequibo River, Guyana.",sufficient,human_review,1,1,1
+development,2hop__597832_160837,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+development,2hop__5983_849321,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+development,2hop__603256_8682,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+development,2hop__607743_160851,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+development,2hop__609454_56101,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+development,2hop__628665_44959,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+development,2hop__635510_565667,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+development,2hop__64129_25092,1,ambiguous,ambiguous,ambiguous,sufficient,medium,"Passages 2-3: Brazil has won five FIFA World Cups, more than any other team; question does not name the sport.",sufficient,human_review,0,0,1
+development,2hop__64210_377721,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+development,2hop__642226_492916,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+development,2hop__647527_68172,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+development,2hop__653743_20315,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+development,2hop__654334_829081,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+development,2hop__656795_55584,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+development,2hop__663218_87112,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+development,2hop__665127_66282,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+development,2hop__666244_6660,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+development,2hop__677070_87112,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+development,2hop__680238_39199,1,insufficient,insufficient,insufficient,insufficient,high,"Passages concern Alexander Bliss and George R. Bliss, not Arthur Bliss.",insufficient,human_review,1,1,0
+development,2hop__713863_65075,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+development,2hop__72949_62561,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+development,2hop__735172_86395,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+development,2hop__737534_93486,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+development,2hop__74152_68700,1,insufficient,insufficient,insufficient,insufficient,high,"Passages cover the play/film 'Lilies of the Field', not 'Consider the Lilies of the Field'.",insufficient,human_review,1,1,0
+development,2hop__752834_90536,1,ambiguous,ambiguous,ambiguous,sufficient,medium,"Passage 1: represented Barcelona, then Chelsea; two teams.",sufficient,human_review,0,0,1
+development,2hop__756789_61463,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+development,2hop__793983_75878,1,sufficient_sample,sufficient,sufficient,sufficient,high,Passage 1: album by Iron Maiden.,sufficient,human_review,1,1,1
+development,2hop__796602_52453,1,sufficient_sample,sufficient,sufficient,sufficient,high,Passage 1: born in Hawaii.,sufficient,human_review,1,1,1
+development,2hop__797175_31296,1,insufficient,insufficient,insufficient,insufficient,medium,"Founded at a meeting in Knoxville, Tennessee; current location not stated.",insufficient,human_review,1,1,0
+development,2hop__798439_64689,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+development,2hop__80508_313216,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+development,2hop__80584_158749,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+development,2hop__823272_297038,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+development,2hop__841732_701819,1,ambiguous,ambiguous,ambiguous,ambiguous,high,"Newcastle upon Tyne (Tyne and Wear) and Newcastle, County Down both retrieved; question does not specify.",ambiguous,human_review,1,1,
+development,2hop__85475_8322,1,insufficient,insufficient,insufficient,insufficient,high,Passages cover George VI and a list of monarchs; no non-monarch ruler mentioned.,insufficient,human_review,1,1,0
+development,2hop__92702_731379,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+development,2hop__95552_417288,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+development,2hop__96782_94210,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1
+development,2hop__99245_15014,1,,sufficient,sufficient,,,,sufficient,provisional_unreviewed,,,1

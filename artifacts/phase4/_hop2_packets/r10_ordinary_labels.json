@@ -1,0 +1,98 @@
+[
+  {
+    "question_id": "2hop__251426_55948",
+    "trajectory": "R10",
+    "label": "insufficient",
+    "justification": "The 2013 New York Giants season passage shows the team at 0-5 after the October 6 loss to Philadelphia, but no passage states that this was the last time the Giants were 0-5. The 2017 season passage gives only a final 3-13 record, so a later 0-5 start is not ruled out."
+  },
+  {
+    "question_id": "2hop__793983_75878",
+    "trajectory": "R10",
+    "label": "insufficient",
+    "justification": "The Number of the Beast passage identifies the song as an Iron Maiden single, while the other passages discuss Madonna Ciccone as a performer and as a portrait likeness. None of the passages mention Madonna in connection with the making of The Number of the Beast."
+  },
+  {
+    "question_id": "2hop__336142_565667",
+    "trajectory": "R10",
+    "label": "insufficient",
+    "justification": "The Kassel passage places the city in northern Hesse on the Fulda River, and Fuldabrück is described as 8 kilometers south of Kassel. No passage states which places share a border with Kassel."
+  },
+  {
+    "question_id": "2hop__80584_158749",
+    "trajectory": "R10",
+    "label": "insufficient",
+    "justification": "The passages give 2000 or 2010 populations for Kintire Township, Walnut Grove, and Granite Rock Township in Redwood County. None report Redwood County's population, and none mention the year 1900."
+  },
+  {
+    "question_id": "2hop__178405_748934",
+    "trajectory": "R10",
+    "label": "ambiguous",
+    "justification": "The Hopewell, Sussex County, New Jersey passage says the community is located within Sparta Township in Sussex County, New Jersey, United States. Those nested administrative entities are all supported, and the question does not specify which level is requested."
+  },
+  {
+    "question_id": "2hop__603256_8682",
+    "trajectory": "R10",
+    "label": "sufficient",
+    "justification": "The first Southampton passage states that the current and 793rd Mayor of Southampton is Linda Norris. The second Southampton passage identifies the city as being in Hampshire on the south coast of England."
+  },
+  {
+    "question_id": "2hop__414653_90697",
+    "trajectory": "R10",
+    "label": "insufficient",
+    "justification": "The passages name Uganda's current ministers of defence and of education, and they say Richard Nduhura previously served as State Minister for Health. None of them name the current minister of health in Uganda."
+  },
+  {
+    "question_id": "2hop__159005_88700",
+    "trajectory": "R10",
+    "label": "ambiguous",
+    "justification": "The Gravity assist passage cites the two Voyager probes' flybys of Jupiter as examples of using a planet's gravity, so both Voyager spacecraft are supported. The Jupiter passage also says a number of automated spacecraft have visited Jupiter, and the question does not identify one target craft."
+  },
+  {
+    "question_id": "2hop__136275_240540",
+    "trajectory": "R10",
+    "label": "sufficient",
+    "justification": "The John Russell, 4th Earl Russell passage states that he was the eldest son of the philosopher Bertrand Russell. That establishes John Conrad Russell as a child of the philosopher named in the subquestion."
+  },
+  {
+    "question_id": "2hop__152290_5303",
+    "trajectory": "R10",
+    "label": "insufficient",
+    "justification": "One Sony Music passage says Peter Edge became the new CEO of the RCA Records unit, and another names Barry Weiss as former RCA/Jive Label Group CEO. No passage mentions Chameleon Entertainment or identifies one person who became CEO of both named companies."
+  },
+  {
+    "question_id": "2hop__666244_6660",
+    "trajectory": "R10",
+    "label": "sufficient",
+    "justification": "The Catalan language passage states that Catalan is named for its origins in Catalonia, in what is northeastern Spain and adjoining parts of France. That locates Catalonia."
+  },
+  {
+    "question_id": "2hop__3444_71986",
+    "trajectory": "R10",
+    "label": "sufficient",
+    "justification": "The American Idol season 3 passages say the season was won by Fantasia Barrino and that the season also featured Jennifer Hudson. The American Idol passage adds that Fantasia was crowned the winner and that Hudson placed seventh."
+  },
+  {
+    "question_id": "2hop__841732_701819",
+    "trajectory": "R10",
+    "label": "insufficient",
+    "justification": "The passages describe the Vert river in France, Rivière-Verte in New Brunswick, and the Gateshead Millennium Bridge over the River Tyne. None identify a place called Rivière-Verte in Tyne and Wear or state what it shares a border with."
+  },
+  {
+    "question_id": "2hop__128804_351187",
+    "trajectory": "R10",
+    "label": "sufficient",
+    "justification": "The Bernalillo County Metropolitan Court passage refers to Albuquerque, New Mexico and to the metropolitan areas of Albuquerque, New Mexico and Bernalillo County. That establishes New Mexico as the administrative entity Albuquerque is located in."
+  },
+  {
+    "question_id": "2hop__20875_261307",
+    "trajectory": "R10",
+    "label": "ambiguous",
+    "justification": "The Madonna (book) passage says the biography is by English author Andrew Morton, while the other passages describe Madonna the entertainer. The subquestion names only \"Madonna\" and does not identify whether the book or the person is the target."
+  },
+  {
+    "question_id": "2hop__115618_120682",
+    "trajectory": "R10",
+    "label": "sufficient",
+    "justification": "The United States Railroad Administration passage states that the nationalized railroad system existed between December 28, 1917, and March 1st, 1920. That establishes 1920 as the year it ended."
+  }
+]

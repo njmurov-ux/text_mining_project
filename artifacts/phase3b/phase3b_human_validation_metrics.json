@@ -1,0 +1,1547 @@
+{
+  "agreement_by_confidence": {
+    "high": {
+      "cohens_kappa": 0.8536075287556639,
+      "expected_agreement": 0.4144897959183673,
+      "n": 70,
+      "n_agree": 64,
+      "percentage_agreement": 0.9142857142857143
+    },
+    "low": {
+      "cohens_kappa": 0.5555555555555556,
+      "expected_agreement": 0.4375,
+      "n": 8,
+      "n_agree": 6,
+      "percentage_agreement": 0.75
+    },
+    "medium": {
+      "cohens_kappa": 0.4775036284470247,
+      "expected_agreement": 0.31950617283950616,
+      "n": 45,
+      "n_agree": 29,
+      "percentage_agreement": 0.6444444444444445
+    }
+  },
+  "agreement_by_review_stratum": {
+    "ambiguous": {
+      "human_labels": {
+        "ambiguous": 18,
+        "insufficient": 2,
+        "sufficient": 14
+      },
+      "kappa_note": "Kappa is omitted inside a review stratum because the automatic label is constant or nearly constant there. The three-class kappa is reported for the full review sample.",
+      "n_calibration": 24,
+      "n_development": 10,
+      "versus_original": {
+        "n": 34,
+        "n_agree": 18,
+        "percentage_agreement": 0.5294117647058824
+      },
+      "versus_revised": {
+        "n": 34,
+        "n_agree": 18,
+        "percentage_agreement": 0.5294117647058824
+      }
+    },
+    "insufficient": {
+      "human_labels": {
+        "ambiguous": 3,
+        "insufficient": 60,
+        "sufficient": 6
+      },
+      "kappa_note": "Kappa is omitted inside a review stratum because the automatic label is constant or nearly constant there. The three-class kappa is reported for the full review sample.",
+      "n_calibration": 57,
+      "n_development": 12,
+      "versus_original": {
+        "n": 69,
+        "n_agree": 60,
+        "percentage_agreement": 0.8695652173913043
+      },
+      "versus_revised": {
+        "n": 69,
+        "n_agree": 62,
+        "percentage_agreement": 0.8985507246376812
+      }
+    },
+    "sufficient_sample": {
+      "human_labels": {
+        "sufficient": 20
+      },
+      "kappa_note": "Kappa is omitted inside a review stratum because the automatic label is constant or nearly constant there. The three-class kappa is reported for the full review sample.",
+      "n_calibration": 16,
+      "n_development": 4,
+      "versus_original": {
+        "n": 20,
+        "n_agree": 20,
+        "percentage_agreement": 1.0
+      },
+      "versus_revised": {
+        "n": 20,
+        "n_agree": 19,
+        "percentage_agreement": 0.95
+      }
+    }
+  },
+  "agreement_versus_original": {
+    "by_original_category": {
+      "ambiguous": {
+        "human_labels": {
+          "ambiguous": 18,
+          "insufficient": 2,
+          "sufficient": 14
+        },
+        "n": 34,
+        "n_agree": 18,
+        "percentage_agreement": 0.5294117647058824
+      },
+      "insufficient": {
+        "human_labels": {
+          "ambiguous": 3,
+          "insufficient": 60,
+          "sufficient": 6
+        },
+        "n": 69,
+        "n_agree": 60,
+        "percentage_agreement": 0.8695652173913043
+      },
+      "sufficient": {
+        "human_labels": {
+          "sufficient": 20
+        },
+        "n": 20,
+        "n_agree": 20,
+        "percentage_agreement": 1.0
+      }
+    },
+    "cohens_kappa": 0.6706650958551998,
+    "confusion_matrix_rows_automatic_columns_human": {
+      "ambiguous": {
+        "ambiguous": 18,
+        "insufficient": 2,
+        "sufficient": 14
+      },
+      "insufficient": {
+        "ambiguous": 3,
+        "insufficient": 60,
+        "sufficient": 6
+      },
+      "sufficient": {
+        "ambiguous": 0,
+        "insufficient": 0,
+        "sufficient": 20
+      }
+    },
+    "expected_agreement": 0.38284090157974754,
+    "n": 123,
+    "n_agree": 98,
+    "percentage_agreement": 0.7967479674796748
+  },
+  "agreement_versus_revised": {
+    "by_revised_category": {
+      "ambiguous": {
+        "human_labels": {
+          "ambiguous": 20,
+          "insufficient": 2,
+          "sufficient": 15
+        },
+        "n": 37,
+        "n_agree": 20,
+        "percentage_agreement": 0.5405405405405406
+      },
+      "insufficient": {
+        "human_labels": {
+          "ambiguous": 1,
+          "insufficient": 60,
+          "sufficient": 6
+        },
+        "n": 67,
+        "n_agree": 60,
+        "percentage_agreement": 0.8955223880597015
+      },
+      "sufficient": {
+        "human_labels": {
+          "sufficient": 19
+        },
+        "n": 19,
+        "n_agree": 19,
+        "percentage_agreement": 1.0
+      }
+    },
+    "cohens_kappa": 0.687221869040051,
+    "confusion_matrix_rows_automatic_columns_human": {
+      "ambiguous": {
+        "ambiguous": 20,
+        "insufficient": 2,
+        "sufficient": 15
+      },
+      "insufficient": {
+        "ambiguous": 1,
+        "insufficient": 60,
+        "sufficient": 6
+      },
+      "sufficient": {
+        "ambiguous": 0,
+        "insufficient": 0,
+        "sufficient": 19
+      }
+    },
+    "expected_agreement": 0.3761649811620067,
+    "n": 123,
+    "n_agree": 99,
+    "percentage_agreement": 0.8048780487804879
+  },
+  "binary_agreement_where_both_definite_versus_revised": {
+    "cohens_kappa": 0.8172043010752689,
+    "expected_agreement": 0.6138408304498271,
+    "n": 85,
+    "n_agree": 79,
+    "percentage_agreement": 0.9294117647058824
+  },
+  "completeness": {
+    "human_rows": 123,
+    "joined_to_original_and_revised": true,
+    "labels_in_allowed_set": true,
+    "unique_question_ids": 123
+  },
+  "disagreements_versus_revised": {
+    "by_type": {
+      "answer_granularity": 1,
+      "current_value_versus_history": 1,
+      "entity_name_mismatch": 1,
+      "inference_beyond_stated_fact": 4,
+      "missing_relation_human_stricter": 2,
+      "multiple_stated_answers": 10,
+      "question_target_unclear": 1,
+      "stated_answer_automatic_kept_ambiguous": 2,
+      "underspecified_question": 2
+    },
+    "cases": [
+      {
+        "dataset": "calibration",
+        "disagreement_type": "multiple_stated_answers",
+        "human_confidence": "medium",
+        "human_evidence": "sufficient",
+        "human_notes": "Passage 1: Michal was David's wife; she was also given to Palti, so a second spouse is implied.",
+        "original_evidence": "ambiguous",
+        "question_id": "2hop__734425_46283",
+        "review_stratum": "ambiguous",
+        "revised_evidence": "ambiguous",
+        "subquestion": "For \"Michal\", identify the following: spouse."
+      },
+      {
+        "dataset": "calibration",
+        "disagreement_type": "missing_relation_human_stricter",
+        "human_confidence": "high",
+        "human_evidence": "insufficient",
+        "human_notes": "No passage states a favourite child; 'Henry' is also unspecified.",
+        "original_evidence": "ambiguous",
+        "question_id": "2hop__13965_14002",
+        "review_stratum": "ambiguous",
+        "revised_evidence": "ambiguous",
+        "subquestion": "Who was Henry's favorite child?"
+      },
+      {
+        "dataset": "development",
+        "disagreement_type": "underspecified_question",
+        "human_confidence": "medium",
+        "human_evidence": "sufficient",
+        "human_notes": "Passages 2-3: Brazil has won five FIFA World Cups, more than any other team; question does not name the sport.",
+        "original_evidence": "ambiguous",
+        "question_id": "2hop__64129_25092",
+        "review_stratum": "ambiguous",
+        "revised_evidence": "ambiguous",
+        "subquestion": "who won the most number of world cups"
+      },
+      {
+        "dataset": "calibration",
+        "disagreement_type": "entity_name_mismatch",
+        "human_confidence": "medium",
+        "human_evidence": "sufficient",
+        "human_notes": "Passage 1: Jirapa District is in Ghana; assumes Jirapa Municipal is the same entity.",
+        "original_evidence": "insufficient",
+        "question_id": "2hop__560264_55584",
+        "review_stratum": "insufficient",
+        "revised_evidence": "insufficient",
+        "subquestion": "For \"Jirapa Municipal\", identify the following: country."
+      },
+      {
+        "dataset": "calibration",
+        "disagreement_type": "multiple_stated_answers",
+        "human_confidence": "medium",
+        "human_evidence": "sufficient",
+        "human_notes": "Passage 1: chair at University College London; also Research Director at IFS, so more than one employer.",
+        "original_evidence": "ambiguous",
+        "question_id": "2hop__820059_26382",
+        "review_stratum": "ambiguous",
+        "revised_evidence": "ambiguous",
+        "subquestion": "For \"Orazio Attanasio\", identify the following: employer."
+      },
+      {
+        "dataset": "calibration",
+        "disagreement_type": "question_target_unclear",
+        "human_confidence": "medium",
+        "human_evidence": "ambiguous",
+        "human_notes": "Unclear whether the lyrics or the lyricist is asked; songwriters (Holland-Dozier-Holland) given, lyric text not.",
+        "original_evidence": "insufficient",
+        "question_id": "2hop__49056_134827",
+        "review_stratum": "insufficient",
+        "revised_evidence": "insufficient",
+        "subquestion": "song how sweet it is to be loved by you lyrics"
+      },
+      {
+        "dataset": "calibration",
+        "disagreement_type": "multiple_stated_answers",
+        "human_confidence": "medium",
+        "human_evidence": "sufficient",
+        "human_notes": "Passage 1: member of the Chelsea side; Falkirk and Scotland also mentioned.",
+        "original_evidence": "ambiguous",
+        "question_id": "2hop__171922_90536",
+        "review_stratum": "ambiguous",
+        "revised_evidence": "ambiguous",
+        "subquestion": "For \"Tommy Logan\", identify the following: member of sports team."
+      },
+      {
+        "dataset": "development",
+        "disagreement_type": "multiple_stated_answers",
+        "human_confidence": "medium",
+        "human_evidence": "sufficient",
+        "human_notes": "Passage 1 lists teams explicitly (Giants, Patriots, Lions, Bills, Colts, Virginia Destroyers); multiple values.",
+        "original_evidence": "ambiguous",
+        "question_id": "2hop__251426_55948",
+        "review_stratum": "ambiguous",
+        "revised_evidence": "ambiguous",
+        "subquestion": "For \"Michael Matthews\", identify the following: member of sports team."
+      },
+      {
+        "dataset": "calibration",
+        "disagreement_type": "inference_beyond_stated_fact",
+        "human_confidence": "medium",
+        "human_evidence": "sufficient",
+        "human_notes": "Passage 3 introduces Pardo among 'Spanish explorers' leading a Spanish colonial expedition; nationality not stated verbatim.",
+        "original_evidence": "insufficient",
+        "question_id": "2hop__31240_59695",
+        "review_stratum": "insufficient",
+        "revised_evidence": "insufficient",
+        "subquestion": "What nationality was Juan Pardo?"
+      },
+      {
+        "dataset": "calibration",
+        "disagreement_type": "missing_relation_human_stricter",
+        "human_confidence": "medium",
+        "human_evidence": "insufficient",
+        "human_notes": "'The creature' is unidentified and no passage links a creature to a US island territory.",
+        "original_evidence": "ambiguous",
+        "question_id": "2hop__161414_54206",
+        "review_stratum": "ambiguous",
+        "revised_evidence": "ambiguous",
+        "subquestion": "What island and U.S territory can the creature be found in?"
+      },
+      {
+        "dataset": "calibration",
+        "disagreement_type": "inference_beyond_stated_fact",
+        "human_confidence": "low",
+        "human_evidence": "sufficient",
+        "human_notes": "Located in Albuquerque, 'broadcasting to the Albuquerque-Santa Fe area'; city of licence not stated in those words.",
+        "original_evidence": "insufficient",
+        "question_id": "2hop__264617_351187",
+        "review_stratum": "insufficient",
+        "revised_evidence": "insufficient",
+        "subquestion": "For \"KZRR\", identify the following: licensed to broadcast to."
+      },
+      {
+        "dataset": "development",
+        "disagreement_type": "multiple_stated_answers",
+        "human_confidence": "medium",
+        "human_evidence": "sufficient",
+        "human_notes": "Passage 1: represented Barcelona, then Chelsea; two teams.",
+        "original_evidence": "ambiguous",
+        "question_id": "2hop__752834_90536",
+        "review_stratum": "ambiguous",
+        "revised_evidence": "ambiguous",
+        "subquestion": "For \"Albert Ferrer\", identify the following: member of sports team."
+      },
+      {
+        "dataset": "calibration",
+        "disagreement_type": "inference_beyond_stated_fact",
+        "human_confidence": "medium",
+        "human_evidence": "sufficient",
+        "human_notes": "Elected Senator in Nigeria and member of a Nigerian party; citizenship inferred rather than stated.",
+        "original_evidence": "insufficient",
+        "question_id": "2hop__101936_23142",
+        "review_stratum": "insufficient",
+        "revised_evidence": "insufficient",
+        "subquestion": "Of what country is Hassan Muhammed Gusau a citizen?"
+      },
+      {
+        "dataset": "calibration",
+        "disagreement_type": "multiple_stated_answers",
+        "human_confidence": "medium",
+        "human_evidence": "sufficient",
+        "human_notes": "Passage 1: University of Kansas and Harvard Business School; two institutions.",
+        "original_evidence": "ambiguous",
+        "question_id": "2hop__814145_7606",
+        "review_stratum": "ambiguous",
+        "revised_evidence": "ambiguous",
+        "subquestion": "For \"Deane Waldo Malott\", identify the following: educated at."
+      },
+      {
+        "dataset": "calibration",
+        "disagreement_type": "multiple_stated_answers",
+        "human_confidence": "medium",
+        "human_evidence": "sufficient",
+        "human_notes": "Passages state a Kansas farm; she later moves to the Emerald City in Oz.",
+        "original_evidence": "ambiguous",
+        "question_id": "2hop__91724_64652",
+        "review_stratum": "ambiguous",
+        "revised_evidence": "ambiguous",
+        "subquestion": "where did dorothy from the wizard of oz live"
+      },
+      {
+        "dataset": "calibration",
+        "disagreement_type": "inference_beyond_stated_fact",
+        "human_confidence": "low",
+        "human_evidence": "sufficient",
+        "human_notes": "Region of ancient Asia Minor / modern Antalya, Turkey; 'Asia' is inferred, not stated.",
+        "original_evidence": "insufficient",
+        "question_id": "2hop__100474_35202",
+        "review_stratum": "insufficient",
+        "revised_evidence": "insufficient",
+        "subquestion": "What continent can you find Pisidia?"
+      },
+      {
+        "dataset": "calibration",
+        "disagreement_type": "underspecified_question",
+        "human_confidence": "medium",
+        "human_evidence": "sufficient",
+        "human_notes": "Passage 1: New Delhi metro station is within walking distance of New Delhi railway station; 'Delhi railway station' could mean Old Delhi.",
+        "original_evidence": "insufficient",
+        "question_id": "2hop__89126_52135",
+        "review_stratum": "insufficient",
+        "revised_evidence": "insufficient",
+        "subquestion": "which metro station is nearest to delhi railway station"
+      },
+      {
+        "dataset": "calibration",
+        "disagreement_type": "current_value_versus_history",
+        "human_confidence": "high",
+        "human_evidence": "sufficient",
+        "human_notes": "Passage 1: cornerback for the Houston Texans (drafted by the Bengals).",
+        "original_evidence": "ambiguous",
+        "question_id": "2hop__863824_91422",
+        "review_stratum": "ambiguous",
+        "revised_evidence": "ambiguous",
+        "subquestion": "For \"Johnathan Joseph\", identify the following: member of sports team."
+      },
+      {
+        "dataset": "calibration",
+        "disagreement_type": "stated_answer_automatic_kept_ambiguous",
+        "human_confidence": "high",
+        "human_evidence": "sufficient",
+        "human_notes": "Passage 1 states St. John's is one of the oldest settlements in North America.",
+        "original_evidence": "ambiguous",
+        "question_id": "2hop__27670_27669",
+        "review_stratum": "ambiguous",
+        "revised_evidence": "ambiguous",
+        "subquestion": "Which city is considered one of the oldest settlements in North America?"
+      },
+      {
+        "dataset": "development",
+        "disagreement_type": "multiple_stated_answers",
+        "human_confidence": "high",
+        "human_evidence": "sufficient",
+        "human_notes": "Passage 1: Justin Bieber's tour; supporting acts also named.",
+        "original_evidence": "ambiguous",
+        "question_id": "2hop__180158_92444",
+        "review_stratum": "ambiguous",
+        "revised_evidence": "ambiguous",
+        "subquestion": "For \"My World Tour\", identify the following: participant."
+      },
+      {
+        "dataset": "calibration",
+        "disagreement_type": "answer_granularity",
+        "human_confidence": "medium",
+        "human_evidence": "sufficient",
+        "human_notes": "Wisconsin (Eau Claire area; studio in Altoona, transmitter in Eau Claire); level of granularity unclear.",
+        "original_evidence": "ambiguous",
+        "question_id": "2hop__685392_91983",
+        "review_stratum": "ambiguous",
+        "revised_evidence": "ambiguous",
+        "subquestion": "For \"WIAL\", identify the following: located in the administrative territorial entity."
+      },
+      {
+        "dataset": "calibration",
+        "disagreement_type": "multiple_stated_answers",
+        "human_confidence": "high",
+        "human_evidence": "sufficient",
+        "human_notes": "Passage 1: entered the service of the White Star Line.",
+        "original_evidence": "sufficient",
+        "question_id": "2hop__446714_84477",
+        "review_stratum": "sufficient_sample",
+        "revised_evidence": "ambiguous",
+        "subquestion": "For \"Edward Smith\", identify the following: employer."
+      },
+      {
+        "dataset": "calibration",
+        "disagreement_type": "stated_answer_automatic_kept_ambiguous",
+        "human_confidence": "high",
+        "human_evidence": "sufficient",
+        "human_notes": "Passage 1: Led Zeppelin track credited to Page, Jones and Bonham (Plant added later).",
+        "original_evidence": "ambiguous",
+        "question_id": "2hop__143039_20122",
+        "review_stratum": "ambiguous",
+        "revised_evidence": "ambiguous",
+        "subquestion": "Who created How Many More Times?"
+      },
+      {
+        "dataset": "calibration",
+        "disagreement_type": "multiple_stated_answers",
+        "human_confidence": "medium",
+        "human_evidence": "sufficient",
+        "human_notes": "Passage 1: Dallas Texans/Kansas City Chiefs and Washington Redskins; multiple teams.",
+        "original_evidence": "ambiguous",
+        "question_id": "2hop__445594_77937",
+        "review_stratum": "ambiguous",
+        "revised_evidence": "ambiguous",
+        "subquestion": "For \"Jim Tyrer\", identify the following: member of sports team."
+      }
+    ],
+    "n": 24
+  },
+  "label_changes_from_revised": [
+    {
+      "dataset": "calibration",
+      "question_id": "2hop__445594_77937",
+      "revised_evidence": "ambiguous",
+      "validated_evidence": "sufficient"
+    },
+    {
+      "dataset": "calibration",
+      "question_id": "2hop__685392_91983",
+      "revised_evidence": "ambiguous",
+      "validated_evidence": "sufficient"
+    },
+    {
+      "dataset": "calibration",
+      "question_id": "2hop__89126_52135",
+      "revised_evidence": "insufficient",
+      "validated_evidence": "sufficient"
+    },
+    {
+      "dataset": "calibration",
+      "question_id": "2hop__863824_91422",
+      "revised_evidence": "ambiguous",
+      "validated_evidence": "sufficient"
+    },
+    {
+      "dataset": "calibration",
+      "question_id": "2hop__814145_7606",
+      "revised_evidence": "ambiguous",
+      "validated_evidence": "sufficient"
+    },
+    {
+      "dataset": "calibration",
+      "question_id": "2hop__49056_134827",
+      "revised_evidence": "insufficient",
+      "validated_evidence": "ambiguous"
+    },
+    {
+      "dataset": "calibration",
+      "question_id": "2hop__31240_59695",
+      "revised_evidence": "insufficient",
+      "validated_evidence": "sufficient"
+    },
+    {
+      "dataset": "calibration",
+      "question_id": "2hop__100474_35202",
+      "revised_evidence": "insufficient",
+      "validated_evidence": "sufficient"
+    },
+    {
+      "dataset": "calibration",
+      "question_id": "2hop__264617_351187",
+      "revised_evidence": "insufficient",
+      "validated_evidence": "sufficient"
+    },
+    {
+      "dataset": "calibration",
+      "question_id": "2hop__820059_26382",
+      "revised_evidence": "ambiguous",
+      "validated_evidence": "sufficient"
+    },
+    {
+      "dataset": "calibration",
+      "question_id": "2hop__101936_23142",
+      "revised_evidence": "insufficient",
+      "validated_evidence": "sufficient"
+    },
+    {
+      "dataset": "calibration",
+      "question_id": "2hop__734425_46283",
+      "revised_evidence": "ambiguous",
+      "validated_evidence": "sufficient"
+    },
+    {
+      "dataset": "calibration",
+      "question_id": "2hop__91724_64652",
+      "revised_evidence": "ambiguous",
+      "validated_evidence": "sufficient"
+    },
+    {
+      "dataset": "calibration",
+      "question_id": "2hop__143039_20122",
+      "revised_evidence": "ambiguous",
+      "validated_evidence": "sufficient"
+    },
+    {
+      "dataset": "calibration",
+      "question_id": "2hop__13965_14002",
+      "revised_evidence": "ambiguous",
+      "validated_evidence": "insufficient"
+    },
+    {
+      "dataset": "calibration",
+      "question_id": "2hop__560264_55584",
+      "revised_evidence": "insufficient",
+      "validated_evidence": "sufficient"
+    },
+    {
+      "dataset": "calibration",
+      "question_id": "2hop__171922_90536",
+      "revised_evidence": "ambiguous",
+      "validated_evidence": "sufficient"
+    },
+    {
+      "dataset": "calibration",
+      "question_id": "2hop__161414_54206",
+      "revised_evidence": "ambiguous",
+      "validated_evidence": "insufficient"
+    },
+    {
+      "dataset": "calibration",
+      "question_id": "2hop__446714_84477",
+      "revised_evidence": "ambiguous",
+      "validated_evidence": "sufficient"
+    },
+    {
+      "dataset": "calibration",
+      "question_id": "2hop__27670_27669",
+      "revised_evidence": "ambiguous",
+      "validated_evidence": "sufficient"
+    },
+    {
+      "dataset": "development",
+      "question_id": "2hop__251426_55948",
+      "revised_evidence": "ambiguous",
+      "validated_evidence": "sufficient"
+    },
+    {
+      "dataset": "development",
+      "question_id": "2hop__752834_90536",
+      "revised_evidence": "ambiguous",
+      "validated_evidence": "sufficient"
+    },
+    {
+      "dataset": "development",
+      "question_id": "2hop__64129_25092",
+      "revised_evidence": "ambiguous",
+      "validated_evidence": "sufficient"
+    },
+    {
+      "dataset": "development",
+      "question_id": "2hop__180158_92444",
+      "revised_evidence": "ambiguous",
+      "validated_evidence": "sufficient"
+    }
+  ],
+  "label_counts": {
+    "human_confidence": {
+      "high": 70,
+      "low": 8,
+      "medium": 45
+    },
+    "human_review": {
+      "ambiguous": 21,
+      "insufficient": 62,
+      "sufficient": 40
+    },
+    "phase3b_revised_calibration": {
+      "ambiguous": 27,
+      "insufficient": 55,
+      "sufficient": 218
+    },
+    "phase3b_revised_development": {
+      "ambiguous": 10,
+      "insufficient": 12,
+      "sufficient": 78
+    },
+    "review_by_split": {
+      "calibration": 97,
+      "development": 26
+    },
+    "review_by_stratum": {
+      "ambiguous": 34,
+      "insufficient": 69,
+      "sufficient_sample": 20
+    },
+    "validated_all_hop1": {
+      "ambiguous": 21,
+      "insufficient": 62,
+      "sufficient": 317
+    },
+    "validated_calibration": {
+      "ambiguous": 15,
+      "insufficient": 50,
+      "sufficient": 235
+    },
+    "validated_development": {
+      "ambiguous": 6,
+      "insufficient": 12,
+      "sufficient": 82
+    }
+  },
+  "phase3b_comparison": {
+    "calibration_raw_auroc": 0.9135529608006673,
+    "calibration_s0_brier": 0.16087880948121874,
+    "calibration_s1_auroc": 0.8989991659716431,
+    "calibration_s1_brier": 0.08320741985390938,
+    "calibration_s1_brier_difference_vs_s0_ci95": [
+      -0.10392705681942044,
+      -0.052237427728599586
+    ],
+    "calibration_s1_weighted_within_fold_auroc": 0.9103419516263553,
+    "development_n": 90,
+    "development_n_insufficient": 12,
+    "development_raw_brier": 0.08017293474077977,
+    "development_s0_brier": 0.12019750701069384,
+    "development_s1_auroc": 0.9642094017094017,
+    "development_s1_brier": 0.056715787670395014,
+    "sensitivity_s1_development_auroc": 0.9642094017094017,
+    "sensitivity_s1_development_brier": 0.055523375606164174
+  },
+  "s1_refit": {
+    "development_fit": {
+      "C": 0.1,
+      "class_weight": null,
+      "coefficients": [
+        1.4786597542999123
+      ],
+      "converged": true,
+      "intercept": 2.162251704101427,
+      "n_iter": 6,
+      "scaler_mean": [
+        16.668859655782132
+      ],
+      "scaler_scale": [
+        13.239036548885128
+      ],
+      "train_prevalence": 0.8245614035087719
+    },
+    "intervals": {
+      "calibration_s1": {
+        "auroc_ci95": [
+          0.8944821067188343,
+          0.9779718653212365
+        ],
+        "auroc_one_class_draws_excluded": 0,
+        "brier_ci95": [
+          0.04472449627780745,
+          0.08242234243493647
+        ],
+        "draws": 5000,
+        "interpretation": "Grouped bootstrap of fixed predictions. This is evaluation uncertainty. It does not refit the model or redraw the annotations.",
+        "seed": 20261217
+      },
+      "development_s1": {
+        "auroc_ci95": [
+          0.9125979965156794,
+          0.9895634580887149
+        ],
+        "auroc_one_class_draws_excluded": 0,
+        "brier_ci95": [
+          0.03444684114344233,
+          0.08114319963698759
+        ],
+        "draws": 5000,
+        "interpretation": "Grouped bootstrap of fixed predictions. This is evaluation uncertainty. It does not refit the model or redraw the annotations.",
+        "seed": 20261217
+      },
+      "development_s1_minus_s0": {
+        "auroc_difference_ci95": [
+          0.41259799651567947,
+          0.48956345808871493
+        ],
+        "auroc_difference_mean": 0.4576222166597581,
+        "auroc_one_class_draws_excluded": 0,
+        "brier_difference_ci95": [
+          -0.09667685405563742,
+          -0.018314021580201297
+        ],
+        "brier_difference_mean": -0.05703667789173946,
+        "draws": 5000,
+        "interpretation": "Resampling fixed predictions quantifies evaluation uncertainty. It does not refit the model or redraw annotations.",
+        "seed": 20261217
+      }
+    },
+    "label_rule": "Human label where the context was reviewed; Phase 3b revised label otherwise.",
+    "metrics": {
+      "ambiguous_calibration": 0,
+      "calibration": {
+        "Raw": {
+          "auroc": 0.9505957446808511,
+          "average_precision_insufficient": 0.8672582403352056,
+          "baseline_brier": 0.14465989535241616,
+          "brier": 0.07493412257825804,
+          "brier_skill_vs_s0": 0.48199794838987164,
+          "log_loss": 0.6671577295739548,
+          "lowest_quintile": {
+            "n": 57,
+            "precision_insufficient": 0.7192982456140351,
+            "recall_insufficient": 0.82
+          },
+          "n": 285,
+          "n_insufficient": 50,
+          "n_sufficient": 235,
+          "note": "Unfitted score. The AUROC is not an out-of-fold estimate.",
+          "prevalence_sufficient": 0.8245614035087719
+        },
+        "S1": {
+          "auroc": 0.9434042553191488,
+          "average_precision_insufficient": 0.8571692319964426,
+          "baseline_brier": 0.14465989535241616,
+          "brier": 0.06240498477820986,
+          "brier_skill_vs_s0": 0.5686089456502047,
+          "folds": [
+            {
+              "C": 0.1,
+              "auroc": 0.9893617021276596,
+              "coefficients": [
+                1.3543817516723942
+              ],
+              "converged": 1,
+              "fold": 0,
+              "intercept": 2.0764433234776107,
+              "n_insufficient": 10,
+              "n_iter": 7,
+              "n_sufficient": 47,
+              "pair_weight": 470,
+              "scaler_mean": [
+                16.500548258094028
+              ],
+              "scaler_scale": [
+                13.285714500475944
+              ],
+              "status": "fit",
+              "train_prevalence": 0.8245614035087719
+            },
+            {
+              "C": 0.1,
+              "auroc": 0.924468085106383,
+              "coefficients": [
+                1.4493244094031985
+              ],
+              "converged": 1,
+              "fold": 1,
+              "intercept": 2.1335992223197313,
+              "n_insufficient": 10,
+              "n_iter": 7,
+              "n_sufficient": 47,
+              "pair_weight": 470,
+              "scaler_mean": [
+                16.731907905655248
+              ],
+              "scaler_scale": [
+                13.201235910576123
+              ],
+              "status": "fit",
+              "train_prevalence": 0.8245614035087719
+            },
+            {
+              "C": 0.1,
+              "auroc": 0.873404255319149,
+              "coefficients": [
+                1.5004996489904254
+              ],
+              "converged": 1,
+              "fold": 2,
+              "intercept": 2.2003701795808848,
+              "n_insufficient": 10,
+              "n_iter": 6,
+              "n_sufficient": 47,
+              "pair_weight": 470,
+              "scaler_mean": [
+                16.281798244086342
+              ],
+              "scaler_scale": [
+                13.501211258305695
+              ],
+              "status": "fit",
+              "train_prevalence": 0.8245614035087719
+            },
+            {
+              "C": 0.1,
+              "auroc": 0.9617021276595744,
+              "coefficients": [
+                1.386114081134271
+              ],
+              "converged": 1,
+              "fold": 3,
+              "intercept": 2.0814060189934915,
+              "n_insufficient": 10,
+              "n_iter": 7,
+              "n_sufficient": 47,
+              "pair_weight": 470,
+              "scaler_mean": [
+                16.945175441313403
+              ],
+              "scaler_scale": [
+                13.012972534374411
+              ],
+              "status": "fit",
+              "train_prevalence": 0.8245614035087719
+            },
+            {
+              "C": 0.1,
+              "auroc": 1.0,
+              "coefficients": [
+                1.3123457194084729
+              ],
+              "converged": 1,
+              "fold": 4,
+              "intercept": 2.048525980477601,
+              "n_insufficient": 10,
+              "n_iter": 7,
+              "n_sufficient": 47,
+              "pair_weight": 470,
+              "scaler_mean": [
+                16.88486842976163
+              ],
+              "scaler_scale": [
+                13.17772037145875
+              ],
+              "status": "fit",
+              "train_prevalence": 0.8245614035087719
+            }
+          ],
+          "log_loss": 0.22661124000170638,
+          "lowest_quintile": {
+            "n": 57,
+            "precision_insufficient": 0.7192982456140351,
+            "recall_insufficient": 0.82
+          },
+          "n": 285,
+          "n_insufficient": 50,
+          "n_sufficient": 235,
+          "pooled_auroc": 0.9434042553191488,
+          "prevalence_sufficient": 0.8245614035087719,
+          "weighted_within_fold_auroc": 0.9497872340425532
+        },
+        "S2": {
+          "auroc": 0.8180425531914893,
+          "average_precision_insufficient": 0.6194732402150774,
+          "baseline_brier": 0.14465989535241616,
+          "brier": 0.10709707182794682,
+          "brier_skill_vs_s0": 0.25966300772553375,
+          "folds": [
+            {
+              "C": 0.1,
+              "auroc": 0.851063829787234,
+              "coefficients": [
+                0.6388375394962424,
+                0.41656899102931483,
+                0.31786136387252295,
+                0.2715125671363619
+              ],
+              "converged": 1,
+              "fold": 0,
+              "intercept": 1.9165306367594142,
+              "n_insufficient": 10,
+              "n_iter": 6,
+              "n_sufficient": 47,
+              "pair_weight": 470,
+              "scaler_mean": [
+                0.7400604115243543,
+                0.06380287570911541,
+                0.34795321637426896,
+                0.4870184396500187
+              ],
+              "scaler_scale": [
+                0.05064353870627311,
+                0.045117997792310925,
+                0.20891603132042433,
+                0.18258670741450939
+              ],
+              "status": "fit",
+              "train_prevalence": 0.8245614035087719
+            },
+            {
+              "C": 0.1,
+              "auroc": 0.7446808510638298,
+              "coefficients": [
+                0.6214093905717066,
+                0.6406322578266084,
+                0.3334267529144456,
+                0.12370047889276423
+              ],
+              "converged": 1,
+              "fold": 1,
+              "intercept": 1.998626947058265,
+              "n_insufficient": 10,
+              "n_iter": 6,
+              "n_sufficient": 47,
+              "pair_weight": 470,
+              "scaler_mean": [
+                0.7407099426838389,
+                0.06624206247036918,
+                0.3421052631578947,
+                0.48820859939280997
+              ],
+              "scaler_scale": [
+                0.05087925488276457,
+                0.04596114162728944,
+                0.19225007226055854,
+                0.19351434571326587
+              ],
+              "status": "fit",
+              "train_prevalence": 0.8245614035087719
+            },
+            {
+              "C": 0.1,
+              "auroc": 0.825531914893617,
+              "coefficients": [
+                0.6189173149627747,
+                0.5519123712253723,
+                0.378194776963037,
+                0.1448137013387984
+              ],
+              "converged": 1,
+              "fold": 2,
+              "intercept": 1.9584452420434313,
+              "n_insufficient": 10,
+              "n_iter": 7,
+              "n_sufficient": 47,
+              "pair_weight": 470,
+              "scaler_mean": [
+                0.7416870886819404,
+                0.06796907960322865,
+                0.345029239766082,
+                0.4843113027323554
+              ],
+              "scaler_scale": [
+                0.053219782216791925,
+                0.04697490570039082,
+                0.20198732209556203,
+                0.1868283944089714
+              ],
+              "status": "fit",
+              "train_prevalence": 0.8245614035087719
+            },
+            {
+              "C": 0.1,
+              "auroc": 0.7574468085106383,
+              "coefficients": [
+                0.6719137375890065,
+                0.580021996198753,
+                0.3360025981880979,
+                0.07343421683780091
+              ],
+              "converged": 1,
+              "fold": 3,
+              "intercept": 1.9895982997154757,
+              "n_insufficient": 10,
+              "n_iter": 6,
+              "n_sufficient": 47,
+              "pair_weight": 470,
+              "scaler_mean": [
+                0.7407424886498535,
+                0.0674926066084912,
+                0.34064327485380136,
+                0.4834565775355248
+              ],
+              "scaler_scale": [
+                0.0516332253891523,
+                0.04674460159929268,
+                0.20813189194132733,
+                0.1902942334151268
+              ],
+              "status": "fit",
+              "train_prevalence": 0.8245614035087719
+            },
+            {
+              "C": 0.1,
+              "auroc": 0.8914893617021277,
+              "coefficients": [
+                0.6550411043609796,
+                0.44687954827941295,
+                0.2696030379843178,
+                0.15515027368474604
+              ],
+              "converged": 1,
+              "fold": 4,
+              "intercept": 1.8912571023799838,
+              "n_insufficient": 10,
+              "n_iter": 7,
+              "n_sufficient": 47,
+              "pair_weight": 470,
+              "scaler_mean": [
+                0.7382640114478898,
+                0.0637735680007098,
+                0.34356725146198824,
+                0.4837644811329023
+              ],
+              "scaler_scale": [
+                0.05013394940585617,
+                0.04399723821041599,
+                0.2080086214747965,
+                0.1885942106950664
+              ],
+              "status": "fit",
+              "train_prevalence": 0.8245614035087719
+            }
+          ],
+          "log_loss": 0.3572755665604876,
+          "lowest_quintile": {
+            "n": 57,
+            "precision_insufficient": 0.49122807017543857,
+            "recall_insufficient": 0.56
+          },
+          "n": 285,
+          "n_insufficient": 50,
+          "n_sufficient": 235,
+          "pooled_auroc": 0.8180425531914893,
+          "prevalence_sufficient": 0.8245614035087719,
+          "weighted_within_fold_auroc": 0.8140425531914893
+        },
+        "S3": {
+          "auroc": 0.9242553191489361,
+          "average_precision_insufficient": 0.8491350252281072,
+          "baseline_brier": 0.14465989535241616,
+          "brier": 0.06054056951852032,
+          "brier_skill_vs_s0": 0.5814972119879309,
+          "folds": [
+            {
+              "C": 0.1,
+              "auroc": 0.9361702127659575,
+              "coefficients": [
+                1.185986331554729,
+                0.31501372189535326,
+                0.17083405384750452,
+                0.1953959666783033,
+                0.2155446064794014
+              ],
+              "converged": 1,
+              "fold": 0,
+              "intercept": 2.2115732650249185,
+              "n_insufficient": 10,
+              "n_iter": 7,
+              "n_sufficient": 47,
+              "pair_weight": 470,
+              "scaler_mean": [
+                16.500548258094028,
+                0.7400604115243543,
+                0.06380287570911541,
+                0.34795321637426896,
+                0.4870184396500187
+              ],
+              "scaler_scale": [
+                13.285714500475947,
+                0.05064353870627311,
+                0.045117997792310925,
+                0.20891603132042433,
+                0.18258670741450939
+              ],
+              "status": "fit",
+              "train_prevalence": 0.8245614035087719
+            },
+            {
+              "C": 0.1,
+              "auroc": 0.8148936170212766,
+              "coefficients": [
+                1.2616948749551093,
+                0.24668530480482861,
+                0.44447292405929967,
+                0.18858940800533275,
+                0.07485967042686338
+              ],
+              "converged": 1,
+              "fold": 1,
+              "intercept": 2.3122473512968664,
+              "n_insufficient": 10,
+              "n_iter": 8,
+              "n_sufficient": 47,
+              "pair_weight": 470,
+              "scaler_mean": [
+                16.73190790565525,
+                0.7407099426838389,
+                0.06624206247036918,
+                0.3421052631578947,
+                0.48820859939280997
+              ],
+              "scaler_scale": [
+                13.201235910576122,
+                0.05087925488276457,
+                0.04596114162728944,
+                0.19225007226055854,
+                0.19351434571326587
+              ],
+              "status": "fit",
+              "train_prevalence": 0.8245614035087719
+            },
+            {
+              "C": 0.1,
+              "auroc": 0.9234042553191489,
+              "coefficients": [
+                1.3396120172083898,
+                0.20441829550917914,
+                0.22065861119725355,
+                0.2049692792407144,
+                0.060574887884948934
+              ],
+              "converged": 1,
+              "fold": 2,
+              "intercept": 2.3007516481782444,
+              "n_insufficient": 10,
+              "n_iter": 7,
+              "n_sufficient": 47,
+              "pair_weight": 470,
+              "scaler_mean": [
+                16.281798244086342,
+                0.7416870886819404,
+                0.06796907960322865,
+                0.345029239766082,
+                0.4843113027323554
+              ],
+              "scaler_scale": [
+                13.501211258305691,
+                0.053219782216791925,
+                0.04697490570039082,
+                0.20198732209556203,
+                0.1868283944089714
+              ],
+              "status": "fit",
+              "train_prevalence": 0.8245614035087719
+            },
+            {
+              "C": 0.1,
+              "auroc": 0.9553191489361702,
+              "coefficients": [
+                1.1841919577721347,
+                0.3138489876328631,
+                0.3152683790575305,
+                0.24108758147823786,
+                0.013366814695077386
+              ],
+              "converged": 1,
+              "fold": 3,
+              "intercept": 2.242171183293224,
+              "n_insufficient": 10,
+              "n_iter": 7,
+              "n_sufficient": 47,
+              "pair_weight": 470,
+              "scaler_mean": [
+                16.945175441313403,
+                0.7407424886498535,
+                0.0674926066084912,
+                0.34064327485380136,
+                0.4834565775355248
+              ],
+              "scaler_scale": [
+                13.012972534374414,
+                0.0516332253891523,
+                0.04674460159929268,
+                0.20813189194132733,
+                0.1902942334151268
+              ],
+              "status": "fit",
+              "train_prevalence": 0.8245614035087719
+            },
+            {
+              "C": 0.1,
+              "auroc": 0.997872340425532,
+              "coefficients": [
+                1.1492427531415157,
+                0.27839933772882913,
+                0.22949112322625978,
+                0.18185625960817067,
+                0.07569058683677986
+              ],
+              "converged": 1,
+              "fold": 4,
+              "intercept": 2.167346409491486,
+              "n_insufficient": 10,
+              "n_iter": 7,
+              "n_sufficient": 47,
+              "pair_weight": 470,
+              "scaler_mean": [
+                16.88486842976163,
+                0.7382640114478898,
+                0.0637735680007098,
+                0.34356725146198824,
+                0.4837644811329023
+              ],
+              "scaler_scale": [
+                13.177720371458749,
+                0.05013394940585617,
+                0.04399723821041599,
+                0.2080086214747965,
+                0.1885942106950664
+              ],
+              "status": "fit",
+              "train_prevalence": 0.8245614035087719
+            }
+          ],
+          "log_loss": 0.22333035862231315,
+          "lowest_quintile": {
+            "n": 57,
+            "precision_insufficient": 0.7192982456140351,
+            "recall_insufficient": 0.82
+          },
+          "n": 285,
+          "n_insufficient": 50,
+          "n_sufficient": 235,
+          "pooled_auroc": 0.9242553191489361,
+          "prevalence_sufficient": 0.8245614035087719,
+          "weighted_within_fold_auroc": 0.925531914893617
+        }
+      },
+      "calibration_brier_difference_vs_s0": {
+        "Raw": {
+          "auroc_difference_ci95": [
+            0.4091410128269198,
+            0.4804447935625133
+          ],
+          "auroc_difference_mean": 0.45083123109676326,
+          "auroc_one_class_draws_excluded": 0,
+          "brier_difference_ci95": [
+            -0.10748094083846967,
+            -0.031755078310657485
+          ],
+          "brier_difference_mean": -0.06982004238083184,
+          "draws": 5000,
+          "interpretation": "Resampling fixed predictions quantifies evaluation uncertainty. It does not refit the model or redraw annotations.",
+          "seed": 20261217
+        },
+        "S1": {
+          "auroc_difference_ci95": [
+            0.3944821067188344,
+            0.4779718653212365
+          ],
+          "auroc_difference_mean": 0.443665347412908,
+          "auroc_one_class_draws_excluded": 0,
+          "brier_difference_ci95": [
+            -0.10837619085647184,
+            -0.05704146105949331
+          ],
+          "brier_difference_mean": -0.08235535509204366,
+          "draws": 5000,
+          "interpretation": "Resampling fixed predictions quantifies evaluation uncertainty. It does not refit the model or redraw annotations.",
+          "seed": 20261217
+        },
+        "S2": {
+          "auroc_difference_ci95": [
+            0.24428492327163417,
+            0.38544138522275245
+          ],
+          "auroc_difference_mean": 0.31794770086092633,
+          "auroc_one_class_draws_excluded": 0,
+          "brier_difference_ci95": [
+            -0.05504816040433633,
+            -0.020893888960500807
+          ],
+          "brier_difference_mean": -0.037556831207474044,
+          "draws": 5000,
+          "interpretation": "Resampling fixed predictions quantifies evaluation uncertainty. It does not refit the model or redraw annotations.",
+          "seed": 20261217
+        },
+        "S3": {
+          "auroc_difference_ci95": [
+            0.3658815057969439,
+            0.4726024853059602
+          ],
+          "auroc_difference_mean": 0.4241637049105616,
+          "auroc_one_class_draws_excluded": 0,
+          "brier_difference_ci95": [
+            -0.11053785747453257,
+            -0.05860315639577524
+          ],
+          "brier_difference_mean": -0.08417149275331422,
+          "draws": 5000,
+          "interpretation": "Resampling fixed predictions quantifies evaluation uncertainty. It does not refit the model or redraw annotations.",
+          "seed": 20261217
+        }
+      },
+      "development": {
+        "Raw": {
+          "auroc": 0.9578252032520325,
+          "average_precision_insufficient": 0.7520713083213084,
+          "baseline_brier": 0.11364544246020054,
+          "brier": 0.08739757373536762,
+          "brier_skill_vs_s0": 0.23096279231809158,
+          "log_loss": 0.5291719485287583,
+          "lowest_quintile": {
+            "n": 19,
+            "precision_insufficient": 0.5789473684210527,
+            "recall_insufficient": 0.9166666666666666
+          },
+          "n": 94,
+          "n_insufficient": 12,
+          "n_sufficient": 82,
+          "prevalence_sufficient": 0.8723404255319149
+        },
+        "S0": {
+          "auroc": 0.5,
+          "average_precision_insufficient": 0.1276595744680851,
+          "baseline_brier": 0.11364544246020054,
+          "brier": 0.11364544246020054,
+          "brier_skill_vs_s0": 0.0,
+          "log_loss": 0.3904648374499402,
+          "lowest_quintile": {
+            "n": 19,
+            "precision_insufficient": 0.0,
+            "recall_insufficient": 0.0
+          },
+          "n": 94,
+          "n_insufficient": 12,
+          "n_sufficient": 82,
+          "prevalence_sufficient": 0.8723404255319149
+        },
+        "S1": {
+          "auroc": 0.9578252032520325,
+          "average_precision_insufficient": 0.7520713083213084,
+          "baseline_brier": 0.11364544246020054,
+          "brier": 0.05648188836755685,
+          "brier_skill_vs_s0": 0.5029990895821694,
+          "coefficients": [
+            1.4786597542999123
+          ],
+          "intercept": 2.162251704101427,
+          "log_loss": 0.19358911673964022,
+          "lowest_quintile": {
+            "n": 19,
+            "precision_insufficient": 0.5789473684210527,
+            "recall_insufficient": 0.9166666666666666
+          },
+          "n": 94,
+          "n_insufficient": 12,
+          "n_sufficient": 82,
+          "prevalence_sufficient": 0.8723404255319149
+        },
+        "S2": {
+          "auroc": 0.8577235772357723,
+          "average_precision_insufficient": 0.5725200786056049,
+          "baseline_brier": 0.11364544246020054,
+          "brier": 0.08409367142169638,
+          "brier_skill_vs_s0": 0.26003481000879913,
+          "coefficients": [
+            0.6755587226491799,
+            0.5541056563398908,
+            0.3331636494210103,
+            0.1586403363941518
+          ],
+          "intercept": 1.9818278034995713,
+          "log_loss": 0.2882570899454355,
+          "lowest_quintile": {
+            "n": 19,
+            "precision_insufficient": 0.42105263157894735,
+            "recall_insufficient": 0.6666666666666666
+          },
+          "n": 94,
+          "n_insufficient": 12,
+          "n_sufficient": 82,
+          "prevalence_sufficient": 0.8723404255319149
+        },
+        "S3": {
+          "auroc": 0.967479674796748,
+          "average_precision_insufficient": 0.7860884757943583,
+          "baseline_brier": 0.11364544246020054,
+          "brier": 0.04919986934059683,
+          "brier_skill_vs_s0": 0.5670757377021346,
+          "coefficients": [
+            1.2954207190755447,
+            0.26763046844410543,
+            0.2830609788367771,
+            0.20787482830742676,
+            0.08839766575202428
+          ],
+          "intercept": 2.2949289675723197,
+          "log_loss": 0.17616038767395842,
+          "lowest_quintile": {
+            "n": 19,
+            "precision_insufficient": 0.5789473684210527,
+            "recall_insufficient": 0.9166666666666666
+          },
+          "n": 94,
+          "n_insufficient": 12,
+          "n_sufficient": 82,
+          "prevalence_sufficient": 0.8723404255319149
+        }
+      },
+      "n_calibration_eligible": 285,
+      "n_development_eligible": 94,
+      "sensitivity_excluding_development_links": {
+        "S1": {
+          "coefficients": [
+            1.4245145594344513
+          ],
+          "development": {
+            "auroc": 0.9578252032520325,
+            "average_precision_insufficient": 0.7520713083213084,
+            "baseline_brier": 0.11283197491266553,
+            "brier": 0.05632193949035838,
+            "brier_skill_vs_s0": 0.5008335222887588,
+            "log_loss": 0.19256295180448105,
+            "lowest_quintile": {
+              "n": 19,
+              "precision_insufficient": 0.5789473684210527,
+              "recall_insufficient": 0.9166666666666666
+            },
+            "n": 94,
+            "n_insufficient": 12,
+            "n_sufficient": 82,
+            "prevalence_sufficient": 0.8723404255319149
+          },
+          "intercept": 2.2329640419492294,
+          "n_linked_excluded": 38,
+          "n_unlinked_calibration": 247
+        },
+        "S3": {
+          "coefficients": [
+            1.2390075945111125,
+            0.3106552723451706,
+            0.19998660036159951,
+            0.1731934510042312,
+            0.12594109136129744
+          ],
+          "development": {
+            "auroc": 0.9695121951219513,
+            "average_precision_insufficient": 0.7934268278018278,
+            "baseline_brier": 0.11283197491266553,
+            "brier": 0.049603276256057864,
+            "brier_skill_vs_s0": 0.5603792604494258,
+            "log_loss": 0.1773664033798037,
+            "lowest_quintile": {
+              "n": 19,
+              "precision_insufficient": 0.5789473684210527,
+              "recall_insufficient": 0.9166666666666666
+            },
+            "n": 94,
+            "n_insufficient": 12,
+            "n_sufficient": 82,
+            "prevalence_sufficient": 0.8723404255319149
+          },
+          "intercept": 2.3492546428688974,
+          "n_linked_excluded": 38,
+          "n_unlinked_calibration": 247
+        }
+      }
+    },
+    "n_human_labels_used": 123,
+    "n_provisional_labels_retained": 277,
+    "protocol": "Same S1 protocol as Phase 3b: L2 logistic regression, C=0.1, standardize on the training fold, no class weights, stratified grouped five-fold CV, groups built before dropping ambiguous rows, S0 prevalence from the training fold. Development fit on all eligible calibration rows."
+  },
+  "sample_design": {
+    "blinded_inputs": "Subquestion and the three passages shown to the reader. Generated answers, reference answers, and automatic labels were withheld.",
+    "n_reviewed": 123,
+    "not_a_dataset_estimate": "Percentage agreement and Cohen's kappa describe this deliberately oversampled review set. They are not estimates of agreement on the full calibration and development sets.",
+    "selection": "All original insufficient contexts, all original ambiguous contexts, and a seed-20261217 sample of 20 original sufficient contexts."
+  }
+}

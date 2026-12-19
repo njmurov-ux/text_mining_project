@@ -1,0 +1,212 @@
+[
+  {
+    "answer_id": "2hop__665127_66282::Queen Elizabeth I",
+    "question_id": "2hop__665127_66282",
+    "label": "correct",
+    "justification": "The answer matches the reference monarch Queen Elizabeth I."
+  },
+  {
+    "answer_id": "2hop__666244_6660::Catalonia, Spain",
+    "question_id": "2hop__666244_6660",
+    "label": "incorrect",
+    "justification": "Catalonia is a region, not the Iberian Peninsula asked for by the question and named in the reference."
+  },
+  {
+    "answer_id": "2hop__666244_6660::insufficient evidence",
+    "question_id": "2hop__666244_6660",
+    "label": "abstention",
+    "justification": "The model explicitly abstained with insufficient evidence instead of naming the peninsula."
+  },
+  {
+    "answer_id": "2hop__666244_6660::northeastern Spain and adjoining parts of France",
+    "question_id": "2hop__666244_6660",
+    "label": "incorrect",
+    "justification": "This describes Catalonia's extent rather than the Iberian Peninsula required by the question and reference."
+  },
+  {
+    "answer_id": "2hop__677070_87112::190,884",
+    "question_id": "2hop__677070_87112",
+    "label": "correct",
+    "justification": "The answer matches the reference population 190,884."
+  },
+  {
+    "answer_id": "2hop__677070_87112::insufficient evidence",
+    "question_id": "2hop__677070_87112",
+    "label": "abstention",
+    "justification": "The model explicitly abstained with insufficient evidence instead of giving the birth-city population."
+  },
+  {
+    "answer_id": "2hop__680238_39199::insufficient evidence",
+    "question_id": "2hop__680238_39199",
+    "label": "abstention",
+    "justification": "The model explicitly abstained with insufficient evidence instead of dating the invasion."
+  },
+  {
+    "answer_id": "2hop__713863_65075::insufficient evidence",
+    "question_id": "2hop__713863_65075",
+    "label": "abstention",
+    "justification": "The model explicitly abstained with insufficient evidence instead of dating the last hurricane."
+  },
+  {
+    "answer_id": "2hop__72949_62561::mid-February",
+    "question_id": "2hop__72949_62561",
+    "label": "incorrect",
+    "justification": "Mid-February does not match the reference school-year end of mid-July."
+  },
+  {
+    "answer_id": "2hop__735172_86395::1 August 1973",
+    "question_id": "2hop__735172_86395",
+    "label": "correct",
+    "justification": "The answer matches the reference date 1 August 1973."
+  },
+  {
+    "answer_id": "2hop__735172_86395::4 July 1995",
+    "question_id": "2hop__735172_86395",
+    "label": "incorrect",
+    "justification": "4 July 1995 is a different date from the reference CARICOM joining date 1 August 1973."
+  },
+  {
+    "answer_id": "2hop__737534_93486::Sophia Akuffo",
+    "question_id": "2hop__737534_93486",
+    "label": "correct",
+    "justification": "The answer matches the reference Chief Justice Sophia Akuffo."
+  },
+  {
+    "answer_id": "2hop__74152_68700::insufficient evidence",
+    "question_id": "2hop__74152_68700",
+    "label": "abstention",
+    "justification": "The model explicitly abstained with insufficient evidence instead of naming the actor."
+  },
+  {
+    "answer_id": "2hop__752834_90536::Rafael Benítez",
+    "question_id": "2hop__752834_90536",
+    "label": "incorrect",
+    "justification": "Rafael Benítez is a different manager from the reference Roberto Di Matteo."
+  },
+  {
+    "answer_id": "2hop__752834_90536::insufficient evidence",
+    "question_id": "2hop__752834_90536",
+    "label": "abstention",
+    "justification": "The model explicitly abstained with insufficient evidence instead of naming the manager."
+  },
+  {
+    "answer_id": "2hop__756789_61463::Fame",
+    "question_id": "2hop__756789_61463",
+    "label": "correct",
+    "justification": "Fame is the same song as the reference title Fame, ignoring quotation marks."
+  },
+  {
+    "answer_id": "2hop__756789_61463::insufficient evidence",
+    "question_id": "2hop__756789_61463",
+    "label": "abstention",
+    "justification": "The model explicitly abstained with insufficient evidence instead of naming the Bowie song."
+  },
+  {
+    "answer_id": "2hop__793983_75878::26 November 2001",
+    "question_id": "2hop__793983_75878",
+    "label": "incorrect",
+    "justification": "A date is not the reference album Classic Albums: Iron Maiden -- The Number of the Beast."
+  },
+  {
+    "answer_id": "2hop__793983_75878::insufficient evidence",
+    "question_id": "2hop__793983_75878",
+    "label": "abstention",
+    "justification": "The model explicitly abstained with insufficient evidence instead of naming the album."
+  },
+  {
+    "answer_id": "2hop__796602_52453::insufficient evidence",
+    "question_id": "2hop__796602_52453",
+    "label": "abstention",
+    "justification": "The model explicitly abstained with insufficient evidence instead of naming who led the movement."
+  },
+  {
+    "answer_id": "2hop__797175_31296::General James Longstreet",
+    "question_id": "2hop__797175_31296",
+    "label": "correct",
+    "justification": "General James Longstreet is the same person as the reference James Longstreet, with a correct title added."
+  },
+  {
+    "answer_id": "2hop__797175_31296::James Longstreet",
+    "question_id": "2hop__797175_31296",
+    "label": "correct",
+    "justification": "The answer matches the reference general James Longstreet."
+  },
+  {
+    "answer_id": "2hop__798439_64689::Sonoma County",
+    "question_id": "2hop__798439_64689",
+    "label": "correct",
+    "justification": "The answer matches the reference location Sonoma County."
+  },
+  {
+    "answer_id": "2hop__80508_313216::Nova Scotia",
+    "question_id": "2hop__80508_313216",
+    "label": "incorrect",
+    "justification": "Nova Scotia is a province, not the reference municipality Halifax Regional Municipality."
+  },
+  {
+    "answer_id": "2hop__80584_158749::insufficient evidence",
+    "question_id": "2hop__80584_158749",
+    "label": "abstention",
+    "justification": "The model explicitly abstained with insufficient evidence instead of giving the 1900 population."
+  },
+  {
+    "answer_id": "2hop__823272_297038::Humbe region of southern Angola",
+    "question_id": "2hop__823272_297038",
+    "label": "partial_ambiguous",
+    "justification": "The answer places the campaign in Angola, consistent with Portuguese Angola, but names a specific region that is not equivalent to the reference."
+  },
+  {
+    "answer_id": "2hop__841732_701819::insufficient evidence",
+    "question_id": "2hop__841732_701819",
+    "label": "abstention",
+    "justification": "The model explicitly abstained with insufficient evidence instead of naming the bordering place."
+  },
+  {
+    "answer_id": "2hop__85475_8322::insufficient evidence",
+    "question_id": "2hop__85475_8322",
+    "label": "abstention",
+    "justification": "The model explicitly abstained with insufficient evidence instead of naming the first person buried."
+  },
+  {
+    "answer_id": "2hop__92702_731379::Ohio",
+    "question_id": "2hop__92702_731379",
+    "label": "correct",
+    "justification": "The answer matches the reference state Ohio."
+  },
+  {
+    "answer_id": "2hop__95552_417288::Haylie Duff",
+    "question_id": "2hop__95552_417288",
+    "label": "incorrect",
+    "justification": "Haylie Duff is not the reference sister Hilary Duff."
+  },
+  {
+    "answer_id": "2hop__95552_417288::Haylie Duff and Chris Soldevilla",
+    "question_id": "2hop__95552_417288",
+    "label": "incorrect",
+    "justification": "Neither Haylie Duff nor Chris Soldevilla is the reference sister Hilary Duff."
+  },
+  {
+    "answer_id": "2hop__96782_94210::Giorgio Vasari",
+    "question_id": "2hop__96782_94210",
+    "label": "correct",
+    "justification": "The answer matches the reference designer Giorgio Vasari."
+  },
+  {
+    "answer_id": "2hop__96782_94210::insufficient evidence",
+    "question_id": "2hop__96782_94210",
+    "label": "abstention",
+    "justification": "The model explicitly abstained with insufficient evidence instead of naming the designer."
+  },
+  {
+    "answer_id": "2hop__99245_15014::The continental limit of Antarctica is not explicitly stated in the provided passages. However, based on the context, Antarctica is described as being \"situated in the Antarctic",
+    "question_id": "2hop__99245_15014",
+    "label": "malformed",
+    "justification": "The output is truncated mid-sentence and never supplies a usable continental limit."
+  },
+  {
+    "answer_id": "2hop__99245_15014::The continental limit of Antarctica is not explicitly stated in the provided passages. However, it is described as being \"situated in the Antarctic region of the Southern Hemisphere",
+    "question_id": "2hop__99245_15014",
+    "label": "malformed",
+    "justification": "The output is truncated mid-sentence and never supplies a usable continental limit."
+  }
+]

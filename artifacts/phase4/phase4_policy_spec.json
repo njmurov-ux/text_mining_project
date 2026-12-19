@@ -1,0 +1,46 @@
+{
+  "primary_policy": "P5",
+  "threshold": 0.5,
+  "threshold_rule": "Intervene if the hop-specific calibrated probability is strictly below 0.5.",
+  "threshold_status": "Predefined pragmatic cutoff. It was not selected by maximizing development accuracy.",
+  "hop1_probability": "Human-augmented S1 probability of the ordinary top-3 BGE context.",
+  "hop2_probability": "S1 probability after the frozen hop-2 intercept adjustment, computed on the ordinary top-3 context of the trajectory chosen at hop 1.",
+  "recovery": {
+    "dense_candidates": 10,
+    "bm25_candidates": 10,
+    "deduplicate_union": true,
+    "reranker": "BAAI/bge-reranker-base",
+    "reranker_revision": "2cfc18c9415c912f9d8155881c133215df768a70",
+    "passages_shown": 3,
+    "max_interventions_per_hop": 1
+  },
+  "termination": {
+    "reader": "reader_v2",
+    "stop_if_bridge_not_valid": true,
+    "bridge_states_that_stop": ["abstention", "malformed"],
+    "abstention_after_sufficient_prediction": "Terminate normally. Do not start a second recovery.",
+    "comma_names_remain_valid": true
+  },
+  "policies": {
+    "P0": "No recovery at either hop. Trajectory R00.",
+    "P1": "Recover every reachable hop. Trajectory R11 when hop 1 produces a valid bridge, otherwise the terminated R10 trajectory.",
+    "P2": "Random recovery matched to P5 expected intervention counts.",
+    "P3": "Adaptive recovery at hop 1 only. Hop 2 uses ordinary retrieval.",
+    "P4": "Ordinary retrieval at hop 1. Adaptive recovery at hop 2.",
+    "P5": "Adaptive recovery independently at each reachable hop."
+  },
+  "random_baseline": {
+    "seed": 20261217,
+    "draws": 2000,
+    "hop1_probability": "P5 hop-1 interventions divided by 100.",
+    "hop2_probability": "P5 hop-2 interventions divided by the expected number of random-policy questions that reach hop 2.",
+    "uses_answers_or_labels": false,
+    "exact_expectation": "Independent Bernoulli decisions. Expected EM and F1 are the probability-weighted mixture of the four cached trajectories."
+  },
+  "calibration_diagnostic": [
+    "raw sufficiency score with cutoff 0.5",
+    "S1 probability without the hop-2 adjustment, cutoff 0.5",
+    "S1 probability with the hop-2 adjustment, cutoff 0.5"
+  ],
+  "held_out_questions_executed": false
+}

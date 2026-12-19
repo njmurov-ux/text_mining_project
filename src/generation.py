@@ -261,6 +261,7 @@ class Reader:
             prompt_text=prompt_text,
             model_id=self.model_id,
             model_revision=self.model_revision,
+            prompt_version=self.prompt_version,
             passages_truncated=truncated_passages,
             extra={
                 "peak_gpu_bytes": peak,

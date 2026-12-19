@@ -1,0 +1,502 @@
+[
+  {
+    "question_id": "2hop__159005_88700",
+    "trajectory": "R11",
+    "same_context_as_ordinary": false,
+    "subquestion": "what spacecraft used the gravitational pull of the planet Jupiter",
+    "passages": [
+      {
+        "title": "Gravity assist",
+        "text": "In orbital mechanics and aerospace engineering, a gravitational slingshot, gravity assist maneuver, or swing - by is the use of the relative movement (e.g. orbit around the Sun) and gravity of a planet or other astronomical object to alter the path and speed of a spacecraft, typically to save propellant and reduce expense. Gravity assistance can be used to accelerate a spacecraft, that is, to increase or decrease its speed or redirect its path. The ``assist ''is provided by the motion of the gravitating body as it pulls on the spacecraft. The gravity assist maneuver was first used in 1959 when the Soviet probe Luna 3 photographed the far side of Earth's Moon and it was used by interplanetary probes from Mariner 10 onwards, including the two Voyager probes' notable flybys of Jupiter and Saturn."
+      },
+      {
+        "title": "Jupiter",
+        "text": "Since 1973 a number of automated spacecraft have visited Jupiter, most notably the Pioneer 10 space probe, the first spacecraft to get close enough to Jupiter to send back revelations about the properties and phenomena of the Solar System's largest planet. Flights to other planets within the Solar System are accomplished at a cost in energy, which is described by the net change in velocity of the spacecraft, or delta-v. Entering a Hohmann transfer orbit from Earth to Jupiter from low Earth orbit requires a delta-v of 6.3 km/s which is comparable to the 9.7 km/s delta-v needed to reach low Earth orbit. Gravity assists through planetary flybys can be used to reduce the energy required to reach Jupiter, albeit at the cost of a significantly longer flight duration."
+      },
+      {
+        "title": "Jupiter",
+        "text": "Jupiter has been called the Solar System's vacuum cleaner, because of its immense gravity well and location near the inner Solar System. It receives the most frequent comet impacts of the Solar System's planets. It was thought that the planet served to partially shield the inner system from cometary bombardment. However, recent computer simulations suggest that Jupiter does not cause a net decrease in the number of comets that pass through the inner Solar System, as its gravity perturbs their orbits inward roughly as often as it accretes or ejects them. This topic remains controversial among scientists, as some think it draws comets towards Earth from the Kuiper belt while others think that Jupiter protects Earth from the alleged Oort cloud. Jupiter experiences about 200 times more asteroid and comet impacts than Earth.A 1997 survey of early astronomical records and drawings suggested that a certain dark surface feature discovered by astronomer Giovanni Cassini in 1690 may have been an impact scar. The survey initially produced eight more candidate sites as potential impact observations that he and others had recorded between 1664 and 1839. It was later determined, however, that these candidate sites had little or no possibility of being the results of the proposed impacts.More recent discoveries include the following:"
+      }
+    ],
+    "passage_ids": [
+      "w025504",
+      "w025522",
+      "w025546"
+    ]
+  },
+  {
+    "question_id": "2hop__129098_83815",
+    "trajectory": "R11",
+    "same_context_as_ordinary": false,
+    "subquestion": "what is the highest point in the state of Ohio",
+    "passages": [
+      {
+        "title": "Campbell Hill (Ohio)",
+        "text": "Campbell Hill is, at 1,550 feet (470 m), the highest point in elevation in the U.S. state of Ohio. Campbell Hill is located within the city of Bellefontaine, 2 miles (3.2 km) northeast of downtown."
+      },
+      {
+        "title": "Ohio Range",
+        "text": "The Ohio Range () is a mountain range in the Transantarctic Mountains of Antarctica. It is about 48\u00a0km (30\u00a0mi) long and 16\u00a0km (10\u00a0mi) wide, extending WSW-ENE from Eldridge Peak to Mirsky Ledge. The range forms the northeast end of the Horlick Mountains and consists primarily of a large snow-topped plateau with steep northern cliffs and several flat-topped ridges and mountains. The highest point is the summit of Mount Schopf (2990 m)."
+      },
+      {
+        "title": "List of U.S. states and territories by elevation",
+        "text": "Which state or territory is ``highest ''and`` lowest'' is determined by the definition of ``high ''and`` low''. For instance, Alaska could be regarded as the highest state because Denali, at 20,310 feet (6,190.5 m), is the highest point in the United States. However, Colorado, with the highest mean elevation of any state as well as the highest low point, could also be considered a candidate for ``highest state ''. Determining which state is`` lowest'' is equally problematic. California contains the Badwater Basin in Death Valley, at 279 feet (85 m) below sea level, the lowest point in the United States; while Florida has the lowest high point, and Delaware has the lowest mean elevation. Florida is also the flattest state, with the smallest difference between its highest and lowest points."
+      }
+    ],
+    "passage_ids": [
+      "w016363",
+      "w078258",
+      "w023800"
+    ]
+  },
+  {
+    "question_id": "2hop__756789_61463",
+    "trajectory": "R11",
+    "same_context_as_ordinary": false,
+    "subquestion": "what song did John Lennon write for david bowie",
+    "passages": [
+      {
+        "title": "Fame (David Bowie song)",
+        "text": "``Fame ''is a song recorded by David Bowie, initially released in 1975. Written by Bowie, Carlos Alomar and John Lennon, it was a hit in North America, becoming Bowie's first number 1 single in the Canadian Singles Chart as well as the U.S. Billboard Hot 100. The song was one of the more successful singles of the year, ranking at number 7 on the Billboard Year - End Hot 100. It was less successful in Europe, reaching number 17 in the UK Singles Chart."
+      },
+      {
+        "title": "Loving the Alien",
+        "text": "\"Loving the Alien\" is a song written and recorded by David Bowie. It was the opening track to his sixteenth studio album \"Tonight\". One of two tracks on the album written solely by Bowie, an edited version of the song was released as a single in May 1985, nine months after the release of lead single \"Blue Jean\" and eight months after the release of the album. \"Loving the Alien\" peaked at No. 19 in the UK Singles Chart. The song explored Bowie's \"intense dislike\" of organized religion. \"Loving the Alien\" inspired the title of Christopher Sandford's 1997 biography of Bowie and the 2018 Bowie box set release, \"Loving The Alien (1983-1988)\"."
+      },
+      {
+        "title": "The Man Who Sold the World",
+        "text": "\"The Man Who Sold the World\" is a song written and performed by David Bowie. It is the title track of his third album, which was released in the US in November 1970 and in the UK in April 1971. The song has been covered by a number of other artists, notably by Lulu, who had a UK No. 3 hit with her version in 1974, and Nirvana, whose 1993 performance of the song for the television program \"MTV Unplugged\" introduced it to a new audience."
+      }
+    ],
+    "passage_ids": [
+      "w024668",
+      "w038006",
+      "w018068"
+    ]
+  },
+  {
+    "question_id": "2hop__136275_240540",
+    "trajectory": "R11",
+    "same_context_as_ordinary": false,
+    "subquestion": "For \"Russell's teapot is named after the philosopher Bertrand Russell.\", identify the following: child.",
+    "passages": [
+      {
+        "title": "Russell's teapot",
+        "text": "Russell's teapot is an analogy, formulated by the philosopher Bertrand Russell (1872\u20131970), to illustrate that the philosophic burden of proof lies upon a person making unfalsifiable claims, rather than shifting the burden of \"disproof\" to others."
+      },
+      {
+        "title": "John Russell, 4th Earl Russell",
+        "text": "John Conrad Russell, 4th Earl Russell (16 November 1921 \u2013 16 December 1987) was the eldest son of the philosopher and mathematician Bertrand Russell (the 3rd Earl) and his second wife, Dora Black. His middle name was a tribute to the writer Joseph Conrad, whom his father had long admired. He was the great-grandson of the 19th century British Whig Prime Minister Lord John Russell. He succeeded to the earldom on the death of his father on 2 February 1970."
+      },
+      {
+        "title": "The Problems of Philosophy",
+        "text": "The Problems of Philosophy is a 1912 book by Bertrand Russell, in which the author attempts to create a brief and accessible guide to the problems of philosophy. Focusing on problems he believes will provoke positive and constructive discussion, Russell concentrates on knowledge rather than metaphysics: If it is uncertain that external objects exist, how can we then have knowledge of them but by probability. There is no reason to doubt the existence of external objects simply because of sense data."
+      }
+    ],
+    "passage_ids": [
+      "w009673",
+      "w025153",
+      "w025134"
+    ]
+  },
+  {
+    "question_id": "2hop__64129_25092",
+    "trajectory": "R11",
+    "same_context_as_ordinary": false,
+    "subquestion": "What is the highest court in Brazil ?",
+    "passages": [
+      {
+        "title": "Supreme court",
+        "text": "In Brazil, the Supreme Federal Tribunal (Supremo Tribunal Federal) is the highest court. It is both the constitutional court and the court of last resort in Brazilian law. It only reviews cases that may be unconstitutional or final habeas corpus pleads for criminal cases. It also judges, in original jurisdiction, cases involving members of congress, senators, ministers of state, members of the high courts and the President and Vice-President of the Republic. The Superior Court of Justice (Tribunal Superior de Justi\u00e7a) reviews State and Federal Circuit courts decisions for civil law and criminal law cases, when dealing with federal law or conflicting rulings. The Superior Labour Tribunal (Tribunal Superior do Trabalho) reviews cases involving labour law. The Superior Electoral Tribunal (Tribunal Superior Eleitoral) is the court of last resort of electoral law, and also oversees general elections. The Superior Military Tribunal (Tribunal Superior Militar) is the highest court in matters of federal military law."
+      },
+      {
+        "title": "Est\u00e1dio S\u00e3o Janu\u00e1rio",
+        "text": "The stadium had a capacity of 24.584 and it was inaugurated on April 21, 1927, with the presence of Washington Lu\u00eds, Brazilian president in that time. The first event held in the stadium was a match between Vasco and Santos, which Santos won. The stadium stands as the biggest private venue in the State of Rio de Janeiro."
+      },
+      {
+        "title": "H\u00e9lio Quaglia Barbosa",
+        "text": "H\u00e9lio Quaglia Barbosa (November 25, 1941 \u2013 February 1, 2008) was a Brazilian who served on the country's Superior Court of Justice, which is Brazil's highest appellate court for non-constitutional issues."
+      }
+    ],
+    "passage_ids": [
+      "w022805",
+      "w027041",
+      "w080969"
+    ]
+  },
+  {
+    "question_id": "2hop__180158_92444",
+    "trajectory": "R11",
+    "same_context_as_ordinary": false,
+    "subquestion": "who sings the rap in baby by Justin Bieber",
+    "passages": [
+      {
+        "title": "Baby (Justin Bieber song)",
+        "text": "The song is predominantly upbeat, featuring Bieber's R&B vocals over a backdrop containing a dance infused beat, full of keyboard and ``disco string ''synths. The song is composed in the key of E \u266d major with Bieber's vocal range spanning from the low - note of G to the high - note of C. According to Jody Rosen of Rolling Stone, the song`` blends winks at Fifties doo - wop with hip - hop chants'', comparing the style and the lyrics ``My first love broke my heart for the first time / And I was like / Baby, baby, baby, ooooh / I thought you'd always be mine ''to fifties ballads like`` Tears on My Pillow'', ``Why Do Fools Fall in Love ''and`` Earth Angel''. Lyrically, Bieber's lines explain his distress over his lost love, and promise to get it back, featured in lines like, ``And I wan na play it cool / But I'm losin 'you... / I'm in pieces / So come and fix me... ''. The chorus features the distinct and repetitive`` baby, baby, baby, ohhhh (nooooo)'' hook. After the second verse, Ludacris comes in with the verse - rap, an anecdote of young love when he was thirteen, as it runs ``When I was 13 / I had my first love / She had me going crazy / Oh, I was star - struck / She woke me up daily / Do n't need no Starbucks... ''."
+      },
+      {
+        "title": "Baby (Justin Bieber song)",
+        "text": "Filming for the music video began during the week of January 25, 2010, in Los Angeles. It was filmed at Universal CityWalk by director Ray Kay, who had previously directed videos for Beyonc\u00e9 Knowles, Lady Gaga, Alexandra Burke, and Cheryl Cole, among others. Ludacris said that the video ``is like a 2010 version of Michael Jackson's`` The Way You Make Me Feel ''.'' Bieber said that the video ``will capture the song's message of trying to woo back a girl. ''In explaining the concept of the video, Bieber said,`` It starts off, I really like this girl, but we did n't (get) along; we could n't be together. Basically I want her back and (I'm) kind of going through the whole thing. I'm chasing her around, trying to get her, and she's kind of playing hard to get, but I'm persistent. I keep going.'' The video premiered exclusively on Vevo on Friday, February 19, 2010. Singer and actress Jasmine Villegas portrays Bieber's love interest in the video. Bieber's friends, Young Money artists Drake and Lil Twist also appeared in the video, along with Tinashe and jerkin 'crew The Rangers."
+      },
+      {
+        "title": "Justin Bieber",
+        "text": "Justin Drew Bieber (/ \u02c8bi\u02d0b\u0259r /; born March 1, 1994) is a Canadian singer, actor and songwriter. After a talent manager discovered him through his YouTube videos covering songs in 2008 and he signed to RBMG, Bieber released his debut EP, My World, in late 2009. It was certified platinum in the U.S. He became the first artist to have seven songs from a debut record chart on the Billboard Hot 100. Bieber released his first full - length studio album, My World 2.0, in 2010. It debuted at or near number one in several countries, was certified triple platinum in the U.S., and contained his single ``Baby ''."
+      }
+    ],
+    "passage_ids": [
+      "w020836",
+      "w029503",
+      "w029315"
+    ]
+  },
+  {
+    "question_id": "2hop__3880_85088",
+    "trajectory": "R11",
+    "same_context_as_ordinary": false,
+    "subquestion": "by what name is the brahmaputra known in Tibet and bangladesh",
+    "passages": [
+      {
+        "title": "Brahmaputra River",
+        "text": "The Brahmaputra (/ \u02ccbr\u0251\u02d0m\u0259\u02c8pu\u02d0tr\u0259 / is one of the major rivers of Asia, a trans - boundary river which flows through China, India and Bangladesh. As such, it is known by various names in the region: Assamese: \u09ac\u09cd\u09f0\u09b9\u09cd\u09ae\u09aa\u09c1\u09a4\u09cd\u09f0 \u09a8\u09a6 ('\u09a8\u09a6' n\u00f4d, masculine form of '\u09a8\u09a6\u09c0' n\u00f4di ``river '') Br\u00f4hm\u00f4putr\u00f4 (b\u0279\u0254\u0266m\u0254put\u0279\u0254); Sanskrit: \u092c\u094d\u0930\u0939\u094d\u092e\u092a\u0941\u0924\u094d\u0930, IAST: Brahmaputra; Tibetan: \u0f61\u0f62 \u0f0b \u0f40\u0fb3\u0f74\u0f44\u0f66 \u0f0b \u0f42\u0f59\u0f44 \u0f0b \u0f54\u0f7c \u0f0b, Wylie: yar klung gtsang po Yarlung Tsangpo; simplified Chinese: \u5e03\u62c9\u9a6c\u666e\u7279\u62c9\u6cb3; traditional Chinese: \u5e03\u62c9\u99ac\u666e\u7279\u62c9\u6cb3; pinyin: B\u00f9l\u0101m\u01cep\u01d4t\u00e8l\u0101 H\u00e9. It is also called Tsangpo - Brahmaputra (when referring to the whole river including the stretch within Tibet). The Manas River, which runs through Bhutan, joins it at Jogighopa, in India. It is the ninth largest river in the world by discharge, and the 15th longest."
+      },
+      {
+        "title": "Ganges Delta",
+        "text": "The Ganges - Brahmaputra Delta (also known as the Brahmaputra Delta, the Sunderbans Delta or the Bengal Delta) is a river delta in the Bengal region of the South Asia, consisting of Bangladesh and the Indian state of West Bengal. It is the world's largest delta and empties into the Bay of Bengal. It is also one of the most fertile regions in the world, thus earning the nickname The Green Delta. The delta stretches from the Hooghly River on the west to the Meghna River on the east. It is approximately 354 km (220 mi) across at the Bay of Bengal. Kolkata in India and Mongla in Bangladesh are the principal seaports of the delta."
+      },
+      {
+        "title": "Tibet",
+        "text": "The Indus and Brahmaputra rivers originate from a lake (Tib: Tso Mapham) in Western Tibet, near Mount Kailash. The mountain is a holy pilgrimage site for both Hindus and Tibetans. The Hindus consider the mountain to be the abode of Lord Shiva. The Tibetan name for Mt. Kailash is Khang Rinpoche. Tibet has numerous high-altitude lakes referred to in Tibetan as tso or co. These include Qinghai Lake, Lake Manasarovar, Namtso, Pangong Tso, Yamdrok Lake, Siling Co, Lhamo La-tso, Lumajangdong Co, Lake Puma Yumco, Lake Paiku, Lake Rakshastal, Dagze Co and Dong Co. The Qinghai Lake (Koko Nor) is the largest lake in the People's Republic of China."
+      }
+    ],
+    "passage_ids": [
+      "w048866",
+      "w032753",
+      "w077869"
+    ]
+  },
+  {
+    "question_id": "2hop__152290_5303",
+    "trajectory": "R11",
+    "same_context_as_ordinary": false,
+    "subquestion": "Who became the CEO of Chameleon Entertainment and RCA Records ?",
+    "passages": [
+      {
+        "title": "Two Eleven",
+        "text": "Two Eleven is the sixth studio album by American recording artist Brandy Norwood. Released on October 12, 2012, it served as the singer's debut release with Chameleon Entertainment and RCA Records after departing from Epic Records soon after releasing her previous album, \"Human\" (2008). The album's title is taken from Norwood's birthday; it is also the day on which her idol and friend, entertainer Whitney Houston died eight months prior to \"Two Eleven\"s release."
+      },
+      {
+        "title": "Sony Music",
+        "text": "Doug Morris, who was head of Warner Music Group, then Universal Music, became chairman and CEO of the company on July 1, 2011. Sony Music underwent a restructuring after Morris' arrival. He was joined by L.A. Reid, who became the chairman and CEO of Epic Records. Under Reid, multiple artists from the Jive half of the former RCA/Jive Label Group moved to Epic. Peter Edge became the new CEO of the RCA Records unit. The RCA Music Group closed down Arista, J Records and Jive Records in October 2011, with the artists from those labels being moved to RCA Records."
+      },
+      {
+        "title": "Happy Days, Sweetheart",
+        "text": "Happy Days, Sweetheart was the 1993 debut and only album for Industrial music dance group Ethyl Meatplow. The album was released on Chameleon Records, distributed by Elektra Entertainment and produced by Barry Adamson. The album received praise by many critics, but did not fare very well commercially."
+      }
+    ],
+    "passage_ids": [
+      "w041706",
+      "w041559",
+      "w010576"
+    ]
+  },
+  {
+    "question_id": "2hop__656795_55584",
+    "trajectory": "R11",
+    "same_context_as_ordinary": false,
+    "subquestion": "what is the name of the speaker of parliament in Ghana",
+    "passages": [
+      {
+        "title": "Peter Ala Adjetey",
+        "text": "Peter Ala Adjetey (11 August 1931 \u2013 15 July 2008) was the Speaker of the Parliament of Ghana from 2001 to 2005."
+      },
+      {
+        "title": "Parliament of Ghana",
+        "text": "Parliament of Ghana 7th Parliament of the 4th Republic Type Type Unicameral Leadership Speaker Aaron Mike Oquaye Since 7 January 2017 Structure Seats 275 Political groups NPP (169) NDC (106) Elections Voting system First - past - the - post Last election 7 December 2016 Meeting place Parliament House Accra, Greater Accra Republic of Ghana Website www.parliament.gh"
+      },
+      {
+        "title": "Kofi Asante Ofori-Atta",
+        "text": "Aaron Eugene Kofi Asante Ofori-Atta, (12 December 1912 \u2013 July 1978) was a politician and also the fourth Speaker of the Parliament of Ghana."
+      }
+    ],
+    "passage_ids": [
+      "w053225",
+      "w053216",
+      "w046796"
+    ]
+  },
+  {
+    "question_id": "2hop__14167_1094",
+    "trajectory": "R11",
+    "same_context_as_ordinary": false,
+    "subquestion": "What was the original price for a replacement battery from Motorola, Umax, and Power Computing ?",
+    "passages": [
+      {
+        "title": "Macintosh",
+        "text": "When Steve Jobs returned to Apple in 1997 following the company's purchase of NeXT, he ordered that the OS that had been previewed as version 7.7 be branded Mac OS 8 (in place of the never-to-appear Copland OS). Since Apple had licensed only System 7 to third parties, this move effectively ended the clone line. The decision caused significant financial losses for companies like Motorola, who produced the StarMax; Umax, who produced the SuperMac; and Power Computing, who offered several lines of Mac clones, including the PowerWave, PowerTower, and PowerTower Pro. These companies had invested substantial resources in creating their own Mac-compatible hardware. Apple bought out Power Computing's license, but allowed Umax to continue selling Mac clones until their license expired, as they had a sizeable presence in the lower-end segment that Apple did not. In September 1997 Apple extended Umax' license allowing them to sell clones with Mac OS 8, the only clone maker to do so, but with the restriction that they only sell low-end systems. Without the higher profit margins of high-end systems, however, Umax judged this would not be profitable and exited the Mac clone market in May 1998, having lost USD$36 million on the program."
+      },
+      {
+        "title": "Macintosh",
+        "text": "Updated Motorola CPUs made a faster machine possible, and in 1987 Apple took advantage of the new Motorola technology and introduced the Macintosh II at $5500, powered by a 16 MHz Motorola 68020 processor. The primary improvement in the Macintosh II was Color QuickDraw in ROM, a color version of the graphics language which was the heart of the machine. Among the many innovations in Color QuickDraw were the ability to handle any display size, any color depth, and multiple monitors. The Macintosh II marked the start of a new direction for the Macintosh, as now for the first time it had an open architecture with several NuBus expansion slots, support for color graphics and external monitors, and a modular design similar to that of the IBM PC. It had an internal hard drive and a power supply with a fan, which was initially fairly loud. One third-party developer sold a device to regulate fan speed based on a heat sensor, but it voided the warranty. Later Macintosh computers had quieter power supplies and hard drives."
+      },
+      {
+        "title": "IPod",
+        "text": "Apple announced a battery replacement program on November 14, 2003, a week before a high publicity stunt and website by the Neistat Brothers. The initial cost was US$99, and it was lowered to US$59 in 2005. One week later, Apple offered an extended iPod warranty for US$59. For the iPod Nano, soldering tools are needed because the battery is soldered onto the main board. Fifth generation iPods have their battery attached to the backplate with adhesive."
+      }
+    ],
+    "passage_ids": [
+      "w055191",
+      "w013728",
+      "w006960"
+    ]
+  },
+  {
+    "question_id": "2hop__131380_555599",
+    "trajectory": "R11",
+    "same_context_as_ordinary": false,
+    "subquestion": "For \"Robinson, Iowa\", identify the following: located in the administrative territorial entity.",
+    "passages": [
+      {
+        "title": "Robinson, Iowa",
+        "text": "Robinson is an unincorporated community in Delaware County, Iowa, United States. It is located at the junction of County Highway D47 and 310th Street, five miles west of Ryan and three miles southeast of Monti, at 42.340037N, -91.578738W."
+      },
+      {
+        "title": "Bogot\u00e1",
+        "text": "Bogot\u00e1 (/ \u02c8bo\u028a\u0261\u0259t\u0251\u02d0 /, / \u02ccb\u0252\u0261\u0259\u02c8t\u0251\u02d0 /, / \u02ccbo\u028a - /; Spanish pronunciation: (bo\u0263o\u02c8ta) (listen)), officially Bogot\u00e1, Distrito Capital, abbreviated Bogot\u00e1, D.C., and formerly known as Santaf\u00e9 de Bogot\u00e1 between 1991 and 2000, is the capital and largest city of Colombia, administered as the Capital District, although often thought of as part of Cundinamarca. Bogot\u00e1 is a territorial entity of the first order, with the same administrative status as the departments of Colombia. It is the political, economic, administrative, industrial, artistic, cultural, and sports center of the country."
+      },
+      {
+        "title": "Minsk Region",
+        "text": "Minsk Region or Minsk Voblas\u0107 or Minsk Oblast (, \"Minskaja vob\u0142as\u0107\" ; , \"Minskaja oblastj\") is one of the regions of Belarus. Its administrative center is Minsk, although it is a separate administrative territorial entity of Belarus. As of 2011, the region's population is 1,411,500."
+      }
+    ],
+    "passage_ids": [
+      "w064052",
+      "w000740",
+      "w084476"
+    ]
+  },
+  {
+    "question_id": "2hop__230279_47336",
+    "trajectory": "R11",
+    "same_context_as_ordinary": false,
+    "subquestion": "who are the two leaders of the opposition in Winnipeg Beach, Manitoba",
+    "passages": [
+      {
+        "title": "Leader of the Opposition (Manitoba)",
+        "text": "Name Party Took Office Left Office William Alexander Macdonald Conservative 1892 1893 John Andrew Davidson Conservative 1893 1894 James Fisher Independent 1894 1896. Rodmond Roblin Conservative 1896 1900 Thomas Greenway Liberal 1900 1904 Charles Mickle Liberal 1904 1906 Charles Mickle Liberal 1908 1909 Tobias Norris Liberal 1910 1915 Albert Prefontaine Conservative 1915 1920 Unknown Conservative 1920 1922 Tobias Norris Liberal 1922 1927 Fawcett Taylor Conservative 1927 1933 William Sanford Evans Conservative 1933 1936 Errick Willis Conservative 1936 1940 Lewis Stubbs Independent 1940 1941 Huntly Ketchen Anti-Coalition Conservative 1941 1943 Seymour Farmer CCF 1943 1947 Edwin Hansford CCF 1948 1950 Errick Willis Progressive Conservative 1950 1954 Dufferin Roblin Progressive Conservative 1954 1958 Douglas Lloyd Campbell Liberal 1958 1961 Gildas Molgat Liberal 1961 1969 Walter Weir Progressive Conservative 1969 1971 Sidney Spivak Progressive Conservative 1971 Donald Craik Progressive Conservative 1976 Sterling Lyon Progressive Conservative 1976 1977 Edward Schreyer NDP 1977 1979 Howard Pawley NDP 1979 1981 Sterling Lyon Progressive Conservative 1981 Gary Filmon Progressive Conservative 1988 Sharon Carstairs Liberal 1988 1990 Gary Doer NDP 1990 1999 Gary Filmon Progressive Conservative 1999 2000 Bonnie Mitchelson Progressive Conservative 2000 2000 Stuart Murray Progressive Conservative 2000 2006 Hugh McFadyen Progressive Conservative 2006 2012 Brian Pallister Progressive Conservative 2012 2016 Flor Marcelino NDP 2016 2017 Wab Kinew NDP 2017 Present"
+      },
+      {
+        "title": "Leon Benoit",
+        "text": "Benoit was a Conservative Party of Canada Member of Parliament in the House of Commons of Canada, representing the riding of Vegreville\u2014Wainwright from 2004 to 2015, Lakeland from 1997 to 2004 and Vegreville from 1993 to 1997. He has also been a member of the Canadian Alliance (2000-2003) and the Reform Party of Canada (1993-2000). Benoit is a former economist and farmer. As an Opposition MP Benoit was the official opposition critic of Public Works and Government Services and of the Canadian Wheat Board, Intergovernmental Affairs, Citizenship and Immigration, and National Defence."
+      },
+      {
+        "title": "Ralph Gonsalves",
+        "text": "Ralph Everard Gonsalves (born 8 August 1946) is a Vincentian politician. He currently serves as the 4th Prime Minister of Saint Vincent and the Grenadines, and leader of the Unity Labour Party (ULP)."
+      }
+    ],
+    "passage_ids": [
+      "w058514",
+      "w093329",
+      "w044965"
+    ]
+  },
+  {
+    "question_id": "2hop__666244_6660",
+    "trajectory": "R11",
+    "same_context_as_ordinary": false,
+    "subquestion": "Where is Catalonia located?",
+    "passages": [
+      {
+        "title": "Spain",
+        "text": "Spain (Spanish: Espa\u00f1a (es\u02c8pa\u0272a) (listen)), officially the Kingdom of Spain (Spanish: Reino de Espa\u00f1a), is a sovereign state located on the Iberian Peninsula in southwestern Europe, with two large archipelagoes, the Balearic Islands in the Mediterranean Sea and the Canary Islands off the North African Atlantic coast, two cities, Ceuta and Melilla, in the North African mainland and several small islands in the Alboran Sea near the Moroccan coast. The country's mainland is bordered to the south and east by the Mediterranean Sea except for a small land boundary with Gibraltar; to the north and northeast by France, Andorra, and the Bay of Biscay; and to the west and northwest by Portugal and the Atlantic Ocean. It is the only European country to have a border with an African country (Morocco) and its African territory accounts for nearly 5% of its population, mostly in the Canary Islands but also in Ceuta and Melilla."
+      },
+      {
+        "title": "Catalan language",
+        "text": "Catalan shares many traits with the other neighboring Romance languages (Italian, Sardinian, Occitan, and Spanish). However, despite being mostly situated in the Iberian Peninsula, Catalan has marked differences with the Ibero-Romance group (Spanish and Portuguese) in terms of pronunciation, grammar, and especially vocabulary; showing instead its closest affinity with Occitan and to a lesser extent Gallo-Romance (French, Franco-Proven\u00e7al, Gallo-Italian)."
+      },
+      {
+        "title": "Catalan language",
+        "text": "Catalan shares many traits with its neighboring Romance languages. However, despite being mostly situated in the Iberian Peninsula, Catalan differs more from Iberian Romance (such as Spanish and Portuguese) in terms of vocabulary, pronunciation, and grammar than from Gallo-Romance (Occitan, French, Gallo-Italic languages, etc.). These similarities are most notable with Occitan."
+      }
+    ],
+    "passage_ids": [
+      "w083490",
+      "w092552",
+      "w034540"
+    ]
+  },
+  {
+    "question_id": "2hop__466197_55630",
+    "trajectory": "R11",
+    "same_context_as_ordinary": false,
+    "subquestion": "what is the salary of the governor of Gulfport\u2013Biloxi, Mississippi",
+    "passages": [
+      {
+        "title": "List of governors of Mississippi",
+        "text": "Governor of Mississippi Arms of the state of Mississippi Incumbent Phil Bryant since January 10, 2012 Style Governor (informal) The Honorable (formal) Status Head of State Head of Government Residence Mississippi Governor's Mansion Term length Four years, renewable once Inaugural holder David Holmes Formation Constitution of Mississippi Succession Every four years, unless reelected Deputy Lieutenant Governor of Mississippi Salary $122,160 (2013)"
+      },
+      {
+        "title": "2019 Mississippi gubernatorial election",
+        "text": "The 2019 Mississippi gubernatorial election will take place on November 5, 2019 to choose the next Governor of Mississippi. Incumbent Republican Governor Phil Bryant is ineligible to run for a third term due to term limits."
+      },
+      {
+        "title": "Economy of Puerto Rico",
+        "text": "In 2010 the median income in Puerto Rico was $19,370, which is just over half that of the poorest state (Mississippi, $37,838) and 37% of the nationwide average ($51,144). According to the Bureau of Labor Statistics of the Department of Labor of the United States, the mean annual salary of residents of Puerto Rico is $27,190, the lowest among U.S. territories continuously surveyed periodically by this institution. Guam has the second lowest mean salary to $31,840, closely followed Mississippi, a state, with $34,770. This spread in mean wages could be explained by a minimum wage law for certain industries that are capped to 70% of the federal minimum wage of $7.25 per hour."
+      }
+    ],
+    "passage_ids": [
+      "w061263",
+      "w061318",
+      "w031333"
+    ]
+  },
+  {
+    "question_id": "2hop__199053_161358",
+    "trajectory": "R11",
+    "same_context_as_ordinary": false,
+    "subquestion": "how many records has Megadeth sold worldwide?",
+    "passages": [
+      {
+        "title": "Megadeth",
+        "text": "Megadeth has sold over 38 million records worldwide, earned platinum certification in the United States for five of its fifteen studio albums, and received twelve Grammy nominations. Megadeth won its first Grammy Award in 2017 for the song \"Dystopia\" in the Best Metal Performance category. The band's mascot, Vic Rattlehead, regularly appears on album artwork and live shows. The group has drawn controversy for its music and lyrics, including album bans and canceled concerts; MTV refused to play two of the band's music videos that the network considered to condone suicide."
+      },
+      {
+        "title": "Rust in Peace",
+        "text": "Rust in Peace is the fourth studio album by American thrash metal band Megadeth, released on September 24, 1990 by Capitol Records. Following the departure of band members Jeff Young and Chuck Behler in 1989, \"Rust in Peace\" was the first album to feature guitarist Marty Friedman and drummer Nick Menza. \"Rust in Peace\" received universal acclaim from fans and critics, and was responsible for bringing Megadeth to the attention of a mainstream metal audience. It has been cited as one of the best thrash metal records of all time by publications such as \"Decibel\" and \"Kerrang!\", and listed as one of the \"1001 Albums You Must Hear Before You Die\". The album was nominated for a Grammy Award for Best Metal Performance at the 33rd Grammy Awards. At the 1991 Foundations Forum, it won a Concrete Foundations Award for Top Radio Album and the singleHangar 18 won Top Radio Cut."
+      },
+      {
+        "title": "The World Needs a Hero",
+        "text": "The World Needs a Hero is the ninth studio album by American thrash metal band Megadeth, released in May 2001 by Sanctuary Records. After the critical and commercial failure of the previous album \"Risk\" (1999), \"The World Needs a Hero\" represented a change back to a heavier musical direction. Subsequently, the album charted at number 16 on the \"Billboard\" 200 upon release."
+      }
+    ],
+    "passage_ids": [
+      "w027473",
+      "w027543",
+      "w027658"
+    ]
+  },
+  {
+    "question_id": "2hop__665127_66282",
+    "trajectory": "R11",
+    "same_context_as_ordinary": false,
+    "subquestion": "British East India Company founded in london during the reign of",
+    "passages": [
+      {
+        "title": "East India Company",
+        "text": "By 1803, at the height of its rule in India, the British East India company had a private army of about 260,000 -- twice the size of the British Army, with Indian revenues of \u00a313,464,561, and expenses of \u00a314,017,473. The company eventually came to rule large areas of India with its private armies, exercising military power and assuming administrative functions. Company rule in India effectively began in 1757 and lasted until 1858, when, following the Indian Rebellion of 1857, the Government of India Act 1858 led to the British Crown's assuming direct control of the Indian subcontinent in the form of the new British Raj."
+      },
+      {
+        "title": "East India Company",
+        "text": "This time they succeeded, and on 31 December 1600, the Queen granted a Royal Charter to \"George, Earl of Cumberland, and 215 Knights, Aldermen, and Burgesses\" under the name, Governor and Company of Merchants of London trading with the East Indies. For a period of fifteen years the charter awarded the newly formed company a monopoly on trade with all countries east of the Cape of Good Hope and west of the Straits of Magellan. Sir James Lancaster commanded the first East India Company voyage in 1601 and returned in 1603. and in March 1604 Sir Henry Middleton commanded the second voyage. General William Keeling, a captain during the second voyage, led the third voyage from 1607 to 1610."
+      },
+      {
+        "title": "East India Company",
+        "text": "The East India Company (EIC), also known as the Honourable East India Company (HEIC) or the British East India Company and informally as John Company, was an English and later British joint - stock company. It was formed to trade in the Indian Ocean region, initially with Mughal India and the East Indies (Maritime Southeast Asia), and later with Qing China. The company ended up seizing control over large parts of the Indian subcontinent, colonized parts of Southeast Asia, and colonized Hong Kong after a war with Qing China."
+      }
+    ],
+    "passage_ids": [
+      "w004800",
+      "w072765",
+      "w082116"
+    ]
+  },
+  {
+    "question_id": "2hop__642226_492916",
+    "trajectory": "R11",
+    "same_context_as_ordinary": false,
+    "subquestion": "For \"Maria Arredondo\", identify the following: country of citizenship.",
+    "passages": [
+      {
+        "title": "On Christmas Day",
+        "text": "\"On Christmas Day\" is a Christmas single by Norwegian pop singer Maria Arredondo, it was released on November 20, 2006, and soon became a hit single. The single spent 3 weeks on the charts, peak at No.4."
+      },
+      {
+        "title": "Maria Arredondo (album)",
+        "text": "Maria Arredondo is the first album by Norwegian singer Maria Arredondo, released in Norway on March 17, 2003, with a second edition released on June 30, 2003. The album was the most successful album by Arredondo either in critics or sales. It has 12 songs with the second edition and 5 singles were released. One of the singles, \"In Love With An Angel\", a duet with Christian Ingebrigtsen, was nominated for the 2003 Norwegian Grammy Awards as 'Song Of The Year'."
+      },
+      {
+        "title": "In Love with an Angel",
+        "text": "\"In Love with an Angel\" was the third and most famous single released by Maria Arredondo. It was released on February 24, 2003, and came in at number one on the Norwegian Top 20 Singles in its second week."
+      }
+    ],
+    "passage_ids": [
+      "w063777",
+      "w036115",
+      "w063778"
+    ]
+  },
+  {
+    "question_id": "2hop__589629_54210",
+    "trajectory": "R11",
+    "same_context_as_ordinary": false,
+    "subquestion": "what was Finland 's currency before the euro",
+    "passages": [
+      {
+        "title": "Finnish markka",
+        "text": "The Finnish markka (Finnish: Suomen markka, abbreviated mk, Swedish: finsk mark, currency code: FIM) was the currency of Finland from 1860 until 28 February 2002, when it ceased to be legal tender. The markka was replaced by the euro (\u20ac), which had been introduced, in cash form, on 1 January 2002, after a transitional period of three years when the euro was the official currency but only existed as' book money '. The dual circulation period -- when both the Finnish markka and the euro had legal tender status -- ended on 28 February 2002."
+      },
+      {
+        "title": "Greece",
+        "text": "The Greek economy is classified as advanced and high-income. Greece was a founding member of the Organisation for Economic Co-operation and Development (OECD) and the Organization of the Black Sea Economic Cooperation (BSEC). In 1979 the accession of the country in the European Communities and the single market was signed, and the process was completed in 1982. Greece was accepted into the Economic and Monetary Union of the European Union on 19 June 2000, and in January 2001 adopted the Euro as its currency, replacing the Greek drachma at an exchange rate of 340.75 drachma to the Euro. Greece is also a member of the International Monetary Fund and the World Trade Organization, and is ranked 24th on the KOF Globalization Index for 2013."
+      },
+      {
+        "title": "Netherlands",
+        "text": "Amsterdam is the financial and business capital of the Netherlands. The Amsterdam Stock Exchange (AEX), part of Euronext, is the world's oldest stock exchange and is one of Europe's largest bourses. It is situated near Dam Square in the city's centre. As a founding member of the euro, the Netherlands replaced (for accounting purposes) its former currency, the \"gulden\" (guilder), on 1 January 1999, along with 15 other adopters of the euro. Actual euro coins and banknotes followed on 1 January 2002. One euro was equivalent to 2.20371 Dutch guilders. In the Caribbean Netherlands, the United States dollar is used instead of the euro."
+      }
+    ],
+    "passage_ids": [
+      "w064546",
+      "w022552",
+      "w064548"
+    ]
+  },
+  {
+    "question_id": "2hop__146459_42277",
+    "trajectory": "R11",
+    "same_context_as_ordinary": false,
+    "subquestion": "What forest is by Warsaw 's southern border?",
+    "passages": [
+      {
+        "title": "Warsaw",
+        "text": "The flora of the city may be considered very rich in species. The species richness is mainly due to the location of Warsaw within the border region of several big floral regions comprising substantial proportions of close-to-wilderness areas (natural forests, wetlands along the Vistula) as well as arable land, meadows and forests. Bielany Forest, located within the borders of Warsaw, is the remaining part of the Masovian Primeval Forest. Bielany Forest nature reserve is connected with Kampinos Forest. It is home to rich fauna and flora. Within the forest there are three cycling and walking trails. Other big forest area is Kabaty Forest by the southern city border. Warsaw has also two botanic gardens: by the \u0141azienki park (a didactic-research unit of the University of Warsaw) as well as by the Park of Culture and Rest in Powsin (a unit of the Polish Academy of Science)."
+      },
+      {
+        "title": "Warsaw",
+        "text": "Other green spaces in the city include the Botanic Garden and the University Library garden. They have extensive botanical collection of rare domestic and foreign plants, while a palm house in the New Orangery displays plants of subtropics from all over the world. Besides, within the city borders, there are also: Pole Mokotowskie (a big park in the northern Mokot\u00f3w, where was the first horse racetrack and then the airport), Park Ujazdowski (close to the Sejm and John Lennon street), Park of Culture and Rest in Powsin, by the southern city border, Park Skaryszewski by the right Vistula bank, in Praga. The oldest park in Praga, the Praga Park, was established in 1865\u20131871 and designed by Jan Dobrowolski. In 1927 a zoological garden (Ogr\u00f3d Zoologiczny) was established on the park grounds, and in 1952 a bear run, still open today."
+      },
+      {
+        "title": "Canada",
+        "text": "Canada (/ \u02c8k\u00e6n\u0259d\u0259 / (listen); French: (kanad\u0251)) is a country in the northern part of North America. Its ten provinces and three territories extend from the Atlantic to the Pacific and northward into the Arctic Ocean, covering 9.98 million square kilometres (3.85 million square miles), making it the world's second - largest country by total area and the fourth - largest country by land area. Canada's southern border with the United States is the world's longest bi-national land border. The majority of the country has a cold or severely cold winter climate, but southerly areas are warm in summer. Canada is sparsely populated, the majority of its land territory being dominated by forest and tundra and the Rocky Mountains. It is highly urbanized with 82 per cent of the 35.15 million people concentrated in large and medium - sized cities, many near the southern border. Its capital is Ottawa, and its five largest metropolitan areas are Toronto, Montreal, Vancouver, Calgary and Ottawa."
+      }
+    ],
+    "passage_ids": [
+      "w023909",
+      "w049250",
+      "w068385"
+    ]
+  },
+  {
+    "question_id": "2hop__3444_71986",
+    "trajectory": "R11",
+    "same_context_as_ordinary": false,
+    "subquestion": "who won american idol when Jennifer Hudson was on it",
+    "passages": [
+      {
+        "title": "American Idol (season 3)",
+        "text": "The third season of American Idol premiered on Monday, January 19, 2004 and continued until May 26, 2004. The third season was won by Fantasia Barrino, who defeated Diana DeGarmo by an approximate margin of 2% (1.3 million votes); the vote total (65 million votes) was the highest recorded vote total in the show's history until the May 23, 2007, finale of the sixth season. This season also featured Jennifer Hudson, who would subsequently win the 2006 Academy Award for Best Supporting Actress."
+      },
+      {
+        "title": "American Idol",
+        "text": "Much media attention on the season had been focused on the three black singers, Fantasia Barrino, LaToya London, and Jennifer Hudson, dubbed the Three Divas. All three unexpectedly landed on the bottom three on the top seven result show, with Hudson controversially eliminated. Elton John, who was one of the mentors that season, called the results of the votes \"incredibly racist\". The prolonged stays of John Stevens and Jasmine Trias in the finals, despite negative comments from the judges, had aroused resentment, so much so that John Stevens reportedly received a death threat, which he dismissed as a joke 'blown out of proportion'."
+      },
+      {
+        "title": "American Idol (season 3)",
+        "text": "The third season of American Idol premiered on Monday, January 19, 2004 and continued until May 26, 2004. The third season was won by Fantasia Barrino, who defeated Diana DeGarmo by an approximate margin of 2% (1.3 million votes); the vote total (65 million votes) was the highest recorded vote total in the show's history until the May 23, 2007, finale of the sixth season. This season also featured Jennifer Hudson, who would subsequently win the 2006 Academy Award for Best Supporting Actress. This is the last season to be aired in standard definition, with the only exception being the grand finale."
+      }
+    ],
+    "passage_ids": [
+      "w015454",
+      "w079466",
+      "w015765"
+    ]
+  }
+]

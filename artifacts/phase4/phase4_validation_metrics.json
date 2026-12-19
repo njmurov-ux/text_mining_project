@@ -1,0 +1,647 @@
+{
+  "alias_handling": {
+    "reviewed_answers": [
+      {
+        "aliases": [],
+        "exact_match": 0,
+        "generated_answer": "insufficient evidence",
+        "human_semantic": "abstention",
+        "matches_primary_only": 0,
+        "question_id": "2hop__157763_297392",
+        "reference_answer": "Kumasi Metropolitan Assembly",
+        "token_f1": 0.0
+      },
+      {
+        "aliases": [],
+        "exact_match": 1,
+        "generated_answer": "1809",
+        "human_semantic": "correct",
+        "matches_primary_only": 1,
+        "question_id": "2hop__106652_36388",
+        "reference_answer": "1809",
+        "token_f1": 1.0
+      },
+      {
+        "aliases": [],
+        "exact_match": 0,
+        "generated_answer": "insufficient evidence",
+        "human_semantic": "abstention",
+        "matches_primary_only": 0,
+        "question_id": "2hop__414653_90697",
+        "reference_answer": "Jane Aceng",
+        "token_f1": 0.0
+      },
+      {
+        "aliases": [],
+        "exact_match": 0,
+        "generated_answer": "insufficient evidence",
+        "human_semantic": "abstention",
+        "matches_primary_only": 0,
+        "question_id": "2hop__20875_261307",
+        "reference_answer": "Andrew Morton",
+        "token_f1": 0.0
+      },
+      {
+        "aliases": [],
+        "exact_match": 0,
+        "generated_answer": "Voyager 2",
+        "human_semantic": "correct",
+        "matches_primary_only": 0,
+        "question_id": "2hop__159005_88700",
+        "reference_answer": "Voyager probes",
+        "token_f1": 0.5
+      },
+      {
+        "aliases": [],
+        "exact_match": 0,
+        "generated_answer": "insufficient evidence",
+        "human_semantic": "abstention",
+        "matches_primary_only": 0,
+        "question_id": "2hop__104387_58554",
+        "reference_answer": "Annie Walsh",
+        "token_f1": 0.0
+      },
+      {
+        "aliases": [
+          "Iron Maiden"
+        ],
+        "exact_match": 0,
+        "generated_answer": "insufficient evidence",
+        "human_semantic": "abstention",
+        "matches_primary_only": 0,
+        "question_id": "2hop__793983_75878",
+        "reference_answer": "Classic Albums: Iron Maiden -- The Number of the Beast",
+        "token_f1": 0.0
+      },
+      {
+        "aliases": [],
+        "exact_match": 1,
+        "generated_answer": "Jane Aceng",
+        "human_semantic": "correct",
+        "matches_primary_only": 1,
+        "question_id": "2hop__414653_90697",
+        "reference_answer": "Jane Aceng",
+        "token_f1": 1.0
+      },
+      {
+        "aliases": [
+          "NO",
+          "NOR",
+          "no"
+        ],
+        "exact_match": 0,
+        "generated_answer": "insufficient evidence",
+        "human_semantic": "abstention",
+        "matches_primary_only": 0,
+        "question_id": "2hop__642226_492916",
+        "reference_answer": "Norway",
+        "token_f1": 0.0
+      },
+      {
+        "aliases": [],
+        "exact_match": 0,
+        "generated_answer": "Ashanti Region",
+        "human_semantic": "incorrect",
+        "matches_primary_only": 0,
+        "question_id": "2hop__157763_297392",
+        "reference_answer": "Kumasi Metropolitan Assembly",
+        "token_f1": 0.0
+      },
+      {
+        "aliases": [],
+        "exact_match": 1,
+        "generated_answer": "Andrew Morton",
+        "human_semantic": "correct",
+        "matches_primary_only": 1,
+        "question_id": "2hop__20875_261307",
+        "reference_answer": "Andrew Morton",
+        "token_f1": 1.0
+      },
+      {
+        "aliases": [],
+        "exact_match": 0,
+        "generated_answer": "Ruth Ellis",
+        "human_semantic": "incorrect",
+        "matches_primary_only": 0,
+        "question_id": "2hop__104387_58554",
+        "reference_answer": "Annie Walsh",
+        "token_f1": 0.0
+      },
+      {
+        "aliases": [],
+        "exact_match": 0,
+        "generated_answer": "insufficient evidence",
+        "human_semantic": "abstention",
+        "matches_primary_only": 0,
+        "question_id": "2hop__129451_61167",
+        "reference_answer": "October 31, 1864",
+        "token_f1": 0.0
+      },
+      {
+        "aliases": [],
+        "exact_match": 1,
+        "generated_answer": "Fame",
+        "human_semantic": "correct",
+        "matches_primary_only": 1,
+        "question_id": "2hop__756789_61463",
+        "reference_answer": "``Fame ''",
+        "token_f1": 1.0
+      },
+      {
+        "aliases": [],
+        "exact_match": 1,
+        "generated_answer": "1920",
+        "human_semantic": "correct",
+        "matches_primary_only": 1,
+        "question_id": "2hop__115618_120682",
+        "reference_answer": "1920",
+        "token_f1": 1.0
+      },
+      {
+        "aliases": [],
+        "exact_match": 0,
+        "generated_answer": "insufficient evidence",
+        "human_semantic": "abstention",
+        "matches_primary_only": 0,
+        "question_id": "2hop__115618_120682",
+        "reference_answer": "1920",
+        "token_f1": 0.0
+      },
+      {
+        "aliases": [],
+        "exact_match": 1,
+        "generated_answer": "Voyager probes",
+        "human_semantic": "correct",
+        "matches_primary_only": 1,
+        "question_id": "2hop__159005_88700",
+        "reference_answer": "Voyager probes",
+        "token_f1": 1.0
+      },
+      {
+        "aliases": [],
+        "exact_match": 0,
+        "generated_answer": "1848",
+        "human_semantic": "incorrect",
+        "matches_primary_only": 0,
+        "question_id": "2hop__129451_61167",
+        "reference_answer": "October 31, 1864",
+        "token_f1": 0.0
+      },
+      {
+        "aliases": [
+          "NO",
+          "NOR",
+          "no"
+        ],
+        "exact_match": 1,
+        "generated_answer": "Norway",
+        "human_semantic": "correct",
+        "matches_primary_only": 1,
+        "question_id": "2hop__642226_492916",
+        "reference_answer": "Norway",
+        "token_f1": 1.0
+      },
+      {
+        "aliases": [],
+        "exact_match": 0,
+        "generated_answer": "insufficient evidence",
+        "human_semantic": "abstention",
+        "matches_primary_only": 0,
+        "question_id": "2hop__756789_61463",
+        "reference_answer": "``Fame ''",
+        "token_f1": 0.0
+      },
+      {
+        "aliases": [],
+        "exact_match": 0,
+        "generated_answer": "Finland did not join the Russian Empire. The Grand Duchy of Finland was part of the Russian Empire from 1809 to 191",
+        "human_semantic": "incorrect",
+        "matches_primary_only": 0,
+        "question_id": "2hop__106652_36388",
+        "reference_answer": "1809",
+        "token_f1": 0.1
+      },
+      {
+        "aliases": [
+          "Iron Maiden"
+        ],
+        "exact_match": 0,
+        "generated_answer": "26 November 2001",
+        "human_semantic": "incorrect",
+        "matches_primary_only": 0,
+        "question_id": "2hop__793983_75878",
+        "reference_answer": "Classic Albums: Iron Maiden -- The Number of the Beast",
+        "token_f1": 0.0
+      }
+    ],
+    "rule": "Exact match and token F1 use the official answer plus official answer_aliases. A human semantic label of correct does not add an alias.",
+    "stored_policy_em_mismatches": []
+  },
+  "evidence_review": {
+    "agree": 13,
+    "cohens_kappa": 0.41908713692946054,
+    "confusion_provisional_by_human": {
+      "ambiguous": {
+        "ambiguous": 0,
+        "insufficient": 0,
+        "sufficient": 2
+      },
+      "insufficient": {
+        "ambiguous": 2,
+        "insufficient": 6,
+        "sufficient": 1
+      },
+      "sufficient": {
+        "ambiguous": 1,
+        "insufficient": 1,
+        "sufficient": 7
+      }
+    },
+    "disagreements": [
+      {
+        "agrees": false,
+        "equivalent_trajectories": [
+          "R00",
+          "R10"
+        ],
+        "hop": "2",
+        "hop_question": "what is the name of the speaker of parliament in Ghana",
+        "human_confidence": "high",
+        "human_evidence": "ambiguous",
+        "human_justification": "The question presumably asks about the current speaker of parliament but evidence only lists two former ones",
+        "passage_ids": [
+          "w053225",
+          "w046796",
+          "w046795"
+        ],
+        "provisional_evidence": "insufficient",
+        "question_id": "2hop__656795_55584",
+        "review_id": "EC85902",
+        "selection_reason": "hop2_recovered",
+        "trajectory": "R00"
+      },
+      {
+        "agrees": false,
+        "equivalent_trajectories": [
+          "R10",
+          "R11"
+        ],
+        "hop": "1",
+        "hop_question": "What planet was the minimum mass a little bit bigger than?",
+        "human_confidence": "high",
+        "human_evidence": "ambiguous",
+        "human_justification": "The question appears to be malformed",
+        "passage_ids": [
+          "w025574",
+          "w091556",
+          "w025575"
+        ],
+        "provisional_evidence": "sufficient",
+        "question_id": "2hop__159005_88700",
+        "review_id": "E7C5402",
+        "selection_reason": "hop1_recovered",
+        "trajectory": "R10"
+      },
+      {
+        "agrees": false,
+        "equivalent_trajectories": [
+          "R10",
+          "R11"
+        ],
+        "hop": "1",
+        "hop_question": "where was the killing of a sacred deer filmed",
+        "human_confidence": "medium",
+        "human_evidence": "sufficient",
+        "human_justification": "Multiple filming locations listed, although we can deduce that they are all in or around Cincinnatti, OH",
+        "passage_ids": [
+          "w059001",
+          "w058994",
+          "w058990"
+        ],
+        "provisional_evidence": "ambiguous",
+        "question_id": "2hop__92702_731379",
+        "review_id": "EB126C7",
+        "selection_reason": "reordered_label_conflict",
+        "trajectory": "R10"
+      },
+      {
+        "agrees": false,
+        "equivalent_trajectories": [
+          "R01",
+          "R11"
+        ],
+        "hop": "2",
+        "hop_question": "For \"Albuquerque, New Mexico\", identify the following: located in the administrative territorial entity.",
+        "human_confidence": "medium",
+        "human_evidence": "insufficient",
+        "human_justification": "The county in which Albuquerque is located is not listed anywhere",
+        "passage_ids": [
+          "w009792",
+          "w090296",
+          "w027820"
+        ],
+        "provisional_evidence": "sufficient",
+        "question_id": "2hop__144908_351187",
+        "review_id": "E100865",
+        "selection_reason": "hop2_recovered",
+        "trajectory": "R01"
+      },
+      {
+        "agrees": false,
+        "equivalent_trajectories": [
+          "R11"
+        ],
+        "hop": "2",
+        "hop_question": "what spacecraft used the gravitational pull of the planet Jupiter",
+        "human_confidence": "medium",
+        "human_evidence": "sufficient",
+        "human_justification": "Passage_1 lists multiple spacecraft",
+        "passage_ids": [
+          "w025504",
+          "w025522",
+          "w025546"
+        ],
+        "provisional_evidence": "insufficient",
+        "question_id": "2hop__159005_88700",
+        "review_id": "E36E653",
+        "selection_reason": "reordered_label_conflict",
+        "trajectory": "R11"
+      },
+      {
+        "agrees": false,
+        "equivalent_trajectories": [
+          "R10"
+        ],
+        "hop": "2",
+        "hop_question": "what spacecraft used the gravitational pull of the planet Jupiter",
+        "human_confidence": "medium",
+        "human_evidence": "sufficient",
+        "human_justification": "Passage_3 mentions that Mbarara is in Uganda",
+        "passage_ids": [
+          "w025546",
+          "w025522",
+          "w025504"
+        ],
+        "provisional_evidence": "ambiguous",
+        "question_id": "2hop__159005_88700",
+        "review_id": "E062D5D",
+        "selection_reason": "reordered_label_conflict",
+        "trajectory": "R10"
+      },
+      {
+        "agrees": false,
+        "equivalent_trajectories": [
+          "R00",
+          "R01"
+        ],
+        "hop": "1",
+        "hop_question": "What planet was the minimum mass a little bit bigger than?",
+        "human_confidence": "high",
+        "human_evidence": "ambiguous",
+        "human_justification": "The question appears to be malformed",
+        "passage_ids": [
+          "w027394",
+          "w025539",
+          "w025521"
+        ],
+        "provisional_evidence": "insufficient",
+        "question_id": "2hop__159005_88700",
+        "review_id": "EFDA1E0",
+        "selection_reason": "hop1_recovered",
+        "trajectory": "R00"
+      }
+    ],
+    "justification_anomalies": [
+      {
+        "agrees": false,
+        "equivalent_trajectories": [
+          "R10"
+        ],
+        "hop": "2",
+        "hop_question": "what spacecraft used the gravitational pull of the planet Jupiter",
+        "human_confidence": "medium",
+        "human_evidence": "sufficient",
+        "human_justification": "Passage_3 mentions that Mbarara is in Uganda",
+        "passage_ids": [
+          "w025546",
+          "w025522",
+          "w025504"
+        ],
+        "provisional_evidence": "ambiguous",
+        "question_id": "2hop__159005_88700",
+        "review_id": "E062D5D",
+        "selection_reason": "reordered_label_conflict",
+        "trajectory": "R10"
+      }
+    ],
+    "n": 20,
+    "percentage_agreement": 0.65
+  },
+  "held_out_questions_executed": false,
+  "hop1_recovery": {
+    "changed_rows": 6,
+    "extraction_type_failure": {
+      "n": 4,
+      "recovered": 0
+    },
+    "n": 100,
+    "retrieval_failure": {
+      "n": 7,
+      "recovered": 2
+    },
+    "transitions": {
+      "ambiguous_context": 19,
+      "recovered": 2,
+      "retained": 70,
+      "unsuccessful": 9
+    }
+  },
+  "hop2_paired_recovery": {
+    "changed_rows": 2,
+    "extraction_type_failure": {
+      "n": 14,
+      "recovered": 0
+    },
+    "n": 87,
+    "retrieval_failure": {
+      "n": 14,
+      "recovered": 2
+    },
+    "transitions": {
+      "ambiguous_context": 18,
+      "recovered": 2,
+      "regressed": 1,
+      "retained": 41,
+      "unsuccessful": 25
+    }
+  },
+  "model_unchanged": {
+    "hop2_intercept_reestimated": false,
+    "s1_refit": false,
+    "threshold_changed": false
+  },
+  "outdated_first_hop_annotations": [
+    {
+      "provisional_evidence_before": "ambiguous",
+      "provisional_transition": "ambiguous_context",
+      "question_id": "2hop__251426_55948",
+      "validated_evidence_before": "sufficient",
+      "validated_transition": "ambiguous_context"
+    },
+    {
+      "provisional_evidence_before": "ambiguous",
+      "provisional_transition": "ambiguous_context",
+      "question_id": "2hop__752834_90536",
+      "validated_evidence_before": "sufficient",
+      "validated_transition": "ambiguous_context"
+    },
+    {
+      "provisional_evidence_before": "ambiguous",
+      "provisional_transition": "ambiguous_context",
+      "question_id": "2hop__64129_25092",
+      "validated_evidence_before": "sufficient",
+      "validated_transition": "retained"
+    },
+    {
+      "provisional_evidence_before": "ambiguous",
+      "provisional_transition": "ambiguous_context",
+      "question_id": "2hop__180158_92444",
+      "validated_evidence_before": "sufficient",
+      "validated_transition": "ambiguous_context"
+    }
+  ],
+  "p5_effectiveness": {
+    "insufficient_contexts_intervened": 29,
+    "insufficient_contexts_recovered": 5,
+    "interventions_on_sufficient_contexts": 14,
+    "semantic_gains": 5,
+    "semantic_losses": 1
+  },
+  "policy_semantic": {
+    "P0": {
+      "em_failures_semantically_correct": 5,
+      "semantic_accuracy": 0.35,
+      "semantic_counts": {
+        "abstention": 43,
+        "correct": 35,
+        "incorrect": 16,
+        "malformed": 1,
+        "partial_ambiguous": 5
+      }
+    },
+    "P1": {
+      "em_failures_semantically_correct": 4,
+      "semantic_accuracy": 0.37,
+      "semantic_counts": {
+        "abstention": 38,
+        "correct": 37,
+        "incorrect": 19,
+        "malformed": 1,
+        "partial_ambiguous": 5
+      }
+    },
+    "P3": {
+      "em_failures_semantically_correct": 4,
+      "semantic_accuracy": 0.37,
+      "semantic_counts": {
+        "abstention": 42,
+        "correct": 37,
+        "incorrect": 15,
+        "malformed": 1,
+        "partial_ambiguous": 5
+      }
+    },
+    "P4": {
+      "em_failures_semantically_correct": 5,
+      "semantic_accuracy": 0.36,
+      "semantic_counts": {
+        "abstention": 40,
+        "correct": 36,
+        "incorrect": 18,
+        "malformed": 1,
+        "partial_ambiguous": 5
+      }
+    },
+    "P5": {
+      "em_failures_semantically_correct": 4,
+      "semantic_accuracy": 0.39,
+      "semantic_counts": {
+        "abstention": 38,
+        "correct": 39,
+        "incorrect": 17,
+        "malformed": 1,
+        "partial_ambiguous": 5
+      }
+    }
+  },
+  "review_sample_note": "The review sample is enriched with recovery, regression, reordered-label, and P0/P5 semantic-disagreement cases. Agreement is not a representative estimate of annotation reliability.",
+  "semantic_review": {
+    "agree": 20,
+    "cohens_kappa": 0.8654434250764524,
+    "confusion_provisional_by_human": {
+      "abstention": {
+        "abstention": 9,
+        "correct": 0,
+        "incorrect": 0,
+        "malformed": 0,
+        "partial_ambiguous": 0
+      },
+      "correct": {
+        "abstention": 0,
+        "correct": 7,
+        "incorrect": 0,
+        "malformed": 0,
+        "partial_ambiguous": 0
+      },
+      "incorrect": {
+        "abstention": 0,
+        "correct": 0,
+        "incorrect": 4,
+        "malformed": 0,
+        "partial_ambiguous": 0
+      },
+      "malformed": {
+        "abstention": 0,
+        "correct": 0,
+        "incorrect": 1,
+        "malformed": 0,
+        "partial_ambiguous": 0
+      },
+      "partial_ambiguous": {
+        "abstention": 0,
+        "correct": 1,
+        "incorrect": 0,
+        "malformed": 0,
+        "partial_ambiguous": 0
+      }
+    },
+    "disagreements": [
+      {
+        "agrees": false,
+        "generated_answer": "Voyager 2",
+        "human_confidence": "high",
+        "human_justification": "",
+        "human_semantic": "correct",
+        "provisional_semantic": "partial_ambiguous",
+        "question_id": "2hop__159005_88700",
+        "reference_aliases": "",
+        "reference_answer": "Voyager probes",
+        "review_id": "S80730F"
+      },
+      {
+        "agrees": false,
+        "generated_answer": "Finland did not join the Russian Empire. The Grand Duchy of Finland was part of the Russian Empire from 1809 to 191",
+        "human_confidence": "high",
+        "human_justification": "",
+        "human_semantic": "incorrect",
+        "provisional_semantic": "malformed",
+        "question_id": "2hop__106652_36388",
+        "reference_aliases": "",
+        "reference_answer": "1809",
+        "review_id": "S2978B3"
+      }
+    ],
+    "n": 22,
+    "percentage_agreement": 0.9090909090909091
+  }
+}

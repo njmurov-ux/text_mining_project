@@ -1,0 +1,14 @@
+[
+  {
+    "question_id": "2hop__129041_58935",
+    "trajectory": "R11",
+    "label": "sufficient",
+    "justification": "The Auburn\u2013LSU rivalry list shows Auburn's last win in Baton Rouge in 1999, with later Baton Rouge meetings through 2017 won by LSU."
+  },
+  {
+    "question_id": "2hop__607743_160851",
+    "trajectory": "R11",
+    "label": "sufficient",
+    "justification": "The Dominica at the Olympics passage states that Dominica first competed at the Olympic Games in 1996."
+  }
+]

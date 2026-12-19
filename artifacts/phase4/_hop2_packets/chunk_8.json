@@ -1,0 +1,52 @@
+[
+  {
+    "question_id": "2hop__129041_58935",
+    "trajectory": "R11",
+    "same_context_as_ordinary": false,
+    "subquestion": "when is the last time auburn won in Baton Rouge",
+    "passages": [
+      {
+        "title": "2017 SEC Championship Game",
+        "text": "2017 SEC Championship Game Georgia Bulldogs Auburn Tigers (11 -- 1) (10 -- 2) 28 7 Head coach: Kirby Smart Head coach: Gus Malzahn AP Coaches CFP 6 6 6 AP Coaches CFP Total Georgia 0 10 15 28 Auburn 7 0 0 0 7 Date December 2, 2017 Season 2017 Stadium Mercedes - Benz Stadium Location Atlanta, Georgia MVP Roquan Smith Favorite Georgia by 1.5 Referee John McDaid Attendance 76,534 United States TV coverage Network CBS, Westwood One, SEC Radio Announcers Brad Nessler, Gary Danielson and Allie LaForce (CBS) Ryan Radtke, Derek Rackley and Olivia Harlan (Westwood One) Dave Neal, David Archer and David Crane (SEC Radio) SEC Championship Game < 2016 2018 >"
+      },
+      {
+        "title": "Auburn\u2013LSU football rivalry",
+        "text": "No. Date Location Winner Score 28 1993 Baton Rouge, LA Auburn 34 -- 10 29 1994 Auburn, AL # 11 Auburn 30 -- 26 30 1995 Baton Rouge, LA LSU 12 -- 6 31 Auburn, AL # 21 LSU 19 -- 15 32 1997 Baton Rouge, LA # 12 Auburn 31 -- 28 33 1998 Auburn, AL # 7 LSU 31 -- 19 34 1999 Baton Rouge, LA # 24 Auburn 41 -- 7 35 2000 Auburn, AL # 25 Auburn 34 -- 17 36 2001 Baton Rouge, LA LSU 27 -- 14 37 2002 Auburn, AL Auburn 31 -- 7 38 2003 Baton Rouge, LA # 9 LSU 31 -- 7 39 Auburn, AL # 14 Auburn 10 -- 9 40 2005 Baton Rouge, LA # 7 LSU 20 -- 17 41 2006 Auburn, AL # 3 Auburn 7 -- 3 42 2007 Baton Rouge, LA # 5 LSU 30 -- 24 43 2008 Auburn, AL # 6 LSU 26 -- 21 44 2009 Baton Rouge, LA # 10 LSU 31 -- 10 45 Auburn, AL # 5 Auburn 24 -- 17 46 2011 Baton Rouge, LA # 1 LSU 45 -- 10 47 2012 Auburn, AL # 2 LSU 12 -- 10 48 2013 Baton Rouge, LA # 6 LSU 35 -- 21 49 2014 Auburn, AL # 5 Auburn 41 -- 7 50 2015 Baton Rouge, LA # 13 LSU 45 -- 21 51 2016 Auburn, AL Auburn 18 -- 13 52 2017 Baton Rouge, LA LSU 27 -- 23 Series: LSU leads 29 -- 22 -- 1"
+      },
+      {
+        "title": "2018 College Football Playoff National Championship",
+        "text": "The College Football Playoff selection committee chose the semifinalists following the conclusion of the 2017 regular season. Alabama and Georgia advanced to the national championship after winning the semifinal games hosted by the Sugar Bowl and the Rose Bowl, respectively, on January 1, 2018. The championship game was played at Mercedes - Benz Stadium in Atlanta, Georgia on January 8, 2018."
+      }
+    ],
+    "passage_ids": [
+      "w064243",
+      "w030689",
+      "w020995"
+    ]
+  },
+  {
+    "question_id": "2hop__607743_160851",
+    "trajectory": "R11",
+    "same_context_as_ordinary": false,
+    "subquestion": "When did Dominica first compete in Olympic games?",
+    "passages": [
+      {
+        "title": "Dominica at the Olympics",
+        "text": "Dominica first competed at the Olympic Games in 1996, and has participated in each Games since then.  Dominica has yet to win any medals at the Olympic Games."
+      },
+      {
+        "title": "Dominican Republic at the 1964 Summer Olympics",
+        "text": "The Dominican Republic competed in the Summer Olympic Games for the first time at the 1964 Summer Olympics in Tokyo, Japan."
+      },
+      {
+        "title": "North Korea at the Olympics",
+        "text": "North Korea (Democratic People's Republic of Korea) first participated at the Olympic Games in 1964, appearing only in the Winter Olympic Games that year. Eight years later in 1972, the nation first participated at the Summer Olympic Games. Since then, the nation has appeared in every Summer Games, except when North Korea joined the Soviet - led boycott of the 1984 Summer Olympics, and when they boycotted the 1988 Games in Seoul, South Korea."
+      }
+    ],
+    "passage_ids": [
+      "w037495",
+      "w037484",
+      "w041939"
+    ]
+  }
+]

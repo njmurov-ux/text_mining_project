@@ -1,0 +1,212 @@
+[
+  {
+    "answer_id": "2hop__454055_63644::Jennifer Warnes",
+    "question_id": "2hop__454055_63644",
+    "label": "correct",
+    "justification": "The answer matches the reference Jennifer Warnes exactly."
+  },
+  {
+    "answer_id": "2hop__466197_55630::insufficient evidence",
+    "question_id": "2hop__466197_55630",
+    "label": "abstention",
+    "justification": "The model explicitly abstained with insufficient evidence instead of giving the governor's salary."
+  },
+  {
+    "answer_id": "2hop__469671_421384::insufficient evidence",
+    "question_id": "2hop__469671_421384",
+    "label": "abstention",
+    "justification": "The model explicitly abstained with insufficient evidence instead of naming the nearby river."
+  },
+  {
+    "answer_id": "2hop__47356_66008::northern Iowa",
+    "question_id": "2hop__47356_66008",
+    "label": "incorrect",
+    "justification": "Northern Iowa does not match the reference location central Minnesota or its Minnesota aliases."
+  },
+  {
+    "answer_id": "2hop__50509_228553::Billy Joel",
+    "question_id": "2hop__50509_228553",
+    "label": "incorrect",
+    "justification": "Billy Joel is the performer, not the Billy Joel Band that the question asks for."
+  },
+  {
+    "answer_id": "2hop__50509_228553::Richie Cannata",
+    "question_id": "2hop__50509_228553",
+    "label": "incorrect",
+    "justification": "Richie Cannata is a person, not the Billy Joel Band named in the reference."
+  },
+  {
+    "answer_id": "2hop__512525_835542::Kenya",
+    "question_id": "2hop__512525_835542",
+    "label": "correct",
+    "justification": "The answer matches the reference country Kenya."
+  },
+  {
+    "answer_id": "2hop__571268_3983::insufficient evidence",
+    "question_id": "2hop__571268_3983",
+    "label": "abstention",
+    "justification": "The model explicitly abstained with insufficient evidence instead of naming the first leader."
+  },
+  {
+    "answer_id": "2hop__572363_32631::insufficient evidence",
+    "question_id": "2hop__572363_32631",
+    "label": "abstention",
+    "justification": "The model explicitly abstained with insufficient evidence instead of stating what Goring believed would be gained."
+  },
+  {
+    "answer_id": "2hop__589629_54210::Finnish markka",
+    "question_id": "2hop__589629_54210",
+    "label": "correct",
+    "justification": "Finnish markka is the same currency as the reference The Finnish markka."
+  },
+  {
+    "answer_id": "2hop__593564_86395::1 August 1973",
+    "question_id": "2hop__593564_86395",
+    "label": "correct",
+    "justification": "The answer matches the reference date 1 August 1973."
+  },
+  {
+    "answer_id": "2hop__593564_86395::4 July 1995",
+    "question_id": "2hop__593564_86395",
+    "label": "incorrect",
+    "justification": "4 July 1995 is a different date from the reference membership date 1 August 1973."
+  },
+  {
+    "answer_id": "2hop__597832_160837::insufficient evidence",
+    "question_id": "2hop__597832_160837",
+    "label": "abstention",
+    "justification": "The model explicitly abstained with insufficient evidence instead of giving the percentage."
+  },
+  {
+    "answer_id": "2hop__5983_849321::Catherine",
+    "question_id": "2hop__5983_849321",
+    "label": "partial_ambiguous",
+    "justification": "Catherine is only the first name of the reference spouse Catherine Dickens and is underspecified."
+  },
+  {
+    "answer_id": "2hop__5983_849321::Catherine Dickens",
+    "question_id": "2hop__5983_849321",
+    "label": "correct",
+    "justification": "The answer matches the reference spouse Catherine Dickens."
+  },
+  {
+    "answer_id": "2hop__603256_8682::Linda Norris",
+    "question_id": "2hop__603256_8682",
+    "label": "correct",
+    "justification": "The answer matches the reference mayor Linda Norris."
+  },
+  {
+    "answer_id": "2hop__607743_160851::1996",
+    "question_id": "2hop__607743_160851",
+    "label": "correct",
+    "justification": "The answer matches the reference year 1996."
+  },
+  {
+    "answer_id": "2hop__609454_56101::insufficient evidence",
+    "question_id": "2hop__609454_56101",
+    "label": "abstention",
+    "justification": "The model explicitly abstained with insufficient evidence instead of dating the first electric version."
+  },
+  {
+    "answer_id": "2hop__628665_44959::Taylor Swift voiced Audrey in The Lorax (film).",
+    "question_id": "2hop__628665_44959",
+    "label": "correct",
+    "justification": "The sentence identifies Audrey, the reference character, with harmless extra specification."
+  },
+  {
+    "answer_id": "2hop__628665_44959::insufficient evidence",
+    "question_id": "2hop__628665_44959",
+    "label": "abstention",
+    "justification": "The model explicitly abstained with insufficient evidence instead of naming the Lorax role."
+  },
+  {
+    "answer_id": "2hop__635510_565667::insufficient evidence",
+    "question_id": "2hop__635510_565667",
+    "label": "abstention",
+    "justification": "The model explicitly abstained with insufficient evidence instead of naming the bordering district."
+  },
+  {
+    "answer_id": "2hop__64129_25092::The Supreme Federal Tribunal (Supremo Tribunal Federal)",
+    "question_id": "2hop__64129_25092",
+    "label": "correct",
+    "justification": "The answer is the same court as the reference Supreme Federal Tribunal, with only a leading article added."
+  },
+  {
+    "answer_id": "2hop__64129_25092::The Supreme Federal Tribunal (Supremo Tribunal Federal) is the highest court in Brazil.",
+    "question_id": "2hop__64129_25092",
+    "label": "correct",
+    "justification": "The sentence names the reference court and adds correct extra specification that it is Brazil's highest court."
+  },
+  {
+    "answer_id": "2hop__64210_377721::Reprise and Warner Bros. Records",
+    "question_id": "2hop__64210_377721",
+    "label": "incorrect",
+    "justification": "Reprise and Warner Bros. Records do not match the reference label Atco Records."
+  },
+  {
+    "answer_id": "2hop__64210_377721::insufficient evidence",
+    "question_id": "2hop__64210_377721",
+    "label": "abstention",
+    "justification": "The model explicitly abstained with insufficient evidence instead of naming the record label."
+  },
+  {
+    "answer_id": "2hop__642226_492916::Norway",
+    "question_id": "2hop__642226_492916",
+    "label": "correct",
+    "justification": "The answer matches the reference country Norway."
+  },
+  {
+    "answer_id": "2hop__642226_492916::insufficient evidence",
+    "question_id": "2hop__642226_492916",
+    "label": "abstention",
+    "justification": "The model explicitly abstained with insufficient evidence instead of naming the country of citizenship."
+  },
+  {
+    "answer_id": "2hop__647527_68172::1928",
+    "question_id": "2hop__647527_68172",
+    "label": "correct",
+    "justification": "The answer matches the reference year 1928."
+  },
+  {
+    "answer_id": "2hop__653743_20315::1894",
+    "question_id": "2hop__653743_20315",
+    "label": "correct",
+    "justification": "The answer matches the reference year 1894."
+  },
+  {
+    "answer_id": "2hop__654334_829081::Nashville",
+    "question_id": "2hop__654334_829081",
+    "label": "incorrect",
+    "justification": "Nashville is a city, not the reference county Knox County that the question asks for."
+  },
+  {
+    "answer_id": "2hop__656795_55584::Aaron Mike Oquaye",
+    "question_id": "2hop__656795_55584",
+    "label": "correct",
+    "justification": "The answer matches the reference speaker Aaron Mike Oquaye."
+  },
+  {
+    "answer_id": "2hop__656795_55584::insufficient evidence",
+    "question_id": "2hop__656795_55584",
+    "label": "abstention",
+    "justification": "The model explicitly abstained with insufficient evidence instead of naming the speaker of parliament."
+  },
+  {
+    "answer_id": "2hop__663218_87112::190,884",
+    "question_id": "2hop__663218_87112",
+    "label": "correct",
+    "justification": "The answer matches the reference population 190,884."
+  },
+  {
+    "answer_id": "2hop__663218_87112::insufficient evidence",
+    "question_id": "2hop__663218_87112",
+    "label": "abstention",
+    "justification": "The model explicitly abstained with insufficient evidence instead of giving the city population."
+  },
+  {
+    "answer_id": "2hop__665127_66282::Elizabeth I",
+    "question_id": "2hop__665127_66282",
+    "label": "correct",
+    "justification": "Elizabeth I is the same monarch as the reference Queen Elizabeth I."
+  }
+]

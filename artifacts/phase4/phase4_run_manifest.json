@@ -1,0 +1,32 @@
+{
+  "corpus_id": "20e30986060724f3",
+  "dense_revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+  "development_questions": 100,
+  "embedding_cache": "/kaggle/working/cache/phase3_20e30986060724f3.npy",
+  "embedding_seconds": 281.032397589,
+  "gpu_name": "Tesla T4",
+  "held_out_questions_executed": false,
+  "n_unique": 101788,
+  "peak_gpu_bytes": 2751500288,
+  "prompt_version": "reader_v2",
+  "reader_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+  "reranker": {
+    "device": "cpu",
+    "fine_tuned": false,
+    "load_seconds": 14.050541170000088,
+    "max_length": 512,
+    "model_id": "BAAI/bge-reranker-base"
+  },
+  "seconds": 1279.4695374919997,
+  "stats": {
+    "identical_hop2_contexts": 14,
+    "reader_calls": 92,
+    "reader_reused": 84,
+    "reader_seconds": 99.12911954500123,
+    "rerank_calls": 176,
+    "rerank_seconds": 915.7929930189994,
+    "sufficiency_calls": 92,
+    "sufficiency_reused": 84,
+    "sufficiency_seconds": 140.1979966879985
+  }
+}

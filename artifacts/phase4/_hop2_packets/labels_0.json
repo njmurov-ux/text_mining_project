@@ -1,0 +1,124 @@
+[
+  {
+    "question_id": "2hop__713863_65075",
+    "trajectory": "R01",
+    "label": "insufficient",
+    "justification": "The passages cover Hurricane Harvey, Hurricane Irma, and a 2018 Hawaii production shutdown for Hurricane Lane, but none say that Holualoa was hit by a hurricane or when that last happened."
+  },
+  {
+    "question_id": "2hop__251426_55948",
+    "trajectory": "R01",
+    "label": "insufficient",
+    "justification": "The passages mention the 2017 NFL season and Thanksgiving games involving some of the named teams, but they never state when the Patriots, Lions, Bills, Colts, or Virginia Destroyers were 0-5."
+  },
+  {
+    "question_id": "2hop__735172_86395",
+    "trajectory": "R01",
+    "label": "sufficient",
+    "justification": "The Caribbean Community passage lists Guyana with join date 1 August 1973 as one of the four founding members, which answers when Guyana became a CARICOM member."
+  },
+  {
+    "question_id": "2hop__103706_52230",
+    "trajectory": "R01",
+    "label": "insufficient",
+    "justification": "The Mau Mau passage dates a state of emergency to 20 October 1952 and names Nairobi, but no passage names Kenya.",
+    "review_correction": true
+  },
+  {
+    "question_id": "2hop__105143_62561",
+    "trajectory": "R01",
+    "label": "sufficient",
+    "justification": "The Academic term passage says that in South Korea the second term runs until mid-February, which establishes when the school year ends."
+  },
+  {
+    "question_id": "2hop__593564_86395",
+    "trajectory": "R01",
+    "label": "sufficient",
+    "justification": "The Caribbean Community passage lists Guyana with join date 1 August 1973 as one of the four founding members, which answers when Guyana became a CARICOM member."
+  },
+  {
+    "question_id": "2hop__14202_53794",
+    "trajectory": "R01",
+    "label": "sufficient",
+    "justification": "The Motorola StarTAC passage states that the phone was released on January 3, 1996, and that it was the first ever clamshell/flip mobile phone."
+  },
+  {
+    "question_id": "2hop__129451_61167",
+    "trajectory": "R01",
+    "label": "sufficient",
+    "justification": "The History of Nevada passage states that Nevada's area was acquired as part of the Mexican Cession in 1848 after the Treaty of Guadalupe-Hidalgo."
+  },
+  {
+    "question_id": "2hop__20858_20779",
+    "trajectory": "R01",
+    "label": "sufficient",
+    "justification": "The first Madonna passage states that her relationship with Carlos Leon ended in May 1997."
+  },
+  {
+    "question_id": "2hop__72949_62561",
+    "trajectory": "R01",
+    "label": "sufficient",
+    "justification": "The Academic term passage states that in South Korea the second term runs until mid-February, which Phase 3b treated as answering the Korea school-year question.",
+    "review_correction": true
+  },
+  {
+    "question_id": "2hop__323991_47102",
+    "trajectory": "R01",
+    "label": "insufficient",
+    "justification": "The passages mention Black Hills National Forest and give Elk Point's population, but they do not state a population for De Smet or for Black Hills National Forest."
+  },
+  {
+    "question_id": "2hop__415111_47465",
+    "trajectory": "R01",
+    "label": "sufficient",
+    "justification": "The Kansas's congressional districts passage states that Kansas is currently divided into 4 congressional districts."
+  },
+  {
+    "question_id": "2hop__677070_87112",
+    "trajectory": "R01",
+    "label": "sufficient",
+    "justification": "The Salt Lake City passage states that the city had an estimated population of 190,884 in 2014, distinct from the separately labeled metro and combined-statistical-area figures."
+  },
+  {
+    "question_id": "2hop__597832_160837",
+    "trajectory": "R01",
+    "label": "ambiguous",
+    "justification": "The question 'What percentage was Venezuela?' does not identify which percentage is requested, and the passages give several unrelated figures such as agriculture's 3% of GDP and 30.5% of the 1993 presidential vote."
+  },
+  {
+    "question_id": "2hop__663218_87112",
+    "trajectory": "R01",
+    "label": "sufficient",
+    "justification": "The Salt Lake City passage states that the city had an estimated population of 190,884 in 2014, distinct from the separately labeled metro and combined-statistical-area figures."
+  },
+  {
+    "question_id": "2hop__64210_377721",
+    "trajectory": "R01",
+    "label": "insufficient",
+    "justification": "The passages describe Clapton's career and say one 1996 single was recorded for Reprise and Warner Bros. Records, but they do not establish Eric Clapton's record label."
+  },
+  {
+    "question_id": "2hop__95552_417288",
+    "trajectory": "R01",
+    "label": "ambiguous",
+    "justification": "The question names both Haylie Duff and Chris Soldevilla and does not identify whose sibling is requested; only Haylie's sister Hilary Duff is mentioned."
+  },
+  {
+    "question_id": "2hop__189261_178527",
+    "trajectory": "R01",
+    "label": "insufficient",
+    "justification": "The passages discuss Madison's city borders and the borders of Namibia and Amman Governorate, but they do not say which places Wisconsin shares a border with."
+  },
+  {
+    "question_id": "2hop__654334_829081",
+    "trajectory": "R01",
+    "label": "sufficient",
+    "justification": "The first Tennessee passage states that Knoxville, Kingston, and Murfreesboro have all served as state capitals in the past, establishing that Knoxville was a capital of Tennessee."
+  },
+  {
+    "question_id": "2hop__752834_90536",
+    "trajectory": "R01",
+    "label": "sufficient",
+    "justification": "The List of Chelsea F.C. managers passage credits Roberto Di Matteo with the 2012 UEFA Champions League, identifying the manager when Chelsea won that competition."
+  }
+]

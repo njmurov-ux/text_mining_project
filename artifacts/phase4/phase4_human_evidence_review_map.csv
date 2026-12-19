@@ -1,0 +1,21 @@
+review_id,question_id,hop,selection_reason,context_role,trajectory,equivalent_trajectories,passage_ids,hop_question
+E39CD2A,2hop__756789_61463,2,hop2_recovered,recovered,R01,R01 R11,w024668 w038006 w018068,what song did John Lennon write for david bowie
+EC85902,2hop__656795_55584,2,hop2_recovered,ordinary,R00,R00 R10,w053225 w046796 w046795,what is the name of the speaker of parliament in Ghana
+EE6D602,2hop__665127_66282,2,hop2_regressed,ordinary,R00,R00 R10,w069202 w004918 w035000,British East India Company founded in london during the reign of
+E023978,2hop__157763_297392,2,hop2_recovered,recovered,R01,R01 R11,w000740 w008883 w084476,"For ""Kumasi"", identify the following: located in the administrative territorial entity."
+E80730F,2hop__656795_55584,2,hop2_recovered,recovered,R01,R01 R11,w053225 w053216 w046796,what is the name of the speaker of parliament in Ghana
+E7C5402,2hop__159005_88700,1,hop1_recovered,recovered,R10,R10 R11,w025574 w091556 w025575,What planet was the minimum mass a little bit bigger than?
+E61BE1E,2hop__92702_731379,1,reordered_label_conflict,ordinary,R00,R00 R01,w058994 w059001 w058990,where was the killing of a sacred deer filmed
+E5EB4FE,2hop__665127_66282,2,hop2_regressed,recovered,R01,R01 R11,w004800 w072765 w082116,British East India Company founded in london during the reign of
+EB126C7,2hop__92702_731379,1,reordered_label_conflict,recovered,R10,R10 R11,w059001 w058994 w058990,where was the killing of a sacred deer filmed
+E33636D,2hop__20875_261307,1,hop1_recovered,recovered,R10,R10 R11,w052329 w018765 w011049,Who grew up listening to David Bowie?
+E7B8ACD,2hop__414653_90697,1,hop1_recovered,ordinary,R00,R00 R01,w066877 w043470 w055346,"For ""Mbarara"", identify the following: country."
+E100865,2hop__144908_351187,2,hop2_recovered,recovered,R01,R01 R11,w009792 w090296 w027820,"For ""Albuquerque, New Mexico"", identify the following: located in the administrative territorial entity."
+E36E653,2hop__159005_88700,2,reordered_label_conflict,recovered,R11,R11,w025504 w025522 w025546,what spacecraft used the gravitational pull of the planet Jupiter
+EE61F46,2hop__756789_61463,2,hop2_recovered,ordinary,R00,R00 R10,w043625 w043622 w020717,what song did John Lennon write for david bowie
+E7A5C02,2hop__20875_261307,1,hop1_recovered,ordinary,R00,R00 R01,w038937 w011049 w043636,Who grew up listening to David Bowie?
+E2A1BC5,2hop__414653_90697,1,hop1_recovered,recovered,R10,R10 R11,w100228 w055975 w043463,"For ""Mbarara"", identify the following: country."
+E993D40,2hop__157763_297392,2,hop2_recovered,ordinary,R00,R00 R10,w085206 w060082 w060187,"For ""Kumasi"", identify the following: located in the administrative territorial entity."
+ECDE176,2hop__144908_351187,2,hop2_recovered,ordinary,R00,R00 R10,w011604 w011619 w027820,"For ""Albuquerque, New Mexico"", identify the following: located in the administrative territorial entity."
+E062D5D,2hop__159005_88700,2,reordered_label_conflict,ordinary,R10,R10,w025546 w025522 w025504,what spacecraft used the gravitational pull of the planet Jupiter
+EFDA1E0,2hop__159005_88700,1,hop1_recovered,ordinary,R00,R00 R01,w027394 w025539 w025521,What planet was the minimum mass a little bit bigger than?

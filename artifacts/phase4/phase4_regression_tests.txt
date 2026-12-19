@@ -1,0 +1,13 @@
+Phase 4 regression tests
+Command: python -m pytest tests/test_phase4.py tests/test_phase3b.py -q
+Result: 8 passed
+Warning: sklearn reported that the least populated class in the Phase 3b S0 fixture has 3 members, fewer than n_splits=5. This warning comes from the existing Phase 3b test and does not change the Phase 4 result.
+
+Covered checks:
+- hop-2 intercept preserves ranking and can lower the probability
+- intervention threshold is strict: 0.49 intervenes, 0.50 does not
+- policy trajectory selection follows the policy's own hop decisions
+- a terminated first hop does not start hop-2 recovery
+- abstentions and truncated outputs are not valid final answers
+- a rendered reader_v2 prompt is not reported as reader_v1
+- existing Phase 3b bridge and calibration checks still pass

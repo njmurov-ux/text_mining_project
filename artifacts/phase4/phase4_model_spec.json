@@ -1,0 +1,92 @@
+{
+  "ambiguous_excluded_from_fit": true,
+  "calibration_hop1": {
+    "auroc": 0.9434042553191488,
+    "brier": 0.06240498477820986,
+    "n": 285,
+    "weighted_within_fold_auroc": 0.9497872340425532
+  },
+  "coefficients": [
+    1.4786597542999123
+  ],
+  "development_hop1": {
+    "auroc": 0.9578252032520325,
+    "average_precision_insufficient": 0.7520713083213084,
+    "baseline_brier": 0.11364544246020054,
+    "brier": 0.05648188836755685,
+    "brier_skill_vs_s0": 0.5029990895821694,
+    "coefficients": [
+      1.4786597542999123
+    ],
+    "intercept": 2.162251704101427,
+    "log_loss": 0.19358911673964022,
+    "lowest_quintile": {
+      "n": 19,
+      "precision_insufficient": 0.5789473684210527,
+      "recall_insufficient": 0.9166666666666666
+    },
+    "n": 94,
+    "n_insufficient": 12,
+    "n_sufficient": 82,
+    "prevalence_sufficient": 0.8723404255319149
+  },
+  "held_out_questions_executed": false,
+  "hop2_delta": -0.9392949771033211,
+  "hop2_probability": "sigmoid(logit(p_hop1_map) + delta_2)",
+  "hop2_recalibration": {
+    "after": {
+      "auroc": 0.8571428571428572,
+      "brier": 0.16817562706649267,
+      "log_loss": 0.5033514457635136,
+      "mean_probability_attempted": 0.619728576387356,
+      "mean_probability_definite": 0.5915492957746479
+    },
+    "before": {
+      "auroc": 0.8571428571428572,
+      "brier": 0.18115496369350534,
+      "log_loss": 0.5591077888679613,
+      "mean_probability_attempted": 0.7342985242325286,
+      "mean_probability_definite": 0.7079596440782523
+    },
+    "delta": -0.9392949771033211,
+    "fit_split": "development",
+    "independent_validation": false,
+    "n_ambiguous": 16,
+    "n_attempted": 87,
+    "n_definite": 71,
+    "n_insufficient": 29,
+    "n_sufficient": 42,
+    "note": "The intercept was estimated on the same definite second-hop development annotations used to report the after-adjustment scores. That improvement is not independent validation. The adjustment is monotonic, so AUROC is unchanged.",
+    "prevalence_sufficient": 0.5915492957746479
+  },
+  "intercept": 2.162251704101427,
+  "label_file": "artifacts/phase3b/phase3b_validated_annotations.csv",
+  "labels": "human_augmented_calibration",
+  "model": "S1",
+  "n_calibration_eligible": 285,
+  "n_development_eligible": 94,
+  "predictor": "z = yes_logprob - no_logprob",
+  "probability": "sigmoid(intercept + coefficient * (z - scaler_mean) / scaler_scale)",
+  "regularization": {
+    "C": 0.1,
+    "class_weight": null,
+    "penalty": "l2"
+  },
+  "reproduction_abs_diff": {
+    "coefficient": 0.0,
+    "development_auroc": 0.0,
+    "development_brier": 0.0,
+    "intercept": 0.0,
+    "scaler_mean": 0.0,
+    "scaler_scale": 0.0
+  },
+  "scaler_mean": [
+    16.668859655782132
+  ],
+  "scaler_scale": [
+    13.239036548885128
+  ],
+  "standardization": "calibration_eligible_only",
+  "threshold": 0.5,
+  "train_prevalence": 0.8245614035087719
+}

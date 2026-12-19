@@ -1,0 +1,753 @@
+question_id,trajectory,hop,hop_question,passage_ids,provisional_evidence,human_evidence,validated_evidence,support_recall_at_3,label_source,review_id,human_confidence,human_justification,annotation_status
+2hop__713863_65075,R00,1,"For ""KHWI"", identify the following: located in the administrative territorial entity.",w055734 w048273 w060082,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__713863_65075,R00,2,"when was the last time Holualoa, Hawaii was hit by a hurricane",w055498 w055475 w059480,insufficient,,insufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__713863_65075,R10,1,"For ""KHWI"", identify the following: located in the administrative territorial entity.",w055734 w000740 w084476,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__713863_65075,R10,2,"when was the last time Holualoa, Hawaii was hit by a hurricane",w055498 w055475 w059480,insufficient,,insufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__713863_65075,R01,1,"For ""KHWI"", identify the following: located in the administrative territorial entity.",w055734 w048273 w060082,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__713863_65075,R01,2,"when was the last time Holualoa, Hawaii was hit by a hurricane",w062181 w055475 w094714,insufficient,,insufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__713863_65075,R11,1,"For ""KHWI"", identify the following: located in the administrative territorial entity.",w055734 w000740 w084476,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__713863_65075,R11,2,"when was the last time Holualoa, Hawaii was hit by a hurricane",w062181 w055475 w094714,insufficient,,insufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__251426_55948,R00,1,"For ""Michael Matthews"", identify the following: member of sports team.",w001782 w093271 w055606,sufficient,,sufficient,1.0,phase3b_human_review,,,,human_validated
+2hop__251426_55948,R00,2,"when was the last time the New England Patriots, Detroit Lions, Buffalo Bills, Indianapolis Colts, Virginia Destroyers were 0-5",w012050 w101038 w091363,insufficient,,insufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__251426_55948,R10,1,"For ""Michael Matthews"", identify the following: member of sports team.",w001782 w018459 w088017,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__251426_55948,R10,2,when was the last time the Giants were 0-5,w028363 w001774 w018979,insufficient,,insufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__251426_55948,R01,1,"For ""Michael Matthews"", identify the following: member of sports team.",w001782 w093271 w055606,sufficient,,sufficient,1.0,phase3b_human_review,,,,human_validated
+2hop__251426_55948,R01,2,"when was the last time the New England Patriots, Detroit Lions, Buffalo Bills, Indianapolis Colts, Virginia Destroyers were 0-5",w101038 w065179 w093250,insufficient,,insufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__251426_55948,R11,1,"For ""Michael Matthews"", identify the following: member of sports team.",w001782 w018459 w088017,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__251426_55948,R11,2,when was the last time the Giants were 0-5,w028169 w004171 w028363,insufficient,,insufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__735172_86395,R00,1,"For ""Guyanese dollar"", identify the following: country.",w046738 w081501 w081503,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__735172_86395,R00,2,when did Guyana became a member of caricom,w046632 w046630 w093462,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__735172_86395,R10,1,"For ""Guyanese dollar"", identify the following: country.",w046738 w055890 w094707,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__735172_86395,R10,2,when did Guyana became a member of caricom,w046632 w046630 w093462,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__735172_86395,R01,1,"For ""Guyanese dollar"", identify the following: country.",w046738 w081501 w081503,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__735172_86395,R01,2,when did Guyana became a member of caricom,w046632 w093462 w067186,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__735172_86395,R11,1,"For ""Guyanese dollar"", identify the following: country.",w046738 w055890 w094707,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__735172_86395,R11,2,when did Guyana became a member of caricom,w046632 w093462 w067186,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__103706_52230,R00,1,Where was Abel Kirui from?,w058852 w017202 w082384,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__103706_52230,R00,2,when was state of emergency declared in Kenya,w057447 w018398 w058919,insufficient,,insufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__103706_52230,R10,1,Where was Abel Kirui from?,w058852 w081904 w089063,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__103706_52230,R10,2,when was state of emergency declared in Kenya,w057447 w018398 w058919,insufficient,,insufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__103706_52230,R01,1,Where was Abel Kirui from?,w058852 w017202 w082384,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__103706_52230,R01,2,when was state of emergency declared in Kenya,w018398 w057447 w091440,insufficient,,insufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__103706_52230,R11,1,Where was Abel Kirui from?,w058852 w081904 w089063,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__103706_52230,R11,2,when was state of emergency declared in Kenya,w018398 w057447 w091440,insufficient,,insufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__105143_62561,R00,1,The country for Gyeongju bread was what?,w049530 w032024 w089430,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__105143_62561,R00,2,when does the school year end in South Korea,w012481 w095545 w092733,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__105143_62561,R10,1,The country for Gyeongju bread was what?,w049530 w098997 w089430,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__105143_62561,R10,2,when does the school year end in South Korea,w012481 w095545 w092733,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__105143_62561,R01,1,The country for Gyeongju bread was what?,w049530 w032024 w089430,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__105143_62561,R01,2,when does the school year end in South Korea,w012481 w095545 w049409,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__105143_62561,R11,1,The country for Gyeongju bread was what?,w049530 w098997 w089430,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__105143_62561,R11,2,when does the school year end in South Korea,w012481 w095545 w049409,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__593564_86395,R00,1,"For ""Rappu Falls"", identify the following: country.",w046800 w054875 w027778,sufficient,,sufficient,1.0,phase3b_human_review,,,,human_validated
+2hop__593564_86395,R00,2,when did Guyana became a member of caricom,w046632 w046630 w093462,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__593564_86395,R10,1,"For ""Rappu Falls"", identify the following: country.",w046800 w100228 w027778,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__593564_86395,R10,2,when did Guyana became a member of caricom,w046632 w046630 w093462,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__593564_86395,R01,1,"For ""Rappu Falls"", identify the following: country.",w046800 w054875 w027778,sufficient,,sufficient,1.0,phase3b_human_review,,,,human_validated
+2hop__593564_86395,R01,2,when did Guyana became a member of caricom,w046632 w093462 w067186,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__593564_86395,R11,1,"For ""Rappu Falls"", identify the following: country.",w046800 w100228 w027778,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__593564_86395,R11,2,when did Guyana became a member of caricom,w046632 w093462 w067186,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__14202_53794,R00,1,Whose technology did Apple take advantage of when introducing the Macintosh II?,w013728 w007208 w013726,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__14202_53794,R00,2,when did the first Motorola flip phone come out,w013312 w013301 w012646,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__14202_53794,R10,1,Whose technology did Apple take advantage of when introducing the Macintosh II?,w013728 w007203 w085924,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__14202_53794,R10,2,when did the first Motorola flip phone come out,w013312 w013301 w012646,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__14202_53794,R01,1,Whose technology did Apple take advantage of when introducing the Macintosh II?,w013728 w007208 w013726,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__14202_53794,R01,2,when did the first Motorola flip phone come out,w012646 w013301 w013312,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__14202_53794,R11,1,Whose technology did Apple take advantage of when introducing the Macintosh II?,w013728 w007203 w085924,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__14202_53794,R11,2,when did the first Motorola flip phone come out,w012646 w013301 w013312,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__302269_78714,R00,1,"For ""Agoston Haraszthy"", identify the following: residence.",w065090 w065087 w073629,ambiguous,,ambiguous,1.0,phase3b_human_review,,,,human_validated
+2hop__302269_78714,R10,1,"For ""Agoston Haraszthy"", identify the following: residence.",w065090 w065087 w080824,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__302269_78714,R01,1,"For ""Agoston Haraszthy"", identify the following: residence.",w065090 w065087 w073629,ambiguous,,ambiguous,1.0,phase3b_human_review,,,,human_validated
+2hop__302269_78714,R11,1,"For ""Agoston Haraszthy"", identify the following: residence.",w065090 w065087 w080824,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__129451_61167,R00,1,In which state is Neon Museum located?,w050453 w058320 w027135,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__129451_61167,R00,2,land contained in the current state of Nevada was acquired by the u.s. in,w056928 w027290 w065467,sufficient,,sufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__129451_61167,R10,1,In which state is Neon Museum located?,w050453 w023917 w023915,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__129451_61167,R10,2,land contained in the current state of Nevada was acquired by the u.s. in,w056928 w027290 w065467,sufficient,,sufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__129451_61167,R01,1,In which state is Neon Museum located?,w050453 w058320 w027135,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__129451_61167,R01,2,land contained in the current state of Nevada was acquired by the u.s. in,w027290 w056928 w080106,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__129451_61167,R11,1,In which state is Neon Museum located?,w050453 w023917 w023915,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__129451_61167,R11,2,land contained in the current state of Nevada was acquired by the u.s. in,w027290 w056928 w080106,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__20858_20779,R00,1,Who writes and creates most of her own music?,w052278 w001790 w001715,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__20858_20779,R00,2,When did Madonna 's relationship with Carlos Leon ended?,w007057 w091955 w006472,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__20858_20779,R10,1,Who writes and creates most of her own music?,w052278 w043945 w043768,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__20858_20779,R10,2,When did Madonna 's relationship with Carlos Leon ended?,w007057 w091955 w006472,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__20858_20779,R01,1,Who writes and creates most of her own music?,w052278 w001790 w001715,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__20858_20779,R01,2,When did Madonna 's relationship with Carlos Leon ended?,w007057 w022675 w091955,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__20858_20779,R11,1,Who writes and creates most of her own music?,w052278 w043945 w043768,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__20858_20779,R11,2,When did Madonna 's relationship with Carlos Leon ended?,w007057 w022675 w091955,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__72949_62561,R00,1,which nation is know as land of morning calm,w049689 w100228 w062300,sufficient,,sufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__72949_62561,R00,2,when does the school year end in Korea,w012481 w095545 w092733,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__72949_62561,R10,1,which nation is know as land of morning calm,w049686 w049689 w089430,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__72949_62561,R10,2,when does the school year end in Korea,w012481 w095545 w092733,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__72949_62561,R01,1,which nation is know as land of morning calm,w049689 w100228 w062300,sufficient,,sufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__72949_62561,R01,2,when does the school year end in Korea,w012481 w095545 w049409,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__72949_62561,R11,1,which nation is know as land of morning calm,w049686 w049689 w089430,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__72949_62561,R11,2,when does the school year end in Korea,w012481 w095545 w049409,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__323991_47102,R00,1,"For ""Stratobowl"", identify the following: located in the administrative territorial entity.",w059856 w078364 w043860,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__323991_47102,R00,2,what is the population of desmet Black Hills National Forest,w040360 w059849 w080720,insufficient,,insufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__323991_47102,R10,1,"For ""Stratobowl"", identify the following: located in the administrative territorial entity.",w059856 w000740 w084476,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__323991_47102,R10,2,what is the population of desmet Black Hills National Forest,w040360 w059849 w080720,insufficient,,insufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__323991_47102,R01,1,"For ""Stratobowl"", identify the following: located in the administrative territorial entity.",w059856 w078364 w043860,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__323991_47102,R01,2,what is the population of desmet Black Hills National Forest,w059856 w100381 w059887,insufficient,,insufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__323991_47102,R11,1,"For ""Stratobowl"", identify the following: located in the administrative territorial entity.",w059856 w000740 w084476,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__323991_47102,R11,2,what is the population of desmet Black Hills National Forest,w059856 w100381 w059887,insufficient,,insufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__415111_47465,R00,1,"For ""Elk River"", identify the following: located in the administrative territorial entity.",w065039 w082155 w062390,ambiguous,,ambiguous,1.0,phase3b_human_review,,,,human_validated
+2hop__415111_47465,R00,2,how many congressional districts are there in Kansas,w064745 w064752 w064732,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__415111_47465,R10,1,"For ""Elk River"", identify the following: located in the administrative territorial entity.",w065039 w082155 w009973,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__415111_47465,R10,2,how many congressional districts are there in Kansas,w064745 w064752 w064732,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__415111_47465,R01,1,"For ""Elk River"", identify the following: located in the administrative territorial entity.",w065039 w082155 w062390,ambiguous,,ambiguous,1.0,phase3b_human_review,,,,human_validated
+2hop__415111_47465,R01,2,how many congressional districts are there in Kansas,w064745 w064752 w064793,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__415111_47465,R11,1,"For ""Elk River"", identify the following: located in the administrative territorial entity.",w065039 w082155 w009973,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__415111_47465,R11,2,how many congressional districts are there in Kansas,w064745 w064752 w064793,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__677070_87112,R00,1,"For ""Helaman Ferguson"", identify the following: place of birth.",w052095 w067594 w052732,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__677070_87112,R00,2,"what's the population of Salt Lake City, Utah",w051926 w051819 w080844,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__677070_87112,R10,1,"For ""Helaman Ferguson"", identify the following: place of birth.",w052095 w024448 w052302,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__677070_87112,R10,2,"what's the population of Salt Lake City, Utah",w051926 w051819 w080844,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__677070_87112,R01,1,"For ""Helaman Ferguson"", identify the following: place of birth.",w052095 w067594 w052732,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__677070_87112,R01,2,"what's the population of Salt Lake City, Utah",w051926 w067915 w077446,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__677070_87112,R11,1,"For ""Helaman Ferguson"", identify the following: place of birth.",w052095 w024448 w052302,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__677070_87112,R11,2,"what's the population of Salt Lake City, Utah",w051926 w067915 w077446,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__597832_160837,R00,1,"For ""Bailadores"", identify the following: country.",w057832 w063317 w080698,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__597832_160837,R00,2,What percentage was Venezuela ?,w079023 w071709 w080773,ambiguous,,ambiguous,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__597832_160837,R10,1,"For ""Bailadores"", identify the following: country.",w057832 w063317 w080698,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__597832_160837,R10,2,What percentage was Venezuela ?,w079023 w071709 w080773,ambiguous,,ambiguous,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__597832_160837,R01,1,"For ""Bailadores"", identify the following: country.",w057832 w063317 w080698,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__597832_160837,R01,2,What percentage was Venezuela ?,w082890 w079023 w071709,ambiguous,,ambiguous,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__597832_160837,R11,1,"For ""Bailadores"", identify the following: country.",w057832 w063317 w080698,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__597832_160837,R11,2,What percentage was Venezuela ?,w082890 w079023 w071709,ambiguous,,ambiguous,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__663218_87112,R00,1,"For ""Chris Cannon"", identify the following: place of birth.",w051966 w031058 w093945,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__663218_87112,R00,2,"what's the population of Salt Lake City, Utah",w051926 w051819 w080844,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__663218_87112,R10,1,"For ""Chris Cannon"", identify the following: place of birth.",w051966 w081496 w031058,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__663218_87112,R10,2,"what's the population of Salt Lake City, Utah",w051926 w051819 w080844,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__663218_87112,R01,1,"For ""Chris Cannon"", identify the following: place of birth.",w051966 w031058 w093945,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__663218_87112,R01,2,"what's the population of Salt Lake City, Utah",w051926 w067915 w077446,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__663218_87112,R11,1,"For ""Chris Cannon"", identify the following: place of birth.",w051966 w081496 w031058,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__663218_87112,R11,2,"what's the population of Salt Lake City, Utah",w051926 w067915 w077446,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__64210_377721,R00,1,who played lead guitar on the beatles song while my guitar gently weeps,w031840 w031930 w019069,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__64210_377721,R00,2,"For ""Eric Clapton"", identify the following: record label.",w031588 w031529 w032911,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__64210_377721,R10,1,who played lead guitar on the beatles song while my guitar gently weeps,w031930 w031840 w031931,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__64210_377721,R10,2,"For ""Eric Clapton"", identify the following: record label.",w031588 w031529 w032911,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__64210_377721,R01,1,who played lead guitar on the beatles song while my guitar gently weeps,w031840 w031930 w019069,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__64210_377721,R01,2,"For ""Eric Clapton"", identify the following: record label.",w031529 w060084 w031603,insufficient,,insufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__64210_377721,R11,1,who played lead guitar on the beatles song while my guitar gently weeps,w031930 w031840 w031931,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__64210_377721,R11,2,"For ""Eric Clapton"", identify the following: record label.",w031529 w060084 w031603,insufficient,,insufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__95552_417288,R00,1,Who are the stars of the film The Wedding Pact?,w019525 w019523 w019531,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__95552_417288,R00,2,"For ""Haylie Duff and Chris Soldevilla"", identify the following: sibling.",w019525 w012768 w019471,insufficient,,insufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__95552_417288,R10,1,Who are the stars of the film The Wedding Pact?,w019525 w019549 w033229,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__95552_417288,R10,2,"For ""Haylie Duff and Chris Soldevilla"", identify the following: sibling.",w019525 w012768 w019471,insufficient,,insufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__95552_417288,R01,1,Who are the stars of the film The Wedding Pact?,w019525 w019523 w019531,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__95552_417288,R01,2,"For ""Haylie Duff and Chris Soldevilla"", identify the following: sibling.",w019525 w019471 w019503,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__95552_417288,R11,1,Who are the stars of the film The Wedding Pact?,w019525 w019549 w033229,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__95552_417288,R11,2,"For ""Haylie Duff and Chris Soldevilla"", identify the following: sibling.",w019525 w019471 w019503,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__189261_178527,R00,1,"For ""Greenleaf"", identify the following: located in the administrative territorial entity.",w036644 w036643 w094803,ambiguous,,ambiguous,1.0,phase3b_human_review,,,,human_validated
+2hop__189261_178527,R00,2,"For ""Wisconsin"", identify the following: shares border with.",w005749 w054326 w059553,insufficient,,insufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__189261_178527,R10,1,"For ""Greenleaf"", identify the following: located in the administrative territorial entity.",w000740 w084476 w036641,insufficient,,insufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__189261_178527,R01,1,"For ""Greenleaf"", identify the following: located in the administrative territorial entity.",w036644 w036643 w094803,ambiguous,,ambiguous,1.0,phase3b_human_review,,,,human_validated
+2hop__189261_178527,R01,2,"For ""Wisconsin"", identify the following: shares border with.",w005749 w084089 w081319,insufficient,,insufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__189261_178527,R11,1,"For ""Greenleaf"", identify the following: located in the administrative territorial entity.",w000740 w084476 w036641,insufficient,,insufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__654334_829081,R00,1,"For ""Watson's"", identify the following: headquarters location.",w038241 w043635 w094746,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__654334_829081,R00,2,"For ""Knoxville, Tennessee"", identify the following: capital of.",w076311 w096403 w075247,sufficient,,sufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__654334_829081,R10,1,"For ""Watson's"", identify the following: headquarters location.",w038241 w081194 w084484,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__654334_829081,R10,2,"For ""Knoxville, Tennessee"", identify the following: capital of.",w076311 w096403 w075247,sufficient,,sufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__654334_829081,R01,1,"For ""Watson's"", identify the following: headquarters location.",w038241 w043635 w094746,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__654334_829081,R01,2,"For ""Knoxville, Tennessee"", identify the following: capital of.",w096403 w075247 w100753,sufficient,,sufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__654334_829081,R11,1,"For ""Watson's"", identify the following: headquarters location.",w038241 w081194 w084484,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__654334_829081,R11,2,"For ""Knoxville, Tennessee"", identify the following: capital of.",w096403 w075247 w100753,sufficient,,sufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__752834_90536,R00,1,"For ""Albert Ferrer"", identify the following: member of sports team.",w040058 w051683 w098835,sufficient,,sufficient,1.0,phase3b_human_review,,,,human_validated
+2hop__752834_90536,R00,2,who was manager when Chelsea won champions league,w040012 w040060 w011994,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__752834_90536,R10,1,"For ""Albert Ferrer"", identify the following: member of sports team.",w040058 w009379 w085047,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__752834_90536,R10,2,who was manager when Chelsea won champions league,w040012 w040060 w011994,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__752834_90536,R01,1,"For ""Albert Ferrer"", identify the following: member of sports team.",w040058 w051683 w098835,sufficient,,sufficient,1.0,phase3b_human_review,,,,human_validated
+2hop__752834_90536,R01,2,who was manager when Chelsea won champions league,w011994 w040012 w040060,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__752834_90536,R11,1,"For ""Albert Ferrer"", identify the following: member of sports team.",w040058 w009379 w085047,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__752834_90536,R11,2,who was manager when Chelsea won champions league,w011994 w040012 w040060,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__793983_75878,R00,1,"For ""Dance of Death"", identify the following: performer.",w040828 w072729 w059094,sufficient,,sufficient,1.0,phase3b_human_review,,,,human_validated
+2hop__793983_75878,R00,2,Iron Maiden making of number of the beast,w040675 w040703 w015160,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__793983_75878,R10,1,"For ""Dance of Death"", identify the following: performer.",w072729 w040828 w091750,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__793983_75878,R10,2,Madonna Ciccone making of number of the beast,w040675 w091750 w006472,insufficient,,insufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__793983_75878,R01,1,"For ""Dance of Death"", identify the following: performer.",w040828 w072729 w059094,sufficient,,sufficient,1.0,phase3b_human_review,,,,human_validated
+2hop__793983_75878,R01,2,Iron Maiden making of number of the beast,w040675 w040703 w015160,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__793983_75878,R11,1,"For ""Dance of Death"", identify the following: performer.",w072729 w040828 w091750,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__793983_75878,R11,2,Madonna Ciccone making of number of the beast,w040703 w040675 w015160,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__336142_565667,R00,1,"For ""Wingas"", identify the following: headquarters location.",w047837 w056030 w031413,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__336142_565667,R00,2,"For ""Kassel"", identify the following: shares border with.",w047825 w028022 w059553,insufficient,,insufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__336142_565667,R10,1,"For ""Wingas"", identify the following: headquarters location.",w047837 w081194 w028190,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__336142_565667,R10,2,"For ""Kassel, Germany"", identify the following: shares border with.",w047825 w028022 w028021,insufficient,,insufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__336142_565667,R01,1,"For ""Wingas"", identify the following: headquarters location.",w047837 w056030 w031413,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__336142_565667,R01,2,"For ""Kassel"", identify the following: shares border with.",w084089 w081319 w083855,insufficient,,insufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__336142_565667,R11,1,"For ""Wingas"", identify the following: headquarters location.",w047837 w081194 w028190,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__336142_565667,R11,2,"For ""Kassel, Germany"", identify the following: shares border with.",w083855 w047825 w047837,insufficient,,insufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__80508_313216,R00,1,where is the tv show jesse stone filmed,w046878 w054887 w100596,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__80508_313216,R00,2,"For ""Dean, Nova Scotia"", identify the following: located in the administrative territorial entity.",w054876 w055008 w002553,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__80508_313216,R10,1,where is the tv show jesse stone filmed,w054887 w046878 w054890,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__80508_313216,R10,2,"For ""Dean, Nova Scotia"", identify the following: located in the administrative territorial entity.",w054876 w055008 w002553,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__80508_313216,R01,1,where is the tv show jesse stone filmed,w046878 w054887 w100596,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__80508_313216,R01,2,"For ""Dean, Nova Scotia"", identify the following: located in the administrative territorial entity.",w054876 w054971 w055008,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__80508_313216,R11,1,where is the tv show jesse stone filmed,w054887 w046878 w054890,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__80508_313216,R11,2,"For ""Dean, Nova Scotia"", identify the following: located in the administrative territorial entity.",w054876 w054971 w055008,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__80584_158749,R00,1,where is walnut grove in little house on the prairie,w065413 w065531 w065412,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__80584_158749,R00,2,"What was the population of Walnut Grove, Minnesota by 1900?",w065531 w065412 w065407,insufficient,,insufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__80584_158749,R10,1,where is walnut grove in little house on the prairie,w065413 w065407 w050915,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__80584_158749,R10,2,"What was the population of Redwood County, Minnesota by 1900?",w039287 w065531 w039286,insufficient,,insufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__80584_158749,R01,1,where is walnut grove in little house on the prairie,w065413 w065531 w065412,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__80584_158749,R01,2,"What was the population of Walnut Grove, Minnesota by 1900?",w044427 w065531 w065412,insufficient,,insufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__80584_158749,R11,1,where is walnut grove in little house on the prairie,w065413 w065407 w050915,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__80584_158749,R11,2,"What was the population of Redwood County, Minnesota by 1900?",w044427 w065531 w065412,insufficient,,insufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__104387_58554,R00,1,Which country is Robert Fausset from?,w082948 w030602 w067747,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__104387_58554,R00,2,who was the last woman to be hanged in Ireland,w079108 w070776 w070775,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__104387_58554,R10,1,Which country is Robert Fausset from?,w082948 w062073 w011673,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__104387_58554,R10,2,who was the last woman to be hanged in Ireland,w079108 w070776 w070775,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__104387_58554,R01,1,Which country is Robert Fausset from?,w082948 w030602 w067747,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__104387_58554,R01,2,who was the last woman to be hanged in Ireland,w079108 w070775 w070776,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__104387_58554,R11,1,Which country is Robert Fausset from?,w082948 w062073 w011673,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__104387_58554,R11,2,who was the last woman to be hanged in Ireland,w079108 w070775 w070776,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__512525_835542,R00,1,"For ""William Doherty"", identify the following: place of death.",w058969 w060190 w058968,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__512525_835542,R00,2,"For ""Jericho, Nairobi"", identify the following: country.",w058972 w003901 w044534,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__512525_835542,R10,1,"For ""William Doherty"", identify the following: place of death.",w058969 w003919 w100274,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__512525_835542,R10,2,"For ""Jericho, Nairobi"", identify the following: country.",w058972 w003901 w044534,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__512525_835542,R01,1,"For ""William Doherty"", identify the following: place of death.",w058969 w060190 w058968,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__512525_835542,R01,2,"For ""Jericho, Nairobi"", identify the following: country.",w058972 w083420 w100129,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__512525_835542,R11,1,"For ""William Doherty"", identify the following: place of death.",w058969 w003919 w100274,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__512525_835542,R11,2,"For ""Jericho, Nairobi"", identify the following: country.",w058972 w083420 w100129,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__5983_849321,R00,1,What writer was known to visit both the Cheshire Cheese and the Prospect of Whitby?,w038695 w038702 w009607,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__5983_849321,R00,2,"For ""Charles Dickens"", identify the following: spouse.",w038310 w038329 w038326,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__5983_849321,R10,1,What writer was known to visit both the Cheshire Cheese and the Prospect of Whitby?,w038695 w100274 w008140,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__5983_849321,R10,2,"For ""Charles Dickens"", identify the following: spouse.",w038310 w038329 w038326,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__5983_849321,R01,1,What writer was known to visit both the Cheshire Cheese and the Prospect of Whitby?,w038695 w038702 w009607,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__5983_849321,R01,2,"For ""Charles Dickens"", identify the following: spouse.",w038326 w031002 w025151,sufficient,,sufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__5983_849321,R11,1,What writer was known to visit both the Cheshire Cheese and the Prospect of Whitby?,w038695 w100274 w008140,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__5983_849321,R11,2,"For ""Charles Dickens"", identify the following: spouse.",w038326 w031002 w025151,sufficient,,sufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__131631_599261,R00,1,Which state is Pawnee National Grassland located?,w063146 w091108 w063147,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__131631_599261,R00,2,"For ""Humboldt Peak (Colorado )"", identify the following: part of.",w063022 w063019 w063253,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__131631_599261,R10,1,Which state is Pawnee National Grassland located?,w063146 w009636 w091975,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__131631_599261,R10,2,"For ""Humboldt Peak (Colorado )"", identify the following: part of.",w063022 w063019 w063253,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__131631_599261,R01,1,Which state is Pawnee National Grassland located?,w063146 w091108 w063147,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__131631_599261,R01,2,"For ""Humboldt Peak (Colorado )"", identify the following: part of.",w063022 w042374 w043184,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__131631_599261,R11,1,Which state is Pawnee National Grassland located?,w063146 w009636 w091975,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__131631_599261,R11,2,"For ""Humboldt Peak (Colorado )"", identify the following: part of.",w063022 w042374 w043184,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__178405_748934,R00,1,"For ""Hampton Township"", identify the following: located in the administrative territorial entity.",w045082 w069889 w096654,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__178405_748934,R00,2,"For ""Hopewell, Sussex County, New Jersey , New Jersey"", identify the following: located in the administrative territorial entity.",w045072 w045073 w083993,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__178405_748934,R10,1,"For ""Hampton Township"", identify the following: located in the administrative territorial entity.",w045082 w000740 w084476,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__178405_748934,R10,2,"For ""Hopewell, Sussex County, New Jersey, United States , New Jersey"", identify the following: located in the administrative territorial entity.",w045072 w043844 w083993,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__178405_748934,R01,1,"For ""Hampton Township"", identify the following: located in the administrative territorial entity.",w045082 w069889 w096654,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__178405_748934,R01,2,"For ""Hopewell, Sussex County, New Jersey , New Jersey"", identify the following: located in the administrative territorial entity.",w045072 w083795 w045073,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__178405_748934,R11,1,"For ""Hampton Township"", identify the following: located in the administrative territorial entity.",w045082 w000740 w084476,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__178405_748934,R11,2,"For ""Hopewell, Sussex County, New Jersey, United States , New Jersey"", identify the following: located in the administrative territorial entity.",w045072 w083795 w045071,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__454055_63644,R00,1,"For ""Hymn for My Soul"", identify the following: performer.",w017302 w017304 w017308,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__454055_63644,R00,2,who sang up where we belong with Joe Cocker,w010322 w017216 w017706,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__454055_63644,R10,1,"For ""Hymn for My Soul"", identify the following: performer.",w017302 w017810 w037433,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__454055_63644,R10,2,who sang up where we belong with Joe Cocker,w010322 w017216 w017706,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__454055_63644,R01,1,"For ""Hymn for My Soul"", identify the following: performer.",w017302 w017304 w017308,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__454055_63644,R01,2,who sang up where we belong with Joe Cocker,w017216 w010322 w017302,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__454055_63644,R11,1,"For ""Hymn for My Soul"", identify the following: performer.",w017302 w017810 w037433,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__454055_63644,R11,2,who sang up where we belong with Joe Cocker,w017216 w010322 w017302,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__823272_297038,R00,1,"For ""Rangel"", identify the following: country.",w051084 w093121 w081788,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__823272_297038,R00,2,"For ""German campaign in Angola"", identify the following: location.",w051021 w069006 w051027,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__823272_297038,R10,1,"For ""Rangel"", identify the following: country.",w097832 w051084 w062070,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__823272_297038,R10,2,"For ""German campaign in Angola"", identify the following: location.",w051021 w069006 w051027,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__823272_297038,R01,1,"For ""Rangel"", identify the following: country.",w051084 w093121 w081788,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__823272_297038,R01,2,"For ""German campaign in Angola"", identify the following: location.",w051021 w057544 w051022,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__823272_297038,R11,1,"For ""Rangel"", identify the following: country.",w097832 w051084 w062070,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__823272_297038,R11,2,"For ""German campaign in Angola"", identify the following: location.",w051021 w057544 w051022,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__129597_66008,R00,1,In which state is St. Mark's Episcopal Chapel located?,w065515 w082715 w065513,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__129597_66008,R00,2,where did the dakota tribe live in Minnesota,w050638 w037012 w071529,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__129597_66008,R10,1,In which state is St. Mark's Episcopal Chapel located?,w065515 w036303 w082715,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__129597_66008,R10,2,where did the dakota tribe live in Minnesota,w050638 w037012 w071529,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__129597_66008,R01,1,In which state is St. Mark's Episcopal Chapel located?,w065515 w082715 w065513,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__129597_66008,R01,2,where did the dakota tribe live in Minnesota,w050638 w037012 w071529,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__129597_66008,R11,1,In which state is St. Mark's Episcopal Chapel located?,w065515 w036303 w082715,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__129597_66008,R11,2,where did the dakota tribe live in Minnesota,w050638 w037012 w071529,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__469671_421384,R00,1,"For ""Nguyễn Huy Thiệp"", identify the following: place of birth.",w035503 w042999 w098207,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__469671_421384,R00,2,"For ""Hanoi"", identify the following: located in or next to body of water.",w070563 w028318 w028844,insufficient,,insufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__469671_421384,R10,1,"For ""Nguyễn Huy Thiệp"", identify the following: place of birth.",w035503 w098207 w035669,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__469671_421384,R10,2,"For ""Hanoi"", identify the following: located in or next to body of water.",w070563 w028318 w028844,insufficient,,insufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__469671_421384,R01,1,"For ""Nguyễn Huy Thiệp"", identify the following: place of birth.",w035503 w042999 w098207,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__469671_421384,R01,2,"For ""Hanoi"", identify the following: located in or next to body of water.",w035278 w016968 w028318,insufficient,,insufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__469671_421384,R11,1,"For ""Nguyễn Huy Thiệp"", identify the following: place of birth.",w035503 w098207 w035669,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__469671_421384,R11,2,"For ""Hanoi"", identify the following: located in or next to body of water.",w035278 w016968 w028318,insufficient,,insufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__603256_8682,R00,1,"For ""Adrian Aymes"", identify the following: place of birth.",w055573 w060322 w035923,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__603256_8682,R00,2,Who's the current Mayor of Southampton ?,w044089 w044043 w009780,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__603256_8682,R10,1,"For ""Adrian Aymes"", identify the following: place of birth.",w055573 w060322 w074815,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__603256_8682,R10,2,"Who's the current Mayor of Southampton, England ?",w044089 w044043 w009780,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__603256_8682,R01,1,"For ""Adrian Aymes"", identify the following: place of birth.",w055573 w060322 w035923,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__603256_8682,R01,2,Who's the current Mayor of Southampton ?,w044089 w044091 w009780,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__603256_8682,R11,1,"For ""Adrian Aymes"", identify the following: place of birth.",w055573 w060322 w074815,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__603256_8682,R11,2,"Who's the current Mayor of Southampton, England ?",w044089 w044091 w044130,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__797175_31296,R00,1,"For ""Southern Sociological Society"", identify the following: located in the administrative territorial entity.",w038273 w055580 w028890,insufficient,,insufficient,1.0,phase3b_human_review,,,,human_validated
+2hop__797175_31296,R00,2,"Which Confederate general failed to capture the Union fort at Knoxville, Tennessee ?",w038232 w061288 w000929,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__797175_31296,R10,1,"For ""Southern Sociological Society"", identify the following: located in the administrative territorial entity.",w038273 w084476 w001307,insufficient,,insufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__797175_31296,R10,2,"Which Confederate general failed to capture the Union fort at Knoxville, Tennessee ?",w038232 w061288 w000929,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__797175_31296,R01,1,"For ""Southern Sociological Society"", identify the following: located in the administrative territorial entity.",w038273 w055580 w028890,insufficient,,insufficient,1.0,phase3b_human_review,,,,human_validated
+2hop__797175_31296,R01,2,"Which Confederate general failed to capture the Union fort at Knoxville, Tennessee ?",w038232 w038237 w038224,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__797175_31296,R11,1,"For ""Southern Sociological Society"", identify the following: located in the administrative territorial entity.",w038273 w084476 w001307,insufficient,,insufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__797175_31296,R11,2,"Which Confederate general failed to capture the Union fort at Knoxville, Tennessee ?",w038232 w038237 w038224,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__274688_23198,R00,1,"For ""Nkwerre"", identify the following: country.",w066935 w050754 w089430,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__274688_23198,R00,2,How many states does Nigeria have?,w084472 w067020 w067296,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__274688_23198,R10,1,"For ""Nkwerre"", identify the following: country.",w066935 w049205 w089430,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__274688_23198,R10,2,How many states does Nigeria have?,w084472 w067020 w067296,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__274688_23198,R01,1,"For ""Nkwerre"", identify the following: country.",w066935 w050754 w089430,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__274688_23198,R01,2,How many states does Nigeria have?,w067020 w084472 w067296,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__274688_23198,R11,1,"For ""Nkwerre"", identify the following: country.",w066935 w049205 w089430,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__274688_23198,R11,2,How many states does Nigeria have?,w067020 w084472 w067296,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__609454_56101,R00,1,"For ""Paul D'Amour"", identify the following: instrument.",w018799 w033161 w018792,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__609454_56101,R00,2,when was the first electric Rickenbacker 4001CS made,w070339 w003550 w057952,insufficient,,insufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__609454_56101,R10,1,"For ""Paul D'Amour"", identify the following: instrument.",w018799 w031559 w018792,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__609454_56101,R10,2,when was the first electric Rickenbacker 4001CS made,w070339 w003550 w057952,insufficient,,insufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__609454_56101,R01,1,"For ""Paul D'Amour"", identify the following: instrument.",w018799 w033161 w018792,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__609454_56101,R01,2,when was the first electric Rickenbacker 4001CS made,w018791 w018799 w015708,insufficient,,insufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__609454_56101,R11,1,"For ""Paul D'Amour"", identify the following: instrument.",w018799 w031559 w018792,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__609454_56101,R11,2,when was the first electric Rickenbacker 4001CS made,w018791 w018799 w015708,insufficient,,insufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__33326_81382,R00,1,What territory has been suggested as a new addition to the United States?,w062306 w088856 w081058,ambiguous,,ambiguous,0.0,phase3b_human_review,,,,human_validated
+2hop__33326_81382,R00,2,what was Guam and the Northern Mariana Islands before it was a commonwealth,w099203 w041051 w014957,insufficient,,insufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__33326_81382,R10,1,What territory has been suggested as a new addition to the United States?,w026636 w086690 w051458,insufficient,,insufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__33326_81382,R01,1,What territory has been suggested as a new addition to the United States?,w062306 w088856 w081058,ambiguous,,ambiguous,0.0,phase3b_human_review,,,,human_validated
+2hop__33326_81382,R01,2,what was Guam and the Northern Mariana Islands before it was a commonwealth,w088856 w099203 w096561,insufficient,,insufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__33326_81382,R11,1,What territory has been suggested as a new addition to the United States?,w026636 w086690 w051458,insufficient,,insufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__414653_90697,R00,1,"For ""Mbarara"", identify the following: country.",w066877 w043470 w055346,insufficient,insufficient,insufficient,0.0,human_review,E7B8ACD,high,Mbarara is not mentioned in any of the evidence passages,human_validated
+2hop__414653_90697,R10,1,"For ""Mbarara"", identify the following: country.",w100228 w055975 w043463,sufficient,sufficient,sufficient,1.0,human_review,E2A1BC5,high,Passage_2 mentions that Mbarara is in Uganda,human_validated
+2hop__414653_90697,R10,2,who is the current minister of health in Uganda,w049963 w026451 w056014,insufficient,,insufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__414653_90697,R01,1,"For ""Mbarara"", identify the following: country.",w066877 w043470 w055346,insufficient,insufficient,insufficient,0.0,propagated_identical_context,E7B8ACD,high,Mbarara is not mentioned in any of the evidence passages,human_validated
+2hop__414653_90697,R11,1,"For ""Mbarara"", identify the following: country.",w100228 w055975 w043463,sufficient,sufficient,sufficient,1.0,propagated_identical_context,E2A1BC5,high,Passage_2 mentions that Mbarara is in Uganda,human_validated
+2hop__414653_90697,R11,2,who is the current minister of health in Uganda,w056014 w051278 w026451,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__382303_14960,R00,1,"For ""Leckie Range"", identify the following: continent.",w059316 w034732 w048112,ambiguous,,ambiguous,1.0,phase3b_human_review,,,,human_validated
+2hop__382303_14960,R00,2,What is the size of Antarctica ?,w016404 w016398 w059343,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__382303_14960,R10,1,"For ""Leckie Range"", identify the following: continent.",w059316 w034732 w016404,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__382303_14960,R10,2,What is the size of Antarctica ?,w016404 w016398 w059343,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__382303_14960,R01,1,"For ""Leckie Range"", identify the following: continent.",w059316 w034732 w048112,ambiguous,,ambiguous,1.0,phase3b_human_review,,,,human_validated
+2hop__382303_14960,R01,2,What is the size of Antarctica ?,w016404 w016398 w016836,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__382303_14960,R11,1,"For ""Leckie Range"", identify the following: continent.",w059316 w034732 w016404,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__382303_14960,R11,2,What is the size of Antarctica ?,w016404 w016398 w016836,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__96782_94210,R00,1,What is the name of the place where Portrait of Francesco delle Opere can be found?,w011627 w011621 w010972,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__96782_94210,R00,2,Who was Uffizi Gallery designed by?,w010972 w010995 w002940,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__96782_94210,R10,1,What is the name of the place where Portrait of Francesco delle Opere can be found?,w011627 w068885 w010972,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__96782_94210,R10,2,Who was Uffizi Gallery designed by?,w010972 w010995 w002940,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__96782_94210,R01,1,What is the name of the place where Portrait of Francesco delle Opere can be found?,w011627 w011621 w010972,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__96782_94210,R01,2,Who was Uffizi Gallery designed by?,w010972 w010995 w011452,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__96782_94210,R11,1,What is the name of the place where Portrait of Francesco delle Opere can be found?,w011627 w068885 w010972,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__96782_94210,R11,2,Who was Uffizi Gallery designed by?,w010972 w010995 w011452,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__50509_228553,R00,1,who sang just the way you are first,w042903 w042881 w041596,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__50509_228553,R00,2,"For ""Billy Joel"", identify the following: member of.",w042807 w042872 w019071,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__50509_228553,R10,1,who sang just the way you are first,w042903 w042881 w041596,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__50509_228553,R10,2,"For ""Billy Joel"", identify the following: member of.",w042807 w042872 w019071,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__50509_228553,R01,1,who sang just the way you are first,w042903 w042881 w041596,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__50509_228553,R01,2,"For ""Billy Joel"", identify the following: member of.",w019071 w042807 w043008,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__50509_228553,R11,1,who sang just the way you are first,w042903 w042881 w041596,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__50509_228553,R11,2,"For ""Billy Joel"", identify the following: member of.",w019071 w042807 w043008,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__571268_3983,R00,1,"For ""AS Mabela a Bana"", identify the following: country.",w051460 w037067 w049205,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__571268_3983,R00,2,Who was the first leader of the independent Democratic Republic of Congo ?,w017764 w043297 w088383,insufficient,,insufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__571268_3983,R10,1,"For ""AS Mabela a Bana"", identify the following: country.",w051460 w049205 w066893,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__571268_3983,R10,2,Who was the first leader of the independent Democratic Republic of Congo ?,w017764 w043297 w088383,insufficient,,insufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__571268_3983,R01,1,"For ""AS Mabela a Bana"", identify the following: country.",w051460 w037067 w049205,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__571268_3983,R01,2,Who was the first leader of the independent Democratic Republic of Congo ?,w043297 w051339 w000367,insufficient,,insufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__571268_3983,R11,1,"For ""AS Mabela a Bana"", identify the following: country.",w051460 w049205 w066893,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__571268_3983,R11,2,Who was the first leader of the independent Democratic Republic of Congo ?,w043297 w051339 w000367,insufficient,,insufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__159005_88700,R00,1,What planet was the minimum mass a little bit bigger than?,w027394 w025539 w025521,insufficient,ambiguous,ambiguous,0.0,human_review,EFDA1E0,high,The question appears to be malformed,human_validated
+2hop__159005_88700,R00,2,what spacecraft used the gravitational pull of the planet Uranus,w025504 w025531 w081515,insufficient,,insufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__159005_88700,R10,1,What planet was the minimum mass a little bit bigger than?,w025574 w091556 w025575,sufficient,ambiguous,ambiguous,1.0,human_review,E7C5402,high,The question appears to be malformed,human_validated
+2hop__159005_88700,R10,2,what spacecraft used the gravitational pull of the planet Jupiter,w025546 w025522 w025504,ambiguous,sufficient,sufficient,1.0,human_review,E062D5D,medium,Passage_3 mentions that Mbarara is in Uganda,human_validated
+2hop__159005_88700,R01,1,What planet was the minimum mass a little bit bigger than?,w027394 w025539 w025521,insufficient,ambiguous,ambiguous,0.0,propagated_identical_context,EFDA1E0,high,The question appears to be malformed,human_validated
+2hop__159005_88700,R01,2,what spacecraft used the gravitational pull of the planet Uranus,w025531 w025527 w069837,insufficient,,insufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__159005_88700,R11,1,What planet was the minimum mass a little bit bigger than?,w025574 w091556 w025575,sufficient,ambiguous,ambiguous,1.0,propagated_identical_context,E7C5402,high,The question appears to be malformed,human_validated
+2hop__159005_88700,R11,2,what spacecraft used the gravitational pull of the planet Jupiter,w025504 w025522 w025546,insufficient,sufficient,sufficient,1.0,human_review,E36E653,medium,Passage_1 lists multiple spacecraft,human_validated
+2hop__129098_83815,R00,1,In which state is Bluffton Airport located?,w066572 w091977 w066642,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__129098_83815,R00,2,what is the highest point in the state of Ohio,w016363 w055982 w078258,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__129098_83815,R10,1,In which state is Bluffton Airport located?,w066572 w007693 w044602,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__129098_83815,R10,2,what is the highest point in the state of Ohio,w016363 w055982 w078258,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__129098_83815,R01,1,In which state is Bluffton Airport located?,w066572 w091977 w066642,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__129098_83815,R01,2,what is the highest point in the state of Ohio,w016363 w078258 w023800,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__129098_83815,R11,1,In which state is Bluffton Airport located?,w066572 w007693 w044602,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__129098_83815,R11,2,what is the highest point in the state of Ohio,w016363 w078258 w023800,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__756789_61463,R00,1,"For ""Meat City"", identify the following: performer.",w043766 w046832 w088810,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__756789_61463,R00,2,what song did John Lennon write for david bowie,w043625 w043622 w020717,insufficient,insufficient,insufficient,0.0,human_review,EE61F46,high,John Lennon is not listed,human_validated
+2hop__756789_61463,R10,1,"For ""Meat City"", identify the following: performer.",w043766 w021578 w006472,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__756789_61463,R10,2,what song did John Lennon write for david bowie,w043625 w043622 w020717,insufficient,insufficient,insufficient,0.0,propagated_identical_context,EE61F46,high,John Lennon is not listed,human_validated
+2hop__756789_61463,R01,1,"For ""Meat City"", identify the following: performer.",w043766 w046832 w088810,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__756789_61463,R01,2,what song did John Lennon write for david bowie,w024668 w038006 w018068,sufficient,sufficient,sufficient,1.0,human_review,E39CD2A,high,Passage_1 mentions that Fame was written by John Lennon,human_validated
+2hop__756789_61463,R11,1,"For ""Meat City"", identify the following: performer.",w043766 w021578 w006472,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__756789_61463,R11,2,what song did John Lennon write for david bowie,w024668 w038006 w018068,sufficient,sufficient,sufficient,1.0,propagated_identical_context,E39CD2A,high,Passage_1 mentions that Fame was written by John Lennon,human_validated
+2hop__106197_35376,R00,1,Which was the country for Game pie?,w070024 w045746 w099362,insufficient,,insufficient,1.0,phase3b_human_review,,,,human_validated
+2hop__106197_35376,R10,1,Which was the country for Game pie?,w070024 w089430 w070020,insufficient,,insufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__106197_35376,R01,1,Which was the country for Game pie?,w070024 w045746 w099362,insufficient,,insufficient,1.0,phase3b_human_review,,,,human_validated
+2hop__106197_35376,R11,1,Which was the country for Game pie?,w070024 w089430 w070020,insufficient,,insufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__136275_240540,R00,1,Whom is Russell's teapot named after?,w009673 w025153 w047883,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__136275_240540,R00,2,"For ""Bertrand Russell"", identify the following: child.",w025153 w009673 w025116,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__136275_240540,R10,1,Whom is Russell's teapot named after?,w009673 w025178 w057586,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__136275_240540,R10,2,"For ""Russell's teapot is named after the philosopher Bertrand Russell."", identify the following: child.",w009673 w025153 w025197,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__136275_240540,R01,1,Whom is Russell's teapot named after?,w009673 w025153 w047883,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__136275_240540,R01,2,"For ""Bertrand Russell"", identify the following: child.",w025153 w025116 w025134,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__136275_240540,R11,1,Whom is Russell's teapot named after?,w009673 w025178 w057586,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__136275_240540,R11,2,"For ""Russell's teapot is named after the philosopher Bertrand Russell."", identify the following: child.",w009673 w025153 w025134,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__130689_768304,R00,1,What state is Hazel Green Town Hall located?,w044389 w018734 w065204,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__130689_768304,R00,2,"For ""Enterprise (community), Wisconsin"", identify the following: located in the administrative territorial entity.",w065270 w065271 w056141,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__130689_768304,R10,1,What state is Hazel Green Town Hall located?,w044389 w018734 w065204,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__130689_768304,R10,2,"For ""Enterprise (community), Wisconsin"", identify the following: located in the administrative territorial entity.",w065270 w065271 w056141,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__130689_768304,R01,1,What state is Hazel Green Town Hall located?,w044389 w018734 w065204,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__130689_768304,R01,2,"For ""Enterprise (community), Wisconsin"", identify the following: located in the administrative territorial entity.",w065270 w065271 w056141,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__130689_768304,R11,1,What state is Hazel Green Town Hall located?,w044389 w018734 w065204,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__130689_768304,R11,2,"For ""Enterprise (community), Wisconsin"", identify the following: located in the administrative territorial entity.",w065270 w065271 w056141,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__64129_25092,R00,1,who won the most number of world cups,w019938 w006836 w006834,sufficient,,sufficient,1.0,phase3b_human_review,,,,human_validated
+2hop__64129_25092,R00,2,What is the highest court in Brazil ?,w022805 w080969 w067774,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__64129_25092,R10,1,who won the most number of world cups,w006836 w006834 w006839,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__64129_25092,R10,2,What is the highest court in Brazil ?,w022805 w080969 w067774,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__64129_25092,R01,1,who won the most number of world cups,w019938 w006836 w006834,sufficient,,sufficient,1.0,phase3b_human_review,,,,human_validated
+2hop__64129_25092,R01,2,What is the highest court in Brazil ?,w022805 w027041 w080969,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__64129_25092,R11,1,who won the most number of world cups,w006836 w006834 w006839,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__64129_25092,R11,2,What is the highest court in Brazil ?,w022805 w027041 w080969,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__104870_93486,R00,1,Which country's citizenship does Kaakie hold?,w053241 w045087 w034766,insufficient,,insufficient,1.0,phase3b_human_review,,,,human_validated
+2hop__104870_93486,R10,1,Which country's citizenship does Kaakie hold?,w053241 w002879 w034766,insufficient,,insufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__104870_93486,R01,1,Which country's citizenship does Kaakie hold?,w053241 w045087 w034766,insufficient,,insufficient,1.0,phase3b_human_review,,,,human_validated
+2hop__104870_93486,R11,1,Which country's citizenship does Kaakie hold?,w053241 w002879 w034766,insufficient,,insufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__180158_92444,R00,1,"For ""My World Tour"", identify the following: participant.",w036742 w029309 w021371,sufficient,,sufficient,1.0,phase3b_human_review,,,,human_validated
+2hop__180158_92444,R00,2,who sings the rap in baby by Justin Bieber,w020836 w029503 w036890,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__180158_92444,R10,1,"For ""My World Tour"", identify the following: participant.",w036742 w046302 w021371,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__180158_92444,R10,2,who sings the rap in baby by Justin Bieber,w020836 w029503 w036890,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__180158_92444,R01,1,"For ""My World Tour"", identify the following: participant.",w036742 w029309 w021371,sufficient,,sufficient,1.0,phase3b_human_review,,,,human_validated
+2hop__180158_92444,R01,2,who sings the rap in baby by Justin Bieber,w020836 w029503 w029315,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__180158_92444,R11,1,"For ""My World Tour"", identify the following: participant.",w036742 w046302 w021371,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__180158_92444,R11,2,who sings the rap in baby by Justin Bieber,w020836 w029503 w029315,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__3880_85088,R00,1,Where is BBC banned from reporting?,w021944 w043469 w027106,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__3880_85088,R00,2,by what name is the brahmaputra known in Tibet and bangladesh,w048866 w077869 w032753,insufficient,,insufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__3880_85088,R10,1,Where is BBC banned from reporting?,w021944 w014588 w021875,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__3880_85088,R10,2,by what name is the brahmaputra known in Tibet and bangladesh,w048866 w077869 w032753,insufficient,,insufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__3880_85088,R01,1,Where is BBC banned from reporting?,w021944 w043469 w027106,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__3880_85088,R01,2,by what name is the brahmaputra known in Tibet and bangladesh,w048866 w032753 w077869,insufficient,,insufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__3880_85088,R11,1,Where is BBC banned from reporting?,w021944 w014588 w021875,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__3880_85088,R11,2,by what name is the brahmaputra known in Tibet and bangladesh,w048866 w032753 w077869,insufficient,,insufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__152290_5303,R00,1,What label was responsible for Two Eleven?,w079619 w041706 w005986,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__152290_5303,R00,2,Who became the CEO of RCA Records ?,w041559 w090225 w090227,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__152290_5303,R10,1,What label was responsible for Two Eleven?,w041706 w019785 w005986,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__152290_5303,R10,2,Who became the CEO of Chameleon Entertainment and RCA Records ?,w041559 w090225 w039236,insufficient,,insufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__152290_5303,R01,1,What label was responsible for Two Eleven?,w079619 w041706 w005986,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__152290_5303,R01,2,Who became the CEO of RCA Records ?,w041559 w090227 w090225,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__152290_5303,R11,1,What label was responsible for Two Eleven?,w041706 w019785 w005986,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__152290_5303,R11,2,Who became the CEO of Chameleon Entertainment and RCA Records ?,w041706 w041559 w010576,insufficient,,insufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__656795_55584,R00,1,"For ""Tarkwa mine"", identify the following: country.",w053259 w080098 w051168,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__656795_55584,R00,2,what is the name of the speaker of parliament in Ghana,w053225 w046796 w046795,insufficient,ambiguous,ambiguous,0.0,human_review,EC85902,high,The question presumably asks about the current speaker of parliament but evidence only lists two former ones,human_validated
+2hop__656795_55584,R10,1,"For ""Tarkwa mine"", identify the following: country.",w053259 w049205 w053266,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__656795_55584,R10,2,what is the name of the speaker of parliament in Ghana,w053225 w046796 w046795,insufficient,ambiguous,ambiguous,0.0,propagated_identical_context,EC85902,high,The question presumably asks about the current speaker of parliament but evidence only lists two former ones,human_validated
+2hop__656795_55584,R01,1,"For ""Tarkwa mine"", identify the following: country.",w053259 w080098 w051168,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__656795_55584,R01,2,what is the name of the speaker of parliament in Ghana,w053225 w053216 w046796,sufficient,sufficient,sufficient,1.0,human_review,E80730F,high,Passage_2 lists the name of the speaker as Aaron Mike Oquaye. We can presume that the information is up to date,human_validated
+2hop__656795_55584,R11,1,"For ""Tarkwa mine"", identify the following: country.",w053259 w049205 w053266,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__656795_55584,R11,2,what is the name of the speaker of parliament in Ghana,w053225 w053216 w046796,sufficient,sufficient,sufficient,1.0,propagated_identical_context,E80730F,high,Passage_2 lists the name of the speaker as Aaron Mike Oquaye. We can presume that the information is up to date,human_validated
+2hop__14167_1094,R00,1,Who did the Macintosh clones hurt financially?,w002152 w013723 w055191,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__14167_1094,R00,2,"What was the original price for a replacement battery from Motorola, Umax, and Power Computing ?",w055064 w013299 w055191,insufficient,,insufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__14167_1094,R10,1,Who did the Macintosh clones hurt financially?,w002152 w055191 w013723,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__14167_1094,R10,2,"What was the original price for a replacement battery from Motorola, Umax, and Power Computing ?",w055064 w013299 w055191,insufficient,,insufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__14167_1094,R01,1,Who did the Macintosh clones hurt financially?,w002152 w013723 w055191,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__14167_1094,R01,2,"What was the original price for a replacement battery from Motorola, Umax, and Power Computing ?",w055191 w013728 w006960,insufficient,,insufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__14167_1094,R11,1,Who did the Macintosh clones hurt financially?,w002152 w055191 w013723,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__14167_1094,R11,2,"What was the original price for a replacement battery from Motorola, Umax, and Power Computing ?",w055191 w013728 w006960,insufficient,,insufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__85475_8322,R00,1,who was the only ruler of britain who ruled instead of a king or queen,w076399 w076397 w086948,insufficient,,insufficient,0.0,phase3b_human_review,,,,human_validated
+2hop__85475_8322,R10,1,who was the only ruler of britain who ruled instead of a king or queen,w086948 w078747 w101516,insufficient,,insufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__85475_8322,R01,1,who was the only ruler of britain who ruled instead of a king or queen,w076399 w076397 w086948,insufficient,,insufficient,0.0,phase3b_human_review,,,,human_validated
+2hop__85475_8322,R11,1,who was the only ruler of britain who ruled instead of a king or queen,w086948 w078747 w101516,insufficient,,insufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__131380_555599,R00,1,Which state is Glick-Sower House located?,w046132 w016154 w009636,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__131380_555599,R00,2,"For ""Robinson, Iowa"", identify the following: located in the administrative territorial entity.",w064052 w059946 w011212,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__131380_555599,R10,1,Which state is Glick-Sower House located?,w046132 w009636 w061860,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__131380_555599,R10,2,"For ""Robinson, Iowa"", identify the following: located in the administrative territorial entity.",w064052 w059946 w011212,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__131380_555599,R01,1,Which state is Glick-Sower House located?,w046132 w016154 w009636,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__131380_555599,R01,2,"For ""Robinson, Iowa"", identify the following: located in the administrative territorial entity.",w064052 w000740 w084476,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__131380_555599,R11,1,Which state is Glick-Sower House located?,w046132 w009636 w061860,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__131380_555599,R11,2,"For ""Robinson, Iowa"", identify the following: located in the administrative territorial entity.",w064052 w000740 w084476,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__230279_47336,R00,1,"For ""CJIE-FM"", identify the following: located in the administrative territorial entity.",w058618 w025753 w016648,sufficient,,sufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__230279_47336,R00,2,"who are the two leaders of the opposition in Winnipeg Beach, Manitoba",w058514 w055971 w087453,insufficient,,insufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__230279_47336,R10,1,"For ""CJIE-FM"", identify the following: located in the administrative territorial entity.",w058618 w058617 w000740,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__230279_47336,R10,2,"who are the two leaders of the opposition in Winnipeg Beach, Manitoba",w058514 w055971 w087453,insufficient,,insufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__230279_47336,R01,1,"For ""CJIE-FM"", identify the following: located in the administrative territorial entity.",w058618 w025753 w016648,sufficient,,sufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__230279_47336,R01,2,"who are the two leaders of the opposition in Winnipeg Beach, Manitoba",w058514 w093329 w044965,insufficient,,insufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__230279_47336,R11,1,"For ""CJIE-FM"", identify the following: located in the administrative territorial entity.",w058618 w058617 w000740,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__230279_47336,R11,2,"who are the two leaders of the opposition in Winnipeg Beach, Manitoba",w058514 w093329 w044965,insufficient,,insufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__47356_66008,R00,1,what state is st paul the capitol of,w065354 w065437 w065357,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__47356_66008,R00,2,where did the dakota tribe live in Minnesota,w050638 w037012 w071529,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__47356_66008,R10,1,what state is st paul the capitol of,w065357 w065437 w065354,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__47356_66008,R10,2,where did the dakota tribe live in Minnesota,w050638 w037012 w071529,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__47356_66008,R01,1,what state is st paul the capitol of,w065354 w065437 w065357,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__47356_66008,R01,2,where did the dakota tribe live in Minnesota,w050638 w037012 w071529,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__47356_66008,R11,1,what state is st paul the capitol of,w065357 w065437 w065354,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__47356_66008,R11,2,where did the dakota tribe live in Minnesota,w050638 w037012 w071529,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__250315_64214,R00,1,"For ""Any Road"", identify the following: lyrics by.",w036979 w010614 w040596,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__250315_64214,R10,1,"For ""Any Road"", identify the following: lyrics by.",w036979 w008166 w015348,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__250315_64214,R01,1,"For ""Any Road"", identify the following: lyrics by.",w036979 w010614 w040596,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__250315_64214,R11,1,"For ""Any Road"", identify the following: lyrics by.",w036979 w008166 w015348,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__666244_6660,R00,1,"For ""Punta Senyalada"", identify the following: located in the administrative territorial entity.",w034581 w027035 w047255,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__666244_6660,R00,2,Where is Besiberri Massif located?,w034618 w059619 w045461,sufficient,,sufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__666244_6660,R10,1,"For ""Punta Senyalada"", identify the following: located in the administrative territorial entity.",w034581 w000740 w084476,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__666244_6660,R10,2,Where is Catalonia located?,w034547 w083490 w068999,sufficient,,sufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__666244_6660,R01,1,"For ""Punta Senyalada"", identify the following: located in the administrative territorial entity.",w034581 w027035 w047255,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__666244_6660,R01,2,Where is Besiberri Massif located?,w034581 w034618 w023537,sufficient,,sufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__666244_6660,R11,1,"For ""Punta Senyalada"", identify the following: located in the administrative territorial entity.",w034581 w000740 w084476,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__666244_6660,R11,2,Where is Catalonia located?,w083490 w092552 w034540,insufficient,,insufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__798439_64689,R00,1,"For ""Russian River Brewing Company"", identify the following: located in the administrative territorial entity.",w030636 w082566 w064601,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__798439_64689,R00,2,"what part of california is Santa Rosa, California in",w005268 w005267 w078683,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__798439_64689,R10,1,"For ""Russian River Brewing Company"", identify the following: located in the administrative territorial entity.",w030636 w079135 w061377,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__798439_64689,R10,2,"what part of california is Santa Rosa, California in",w005268 w005267 w078683,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__798439_64689,R01,1,"For ""Russian River Brewing Company"", identify the following: located in the administrative territorial entity.",w030636 w082566 w064601,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__798439_64689,R01,2,"what part of california is Santa Rosa, California in",w005268 w005267 w078683,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__798439_64689,R11,1,"For ""Russian River Brewing Company"", identify the following: located in the administrative territorial entity.",w030636 w079135 w061377,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__798439_64689,R11,2,"what part of california is Santa Rosa, California in",w005268 w005267 w078683,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__466197_55630,R00,1,"For ""WGCM-FM"", identify the following: located in the administrative territorial entity.",w061431 w028228 w096603,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__466197_55630,R00,2,"what is the salary of the governor of Gulfport–Biloxi, Mississippi",w061263 w064090 w061260,insufficient,,insufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__466197_55630,R10,1,"For ""WGCM-FM"", identify the following: located in the administrative territorial entity.",w061431 w000740 w084476,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__466197_55630,R10,2,"what is the salary of the governor of Gulfport–Biloxi, Mississippi",w061263 w064090 w061260,insufficient,,insufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__466197_55630,R01,1,"For ""WGCM-FM"", identify the following: located in the administrative territorial entity.",w061431 w028228 w096603,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__466197_55630,R01,2,"what is the salary of the governor of Gulfport–Biloxi, Mississippi",w061263 w061318 w031333,insufficient,,insufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__466197_55630,R11,1,"For ""WGCM-FM"", identify the following: located in the administrative territorial entity.",w061431 w000740 w084476,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__466197_55630,R11,2,"what is the salary of the governor of Gulfport–Biloxi, Mississippi",w061263 w061318 w031333,insufficient,,insufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__199053_161358,R00,1,"For ""Rude Awakening"", identify the following: performer.",w027492 w088810 w089558,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__199053_161358,R00,2,how many records has Megadeth sold worldwide?,w027473 w027554 w027781,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__199053_161358,R10,1,"For ""Rude Awakening"", identify the following: performer.",w027490 w027642 w027492,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__199053_161358,R10,2,how many records has Megadeth sold worldwide?,w027473 w027554 w027781,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__199053_161358,R01,1,"For ""Rude Awakening"", identify the following: performer.",w027492 w088810 w089558,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__199053_161358,R01,2,how many records has Megadeth sold worldwide?,w027473 w027543 w027658,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__199053_161358,R11,1,"For ""Rude Awakening"", identify the following: performer.",w027490 w027642 w027492,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__199053_161358,R11,2,how many records has Megadeth sold worldwide?,w027473 w027543 w027658,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__665127_66282,R00,1,"For ""Saunders Alexius Abbott"", identify the following: employer.",w034920 w001022 w030199,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__665127_66282,R00,2,British East India Company founded in london during the reign of,w069202 w004918 w035000,sufficient,sufficient,sufficient,1.0,human_review,EE6D602,low,Passage_2 mentions that the company received a Royal Chapter during the reign of Queen Elizabeth I which I guess indicates that the company was founded around that time,human_validated
+2hop__665127_66282,R10,1,"For ""Saunders Alexius Abbott"", identify the following: employer.",w034920 w001022 w013637,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__665127_66282,R10,2,British East India Company founded in london during the reign of,w069202 w004918 w035000,sufficient,sufficient,sufficient,1.0,propagated_identical_context,EE6D602,low,Passage_2 mentions that the company received a Royal Chapter during the reign of Queen Elizabeth I which I guess indicates that the company was founded around that time,human_validated
+2hop__665127_66282,R01,1,"For ""Saunders Alexius Abbott"", identify the following: employer.",w034920 w001022 w030199,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__665127_66282,R01,2,British East India Company founded in london during the reign of,w004800 w072765 w082116,insufficient,insufficient,insufficient,0.0,human_review,E5EB4FE,high,The name of the monarch is not listed in any of the 3 passages,human_validated
+2hop__665127_66282,R11,1,"For ""Saunders Alexius Abbott"", identify the following: employer.",w034920 w001022 w013637,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__665127_66282,R11,2,British East India Company founded in london during the reign of,w004800 w072765 w082116,insufficient,insufficient,insufficient,0.0,propagated_identical_context,E5EB4FE,high,The name of the monarch is not listed in any of the 3 passages,human_validated
+2hop__642226_492916,R00,1,"For ""In Love with an Angel"", identify the following: performer.",w063778 w045826 w093359,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__642226_492916,R00,2,"For ""Maria Arredondo"", identify the following: country of citizenship.",w036115 w073476 w071049,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__642226_492916,R10,1,"For ""In Love with an Angel"", identify the following: performer.",w063778 w036115 w006472,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__642226_492916,R10,2,"For ""Maria Arredondo"", identify the following: country of citizenship.",w036115 w073476 w071049,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__642226_492916,R01,1,"For ""In Love with an Angel"", identify the following: performer.",w063778 w045826 w093359,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__642226_492916,R01,2,"For ""Maria Arredondo"", identify the following: country of citizenship.",w063777 w036115 w063778,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__642226_492916,R11,1,"For ""In Love with an Angel"", identify the following: performer.",w063778 w036115 w006472,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__642226_492916,R11,2,"For ""Maria Arredondo"", identify the following: country of citizenship.",w063777 w036115 w063778,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__589629_54210,R00,1,"For ""Postipuu School"", identify the following: country.",w009643 w009577 w003680,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__589629_54210,R00,2,what was Finland 's currency before the euro,w064546 w087936 w061897,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__589629_54210,R10,1,"For ""Postipuu School"", identify the following: country.",w009643 w080194 w062276,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__589629_54210,R10,2,what was Finland 's currency before the euro,w064546 w087936 w061897,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__589629_54210,R01,1,"For ""Postipuu School"", identify the following: country.",w009643 w009577 w003680,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__589629_54210,R01,2,what was Finland 's currency before the euro,w064546 w022552 w064548,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__589629_54210,R11,1,"For ""Postipuu School"", identify the following: country.",w009643 w080194 w062276,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__589629_54210,R11,2,what was Finland 's currency before the euro,w064546 w022552 w064548,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__146459_42277,R00,1,In what place did Jan Białostocki die?,w061617 w061731 w016792,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__146459_42277,R00,2,What forest is by Warsaw 's southern border?,w023909 w061857 w040502,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__146459_42277,R10,1,In what place did Jan Białostocki die?,w061617 w062752 w101644,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__146459_42277,R10,2,What forest is by Warsaw 's southern border?,w023909 w061857 w040502,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__146459_42277,R01,1,In what place did Jan Białostocki die?,w061617 w061731 w016792,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__146459_42277,R01,2,What forest is by Warsaw 's southern border?,w023909 w049250 w068385,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__146459_42277,R11,1,In what place did Jan Białostocki die?,w061617 w062752 w101644,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__146459_42277,R11,2,What forest is by Warsaw 's southern border?,w023909 w049250 w068385,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__3444_71986,R00,1,Which Idol won an Academy Award?,w088197 w013051 w088203,sufficient,,sufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__3444_71986,R00,2,who won american idol when Hudson was on it,w088197 w015454 w015765,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__3444_71986,R10,1,Which Idol won an Academy Award?,w088197 w015454 w015765,sufficient,,sufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__3444_71986,R10,2,who won american idol when Jennifer Hudson was on it,w015454 w015765 w088197,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__3444_71986,R01,1,Which Idol won an Academy Award?,w088197 w013051 w088203,sufficient,,sufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__3444_71986,R01,2,who won american idol when Hudson was on it,w079466 w015454 w015765,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__3444_71986,R11,1,Which Idol won an Academy Award?,w088197 w015454 w015765,sufficient,,sufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__3444_71986,R11,2,who won american idol when Jennifer Hudson was on it,w015454 w079466 w015765,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__26947_59695,R00,1,What is the second-most-prevalent language in Oklahoma?,w000561 w080785 w091975,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__26947_59695,R00,2,what is the abbreviation for number in Spanish,w000565 w018715 w012726,insufficient,,insufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__26947_59695,R10,1,What is the second-most-prevalent language in Oklahoma?,w000561 w080785 w048570,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__26947_59695,R10,2,what is the abbreviation for number in Spanish,w000565 w018715 w012726,insufficient,,insufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__26947_59695,R01,1,What is the second-most-prevalent language in Oklahoma?,w000561 w080785 w091975,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__26947_59695,R01,2,what is the abbreviation for number in Spanish,w091002 w000565 w051258,insufficient,,insufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__26947_59695,R11,1,What is the second-most-prevalent language in Oklahoma?,w000561 w080785 w048570,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__26947_59695,R11,2,what is the abbreviation for number in Spanish,w091002 w000565 w051258,insufficient,,insufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__628665_44959,R00,1,"For ""Innocent"", identify the following: performer.",w021080 w042530 w043113,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__628665_44959,R00,2,who did Taylor Swift play in the lorax,w021070 w029547 w021178,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__628665_44959,R10,1,"For ""Innocent"", identify the following: performer.",w021080 w006472 w013355,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__628665_44959,R10,2,who did Taylor Swift play in the lorax,w021070 w029547 w021178,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__628665_44959,R01,1,"For ""Innocent"", identify the following: performer.",w021080 w042530 w043113,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__628665_44959,R01,2,who did Taylor Swift play in the lorax,w021070 w019444 w021371,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__628665_44959,R11,1,"For ""Innocent"", identify the following: performer.",w021080 w006472 w013355,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__628665_44959,R11,2,who did Taylor Swift play in the lorax,w021070 w019444 w021371,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__144908_351187,R00,1,What is the place of birth of Helen Hardin?,w013177 w052303 w042415,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__144908_351187,R00,2,"For ""Albuquerque, New Mexico"", identify the following: located in the administrative territorial entity.",w011604 w011619 w027820,insufficient,insufficient,insufficient,0.0,human_review,ECDE176,medium,The county in which Albuquerque is located is not listed anywhere,human_validated
+2hop__144908_351187,R10,1,What is the place of birth of Helen Hardin?,w013177 w046629 w088394,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__144908_351187,R10,2,"For ""Albuquerque, New Mexico"", identify the following: located in the administrative territorial entity.",w011604 w011619 w027820,insufficient,insufficient,insufficient,0.0,propagated_identical_context,ECDE176,medium,The county in which Albuquerque is located is not listed anywhere,human_validated
+2hop__144908_351187,R01,1,What is the place of birth of Helen Hardin?,w013177 w052303 w042415,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__144908_351187,R01,2,"For ""Albuquerque, New Mexico"", identify the following: located in the administrative territorial entity.",w009792 w090296 w027820,sufficient,insufficient,insufficient,0.0,human_review,E100865,medium,The county in which Albuquerque is located is not listed anywhere,human_validated
+2hop__144908_351187,R11,1,What is the place of birth of Helen Hardin?,w013177 w046629 w088394,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__144908_351187,R11,2,"For ""Albuquerque, New Mexico"", identify the following: located in the administrative territorial entity.",w009792 w090296 w027820,sufficient,insufficient,insufficient,0.0,propagated_identical_context,E100865,medium,The county in which Albuquerque is located is not listed anywhere,human_validated
+2hop__737534_93486,R00,1,"For ""Awutu Senya District"", identify the following: country.",w053308 w055997 w047513,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__737534_93486,R00,2,what is the name of the chief justice of Ghana,w053201 w066876 w053263,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__737534_93486,R10,1,"For ""Awutu Senya District"", identify the following: country.",w053308 w101508 w062070,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__737534_93486,R10,2,what is the name of the chief justice of Ghana,w053201 w066876 w053263,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__737534_93486,R01,1,"For ""Awutu Senya District"", identify the following: country.",w053308 w055997 w047513,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__737534_93486,R01,2,what is the name of the chief justice of Ghana,w053201 w053263 w066876,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__737534_93486,R11,1,"For ""Awutu Senya District"", identify the following: country.",w053308 w101508 w062070,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__737534_93486,R11,2,what is the name of the chief justice of Ghana,w053201 w053263 w066876,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__74152_68700,R00,1,who wrote consider the lilies of the field,w033258 w016478 w004376,insufficient,,insufficient,0.0,phase3b_human_review,,,,human_validated
+2hop__74152_68700,R10,1,who wrote consider the lilies of the field,w004376 w004349 w033258,insufficient,,insufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__74152_68700,R01,1,who wrote consider the lilies of the field,w033258 w016478 w004376,insufficient,,insufficient,0.0,phase3b_human_review,,,,human_validated
+2hop__74152_68700,R11,1,who wrote consider the lilies of the field,w004376 w004349 w033258,insufficient,,insufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__841732_701819,R00,1,"For ""Newcastle"", identify the following: located in the administrative territorial entity.",w100786 w053310 w030612,ambiguous,,ambiguous,0.0,phase3b_human_review,,,,human_validated
+2hop__841732_701819,R00,2,"For ""Rivière-Verte, North East England"", identify the following: shares border with.",w053587 w015073 w087306,insufficient,,insufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__841732_701819,R10,1,"For ""Newcastle"", identify the following: located in the administrative territorial entity.",w000740 w100786 w030612,ambiguous,,ambiguous,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__841732_701819,R10,2,"For ""Rivière-Verte, Tyne and Wear"", identify the following: shares border with.",w053598 w053587 w053004,insufficient,,insufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__841732_701819,R01,1,"For ""Newcastle"", identify the following: located in the administrative territorial entity.",w100786 w053310 w030612,ambiguous,,ambiguous,0.0,phase3b_human_review,,,,human_validated
+2hop__841732_701819,R01,2,"For ""Rivière-Verte, North East England"", identify the following: shares border with.",w034352 w081319 w066868,insufficient,,insufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__841732_701819,R11,1,"For ""Newcastle"", identify the following: located in the administrative territorial entity.",w000740 w100786 w030612,ambiguous,,ambiguous,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__841732_701819,R11,2,"For ""Rivière-Verte, Tyne and Wear"", identify the following: shares border with.",w080987 w083855 w080982,insufficient,,insufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__128804_351187,R00,1,What town is KPEK liscensed in?,w100774 w071559 w006182,insufficient,,insufficient,0.0,phase3b_human_review,,,,human_validated
+2hop__128804_351187,R10,1,What town is KPEK liscensed in?,w036143 w006182 w044379,insufficient,,insufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__128804_351187,R10,2,"For ""Albuquerque"", identify the following: located in the administrative territorial entity.",w011604 w036133 w011619,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__128804_351187,R01,1,What town is KPEK liscensed in?,w100774 w071559 w006182,insufficient,,insufficient,0.0,phase3b_human_review,,,,human_validated
+2hop__128804_351187,R11,1,What town is KPEK liscensed in?,w036143 w006182 w044379,insufficient,,insufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__128804_351187,R11,2,"For ""Albuquerque"", identify the following: located in the administrative territorial entity.",w000740 w084476 w016338,insufficient,,insufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__106299_159597,R00,1,What country released Nightwish?,w064549 w033758 w033560,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__106299_159597,R00,2,What language do the majority of the people in Finland speak?,w064634 w026724 w074578,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__106299_159597,R10,1,What country released Nightwish?,w064549 w033758 w039211,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__106299_159597,R10,2,What language do the majority of the people in Finland speak?,w064634 w026724 w074578,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__106299_159597,R01,1,What country released Nightwish?,w064549 w033758 w033560,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__106299_159597,R01,2,What language do the majority of the people in Finland speak?,w064634 w026724 w074578,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__106299_159597,R11,1,What country released Nightwish?,w064549 w033758 w039211,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__106299_159597,R11,2,What language do the majority of the people in Finland speak?,w064634 w026724 w074578,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__134180_278446,R00,1,What team is Rupert Betheras associated with?,w010130 w052469 w019709,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__134180_278446,R00,2,"For ""Collingwood Football Club"", identify the following: named after.",w055799 w014509 w009727,insufficient,,insufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__134180_278446,R10,1,What team is Rupert Betheras associated with?,w010130 w019709 w087051,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__134180_278446,R10,2,"For ""Collingwood Football Club"", identify the following: named after.",w055799 w014509 w009727,insufficient,,insufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__134180_278446,R01,1,What team is Rupert Betheras associated with?,w010130 w052469 w019709,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__134180_278446,R01,2,"For ""Collingwood Football Club"", identify the following: named after.",w014509 w055799 w010171,insufficient,,insufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__134180_278446,R11,1,What team is Rupert Betheras associated with?,w010130 w019709 w087051,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__134180_278446,R11,2,"For ""Collingwood Football Club"", identify the following: named after.",w014509 w055799 w010171,insufficient,,insufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__136166_23249,R00,1,Who is the Ferronigerite-2N1S named after?,w066835 w087893 w026747,insufficient,,insufficient,1.0,phase3b_human_review,,,,human_validated
+2hop__136166_23249,R10,1,Who is the Ferronigerite-2N1S named after?,w066835 w062879 w080826,insufficient,,insufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__136166_23249,R01,1,Who is the Ferronigerite-2N1S named after?,w066835 w087893 w026747,insufficient,,insufficient,1.0,phase3b_human_review,,,,human_validated
+2hop__136166_23249,R11,1,Who is the Ferronigerite-2N1S named after?,w066835 w062879 w080826,insufficient,,insufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__20875_261307,R00,1,Who grew up listening to David Bowie?,w038937 w011049 w043636,insufficient,insufficient,insufficient,0.0,human_review,E7A5C02,high,Not listed,human_validated
+2hop__20875_261307,R10,1,Who grew up listening to David Bowie?,w052329 w018765 w011049,sufficient,sufficient,sufficient,1.0,human_review,E33636D,high,Passage_1 lists Madonna explicitly as David Bowie listener,human_validated
+2hop__20875_261307,R10,2,"For ""Madonna"", identify the following: author.",w006819 w006472 w007146,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__20875_261307,R01,1,Who grew up listening to David Bowie?,w038937 w011049 w043636,insufficient,insufficient,insufficient,0.0,propagated_identical_context,E7A5C02,high,Not listed,human_validated
+2hop__20875_261307,R11,1,Who grew up listening to David Bowie?,w052329 w018765 w011049,sufficient,sufficient,sufficient,1.0,propagated_identical_context,E33636D,high,Passage_1 lists Madonna explicitly as David Bowie listener,human_validated
+2hop__20875_261307,R11,2,"For ""Madonna"", identify the following: author.",w088820 w052278 w005948,insufficient,,insufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__197516_181429,R00,1,"For ""Christmas Tree"", identify the following: performer.",w012252 w007765 w023161,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__197516_181429,R00,2,"For ""Lady Gaga"", identify the following: founded by.",w043075 w042797 w029842,insufficient,,insufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__197516_181429,R10,1,"For ""Christmas Tree"", identify the following: performer.",w012252 w017851 w039810,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__197516_181429,R10,2,"For ""Lady Gaga"", identify the following: founded by.",w043075 w042797 w029842,insufficient,,insufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__197516_181429,R01,1,"For ""Christmas Tree"", identify the following: performer.",w012252 w007765 w023161,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__197516_181429,R01,2,"For ""Lady Gaga"", identify the following: founded by.",w043075 w020035 w021174,insufficient,,insufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__197516_181429,R11,1,"For ""Christmas Tree"", identify the following: performer.",w012252 w017851 w039810,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__197516_181429,R11,2,"For ""Lady Gaga"", identify the following: founded by.",w043075 w020035 w021174,insufficient,,insufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__572363_32631,R00,1,"For ""German submarine U-546"", identify the following: operator.",w046092 w046011 w038090,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__572363_32631,R00,2,What did Goring believe the Kriegsmarine would gain with further support?,w000694 w000696 w075740,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__572363_32631,R10,1,"For ""German submarine U-546"", identify the following: operator.",w046092 w006357 w046091,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__572363_32631,R10,2,What did Goring believe the Kriegsmarine would gain with further support?,w000694 w000696 w075740,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__572363_32631,R01,1,"For ""German submarine U-546"", identify the following: operator.",w046092 w046011 w038090,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__572363_32631,R01,2,What did Goring believe the Kriegsmarine would gain with further support?,w000696 w000694 w075740,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__572363_32631,R11,1,"For ""German submarine U-546"", identify the following: operator.",w046092 w006357 w046091,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__572363_32631,R11,2,What did Goring believe the Kriegsmarine would gain with further support?,w000696 w000694 w075740,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__99245_15014,R00,1,In what continent is Jacobsen Head in?,w059421 w059419 w059422,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__99245_15014,R00,2,Where is the continental limit of Antarctica ?,w016404 w016398 w051978,insufficient,,insufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__99245_15014,R10,1,In what continent is Jacobsen Head in?,w059421 w059419 w059422,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__99245_15014,R10,2,Where is the continental limit of Antarctica ?,w016404 w016398 w051978,insufficient,,insufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__99245_15014,R01,1,In what continent is Jacobsen Head in?,w059421 w059419 w059422,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__99245_15014,R01,2,Where is the continental limit of Antarctica ?,w016404 w016398 w016836,insufficient,,insufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__99245_15014,R11,1,In what continent is Jacobsen Head in?,w059421 w059419 w059422,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__99245_15014,R11,2,Where is the continental limit of Antarctica ?,w016404 w016398 w016836,insufficient,,insufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__796602_52453,R00,1,"For ""Arnond Vongvanij"", identify the following: place of birth.",w010887 w006805 w086790,sufficient,,sufficient,1.0,phase3b_human_review,,,,human_validated
+2hop__796602_52453,R00,2,who led the us movement to take over the island of Hawaii,w055513 w055895 w055444,insufficient,,insufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__796602_52453,R10,1,"For ""Arnond Vongvanij"", identify the following: place of birth.",w010887 w084640 w093363,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__796602_52453,R10,2,who led the us movement to take over the island of Hawaii,w055513 w055895 w055444,insufficient,,insufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__796602_52453,R01,1,"For ""Arnond Vongvanij"", identify the following: place of birth.",w010887 w006805 w086790,sufficient,,sufficient,1.0,phase3b_human_review,,,,human_validated
+2hop__796602_52453,R01,2,who led the us movement to take over the island of Hawaii,w055513 w055895 w074136,insufficient,,insufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__796602_52453,R11,1,"For ""Arnond Vongvanij"", identify the following: place of birth.",w010887 w084640 w093363,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__796602_52453,R11,2,who led the us movement to take over the island of Hawaii,w055513 w055895 w074136,insufficient,,insufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__92702_731379,R00,1,where was the killing of a sacred deer filmed,w058994 w059001 w058990,sufficient,sufficient,sufficient,1.0,human_review,E61BE1E,medium,"Multiple filming locations listed, although we can deduce that they are all in or around Cincinnatti, OH",human_validated
+2hop__92702_731379,R00,2,"For ""Downtown Cincinnati"", identify the following: located in the administrative territorial entity.",w067696 w057063 w043954,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__92702_731379,R10,1,where was the killing of a sacred deer filmed,w059001 w058994 w058990,ambiguous,sufficient,sufficient,1.0,human_review,EB126C7,medium,"Multiple filming locations listed, although we can deduce that they are all in or around Cincinnatti, OH",human_validated
+2hop__92702_731379,R10,2,"For ""Downtown Cincinnati"", identify the following: located in the administrative territorial entity.",w067696 w057063 w043954,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__92702_731379,R01,1,where was the killing of a sacred deer filmed,w058994 w059001 w058990,sufficient,sufficient,sufficient,1.0,propagated_identical_context,E61BE1E,medium,"Multiple filming locations listed, although we can deduce that they are all in or around Cincinnatti, OH",human_validated
+2hop__92702_731379,R01,2,"For ""Downtown Cincinnati"", identify the following: located in the administrative territorial entity.",w000740 w084476 w063864,sufficient,,sufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__92702_731379,R11,1,where was the killing of a sacred deer filmed,w059001 w058994 w058990,ambiguous,sufficient,sufficient,1.0,propagated_identical_context,EB126C7,medium,"Multiple filming locations listed, although we can deduce that they are all in or around Cincinnatti, OH",human_validated
+2hop__92702_731379,R11,2,"For ""Downtown Cincinnati"", identify the following: located in the administrative territorial entity.",w000740 w084476 w063864,sufficient,,sufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__157763_297392,R00,1,What is the town of Coomassie known as in present time?,w008882 w037145 w028469,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__157763_297392,R00,2,"For ""Kumasi"", identify the following: located in the administrative territorial entity.",w085206 w060082 w060187,insufficient,insufficient,insufficient,0.0,human_review,E993D40,high,Kumasi is not listed,human_validated
+2hop__157763_297392,R10,1,What is the town of Coomassie known as in present time?,w008882 w008884 w016726,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__157763_297392,R10,2,"For ""Kumasi"", identify the following: located in the administrative territorial entity.",w085206 w060082 w060187,insufficient,insufficient,insufficient,0.0,propagated_identical_context,E993D40,high,Kumasi is not listed,human_validated
+2hop__157763_297392,R01,1,What is the town of Coomassie known as in present time?,w008882 w037145 w028469,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__157763_297392,R01,2,"For ""Kumasi"", identify the following: located in the administrative territorial entity.",w000740 w008883 w084476,sufficient,sufficient,sufficient,1.0,human_review,E023978,medium,Passage_2 mentions that Kumasi is in the Ashanti Region of Ghana,human_validated
+2hop__157763_297392,R11,1,What is the town of Coomassie known as in present time?,w008882 w008884 w016726,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__157763_297392,R11,2,"For ""Kumasi"", identify the following: located in the administrative territorial entity.",w000740 w008883 w084476,sufficient,sufficient,sufficient,1.0,propagated_identical_context,E023978,medium,Passage_2 mentions that Kumasi is in the Ashanti Region of Ghana,human_validated
+2hop__635510_565667,R00,1,"For ""K+S"", identify the following: headquarters location.",w047829 w097820 w064934,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__635510_565667,R00,2,"For ""Kassel"", identify the following: shares border with.",w047825 w028022 w059553,insufficient,,insufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__635510_565667,R10,1,"For ""K+S"", identify the following: headquarters location.",w047829 w084980 w081194,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__635510_565667,R10,2,"For ""Kassel"", identify the following: shares border with.",w047825 w028022 w059553,insufficient,,insufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__635510_565667,R01,1,"For ""K+S"", identify the following: headquarters location.",w047829 w097820 w064934,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__635510_565667,R01,2,"For ""Kassel"", identify the following: shares border with.",w084089 w081319 w083855,insufficient,,insufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__635510_565667,R11,1,"For ""K+S"", identify the following: headquarters location.",w047829 w084980 w081194,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__635510_565667,R11,2,"For ""Kassel"", identify the following: shares border with.",w084089 w081319 w083855,insufficient,,insufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__680238_39199,R00,1,"For ""Arthur Bliss"", identify the following: military branch.",w017643 w022748 w079246,insufficient,,insufficient,0.0,phase3b_human_review,,,,human_validated
+2hop__680238_39199,R10,1,"For ""Arthur Bliss"", identify the following: military branch.",w022748 w056257 w017643,insufficient,,insufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__680238_39199,R01,1,"For ""Arthur Bliss"", identify the following: military branch.",w017643 w022748 w079246,insufficient,,insufficient,0.0,phase3b_human_review,,,,human_validated
+2hop__680238_39199,R11,1,"For ""Arthur Bliss"", identify the following: military branch.",w022748 w056257 w017643,insufficient,,insufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__25478_69291,R00,1,"In The Sing-Off, where did the groups not from the United States come from?",w000705 w094447 w062038,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__25478_69291,R00,2,when did Puerto Rico became independent from spain,w061991 w032165 w098367,ambiguous,,ambiguous,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__25478_69291,R10,1,"In The Sing-Off, where did the groups not from the United States come from?",w062038 w094447 w000705,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__25478_69291,R10,2,when did Puerto Rico became independent from spain,w061991 w032165 w098367,ambiguous,,ambiguous,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__25478_69291,R01,1,"In The Sing-Off, where did the groups not from the United States come from?",w000705 w094447 w062038,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__25478_69291,R01,2,when did Puerto Rico became independent from spain,w061991 w032165 w015227,insufficient,,insufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__25478_69291,R11,1,"In The Sing-Off, where did the groups not from the United States come from?",w062038 w094447 w000705,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__25478_69291,R11,2,when did Puerto Rico became independent from spain,w061991 w032165 w015227,insufficient,,insufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__106652_36388,R00,1,What country released Konstsamfundet?,w048165 w001337 w020018,sufficient,,sufficient,1.0,phase3b_human_review,,,,human_validated
+2hop__106652_36388,R00,2,When did Finland join the Russian Empire?,w064597 w049866 w026724,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__106652_36388,R10,1,What country released Konstsamfundet?,w048165 w089430 w026689,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__106652_36388,R10,2,When did Finland join the Russian Empire?,w064597 w049866 w026724,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__106652_36388,R01,1,What country released Konstsamfundet?,w048165 w001337 w020018,sufficient,,sufficient,1.0,phase3b_human_review,,,,human_validated
+2hop__106652_36388,R01,2,When did Finland join the Russian Empire?,w026724 w050934 w064597,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__106652_36388,R11,1,What country released Konstsamfundet?,w048165 w089430 w026689,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__106652_36388,R11,2,When did Finland join the Russian Empire?,w026724 w050934 w064597,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__107159_91469,R00,1,Which was the country for All About Ah-Long?,w067359 w010866 w085574,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__107159_91469,R00,2,when was Hong Kong taken by the british,w055893 w055889 w074679,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__107159_91469,R10,1,Which was the country for All About Ah-Long?,w067359 w089430 w010866,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__107159_91469,R10,2,when was Hong Kong taken by the british,w055893 w055889 w074679,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__107159_91469,R01,1,Which was the country for All About Ah-Long?,w067359 w010866 w085574,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__107159_91469,R01,2,when was Hong Kong taken by the british,w055896 w055892 w055889,ambiguous,,ambiguous,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__107159_91469,R11,1,Which was the country for All About Ah-Long?,w067359 w089430 w010866,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__107159_91469,R11,2,when was Hong Kong taken by the british,w055896 w055892 w055889,ambiguous,,ambiguous,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__653743_20315,R00,1,"For ""North Lungpher"", identify the following: located in the administrative territorial entity.",w003941 w062339 w037142,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__653743_20315,R00,2,"What year was the largest Presbyterian denomination brought to Aizawl district, Mizoram, India ?",w003862 w003905 w003855,insufficient,,insufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__653743_20315,R10,1,"For ""North Lungpher"", identify the following: located in the administrative territorial entity.",w003941 w000740 w084476,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__653743_20315,R10,2,"What year was the largest Presbyterian denomination brought to Aizawl district, Mizoram, India ?",w003862 w003905 w003855,insufficient,,insufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__653743_20315,R01,1,"For ""North Lungpher"", identify the following: located in the administrative territorial entity.",w003941 w062339 w037142,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__653743_20315,R01,2,"What year was the largest Presbyterian denomination brought to Aizawl district, Mizoram, India ?",w003862 w087158 w087163,insufficient,,insufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__653743_20315,R11,1,"For ""North Lungpher"", identify the following: located in the administrative territorial entity.",w003941 w000740 w084476,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__653743_20315,R11,2,"What year was the largest Presbyterian denomination brought to Aizawl district, Mizoram, India ?",w003862 w087158 w087163,insufficient,,insufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__377365_61952,R00,1,"For ""Star Wars: The Clone Wars"", identify the following: creator.",w014165 w014941 w014946,sufficient,,sufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__377365_61952,R00,2,when did George Lucas come up with the idea of star wars,w014168 w074653 w014946,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__377365_61952,R10,1,"For ""Star Wars: The Clone Wars"", identify the following: creator.",w014165 w015212 w014946,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__377365_61952,R10,2,when did George Lucas come up with the idea of star wars,w014168 w074653 w014946,ambiguous,,ambiguous,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__377365_61952,R01,1,"For ""Star Wars: The Clone Wars"", identify the following: creator.",w014165 w014941 w014946,sufficient,,sufficient,0.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__377365_61952,R01,2,when did George Lucas come up with the idea of star wars,w014168 w074653 w014941,insufficient,,insufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__377365_61952,R11,1,"For ""Star Wars: The Clone Wars"", identify the following: creator.",w014165 w015212 w014946,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__377365_61952,R11,2,when did George Lucas come up with the idea of star wars,w014168 w074653 w014941,insufficient,,insufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__129041_58935,R00,1,What town or city does WYNK-FM serve?,w030710 w041840 w096608,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__129041_58935,R00,2,when is the last time auburn won in Baton Rouge,w030689 w064243 w008212,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__129041_58935,R10,1,What town or city does WYNK-FM serve?,w030710 w005565 w101601,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__129041_58935,R10,2,when is the last time auburn won in Baton Rouge,w030689 w064243 w008212,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__129041_58935,R01,1,What town or city does WYNK-FM serve?,w030710 w041840 w096608,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__129041_58935,R01,2,when is the last time auburn won in Baton Rouge,w064243 w030689 w020995,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__129041_58935,R11,1,What town or city does WYNK-FM serve?,w030710 w005565 w101601,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__129041_58935,R11,2,when is the last time auburn won in Baton Rouge,w064243 w030689 w020995,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__647527_68172,R00,1,"For ""Rebecca Sorensen"", identify the following: sport.",w030677 w051957 w051955,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__647527_68172,R00,2,when did the skeleton racing become an olympic sport,w003582 w030657 w030681,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__647527_68172,R10,1,"For ""Rebecca Sorensen"", identify the following: sport.",w030677 w034842 w051956,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__647527_68172,R10,2,when did the skeleton racing become an olympic sport,w003582 w030657 w030681,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__647527_68172,R01,1,"For ""Rebecca Sorensen"", identify the following: sport.",w030677 w051957 w051955,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__647527_68172,R01,2,when did the skeleton racing become an olympic sport,w003582 w030657 w030681,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__647527_68172,R11,1,"For ""Rebecca Sorensen"", identify the following: sport.",w030677 w034842 w051956,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__647527_68172,R11,2,when did the skeleton racing become an olympic sport,w003582 w030657 w030681,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__607743_160851,R00,1,"For ""Dublanc"", identify the following: country.",w037532 w037628 w032571,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__607743_160851,R00,2,When did Dominica first compete in Olympic games?,w037495 w037484 w077487,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__607743_160851,R10,1,"For ""Dublanc"", identify the following: country.",w037628 w037532 w063317,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__607743_160851,R10,2,When did Dominica first compete in Olympic games?,w037495 w037484 w077487,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__607743_160851,R01,1,"For ""Dublanc"", identify the following: country.",w037532 w037628 w032571,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__607743_160851,R01,2,When did Dominica first compete in Olympic games?,w037495 w037484 w041939,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__607743_160851,R11,1,"For ""Dublanc"", identify the following: country.",w037628 w037532 w063317,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__607743_160851,R11,2,When did Dominica first compete in Olympic games?,w037495 w037484 w041939,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__441183_4192,R00,1,"For ""Charles Lawrence"", identify the following: educated at.",w052669 w020437 w020626,insufficient,,insufficient,0.0,phase3b_human_review,,,,human_validated
+2hop__441183_4192,R10,1,"For ""Charles Lawrence"", identify the following: educated at.",w009437 w009431 w052669,insufficient,,insufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__441183_4192,R01,1,"For ""Charles Lawrence"", identify the following: educated at.",w052669 w020437 w020626,insufficient,,insufficient,0.0,phase3b_human_review,,,,human_validated
+2hop__441183_4192,R11,1,"For ""Charles Lawrence"", identify the following: educated at.",w009437 w009431 w052669,insufficient,,insufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__115618_120682,R00,1,Who developed USRA Light Mikado?,w004252 w004254 w045580,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__115618_120682,R10,1,Who developed USRA Light Mikado?,w004252 w004260 w004261,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__115618_120682,R10,2,Which year did United States Railroad Administration end?,w004250 w077067 w047808,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__115618_120682,R01,1,Who developed USRA Light Mikado?,w004252 w004254 w045580,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__115618_120682,R11,1,Who developed USRA Light Mikado?,w004252 w004260 w004261,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed
+2hop__115618_120682,R11,2,Which year did United States Railroad Administration end?,w004250 w077067 w047808,sufficient,,sufficient,1.0,provisional_unreviewed,,,,provisional_unreviewed

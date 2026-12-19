@@ -1,0 +1,14 @@
+{
+  "seed": 20261217,
+  "n_rows": 123,
+  "source": "artifacts/phase3b/phase3b_annotation_review.csv",
+  "shuffle": "sorted by dataset and question_id, then random.Random(seed).shuffle",
+  "passage_check": "each of the three displayed passages matched the hop-1 context shown to the reader",
+  "omitted": [
+    "review_track",
+    "review_reason",
+    "prediction",
+    "gold_answer",
+    "original_semantic_label"
+  ]
+}

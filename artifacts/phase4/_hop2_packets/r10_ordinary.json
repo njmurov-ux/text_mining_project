@@ -1,0 +1,386 @@
+[
+  {
+    "question_id": "2hop__251426_55948",
+    "trajectory": "R10",
+    "subquestion": "when was the last time the Giants were 0-5",
+    "passages": [
+      {
+        "title": "2017 New York Giants season",
+        "text": "2017 New York Giants season Head coach Ben McAdoo (fired week 13, 2 -- 10 record) Steve Spagnuolo (interim, 1 -- 3 record) General manager Jerry Reese (fired week 13) Kevin Abrams (interim) Dave Gettleman (week 17) Owner John Mara Steve Tisch Home field MetLife Stadium Results Record 3 -- 13 Division place 4th NFC East Playoff finish Did not qualify Pro Bowlers SS Landon Collins Uniform \u2190 2016 Giants seasons 2018 \u2192"
+      },
+      {
+        "title": "2013 New York Giants season",
+        "text": "Week Date Opponent Result Record Game site NFL.com recap September 8 at Dallas Cowboys L 31 -- 36 0 -- 1 AT&T Stadium Recap September 15 Denver Broncos L 23 -- 41 0 -- 2 MetLife Stadium Recap September 22 at Carolina Panthers L 0 -- 38 0 -- 3 Bank of America Stadium Recap September 29 at Kansas City Chiefs L 7 -- 31 0 -- 4 Arrowhead Stadium Recap 5 October 6 Philadelphia Eagles L 21 -- 36 0 -- 5 MetLife Stadium Recap 6 October 10 at Chicago Bears L 21 -- 27 0 -- 6 Soldier Field Recap 7 October 21 Minnesota Vikings W 23 -- 7 1 -- 6 MetLife Stadium Recap 8 October 27 at Philadelphia Eagles W 15 -- 7 2 -- 6 Lincoln Financial Field Recap 9 Bye 10 November 10 Oakland Raiders W 24 -- 20 3 -- 6 MetLife Stadium Recap 11 November 17 Green Bay Packers W 27 -- 13 4 -- 6 MetLife Stadium Recap 12 November 24 Dallas Cowboys L 21 -- 24 4 -- 7 MetLife Stadium Recap 13 December 1 at Washington Redskins W 24 -- 17 5 -- 7 FedExField Recap 14 December 8 at San Diego Chargers L 14 -- 37 5 -- 8 Qualcomm Stadium Recap 15 December 15 Seattle Seahawks L 0 -- 23 5 -- 9 MetLife Stadium Recap 16 December 22 at Detroit Lions W 23 -- 20 (OT) 6 -- 9 Ford Field Recap 17 December 29 Washington Redskins W 20 -- 6 7 -- 9 MetLife Stadium Recap"
+      },
+      {
+        "title": "List of New York Giants seasons",
+        "text": "The New York Giants are an American football team based in East Rutherford, New Jersey. They are a member of the National Football League (NFL) and play in the NFL's National Football Conference (NFC) East division. In 93 completed seasons, the franchise has won eight NFL championships, including four Super Bowl victories. The Giants have won more than 600 games and appeared in the NFL playoffs 32 times. Though the Giants play home games in East Rutherford, they draw fans from throughout the New York metropolitan area. In 2010, the team began playing in MetLife Stadium, formerly New Meadowlands Stadium."
+      }
+    ],
+    "passage_ids": [
+      "w028363",
+      "w001774",
+      "w018979"
+    ]
+  },
+  {
+    "question_id": "2hop__793983_75878",
+    "trajectory": "R10",
+    "subquestion": "Madonna Ciccone making of number of the beast",
+    "passages": [
+      {
+        "title": "The Number of the Beast (song)",
+        "text": "``The Number of the Beast ''is a song by the English heavy metal band Iron Maiden. It is Iron Maiden's seventh single release, and the second single from their 1982 studio album of the same name. It was reissued in 2005 and also prior to that in 1990 in The First Ten Years box set on CD and 12'' vinyl, in which it was combined the previous single,`` Run to the Hills ''."
+      },
+      {
+        "title": "Giuseppe Veneziano",
+        "text": "Following the designers Dolce and Gabbana spotting a Veneziano painting of Christ on the cross wearing a pair of their brand name underwear briefs in the Venice Biennale they commissioned the artist to do a portrait of them with the Madonna portrayed as the likeness of the chanteuse and performer Madonna Ciccone and the courtiers as two putti at her feet."
+      },
+      {
+        "title": "Madonna (entertainer)",
+        "text": "Madonna Louise Ciccone (/t\u0283\u026a\u02c8ko\u028ani/; Italian: [t\u0283ik\u02c8ko\u02d0ne]; born August 16, 1958) is an American singer, songwriter, actress, and businesswoman. She achieved popularity by pushing the boundaries of lyrical content in mainstream popular music and imagery in her music videos, which became a fixture on MTV. Madonna is known for reinventing both her music and image, and for maintaining her autonomy within the recording industry. Music critics have acclaimed her musical productions, which have generated some controversy. Often referred to as the \"Queen of Pop\", she is often cited as an influence by other artists."
+      }
+    ],
+    "passage_ids": [
+      "w040675",
+      "w091750",
+      "w006472"
+    ]
+  },
+  {
+    "question_id": "2hop__336142_565667",
+    "trajectory": "R10",
+    "subquestion": "For \"Kassel, Germany\", identify the following: shares border with.",
+    "passages": [
+      {
+        "title": "Kassel",
+        "text": "Kassel (; spelled Cassel until 1928) is a city located on the Fulda River in northern Hesse, Germany. It is the administrative seat of the Regierungsbezirk Kassel and the district of the same name and had 200,507 inhabitants in December 2015. The former capital of the state of Hesse-Kassel has many palaces and parks, including the Bergpark Wilhelmsh\u00f6he, which is a UNESCO World Heritage Site. Kassel is also known for the \"documenta\" exhibitions of contemporary art. Kassel has a public university with 25,000 students (2018) and a multicultural population (39% of the citizens in 2017 had a migration background)."
+      },
+      {
+        "title": "Kassel-Wilhelmsh\u00f6he station",
+        "text": "Kassel-Wilhelmsh\u00f6he is a railway station in the city of Kassel, in the German state of Hesse. It is the city's most important railway station, as it is connected to the Hanover-W\u00fcrzburg high-speed rail line, with InterCityExpress services calling at the station."
+      },
+      {
+        "title": "Fuldabr\u00fcck",
+        "text": "Fuldabr\u00fcck is a municipality in the district of Kassel, in Hesse, Germany. It is situated along the Fulda river, 8 kilometers south of Kassel. The municipality of Fuldabr\u00fcck consists of the former independent villages Bergshausen, Dittershausen, Dennhausen and D\u00f6rnhagen."
+      }
+    ],
+    "passage_ids": [
+      "w047825",
+      "w028022",
+      "w028021"
+    ]
+  },
+  {
+    "question_id": "2hop__80584_158749",
+    "trajectory": "R10",
+    "subquestion": "What was the population of Redwood County, Minnesota by 1900?",
+    "passages": [
+      {
+        "title": "Kintire Township, Redwood County, Minnesota",
+        "text": "Kintire Township is one of the twenty-six townships of Redwood County, Minnesota, United States. The population was 214 at the 2000 census."
+      },
+      {
+        "title": "Walnut Grove, Minnesota",
+        "text": "Walnut Grove is a city in Redwood County, Minnesota, United States. The population was 871 at the 2010 census. Another name formerly associated with the area is Walnut Station."
+      },
+      {
+        "title": "Granite Rock Township, Redwood County, Minnesota",
+        "text": "Granite Rock Township is one of the twenty-six townships of Redwood County, Minnesota, United States. The population was 241 at the 2000 census."
+      }
+    ],
+    "passage_ids": [
+      "w039287",
+      "w065531",
+      "w039286"
+    ]
+  },
+  {
+    "question_id": "2hop__178405_748934",
+    "trajectory": "R10",
+    "subquestion": "For \"Hopewell, Sussex County, New Jersey, United States , New Jersey\", identify the following: located in the administrative territorial entity.",
+    "passages": [
+      {
+        "title": "Hopewell, Sussex County, New Jersey",
+        "text": "Hopewell is an unincorporated community located within Sparta Township in Sussex County, New Jersey, United States. It lies at an elevation of 1,093 feet (333 m)."
+      },
+      {
+        "title": "New Hopewell, Tennessee",
+        "text": "New Hopewell is an unincorporated community in Knox County, Tennessee, United States. The United States Geographic Names System classifies New Hopewell as a populated place."
+      },
+      {
+        "title": "Hopewell Township, Mercer County, Ohio",
+        "text": "Hopewell Township is one of the fourteen townships of Mercer County, Ohio, United States. The 2000 census found 1,066 people in the township."
+      }
+    ],
+    "passage_ids": [
+      "w045072",
+      "w043844",
+      "w083993"
+    ]
+  },
+  {
+    "question_id": "2hop__603256_8682",
+    "trajectory": "R10",
+    "subquestion": "Who's the current Mayor of Southampton, England ?",
+    "passages": [
+      {
+        "title": "Southampton",
+        "text": "The city has a Mayor and is one of the 16 cities and towns in England and Wales to have a ceremonial sheriff who acts as a deputy for the Mayor. The current and 793rd Mayor of Southampton is Linda Norris. Catherine McEwing is the current and 578th sherriff. The town crier from 2004 until his death in 2014 was John Melody, who acted as master of ceremonies in the city and who possessed a cry of 104 decibels."
+      },
+      {
+        "title": "Southampton",
+        "text": "Southampton (i/sa\u028a\u03b8\u02c8\u00e6mpt\u0259n, -h\u00e6mpt\u0259n/) is the largest city in the ceremonial county of Hampshire on the south coast of England, and is situated 75 miles (121 km) south-west of London and 19 miles (31 km) north-west of Portsmouth. Southampton is a major port and the closest city to the New Forest. It lies at the northernmost point of Southampton Water at the confluence of the River Test and River Itchen, with the River Hamble joining to the south of the urban area. The city, which is a unitary authority, has an estimated population of 253,651. The city's name is sometimes abbreviated in writing to \"So'ton\" or \"Soton\", and a resident of Southampton is called a Sotonian."
+      },
+      {
+        "title": "Rennes",
+        "text": "The current mayor of Rennes is Nathalie App\u00e9r\u00e9. A member of the Socialist Party, she replaced retiring Socialist incumbent Daniel Delaveau, in office from 2008 to 2014."
+      }
+    ],
+    "passage_ids": [
+      "w044089",
+      "w044043",
+      "w009780"
+    ]
+  },
+  {
+    "question_id": "2hop__414653_90697",
+    "trajectory": "R10",
+    "subquestion": "who is the current minister of health in Uganda",
+    "passages": [
+      {
+        "title": "Ministry of Defence and Veterans Affairs (Uganda)",
+        "text": "The ministry is headed by a cabinet minister. The current Minister of Defence, since 6 June 2016, is Adolf Mwesige. He is deputised by the Minister of State, currently Colonel Charles Engola Okello."
+      },
+      {
+        "title": "Ministry of Education and Sports (Uganda)",
+        "text": "The ministry is overseen by a cabinet minister, currently Janet Museveni, since 6 June 2016. She is assisted by three ministers of state; (a) Rosemary Seninde serves as Minister of State for Primary Education, (b) John Chrysestom Muyingo serves as Minister of State for Secondary Education, and Charles Bakkabulindi serves as Minister of State for sports."
+      },
+      {
+        "title": "Richard Nduhura",
+        "text": "Richard Nduhura, sometimes spelled Richard Nduhuura, is a Ugandan politician, diplomat and veterinarian who currently serves as Uganda's Permanent Representative to the United Nations. He was appointed to that position in August 2012. Prior to that, he served as State Minister for Health (General Duties) in the Ugandan Cabinet. He was appointed to that position on 1 June 2006. In the cabinet reshuffle of 16 February 2009, and that of 27 May 2011, he retained his cabinet post."
+      }
+    ],
+    "passage_ids": [
+      "w049963",
+      "w026451",
+      "w056014"
+    ]
+  },
+  {
+    "question_id": "2hop__159005_88700",
+    "trajectory": "R10",
+    "subquestion": "what spacecraft used the gravitational pull of the planet Jupiter",
+    "passages": [
+      {
+        "title": "Jupiter",
+        "text": "Jupiter has been called the Solar System's vacuum cleaner, because of its immense gravity well and location near the inner Solar System. It receives the most frequent comet impacts of the Solar System's planets. It was thought that the planet served to partially shield the inner system from cometary bombardment. However, recent computer simulations suggest that Jupiter does not cause a net decrease in the number of comets that pass through the inner Solar System, as its gravity perturbs their orbits inward roughly as often as it accretes or ejects them. This topic remains controversial among scientists, as some think it draws comets towards Earth from the Kuiper belt while others think that Jupiter protects Earth from the alleged Oort cloud. Jupiter experiences about 200 times more asteroid and comet impacts than Earth.A 1997 survey of early astronomical records and drawings suggested that a certain dark surface feature discovered by astronomer Giovanni Cassini in 1690 may have been an impact scar. The survey initially produced eight more candidate sites as potential impact observations that he and others had recorded between 1664 and 1839. It was later determined, however, that these candidate sites had little or no possibility of being the results of the proposed impacts.More recent discoveries include the following:"
+      },
+      {
+        "title": "Jupiter",
+        "text": "Since 1973 a number of automated spacecraft have visited Jupiter, most notably the Pioneer 10 space probe, the first spacecraft to get close enough to Jupiter to send back revelations about the properties and phenomena of the Solar System's largest planet. Flights to other planets within the Solar System are accomplished at a cost in energy, which is described by the net change in velocity of the spacecraft, or delta-v. Entering a Hohmann transfer orbit from Earth to Jupiter from low Earth orbit requires a delta-v of 6.3 km/s which is comparable to the 9.7 km/s delta-v needed to reach low Earth orbit. Gravity assists through planetary flybys can be used to reduce the energy required to reach Jupiter, albeit at the cost of a significantly longer flight duration."
+      },
+      {
+        "title": "Gravity assist",
+        "text": "In orbital mechanics and aerospace engineering, a gravitational slingshot, gravity assist maneuver, or swing - by is the use of the relative movement (e.g. orbit around the Sun) and gravity of a planet or other astronomical object to alter the path and speed of a spacecraft, typically to save propellant and reduce expense. Gravity assistance can be used to accelerate a spacecraft, that is, to increase or decrease its speed or redirect its path. The ``assist ''is provided by the motion of the gravitating body as it pulls on the spacecraft. The gravity assist maneuver was first used in 1959 when the Soviet probe Luna 3 photographed the far side of Earth's Moon and it was used by interplanetary probes from Mariner 10 onwards, including the two Voyager probes' notable flybys of Jupiter and Saturn."
+      }
+    ],
+    "passage_ids": [
+      "w025546",
+      "w025522",
+      "w025504"
+    ]
+  },
+  {
+    "question_id": "2hop__136275_240540",
+    "trajectory": "R10",
+    "subquestion": "For \"Russell's teapot is named after the philosopher Bertrand Russell.\", identify the following: child.",
+    "passages": [
+      {
+        "title": "Russell's teapot",
+        "text": "Russell's teapot is an analogy, formulated by the philosopher Bertrand Russell (1872\u20131970), to illustrate that the philosophic burden of proof lies upon a person making unfalsifiable claims, rather than shifting the burden of \"disproof\" to others."
+      },
+      {
+        "title": "John Russell, 4th Earl Russell",
+        "text": "John Conrad Russell, 4th Earl Russell (16 November 1921 \u2013 16 December 1987) was the eldest son of the philosopher and mathematician Bertrand Russell (the 3rd Earl) and his second wife, Dora Black. His middle name was a tribute to the writer Joseph Conrad, whom his father had long admired. He was the great-grandson of the 19th century British Whig Prime Minister Lord John Russell. He succeeded to the earldom on the death of his father on 2 February 1970."
+      },
+      {
+        "title": "Introduction to Mathematical Philosophy",
+        "text": "Introduction to Mathematical Philosophy is a book by Bertrand Russell, published in 1919, written in part to exposit in a less technical way the main ideas of his and Whitehead's \"Principia Mathematica\" (1910\u201313), including the theory of descriptions."
+      }
+    ],
+    "passage_ids": [
+      "w009673",
+      "w025153",
+      "w025197"
+    ]
+  },
+  {
+    "question_id": "2hop__152290_5303",
+    "trajectory": "R10",
+    "subquestion": "Who became the CEO of Chameleon Entertainment and RCA Records ?",
+    "passages": [
+      {
+        "title": "Sony Music",
+        "text": "Doug Morris, who was head of Warner Music Group, then Universal Music, became chairman and CEO of the company on July 1, 2011. Sony Music underwent a restructuring after Morris' arrival. He was joined by L.A. Reid, who became the chairman and CEO of Epic Records. Under Reid, multiple artists from the Jive half of the former RCA/Jive Label Group moved to Epic. Peter Edge became the new CEO of the RCA Records unit. The RCA Music Group closed down Arista, J Records and Jive Records in October 2011, with the artists from those labels being moved to RCA Records."
+      },
+      {
+        "title": "Sony Music",
+        "text": "RCA/Jive Label Group CEO Barry Weiss left the company in March 2011 to become the new CEO of Island Def Jam and Universal Republic, which were both part of Universal Music Group. Weiss had been the RCA/Jive Label Group CEO since 2008 and was head of Jive Records since 1991."
+      },
+      {
+        "title": "Sony Music",
+        "text": "Sony Music Entertainment Inc. (sometimes known as Sony Music or by the initials, SME) is an American music corporation managed and operated by Sony Corporation of America (SCA), a subsidiary of Japanese conglomerate Sony Corporation. In 1929, the enterprise was first founded as American Record Corporation (ARC) and, in 1938, was renamed Columbia Recording Corporation, following ARC's acquisition by CBS. In 1966, the company was reorganized to become CBS Records. In 1987, Sony Corporation of Japan bought the company, and in 1991, renamed it SME. It is the world's second largest recorded music company, after Universal Music Group."
+      }
+    ],
+    "passage_ids": [
+      "w041559",
+      "w090225",
+      "w039236"
+    ]
+  },
+  {
+    "question_id": "2hop__666244_6660",
+    "trajectory": "R10",
+    "subquestion": "Where is Catalonia located?",
+    "passages": [
+      {
+        "title": "Catalan language",
+        "text": "Catalan (/\u02c8k\u00e6t\u0259l\u00e6n/; autonym: catal\u00e0 [k\u0259t\u0259\u02c8la] or [kata\u02c8la]) is a Romance language named for its origins in Catalonia, in what is northeastern Spain and adjoining parts of France. It is the national and only official language of Andorra, and a co-official language of the Spanish autonomous communities of Catalonia, the Balearic Islands, and Valencia (where the language is known as Valencian, and there exist regional standards). It also has semi-official status in the city of Alghero on the Italian island of Sardinia. It is also spoken with no official recognition in parts of the Spanish autonomous communities of Aragon (La Franja) and Murcia (Carche), and in the historic French region of Roussillon/Northern Catalonia, roughly equivalent to the department of Pyr\u00e9n\u00e9es-Orientales."
+      },
+      {
+        "title": "Spain",
+        "text": "Spain (Spanish: Espa\u00f1a (es\u02c8pa\u0272a) (listen)), officially the Kingdom of Spain (Spanish: Reino de Espa\u00f1a), is a sovereign state located on the Iberian Peninsula in southwestern Europe, with two large archipelagoes, the Balearic Islands in the Mediterranean Sea and the Canary Islands off the North African Atlantic coast, two cities, Ceuta and Melilla, in the North African mainland and several small islands in the Alboran Sea near the Moroccan coast. The country's mainland is bordered to the south and east by the Mediterranean Sea except for a small land boundary with Gibraltar; to the north and northeast by France, Andorra, and the Bay of Biscay; and to the west and northwest by Portugal and the Atlantic Ocean. It is the only European country to have a border with an African country (Morocco) and its African territory accounts for nearly 5% of its population, mostly in the Canary Islands but also in Ceuta and Melilla."
+      },
+      {
+        "title": "Spain",
+        "text": "Spain (Spanish: Espa\u00f1a [es\u02c8pa\u0272a] (listen)), officially the Kingdom of Spain (Spanish: Reino de Espa\u00f1a), is a country mostly located in Europe. Its continental European territory is situated on the Iberian Peninsula. Its territory also includes two archipelagoes: the Canary Islands off the coast of Africa, and the Balearic Islands in the Mediterranean Sea. The African enclaves of Ceuta, Melilla, and Pe\u00f1\u00f3n de V\u00e9lez de la Gomera make Spain the only European country to have a physical border with an African country (Morocco). Several small islands in the Alboran Sea are also part of Spanish territory. The country's mainland is bordered to the south and east by the Mediterranean Sea except for a small land boundary with Gibraltar; to the north and northeast by France, Andorra, and the Bay of Biscay; and to the west and northwest by Portugal and the Atlantic Ocean."
+      }
+    ],
+    "passage_ids": [
+      "w034547",
+      "w083490",
+      "w068999"
+    ]
+  },
+  {
+    "question_id": "2hop__3444_71986",
+    "trajectory": "R10",
+    "subquestion": "who won american idol when Jennifer Hudson was on it",
+    "passages": [
+      {
+        "title": "American Idol (season 3)",
+        "text": "The third season of American Idol premiered on Monday, January 19, 2004 and continued until May 26, 2004. The third season was won by Fantasia Barrino, who defeated Diana DeGarmo by an approximate margin of 2% (1.3 million votes); the vote total (65 million votes) was the highest recorded vote total in the show's history until the May 23, 2007, finale of the sixth season. This season also featured Jennifer Hudson, who would subsequently win the 2006 Academy Award for Best Supporting Actress."
+      },
+      {
+        "title": "American Idol (season 3)",
+        "text": "The third season of American Idol premiered on Monday, January 19, 2004 and continued until May 26, 2004. The third season was won by Fantasia Barrino, who defeated Diana DeGarmo by an approximate margin of 2% (1.3 million votes); the vote total (65 million votes) was the highest recorded vote total in the show's history until the May 23, 2007, finale of the sixth season. This season also featured Jennifer Hudson, who would subsequently win the 2006 Academy Award for Best Supporting Actress. This is the last season to be aired in standard definition, with the only exception being the grand finale."
+      },
+      {
+        "title": "American Idol",
+        "text": "The performance of \"Summertime\" by Barrino, later known simply as \"Fantasia\", at Top 8 was widely praised, and Simon Cowell considered it as his favorite Idol moment in the nine seasons he was on the show. Fantasia and Diana DeGarmo were the last two finalists, and Fantasia was crowned as the winner. Fantasia released as her coronation single \"I Believe\", a song co-written by season one finalist Tamyra Gray, and DeGarmo released \"Dreams\". Fantasia went on to gain some successes as a recording artist, while Hudson, who placed seventh, became the only Idol contestant so far to win both an Academy Award and a Grammy."
+      }
+    ],
+    "passage_ids": [
+      "w015454",
+      "w015765",
+      "w088197"
+    ]
+  },
+  {
+    "question_id": "2hop__841732_701819",
+    "trajectory": "R10",
+    "subquestion": "For \"Rivi\u00e8re-Verte, Tyne and Wear\", identify the following: shares border with.",
+    "passages": [
+      {
+        "title": "Vert (river)",
+        "text": "The Vert, is a left tributary of the Gave d'Oloron, that drains the Bar\u00e9tous in the High-B\u00e9arn (Pyr\u00e9n\u00e9es-Atlantiques), in the Southwest of France. It flows into the gave in Moumour, downstream from Oloron-Sainte-Marie."
+      },
+      {
+        "title": "Rivi\u00e8re-Verte, New Brunswick",
+        "text": "It is located 15 kilometres southeast of Edmundston along the Saint John River and the Riviere Verte. Its name translates to \"Green River\"."
+      },
+      {
+        "title": "Gateshead Millennium Bridge",
+        "text": "The Gateshead Millennium Bridge is a pedestrian and cyclist tilt bridge spanning the River Tyne in North East England between Gateshead's Quays arts quarter on the south bank, and the Quayside of Newcastle upon Tyne on the north bank. Opened for public use in 2001, the award-winning structure was conceived and designed by architect WilkinsonEyre and structural engineer Gifford. The bridge is sometimes referred to as the 'Blinking Eye Bridge' or the 'Winking Eye Bridge' due to its shape and its tilting method. In terms of height, the Gateshead Millennium Bridge is slightly shorter than the neighbouring Tyne Bridge, and stands as the sixteenth tallest structure in the city."
+      }
+    ],
+    "passage_ids": [
+      "w053598",
+      "w053587",
+      "w053004"
+    ]
+  },
+  {
+    "question_id": "2hop__128804_351187",
+    "trajectory": "R10",
+    "subquestion": "For \"Albuquerque\", identify the following: located in the administrative territorial entity.",
+    "passages": [
+      {
+        "title": "New Mexico Territory",
+        "text": "The Territory of New Mexico was an organized incorporated territory of the United States that existed (with varying boundaries) from September 9, 1850, until January 6, 1912, when the remaining extent of the territory was admitted to the Union as the State of New Mexico, making it the longest - lived organized incorporated territory of the United States, lasting approximately 62 years."
+      },
+      {
+        "title": "Bernalillo County Metropolitan Court",
+        "text": "The Bernalillo County Metropolitan Court is the Judicial system of the metropolitan areas of Albuquerque, New Mexico and Bernalillo County, New Mexico. The Metropolitan Courthouse is located in Downtown Albuquerque."
+      },
+      {
+        "title": "New Mexico",
+        "text": "Inhabited by Native Americans for thousands of years before European exploration, it was colonized by the Spanish in 1598 as part of the Imperial Spanish viceroyalty of New Spain. It was named Nuevo M\u00e9xico after the Aztec Valley of Mexico by Spanish settlers, 223 years before the establishment of the present - day country of Mexico. The present - day state of New Mexico was not named after, nor is it a part of, Mexico. Its geographic characteristics made settlement and effective political control difficult which prompted Mexico's invasion and control of the area from 1824 to 1846. New Mexico's Spanish origins made cultural integration with Mexico unsuitable, which sparked the Revolt of 1837 and a growing economic association with the expanding United States. The 1848 Mexican -- American War indirectly capitalized on this tension and created the U.S. New Mexico Territory. It was admitted to the Union as the 47th state on January 6, 1912."
+      }
+    ],
+    "passage_ids": [
+      "w011604",
+      "w036133",
+      "w011619"
+    ]
+  },
+  {
+    "question_id": "2hop__20875_261307",
+    "trajectory": "R10",
+    "subquestion": "For \"Madonna\", identify the following: author.",
+    "passages": [
+      {
+        "title": "Madonna (book)",
+        "text": "Madonna is a biography by English author Andrew Morton, chronicling the life of American recording artist Madonna. The book was released in November 2001 by St. Martin's Press in the United States and in April 2002 by Michael O'Mara Books in the United Kingdom. Morton decided to write a biography on Madonna in 2000. The release was announced in April 2001 by St. Martin's Press. President and publisher Sally Richardson described the biography to contain details about Madonna's ambitions, her relationships and her lifestyle."
+      },
+      {
+        "title": "Madonna (entertainer)",
+        "text": "Madonna Louise Ciccone (/t\u0283\u026a\u02c8ko\u028ani/; Italian: [t\u0283ik\u02c8ko\u02d0ne]; born August 16, 1958) is an American singer, songwriter, actress, and businesswoman. She achieved popularity by pushing the boundaries of lyrical content in mainstream popular music and imagery in her music videos, which became a fixture on MTV. Madonna is known for reinventing both her music and image, and for maintaining her autonomy within the recording industry. Music critics have acclaimed her musical productions, which have generated some controversy. Often referred to as the \"Queen of Pop\", she is often cited as an influence by other artists."
+      },
+      {
+        "title": "Madonna (entertainer)",
+        "text": "Madonna's use of sexual imagery has benefited her career and catalyzed public discourse on sexuality and feminism. As Roger Chapman documents in Culture Wars: An Encyclopedia of Issues, Viewpoints, and Voices, Volume 1 (2010), she has drawn frequent condemnation from religious organizations, social conservatives and parental watchdog groups for her use of explicit, sexual imagery and lyrics, religious symbolism, and otherwise \"irreverent\" behavior in her live performances. The Times wrote that she had \"started a revolution amongst women in music ... Her attitudes and opinions on sex, nudity, style and sexuality forced the public to sit up and take notice.\" Professor John Fiske noted that the sense of empowerment that Madonna offers is inextricably connected with the pleasure of exerting some control over the meanings of self, of sexuality, and of one's social relations. In Doing Gender in Media, Art and Culture (2009), the authors noted that Madonna, as a female celebrity, performer, and pop icon, is able to unsettle standing feminist reflections and debates. According to lesbian feminist Sheila Jeffreys, Madonna represents woman's occupancy of what Monique Wittig calls the category of sex, as powerful, and appears to gleefully embrace the performance of the sexual corv\u00e9e allotted to women. Professor Sut Jhally has referred to Madonna as \"an almost sacred feminist icon.\""
+      }
+    ],
+    "passage_ids": [
+      "w006819",
+      "w006472",
+      "w007146"
+    ]
+  },
+  {
+    "question_id": "2hop__115618_120682",
+    "trajectory": "R10",
+    "subquestion": "Which year did United States Railroad Administration end?",
+    "passages": [
+      {
+        "title": "United States Railroad Administration",
+        "text": "The United States Railroad Administration (USRA) was the name of the nationalized railroad system of the United States between December 28, 1917, and March 1st, 1920. It was possibly the largest American experiment with nationalization, and was undertaken against a background of war emergency."
+      },
+      {
+        "title": "History of rail transportation in the United States",
+        "text": "Railroads played a large role in the development of the United States from the industrial revolution in the North - east (1810 -- 1850) to the settlement of the West (1850 -- 1890). The American railroad mania began with the Baltimore and Ohio Railroad in 1826 and flourished until the Panic of 1873 bankrupted many companies and temporarily ended growth."
+      },
+      {
+        "title": "Joseph C. Szabo",
+        "text": "Joseph C. Szabo (born December 26, 1957) is a former government official who was the twelfth Federal Railroad Administrator of the United States. Nominated by President Barack Obama on March 20, 2009, he was confirmed by the United States Senate on April 29, 2009. Safety was the top priority of his administration. He stepped down from the position on January 9, 2015 and Sarah Feinberg became the Acting Administrator on January 12, 2015."
+      }
+    ],
+    "passage_ids": [
+      "w004250",
+      "w077067",
+      "w047808"
+    ]
+  }
+]

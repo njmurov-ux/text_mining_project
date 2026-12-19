@@ -1,0 +1,50 @@
+{
+  "hop2": {
+    "abstentions_after": 23,
+    "abstentions_before": 30,
+    "em_gains": 8,
+    "em_losses": 6,
+    "extraction_type_failure": {
+      "n": 14,
+      "recovered": 0
+    },
+    "final_em_after": 0.367816091954023,
+    "final_em_before": 0.3448275862068966,
+    "final_f1_after": 0.44973920602723855,
+    "final_f1_before": 0.41048797945349674,
+    "n": 87,
+    "retrieval_failure": {
+      "n": 15,
+      "recovered": 4
+    },
+    "support_recall_after": 0.7241379310344828,
+    "support_recall_before": 0.7701149425287356,
+    "transitions": {
+      "ambiguous_context": 17,
+      "recovered": 4,
+      "regressed": 1,
+      "retained": 41,
+      "unsuccessful": 24
+    }
+  },
+  "p5": {
+    "em_gains": 6,
+    "em_losses": 1,
+    "gains_per_intervention": 0.1276595744680851,
+    "insufficient_contexts_intervened": 30,
+    "insufficient_contexts_recovered": 6,
+    "interventions": 47,
+    "interventions_on_sufficient_contexts": 14,
+    "net": 5,
+    "semantic_gains": 6,
+    "semantic_losses": 1
+  },
+  "policy_em": {
+    "P0": 0.3,
+    "P1": 0.33,
+    "P3": 0.33,
+    "P4": 0.31,
+    "P5": 0.35
+  },
+  "random_em": 0.30973229500687127
+}
