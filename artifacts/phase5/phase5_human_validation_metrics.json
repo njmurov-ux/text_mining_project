@@ -1,0 +1,597 @@
+{
+  "agreement": {
+    "both_definite": {
+      "kappa": {
+        "cohens_kappa": 0.8135593220338982,
+        "expected_agreement": 0.512396694214876,
+        "n": 44,
+        "observed_agreement": 0.9090909090909091,
+        "weighted": false
+      },
+      "n": 44,
+      "n_agree": 40,
+      "unweighted_agreement": 0.9090909090909091,
+      "weight_sum": 576.5,
+      "weighted_agreement": 0.9429025729979763
+    },
+    "by_hop": {
+      "1": {
+        "kappa": {
+          "cohens_kappa": 0.4623655913978494,
+          "expected_agreement": 0.38,
+          "n": 30,
+          "observed_agreement": 0.6666666666666666,
+          "weighted": false
+        },
+        "n": 30,
+        "n_agree": 20,
+        "unweighted_agreement": 0.6666666666666666,
+        "weight_sum": 400.0,
+        "weighted_agreement": 0.7895833333333333
+      },
+      "2": {
+        "kappa": {
+          "cohens_kappa": 0.6276595744680851,
+          "expected_agreement": 0.37333333333333335,
+          "n": 30,
+          "observed_agreement": 0.7666666666666667,
+          "weighted": false
+        },
+        "n": 30,
+        "n_agree": 23,
+        "unweighted_agreement": 0.7666666666666667,
+        "weight_sum": 317.0,
+        "weighted_agreement": 0.797844374342797
+      }
+    },
+    "by_hop_and_provisional_category": {
+      "hop1_ambiguous": {
+        "n": 6,
+        "n_agree": 1,
+        "unweighted_agreement": 0.16666666666666666,
+        "weight_sum": 57.0,
+        "weighted_agreement": 0.16666666666666666
+      },
+      "hop1_insufficient": {
+        "n": 12,
+        "n_agree": 7,
+        "unweighted_agreement": 0.5833333333333334,
+        "weight_sum": 88.0,
+        "weighted_agreement": 0.5833333333333333
+      },
+      "hop1_sufficient": {
+        "n": 12,
+        "n_agree": 12,
+        "unweighted_agreement": 1.0,
+        "weight_sum": 255.0,
+        "weighted_agreement": 1.0
+      },
+      "hop2_ambiguous": {
+        "n": 6,
+        "n_agree": 2,
+        "unweighted_agreement": 0.3333333333333333,
+        "weight_sum": 47.0,
+        "weighted_agreement": 0.3333333333333333
+      },
+      "hop2_insufficient": {
+        "n": 12,
+        "n_agree": 9,
+        "unweighted_agreement": 0.75,
+        "weight_sum": 131.0,
+        "weighted_agreement": 0.75
+      },
+      "hop2_sufficient": {
+        "n": 12,
+        "n_agree": 12,
+        "unweighted_agreement": 1.0,
+        "weight_sum": 139.0,
+        "weighted_agreement": 1.0
+      }
+    },
+    "by_human_confidence": {
+      "high": {
+        "n": 49,
+        "n_agree": 38,
+        "unweighted_agreement": 0.7755102040816326,
+        "weight_sum": 607.8333333333334,
+        "weighted_agreement": 0.837948999177406
+      },
+      "low": {
+        "n": 2,
+        "n_agree": 2,
+        "unweighted_agreement": 1.0,
+        "weight_sum": 32.166666666666664,
+        "weighted_agreement": 1.0
+      },
+      "medium": {
+        "n": 9,
+        "n_agree": 3,
+        "unweighted_agreement": 0.3333333333333333,
+        "weight_sum": 77.0,
+        "weighted_agreement": 0.3538961038961039
+      }
+    },
+    "by_provisional_category": {
+      "ambiguous": {
+        "human_labels": {
+          "ambiguous": 3,
+          "sufficient": 9
+        },
+        "kappa_not_reported": "The provisional label is constant inside this category.",
+        "n": 12,
+        "n_agree": 3,
+        "unweighted_agreement": 0.25,
+        "weight_sum": 104.0,
+        "weighted_agreement": 0.24198717948717946
+      },
+      "insufficient": {
+        "human_labels": {
+          "ambiguous": 4,
+          "insufficient": 16,
+          "sufficient": 4
+        },
+        "kappa_not_reported": "The provisional label is constant inside this category.",
+        "n": 24,
+        "n_agree": 16,
+        "unweighted_agreement": 0.6666666666666666,
+        "weight_sum": 219.0,
+        "weighted_agreement": 0.6830289193302891
+      },
+      "sufficient": {
+        "human_labels": {
+          "sufficient": 24
+        },
+        "kappa_not_reported": "The provisional label is constant inside this category.",
+        "n": 24,
+        "n_agree": 24,
+        "unweighted_agreement": 1.0,
+        "weight_sum": 394.0,
+        "weighted_agreement": 1.0
+      }
+    },
+    "confusion_matrix_by_hop": {
+      "1": {
+        "ambiguous": {
+          "ambiguous": 1,
+          "insufficient": 0,
+          "sufficient": 5
+        },
+        "insufficient": {
+          "ambiguous": 2,
+          "insufficient": 7,
+          "sufficient": 3
+        },
+        "sufficient": {
+          "ambiguous": 0,
+          "insufficient": 0,
+          "sufficient": 12
+        }
+      },
+      "2": {
+        "ambiguous": {
+          "ambiguous": 2,
+          "insufficient": 0,
+          "sufficient": 4
+        },
+        "insufficient": {
+          "ambiguous": 2,
+          "insufficient": 9,
+          "sufficient": 1
+        },
+        "sufficient": {
+          "ambiguous": 0,
+          "insufficient": 0,
+          "sufficient": 12
+        }
+      }
+    },
+    "confusion_matrix_rows_provisional_columns_human": {
+      "ambiguous": {
+        "ambiguous": 3,
+        "insufficient": 0,
+        "sufficient": 9
+      },
+      "insufficient": {
+        "ambiguous": 4,
+        "insufficient": 16,
+        "sufficient": 4
+      },
+      "sufficient": {
+        "ambiguous": 0,
+        "insufficient": 0,
+        "sufficient": 24
+      }
+    },
+    "overall_kappa_unweighted": {
+      "cohens_kappa": 0.5454545454545454,
+      "expected_agreement": 0.3766666666666667,
+      "n": 60,
+      "observed_agreement": 0.7166666666666667,
+      "weighted": false
+    },
+    "overall_kappa_weighted": {
+      "cohens_kappa": 0.6143852577092382,
+      "expected_agreement": 0.46380604006958587,
+      "n": 60,
+      "observed_agreement": 0.7932357043235704,
+      "weighted": true
+    },
+    "overall_sample": {
+      "n": 60,
+      "n_agree": 43,
+      "unweighted_agreement": 0.7166666666666667,
+      "weight_sum": 717.0,
+      "weighted_agreement": 0.7932357043235704
+    }
+  },
+  "calibration": {
+    "exclusion": "Human ambiguous contexts are excluded. Provisionally ambiguous contexts with a definite human label are included.",
+    "hop1": {
+      "auroc_eligible": true,
+      "brier_differences": {
+        "s1_probability_minus_raw_probability": {
+          "unweighted_brier": -0.03998079571056201,
+          "unweighted_log_loss": -1.2121864159330247,
+          "weighted_brier": -0.05905487033935254
+        }
+      },
+      "n": 27,
+      "n_human_ambiguous_excluded": 3,
+      "n_insufficient": 7,
+      "n_provisional_ambiguous_included": 5,
+      "n_sufficient": 20,
+      "observed_sufficient_rate": 0.7407407407407407,
+      "scores": {
+        "raw_probability": {
+          "auroc": 0.8642857142857143,
+          "brier": 0.18212646862030488,
+          "log_loss": 1.666053238594375,
+          "mean_probability": 0.7060471669530346,
+          "weighted_brier": 0.16472330343503247,
+          "weighted_log_loss": 1.3259751530186792,
+          "weighted_mean_probability": 0.7729820297086366
+        },
+        "s1_probability": {
+          "auroc": 0.8642857142857143,
+          "brier": 0.14214567290974287,
+          "log_loss": 0.45386682266135026,
+          "mean_probability": 0.7467970319112778,
+          "weighted_brier": 0.10566843309567993,
+          "weighted_log_loss": 0.34045360268469677,
+          "weighted_mean_probability": 0.7920661584667413
+        }
+      },
+      "weight_sum": 375.83333333333326,
+      "weighted_observed_sufficient_rate": 0.8634146341463415
+    },
+    "hop2": {
+      "auroc_eligible": true,
+      "brier_differences": {
+        "s1_adjusted_probability_minus_raw_probability": {
+          "unweighted_brier": -0.014783735549720553,
+          "unweighted_log_loss": -1.2489266035630244,
+          "weighted_brier": -0.014814004628035449
+        },
+        "s1_adjusted_probability_minus_s1_probability": {
+          "unweighted_brier": -0.01800084611418766,
+          "unweighted_log_loss": -0.06723813048771571,
+          "weighted_brier": -0.018187493831276533
+        },
+        "s1_probability_minus_raw_probability": {
+          "unweighted_brier": 0.003217110564467107,
+          "unweighted_log_loss": -1.1816884730753088,
+          "weighted_brier": 0.003373489203241084
+        }
+      },
+      "n": 26,
+      "n_human_ambiguous_excluded": 4,
+      "n_insufficient": 9,
+      "n_provisional_ambiguous_included": 4,
+      "n_sufficient": 17,
+      "observed_sufficient_rate": 0.6538461538461539,
+      "scores": {
+        "raw_probability": {
+          "auroc": 0.888888888888889,
+          "brier": 0.11538497150997136,
+          "log_loss": 1.5942698776490878,
+          "mean_probability": 0.7692542100127273,
+          "weighted_brier": 0.11717389465158522,
+          "weighted_log_loss": 1.6189918223074256,
+          "weighted_mean_probability": 0.7656721602424452
+        },
+        "s1_adjusted_probability": {
+          "auroc": 0.888888888888889,
+          "brier": 0.1006012359602508,
+          "log_loss": 0.34534327408606325,
+          "mean_probability": 0.672859947314167,
+          "weighted_brier": 0.10235989002354977,
+          "weighted_log_loss": 0.34952212329012494,
+          "weighted_mean_probability": 0.6691892363582622
+        },
+        "s1_probability": {
+          "auroc": 0.888888888888889,
+          "brier": 0.11860208207443847,
+          "log_loss": 0.41258140457377895,
+          "mean_probability": 0.773244958141755,
+          "weighted_brier": 0.1205473838548263,
+          "weighted_log_loss": 0.41859692603597154,
+          "weighted_mean_probability": 0.7701818301667788
+        }
+      },
+      "weight_sum": 279.5,
+      "weighted_observed_sufficient_rate": 0.648479427549195
+    },
+    "log_loss_clip": [
+      1e-06,
+      0.999999
+    ],
+    "target": "human_evidence_label"
+  },
+  "disagreement_patterns": {
+    "cases": [
+      {
+        "hop": 2,
+        "hop_question": "who plays princess England proposed to affiliate Princess Elizabeth with Wales to quell Welsh nationalism. in the white princess",
+        "human_answer": "",
+        "human_confidence": "high",
+        "human_evidence_label": "ambiguous",
+        "human_justification": "The sentence about Wales interrupts the character\u2019s name. Passage 1 lists actors for Elizabeth of York and Elizabeth Woodville, while the Welsh proposals in passages 2 and 3 concern Elizabeth II.",
+        "provisional_evidence_label": "insufficient",
+        "provisional_justification": "The White Princess cast list names Jodie Comer as Elizabeth of York and does not list Princess Elizabeth, later Elizabeth II. The Elizabeth II passages describe the Wales affiliation plan but do not name an actor in The White Princess.",
+        "review_id": "H890D6AB"
+      },
+      {
+        "hop": 1,
+        "hop_question": "For \"Said Ashour\", identify the following: employer.",
+        "human_answer": "Cairo University, Beirut Arab University, Kuwait University, Alexandria University",
+        "human_confidence": "medium",
+        "human_evidence_label": "sufficient",
+        "human_justification": "Passage 1 names three universities where Ashour chaired a section and a fourth where he taught. These appointments support listing all four as employers.",
+        "provisional_evidence_label": "ambiguous",
+        "provisional_justification": "The Said Ashour passage states that he was a professor at Cairo University and chaired sections at Cairo University, Beirut Arab University, and Kuwait University, and that he taught at Alexandria University. Several employers are named, and the question does not identify one.",
+        "review_id": "H0DCB398"
+      },
+      {
+        "hop": 1,
+        "hop_question": "Which Microsoft executive announced IPTV as \"soon\" in 2007?",
+        "human_answer": "Bill Gates",
+        "human_confidence": "high",
+        "human_evidence_label": "sufficient",
+        "human_justification": "Passage 1 attributes the 2007 prediction that Xbox 360 IPTV would arrive by the holidays to Microsoft chairman Bill Gates.",
+        "provisional_evidence_label": "insufficient",
+        "provisional_justification": "The Xbox 360 passage says Microsoft announced that IPTV services would soon be available, without naming the executive who made that \"soon\" announcement. Bill Gates is named for a 2007 statement that IPTV was expected by the holiday season, which is a different claim.",
+        "review_id": "H32D07AE"
+      },
+      {
+        "hop": 2,
+        "hop_question": "what did Audrey Hepburn won a tony for",
+        "human_answer": "Leading role in Ondine",
+        "human_confidence": "high",
+        "human_evidence_label": "sufficient",
+        "human_justification": "Passage 1 ties Hepburn\u2019s 1954 Tony to her leading performance in Ondine. It gives no reason for the separate Special Tony in 1968.",
+        "provisional_evidence_label": "ambiguous",
+        "provisional_justification": "The awards passage states that Hepburn won the 1954 Tony for Best Leading Actress in a Play in Ondine and also received a Special Tony Award in 1968, so more than one Tony win is stated.",
+        "review_id": "H27602F5"
+      },
+      {
+        "hop": 2,
+        "hop_question": "In what year did 1986 first exist?",
+        "human_answer": "",
+        "human_confidence": "high",
+        "human_evidence_label": "ambiguous",
+        "human_justification": "The question treats 1986 as something with a starting year. Passages 2 and 3 use it as the year of a World Cup, leaving no clear subject for \u201cfirst exist.\u201d",
+        "provisional_evidence_label": "insufficient",
+        "provisional_justification": "The passages mention the 1986 FIFA World Cup and earlier Melbourne dates, but none states a year in which 1986 first existed. Events held in 1986 do not answer that question.",
+        "review_id": "HCFD6872"
+      },
+      {
+        "hop": 1,
+        "hop_question": "For \"Ilsinho\", identify the following: member of sports team.",
+        "human_answer": "Philadelphia Union (current), Shakhtar Donetsk (former)",
+        "human_confidence": "high",
+        "human_evidence_label": "sufficient",
+        "human_justification": "Passage 1 names Philadelphia Union as Ilsinho\u2019s team at the time of writing and describes his earlier playing role at Shakhtar Donetsk.",
+        "provisional_evidence_label": "ambiguous",
+        "provisional_justification": "The Ilsinho passage states that he currently plays for the Philadelphia Union and that he previously played at Shakhtar Donetsk. Two team memberships are stated, so the passages do not establish one team.",
+        "review_id": "HE404D3A"
+      },
+      {
+        "hop": 2,
+        "hop_question": "Philip Seymour Hoffman received what recognition?",
+        "human_answer": "Academy Award for Best Actor (Capote), Best Supporting Actor nomination (Charlie Wilson\u2019s War)",
+        "human_confidence": "high",
+        "human_evidence_label": "sufficient",
+        "human_justification": "Passage 2 records Hoffman\u2019s Best Actor win for Capote. Passage 3 records a separate Academy Award nomination for Charlie Wilson\u2019s War.",
+        "provisional_evidence_label": "ambiguous",
+        "provisional_justification": "The Capote passage states that Hoffman won several awards, including the Academy Award for Best Actor, and the Charlie Wilson's War passage states that he was nominated for Best Supporting Actor. The question does not identify which recognition is the target.",
+        "review_id": "H9E1BD12"
+      },
+      {
+        "hop": 2,
+        "hop_question": "For \"Stig Olin\", identify the following: child.",
+        "human_answer": "Lena Olin and Mats Olin",
+        "human_confidence": "high",
+        "human_evidence_label": "sufficient",
+        "human_justification": "Passage 1 identifies Stig Olin as the father of both Lena and Mats.",
+        "provisional_evidence_label": "ambiguous",
+        "provisional_justification": "The Stig Olin passage states that he was the father of actress Lena Olin and singer Mats Olin, so two children are equally supported.",
+        "review_id": "HE392603"
+      },
+      {
+        "hop": 2,
+        "hop_question": "For \"mouth of the watercourse: Little Naches River\", identify the following: mouth of the watercourse.",
+        "human_answer": "Naches River (Little Naches mouth), Yakima River (Naches mouth)",
+        "human_confidence": "medium",
+        "human_evidence_label": "sufficient",
+        "human_justification": "Passage 1 says the Little Naches joins the Bumping to form the Naches",
+        "provisional_evidence_label": "insufficient",
+        "provisional_justification": "The Naches River passage says the river begins as the Little Naches and becomes the Naches after a confluence with the Bumping River, and that the Naches is a tributary of the Yakima. It does not state the mouth of the Little Naches River itself.",
+        "review_id": "HE3B6025"
+      },
+      {
+        "hop": 1,
+        "hop_question": "For \"Battle of the Kentish Knock\", identify the following: participant.",
+        "human_answer": "Dutch Republic and England",
+        "human_confidence": "high",
+        "human_evidence_label": "sufficient",
+        "human_justification": "Passage 1 names the fleets of the Dutch Republic and England as the two sides at the Kentish Knock.",
+        "provisional_evidence_label": "ambiguous",
+        "provisional_justification": "The Battle of the Kentish Knock passage states that the battle was between the fleets of the Dutch Republic and England, so two participants are equally supported.",
+        "review_id": "H699E486"
+      },
+      {
+        "hop": 1,
+        "hop_question": "For \"Aeacides of Epirus\", identify the following: child.",
+        "human_answer": "Pyrrhus, Deidamia and Troias",
+        "human_confidence": "high",
+        "human_evidence_label": "sufficient",
+        "human_justification": "Passage 1 states that Phthia had Pyrrhus and two daughters, Deidamia and Troias, with Aeacides of Epirus.",
+        "provisional_evidence_label": "ambiguous",
+        "provisional_justification": "The Phthia of Epirus passage states that Aeacides was the father of Pyrrhus and of two daughters, Deidamia and Troias. The question asks for a child without identifying which of those equally named children is the target.",
+        "review_id": "H77D46C8"
+      },
+      {
+        "hop": 1,
+        "hop_question": "who sings you can crash my party anytime",
+        "human_answer": "Luke Bryan",
+        "human_confidence": "medium",
+        "human_evidence_label": "sufficient",
+        "human_justification": "Passage 1 identifies Crash My Party as the title single from Luke Bryan\u2019s album. The distinctive title matches the question, although the passage does not quote the full lyric.",
+        "provisional_evidence_label": "insufficient",
+        "provisional_justification": "The Crash My Party passage identifies Luke Bryan's album and title-track single, but it never quotes the line \"you can crash my party anytime\" or states who sings that lyric.",
+        "review_id": "HCF6A660"
+      },
+      {
+        "hop": 1,
+        "hop_question": "who has the highest point average in nba history",
+        "human_answer": "Wilt Chamberlain (single season)",
+        "human_confidence": "medium",
+        "human_evidence_label": "ambiguous",
+        "human_justification": "Passages 1 and 2 give Chamberlain\u2019s single-season record of 50.4 points per game. The question leaves the averaging period open, and no passage identifies the career record holder.",
+        "provisional_evidence_label": "insufficient",
+        "provisional_justification": "The passages give Wilt Chamberlain's single-season points-per-game record and Kobe Bryant's career averages. They do not state who holds the highest career point average in NBA history.",
+        "review_id": "HC5FCBC2"
+      },
+      {
+        "hop": 2,
+        "hop_question": "What does FIFA stand for?",
+        "human_answer": "F\u00e9d\u00e9ration Internationale de Football Association (International Federation of Association Football)",
+        "human_confidence": "high",
+        "human_evidence_label": "sufficient",
+        "human_justification": "Passages 1 and 3 give the French name behind FIFA, and passage 3 also provides its English translation.",
+        "provisional_evidence_label": "ambiguous",
+        "provisional_justification": "The FIFA World Cup passage expands FIFA as F\u00e9d\u00e9ration Internationale de Football Association, while the Association football passage also gives International Federation of Association Football. Both expansions are stated, and the question does not pick one.",
+        "review_id": "HBC7ED80"
+      },
+      {
+        "hop": 1,
+        "hop_question": "For \"Carolina Moon\", identify the following: cast member.",
+        "human_answer": "Claire Forlani and Oliver Hudson",
+        "human_confidence": "high",
+        "human_evidence_label": "sufficient",
+        "human_justification": "Passage 1 names both actors as stars of the 2007 film Carolina Moon.",
+        "provisional_evidence_label": "ambiguous",
+        "provisional_justification": "The Carolina Moon passage states that the 2007 film stars Claire Forlani and Oliver Hudson. Two equally supported cast members are named, and the question does not identify one.",
+        "review_id": "HA5C80A8"
+      },
+      {
+        "hop": 1,
+        "hop_question": "For \"census county division\", identify the following: creator.",
+        "human_answer": "U.S. Census Bureau and state and local government authorities",
+        "human_confidence": "medium",
+        "human_evidence_label": "sufficient",
+        "human_justification": "Passage 1 says these authorities jointly delineate each census county division. That supports identifying them as the creators of the individual divisions.",
+        "provisional_evidence_label": "insufficient",
+        "provisional_justification": "The Census county division passage says CCDs are used by the Census Bureau and delineated cooperatively with state and local authorities, but it does not state a creator. The other passages are unrelated.",
+        "review_id": "H4ACF4D8"
+      },
+      {
+        "hop": 1,
+        "hop_question": "who plays the girl in spider man homecoming",
+        "human_answer": "",
+        "human_confidence": "medium",
+        "human_evidence_label": "ambiguous",
+        "human_justification": "The question gives no name or description for \u201cthe girl.\u201d All three passages list cast members without linking anyone to that description.",
+        "provisional_evidence_label": "insufficient",
+        "provisional_justification": "The Spider-Man: Homecoming passages list Tom Holland, Zendaya, Marisa Tomei, and other cast members, but they never say who plays the girl. A cast list without that role assignment does not establish the answer.",
+        "review_id": "H152303C"
+      }
+    ],
+    "multiple_answers_provisional_ambiguous_human_sufficient": {
+      "n": 9,
+      "review_ids": [
+        "H0DCB398",
+        "H27602F5",
+        "HE404D3A",
+        "H9E1BD12",
+        "HE392603",
+        "H699E486",
+        "H77D46C8",
+        "HBC7ED80",
+        "HA5C80A8"
+      ]
+    },
+    "n_disagree": 17,
+    "overestimate_sufficiency": {
+      "definition": "Provisional sufficient, human insufficient or ambiguous.",
+      "n": 0,
+      "review_ids": []
+    },
+    "transitions": {
+      "ambiguous->sufficient": 9,
+      "insufficient->ambiguous": 4,
+      "insufficient->sufficient": 4
+    },
+    "underestimate_sufficiency": {
+      "definition": "Human sufficient, provisional insufficient or ambiguous.",
+      "n": 13,
+      "review_ids": [
+        "H0DCB398",
+        "H32D07AE",
+        "H27602F5",
+        "HE404D3A",
+        "H9E1BD12",
+        "HE392603",
+        "HE3B6025",
+        "H699E486",
+        "H77D46C8",
+        "HCF6A660",
+        "HBC7ED80",
+        "HA5C80A8",
+        "H4ACF4D8"
+      ]
+    }
+  },
+  "human_confidence_counts": {
+    "high": 49,
+    "low": 2,
+    "medium": 9
+  },
+  "human_label_counts": {
+    "ambiguous": 7,
+    "insufficient": 16,
+    "sufficient": 37
+  },
+  "n_parse_repairs": 1,
+  "n_reviewed": 60,
+  "parse_repairs": [
+    {
+      "human_answer": "Pyrrhus, Deidamia and Troias",
+      "human_confidence": "high",
+      "human_evidence_label": "sufficient",
+      "human_justification": "Passage 1 states that Phthia had Pyrrhus and two daughters, Deidamia and Troias, with Aeacides of Epirus.",
+      "review_id": "H77D46C8"
+    }
+  ],
+  "provisional_label_counts": {
+    "ambiguous": 12,
+    "insufficient": 24,
+    "sufficient": 24
+  },
+  "weighting": {
+    "estimator": "H\u00e1jek ratio: sum(weight * value) / sum(weight)",
+    "note": "Unweighted figures describe the disproportionately stratified review sample. Weighted figures estimate the ordinary R00 population.",
+    "population": "717 ordinary R00 contexts: 400 hop-1 and 317 hop-2 contexts reached under R00",
+    "weight": "stratum population size / stratum sample size"
+  }
+}

@@ -4,6 +4,21 @@ Course project for an MSc in Statistics and Machine Learning. The scientific que
 
 Negative results are in scope. Do not tune prompts or thresholds on the held-out evaluation split.
 
+## Pinned revisions
+
+The held-out run used these frozen snapshots. Dataset, dense-retriever, and reader revisions are in `configs/base.yaml`. All five identifiers are recorded in `artifacts/phase5/phase5_manifest.json`.
+
+| Component | Identifier | Revision |
+| --- | --- | --- |
+| Dataset | MuSiQue-Ans, mirror `bdsaglam/musique` | `22873a405dd809893b22ada0b499299fb612d2df` |
+| Dense retriever | `BAAI/bge-small-en-v1.5` | `5c38ec7c405ec4b44b94cc5a9bb96e735b38267a` |
+| Reranker | `BAAI/bge-reranker-base` | `2cfc18c9415c912f9d8155881c133215df768a70` |
+| Reader and tokenizer | `Qwen/Qwen3-4B-Instruct-2507` | `cdbee75f17c01a7cc42f958dc650907174af0554` |
+| Retrieval corpus | training and validation paragraphs | `20e30986060724f3` |
+| Split seed | `splits_v1.json` | `20261217` |
+
+The reranker model card is at https://huggingface.co/BAAI/bge-reranker-base.
+
 ## Layout
 
 ```

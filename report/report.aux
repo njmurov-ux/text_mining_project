@@ -1,0 +1,53 @@
+\relax 
+\bibstyle{acl_natbib}
+\providecommand\hyper@newdestlabel[2]{}
+\providecommand\HyField@AuxAddToFields[1]{}
+\providecommand\HyField@AuxAddToCoFields[2]{}
+\citation{lewis-etal-2020-rag}
+\citation{trivedi-etal-2022-musique}
+\citation{asai-etal-2024-selfrag}
+\citation{mo-etal-2026-diagnosing}
+\citation{guo-etal-2017-calibration}
+\citation{trivedi-etal-2022-musique}
+\@writefile{toc}{\contentsline {section}{\numberline {1}Introduction}{1}{section.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {2}Data and System Architecture}{1}{section.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.1}Dataset and experimental design}{1}{subsection.2.1}\protected@file@percent }
+\citation{xiao-etal-2023-cpack}
+\citation{robertson-zaragoza-2009-bm25}
+\citation{baai-2023-bge-reranker}
+\citation{yang-etal-2025-qwen3}
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.2}Retrieval, reading, and intervention}{2}{subsection.2.2}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {1}{\ignorespaces One hop of the frozen pipeline. The verifier scores the ordinary context before generation. Recovery, when triggered, replaces that context once. A valid hop-1 answer fills the supplied hop-2 template. Gold answers are unused during inference.}}{2}{figure.caption.1}\protected@file@percent }
+\providecommand*\caption@xref[2]{\@setref\relax\@undefined{#1}}
+\newlabel{fig:architecture}{{1}{2}{One hop of the frozen pipeline. The verifier scores the ordinary context before generation. Recovery, when triggered, replaces that context once. A valid hop-1 answer fills the supplied hop-2 template. Gold answers are unused during inference}{figure.caption.1}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {3}Uncertainty Estimator and Recovery Policy}{2}{section.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.1}Classification target and calibration}{2}{subsection.3.1}\protected@file@percent }
+\citation{pedregosa-etal-2011-sklearn}
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.2}Controlled policy comparisons}{3}{subsection.3.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {4}Evaluation}{3}{section.4}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {1}{\ignorespaces Held-out results on 400 questions. P2 values are exact expectations. Exact match and F1 are percentages.}}{4}{table.caption.2}\protected@file@percent }
+\newlabel{tab:policies}{{1}{4}{Held-out results on 400 questions. P2 values are exact expectations. Exact match and F1 are percentages}{table.caption.2}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {5}Results}{4}{section.5}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.1}End-to-end outcomes}{4}{subsection.5.1}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {2}{\ignorespaces Held-out calibration on definite provisional labels. Hop-2 rows use ordinary trajectories that reach hop 2.}}{4}{table.caption.3}\protected@file@percent }
+\newlabel{tab:calibration}{{2}{4}{Held-out calibration on definite provisional labels. Hop-2 rows use ordinary trajectories that reach hop 2}{table.caption.3}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.2}Calibration and downstream decisions}{4}{subsection.5.2}\protected@file@percent }
+\citation{mo-etal-2026-diagnosing}
+\@writefile{lof}{\contentsline {figure}{\numberline {2}{\ignorespaces Held-out reliability on definite provisional labels. Point labels are bin counts. Bins with one or two observations are unstable, and the connecting lines can overstate a local trend. Hop 2 is conditional on reaching hop 2 under ordinary hop 1. Empty bins are omitted.}}{5}{figure.caption.4}\protected@file@percent }
+\newlabel{fig:calibration}{{2}{5}{Held-out reliability on definite provisional labels. Point labels are bin counts. Bins with one or two observations are unstable, and the connecting lines can overstate a local trend. Hop 2 is conditional on reaching hop 2 under ordinary hop 1. Empty bins are omitted}{figure.caption.4}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {3}{\ignorespaces P5 evidence repairs after recovery. Denominators are all initially insufficient intervention contexts. Numerators are contexts that became sufficient after recovery.}}{5}{table.caption.5}\protected@file@percent }
+\newlabel{tab:failure}{{3}{5}{P5 evidence repairs after recovery. Denominators are all initially insufficient intervention contexts. Numerators are contexts that became sufficient after recovery}{table.caption.5}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.3}Failure mechanisms}{5}{subsection.5.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {6}Discussion and Conclusion}{5}{section.6}\protected@file@percent }
+\bibdata{references}
+\bibcite{asai-etal-2024-selfrag}{{1}{2024}{{Asai et~al.}}{{Asai, Wu, Wang, Sil, and Hajishirzi}}}
+\bibcite{baai-2023-bge-reranker}{{2}{2023}{{Beijing Academy of Artificial Intelligence}}{{}}}
+\bibcite{guo-etal-2017-calibration}{{3}{2017}{{Guo et~al.}}{{Guo, Pleiss, Sun, and Weinberger}}}
+\bibcite{lewis-etal-2020-rag}{{4}{2020}{{Lewis et~al.}}{{Lewis, Perez, Piktus, Petroni, Karpukhin, Goyal, K{\"u}ttler, Lewis, Yih, Rockt{\"a}schel, Riedel, and Kiela}}}
+\bibcite{mo-etal-2026-diagnosing}{{5}{2026}{{Mo et~al.}}{{Mo, Mo, and Zhu}}}
+\bibcite{pedregosa-etal-2011-sklearn}{{6}{2011}{{Pedregosa et~al.}}{{Pedregosa, Varoquaux, Gramfort, Michel, Thirion, Grisel, Blondel, Prettenhofer, Weiss, Dubourg, Vanderplas, Passos, Cournapeau, Brucher, Perrot, and Duchesnay}}}
+\bibcite{robertson-zaragoza-2009-bm25}{{7}{2009}{{Robertson and Zaragoza}}{{}}}
+\bibcite{trivedi-etal-2022-musique}{{8}{2022}{{Trivedi et~al.}}{{Trivedi, Balasubramanian, Khot, and Sabharwal}}}
+\bibcite{xiao-etal-2023-cpack}{{9}{2023}{{Xiao et~al.}}{{Xiao, Liu, Zhang, Muennighoff, Lian, and Nie}}}
+\bibcite{yang-etal-2025-qwen3}{{10}{2025}{{Yang et~al.}}{{}}}
+\gdef \@abspage@last{7}
